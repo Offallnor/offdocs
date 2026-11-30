@@ -44,7 +44,7 @@
  "dataStore": "no.fhi.npr",
  "globalTemporalCoverage": {
   "start": -1096,
-  "stop": 20778
+  "stop": 20785
  },
  "id": "SOM_EP_AAR@no.fhi.npr",
  "identifierVariables": [
@@ -83,7 +83,7 @@
   "notPseudonym": true,
   "representedVariables": [
    {
-    "description": "Rapporteringsår knyttet til episode ved somatiske sykehus.\n                       \nFor mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://helsedata.no). \n",
+    "description": "Rapporteringsår knyttet til episode ved somatiske sykehus og klinikker.\n                       \nFor mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://www.helsedata.no/variabelutforsker/?kildeIds=e6b863c9-8269-4e10-a80b-a818d0251082&search=V_NPR.AAR&variabelId=c183059d-c0e3-442b-92cc-4aaca8fe2535&datasamlingId=72026750-25b1-4cc9-bcf2-e74a8b066d4c). \n",
     "validPeriod": {
      "start": 10957
     },
@@ -154,5 +154,5 @@
  },
  "temporality": "FIXED",
  "updatedAt": 1794904626,
- "version": "1.0.0.0"
+ "version": "1.0.1.0"
 }

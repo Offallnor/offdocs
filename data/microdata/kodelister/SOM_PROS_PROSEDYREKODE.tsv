@@ -4054,6 +4054,7 @@ MWW97	Annen perkutan endoskopisk reoperasjon ved obstetrisk op
 MWW98	Annen transluminal endoskopisk reoperasjon ved obstetrisk op
 MXW96X	Annen bildeveiledet intervensjon ved fødsel/svangerskap
 MXW99	Annet mindre obstetrisk inngrep
+NA	Ikke rapportert (missing)
 NAA00	Perkutan eksplorasjon av bløtdeler i kolumna
 NAA02	Åpen eksplorasjon av bløtdeler i kolumna
 NAA10	Perkutan eksplorasjon av ledd i kolumna
@@ -8811,4 +8812,3 @@ ZZT00	Fritt beintransplantat
 ZZU00	Fritt transplantat av slimhinne
 ZZU10	Fritt transplantat fra conjunctiva
 ZZU80	Fritt xenotransplantat IKA
-NA	Ikke rapportert (missing)

@@ -1,7 +1,19 @@
 kode	kategori
+-	Ugyldig verdi - ikke treff mot kodeverk
+0045	Ugyldig verdi - ikke treff mot kodeverk
+1000	Ugyldig verdi - ikke treff mot kodeverk
+23.2	Ugyldig verdi - ikke treff mot kodeverk
+2999	Ugyldig verdi - ikke treff mot kodeverk
+3000	Ugyldig verdi - ikke treff mot kodeverk
+4000	Ugyldig verdi - ikke treff mot kodeverk
+4999	Ugyldig verdi - ikke treff mot kodeverk
+4h	Ugyldig verdi - ikke treff mot kodeverk
+802	Ugyldig verdi - ikke treff mot kodeverk
+9990	Ugyldig verdi - ikke treff mot kodeverk
 A000	Kolera som skyldes Vibrio cholerae 01, biovar cholerae
 A001	Kolera som skyldes Vibrio cholerae 01, biovar eltor
 A009	Uspesifisert kolera
+A01	Ugyldig verdi - ikke treff mot kodeverk
 A010	Tyfoidfeber
 A011	Paratyfoidfeber A
 A012	Paratyfoidfeber B
@@ -18,6 +30,7 @@ A032	Shigellose som skyldes Shigella boydii
 A033	Shigellose som skyldes Shigella sonnei
 A038	Annen spesifisert shigellose
 A039	Uspesifisert shigellose
+A04	Ugyldig verdi - ikke treff mot kodeverk
 A040	Infeksjon som skyldes enteropatogen Escherichia coli
 A041	Infeksjon som skyldes enterotoksigen Escherichia coli
 A042	Infeksjon som skyldes enteroinvasiv Escherichia coli
@@ -28,6 +41,7 @@ A046	Enteritt som skyldes Yersinia enterocolitica
 A047	Enterokolitt som skyldes Clostridium difficile
 A048	Andre spesifiserte bakterielle tarminfeksjoner
 A049	Uspesifisert bakteriell tarminfeksjon
+A05	Ugyldig verdi - ikke treff mot kodeverk
 A050	Matforgiftning som skyldes Staphylococcus
 A051	Botulisme
 A052	Matforgiftning som skyldes Clostridium perfringens
@@ -35,6 +49,7 @@ A053	Matforgiftning som skyldes Vibrio parahaemolyticus
 A054	Matforgiftning som skyldes Bacillus cereus
 A058	Andre spesifiserte bakterielle matforgiftninger
 A059	Uspesifisert bakteriell matforgiftning
+A06	Ugyldig verdi - ikke treff mot kodeverk
 A060	Akutt amøbedysenteri
 A061	Kronisk amøbeinfeksjon i tarmkanalen
 A062	Amøbekolitt uten dysenteri
@@ -45,6 +60,7 @@ A066	Amøbeabscess i hjerne (og lever/og lunge)
 A067	Amøbeinfeksjon i hud
 A068	Amøbeinfeksjon med annen spesifisert lokalisasjon
 A069	Uspesifisert amøbeinfeksjon
+A07	Ugyldig verdi - ikke treff mot kodeverk
 A070	Balantidiasis
 A071	Infeksjon som skyldes Giardia lamblia
 A072	Cryptosporidiosis
@@ -59,6 +75,8 @@ A084	Uspesifisert virusinfeksjon i mage-tarmkanalen
 A085	Andre spesifiserte mage-tarminfeksjoner
 A090	Annen og uspes. gastroenteritt og kolitt av infeksiøs årsak
 A099	Gastroenteritt og kolitt av uspesifisert årsak
+A11	Ugyldig verdi - ikke treff mot kodeverk
+A13	Ugyldig verdi - ikke treff mot kodeverk
 A150	Lungetbc bekr. v. mikroskopi av sputum med eller uten kultur
 A151	Lungetuberkulose, kun bekreftet ved kultur
 A152	Lungetuberkulose, histologisk bekreftet
@@ -116,6 +134,7 @@ A222	Gastrointestinal miltbrann
 A227	Miltbrannsepsis
 A228	Annen spesifisert miltbrann
 A229	Uspesifisert miltbrann
+A23	Ugyldig verdi - ikke treff mot kodeverk
 A230	Brucellose som skyldes Brucella melitensis
 A231	Brucellose som skyldes Brucella abortus
 A232	Brucellose som skyldes Brucella suis
@@ -271,6 +290,8 @@ A599	Uspesifisert trikomonasinfeksjon
 A600	Herpesvirusinfeksjon i kjønnsorganer og urinveier
 A601	Herpesv.infek. i hud omkring e.tarmåpn., analk. og endetarm
 A609	Uspesifisert anogenital herpesvirusinfeksjon
+A62	Ugyldig verdi - ikke treff mot kodeverk
+A63	Ugyldig verdi - ikke treff mot kodeverk
 A630	Anogenitale (veneriske) vorter
 A638	Andre spesifiserte hovedsakelig seksuelt overførbare sykd.
 A64	Uspesifiserte seksuelt overførbare sykdommer
@@ -332,6 +353,7 @@ A811	Subakutt skleroserende panencefalitt
 A812	Progressiv multifokal leukoencefalopati
 A818	Andre spesifiserte atypiske virusinfeksjoner i CNS
 A819	Uspesifisert atypisk virusinfeksjon i sentralnervesystemet
+A82	Ugyldig verdi - ikke treff mot kodeverk
 A820	Sylvatisk rabies
 A821	Urban rabies
 A829	Uspesifisert rabies
@@ -383,10 +405,12 @@ A961	Hemoragisk machupovirussykdom
 A962	Lassafeber
 A968	Andre spesifiserte hemoragiske arenavirussykdommer
 A969	Uspesifisert hemoragisk arenavirussykdom
+A97	Ugyldig verdi - ikke treff mot kodeverk
 A970	Dengue uten varselstegn
 A971	Dengue med varselstegn
 A972	Alvorlig Dengue
 A979	Dengue, uspesifisert
+A98	Ugyldig verdi - ikke treff mot kodeverk
 A980	Hemoragisk krimfeber som skyldes Congo-CHF-virus
 A981	Hemoragisk Omsk-feber
 A982	Kyasanur Forest-sykdom
@@ -496,6 +520,7 @@ B262	Kusmaencefalitt
 B263	Kusmapankreatitt
 B268	Kusma med andre komplikasjoner
 B269	Kusma uten komplikasjoner
+B27	Ugyldig verdi - ikke treff mot kodeverk
 B270	Gammaherpesvirusmononukleose
 B271	Cytomegalovirusmononukleose
 B278	Annen spesifisert mononukleose
@@ -689,6 +714,7 @@ B718	Andre spesifiserte bendelorminfeksjoner
 B719	Uspesifisert bendelorminfeksjon
 B72	Dracunculiasis
 B73	Onkocerkiasis
+B74	Ugyldig verdi - ikke treff mot kodeverk
 B740	Filariasis som skyldes Wuchereria bancrofti
 B741	Filariasis som skyldes Brugia malayi
 B742	Filariasis som skyldes Brugia timori
@@ -716,6 +742,7 @@ B812	Trichostrongyliasis
 B813	Angiostrongyliasis i tarmkanalen
 B814	Blandede ormesykdommer i tarm
 B818	Andre spesifiserte ormesykdommer i tarm
+B82	Ugyldig verdi - ikke treff mot kodeverk
 B820	Uspesifisert ormesykdom i tarm
 B829	Uspesifisert parasittisme i tarm
 B830	Visceral larva migrans
@@ -787,6 +814,7 @@ B978	Andre spes. virus som årsak til sykd. klass. i andre kap.
 B980	Helicobacter pylori som års. til sykd. klass. i andre kap.
 B981	Vibrio vulnificus som års. til sykd. klass. i andre kap.
 B99	Andre og uspesifiserte infeksjonssykdommer
+C.55	Ugyldig verdi - ikke treff mot kodeverk
 C000	Ondartet svulst på utside av overleppe
 C001	Ondartet svulst på utside av underleppe
 C002	Ondartet svulst på utside av leppe, uspesifisert
@@ -927,6 +955,7 @@ C323	Ondartet svulst i strupebrusk
 C328	Ondartet overlappende svulst i strupe
 C329	Ondartet svulst i strupe, uspesifisert
 C33	Ondartet svulst i luftrør
+C339	Ugyldig verdi - ikke treff mot kodeverk
 C340	Ondartet svulst i hovedbronkie
 C341	Ondartet svulst i overlapp, bronkie eller lunge
 C342	Ondartet svulst i midtlapp, bronkie eller lunge
@@ -1001,6 +1030,7 @@ C480	Ondartet svulst i retroperitoneum
 C481	Ondartet svulst i spesifiserte deler av bukhinne
 C482	Ondartet svulst i bukhinne, uspesifisert
 C488	Ondartet overlappende svulst i retroperitoneum og bukhinne
+C49	Ugyldig verdi - ikke treff mot kodeverk
 C490	Ondart. svu. i bindevev og bløtvev i hode, ansikt og på hals
 C491	Ondart. svu. i bindevev og bløtvev i o.eks., inkl. skulder
 C492	Ondart. svu. i bindevev og bløtvev i u.eks., inklusive hofte
@@ -1284,6 +1314,7 @@ C97	Multiple primære ondartede svulster med forskjellige utg.pkt
 D000	Carcinoma in situ på leppe, munnhule og svelg
 D001	Carcinoma in situ i spiserør
 D002	Carcinoma in situ i magesekk
+D01	Ugyldig verdi - ikke treff mot kodeverk
 D010	Carcinoma in situ i tykktarm
 D011	Carcinoma in situ i overgang mellom sigmoideum og endetarm
 D012	Carcinoma in situ i endetarm
@@ -1292,6 +1323,7 @@ D014	Carcinoma in situ i andre og uspesifiserte deler av tarm
 D015	Carcinoma in situ i lever, galleblære og galleganger
 D017	Carcinoma in situ i andre spesifiserte fordøyelsesorganer
 D019	Carcinoma in situ i fordøyelsesorgan, uspesifisert
+D02	Ugyldig verdi - ikke treff mot kodeverk
 D020	Carcinoma in situ i strupe
 D021	Carcinoma in situ i luftrør
 D022	Carcinoma in situ i bronkie og lunge
@@ -1321,10 +1353,12 @@ D050	Lobulært carcinoma in situ
 D051	Intraduktalt carcinoma in situ
 D057	Annet spesifisert carcinoma in situ i bryst
 D059	Carcinoma in situ i bryst, uspesifisert
+D06	Ugyldig verdi - ikke treff mot kodeverk
 D060	Carcinoma in situ i endocervix
 D061	Carcinoma in situ i ectocervix
 D067	Carcinoma in situ i andre spesifiserte deler av livmorhals
 D069	Carcinoma in situ i livmorhals, uspesifisert
+D07	Ugyldig verdi - ikke treff mot kodeverk
 D070	Carcinoma in situ i livmorslimhinne
 D071	Carcinoma in situ i ytre kvinnelige kjønnsorganer
 D072	Carcinoma in situ i skjede
@@ -1332,6 +1366,7 @@ D073	Carcinoma in situ i andre og uspes. kvinnelige kjønnsorganer
 D074	Carcinoma in situ i penis
 D075	Carcinoma in situ i blærehalskjertel
 D076	Carcinoma in situ i andre og uspes. mannlige kjønnsorganer
+D09	Ugyldig verdi - ikke treff mot kodeverk
 D090	Carcinoma in situ i urinblære
 D091	Carcinoma in situ i andre og uspesifiserte urinveisorganer
 D092	Carcinoma in situ i øye
@@ -1347,9 +1382,11 @@ D105	Godartet svulst i andre deler av oropharynx
 D106	Godartet svulst i nasopharynx
 D107	Godartet svulst i hypopharynx
 D109	Godartet svulst i svelg, uspesifisert
+D11	Ugyldig verdi - ikke treff mot kodeverk
 D110	Godartet svulst i ørespyttkjertel
 D117	Godartet svulst i andre store spyttkjertler
 D119	Godartet svulst i stor spyttkjertel, uspesifisert
+D12	Ugyldig verdi - ikke treff mot kodeverk
 D120	Godartet svulst i blindtarm
 D121	Godartet svulst i blindtarmsvedheng
 D122	Godartet svulst i tykktarm, oppadstigende del
@@ -1379,6 +1416,7 @@ D151	Godartet svulst i hjerte
 D152	Godartet svulst i mediastinum
 D157	Godartet svulst i andre spesifiserte intratorakale organer
 D159	Godartet svulst i intratorakalt organ, uspesifisert
+D16	Ugyldig verdi - ikke treff mot kodeverk
 D160	Godartet svulst i skulderblad og lange knokler i o.eks.
 D161	Godartet svulst i korte knokler i overekstremitet
 D162	Godartet svulst i lange knokler i underekstremitet
@@ -1389,6 +1427,7 @@ D166	Godartet svulst i ryggsøyle
 D167	Godartet svulst i ribben, brystben og krageben
 D168	Godartet svulst i bekkenben, korsben og haleben
 D169	Godartet svulst i knokler og leddbrusk, uspesifisert
+D17	Ugyldig verdi - ikke treff mot kodeverk
 D170	Lipom i hud og subkutant vev i hode, ansikt og på hals
 D171	Lipom i hud og subkutant vev på trunkus
 D172	Lipom i hud og subkutant vev på ekstremiteter
@@ -1398,6 +1437,7 @@ D175	Lipom i intraabdominale organer
 D176	Lipom i sædleder
 D177	Lipom med annen spesifisert lokalisasjon
 D179	Lipom, uspesifisert
+D18	Ugyldig verdi - ikke treff mot kodeverk
 D180	Hemangiom, alle lokalisasjoner
 D181	Lymfangiom, alle lokalisasjoner
 D190	Mesotel i brysthinne
@@ -1406,6 +1446,7 @@ D197	Mesotel med andre spesifiserte lokalisasjoner
 D199	Mesotel, uspesifisert
 D200	Godartet svulst i retroperitoneum
 D201	Godartet svulst i bukhinne
+D21	Ugyldig verdi - ikke treff mot kodeverk
 D210	Godart. svu. i bindevev og annet bløtvev i hode/ansikt/hals
 D211	Godart. svu. i bindevev og a. bløtvev i o.eks., inkl.skulder
 D212	Godart. svu. i bindevev og a. bløtvev i u.eks., inkl. hofte
@@ -1423,6 +1464,7 @@ D225	Melanocyttnevus på trunkus
 D226	Melanocyttnevus på overekstremitet, inklusive skulder
 D227	Melanocyttnevus på underekstremitet, inklusive hofte
 D229	Melanocyttnevus, uspesifisert
+D23	Ugyldig verdi - ikke treff mot kodeverk
 D230	Godartet svulst i hud på leppe
 D231	Godartet svulst i hud på øyelokk, inklusive øyevinkel
 D232	Godartet svulst i hud på øre og i ytre øregang
@@ -1729,9 +1771,11 @@ D734	Cyste i milt
 D735	Infarkt i milt
 D738	Andre spesifiserte sykdommer i milt
 D739	Uspesifisert sykdom i milt
+D74	Ugyldig verdi - ikke treff mot kodeverk
 D740	Medfødt methemoglobinemi
 D748	Andre spesifiserte methemoglobinemier
 D749	Uspesifisert methemoglobinemi
+D75	Ugyldig verdi - ikke treff mot kodeverk
 D750	Familiær erytrocytose
 D751	Sekundær polycytemi
 D758	Andre spesifiserte sykdommer i blod og bloddannende organer
@@ -1740,6 +1784,7 @@ D761	Hemofagocyttær lymfohistiocytose
 D762	Hemofagocyttært syndrom i tilknytning til infeksjon
 D763	Andre histiocytosesyndromer
 D77	Andre forst. i b. og b.dannende org. v. sykd. klass. a. sted
+D78	Ugyldig verdi - ikke treff mot kodeverk
 D800	Arvelig hypogammaglobulinemi
 D801	Ikke-familiær hypogammaglobulinemi
 D802	Selektiv mangel på immunglobulin A [IgA]
@@ -1772,22 +1817,32 @@ D831	Vanl. var. immunsv. m. o.vei. forst. i immunreg. T-celler
 D832	Vanl. var. immunsv. m. autoantistoffer til B- eller T-celler
 D838	Annen spesifisert vanlig variabel immunsvikt
 D839	Uspesifisert vanlig variabel immunsvikt
+D84	Ugyldig verdi - ikke treff mot kodeverk
 D840	Defekt i lymfocytt funksjonsassosiert antigen 1 [LFA-1]
 D841	Defekter i komplementsystemet
 D848	Annen spesifisert immunsvikt
 D849	Uspesifisert immunsvikt
+D85	Ugyldig verdi - ikke treff mot kodeverk
+D86	Ugyldig verdi - ikke treff mot kodeverk
 D860	Sarkoidose i lunge
 D861	Sarkoidose i lymfeknuter
 D862	Sarkoidose i lunge med sarkoidose i lymfeknuter
 D863	Sarkoidose i hud
 D868	Sarkoidose med andre og kombinerte lokalisasjoner
 D869	Uspesifisert sarkoidose
+D87	Ugyldig verdi - ikke treff mot kodeverk
 D890	Polyklonal hypergammaglobulinemi
 D891	Kryoglobulinemi
 D892	Uspesifisert hypergammaglobulinemi
 D893	Immunrekonstitusjonssyndrom
 D898	Andre spesifiserte tilstander som angår immunsystemet IKAS
 D899	Uspesifisert tilstand som angår immunsystemet
+D90	Ugyldig verdi - ikke treff mot kodeverk
+D92	Ugyldig verdi - ikke treff mot kodeverk
+D93	Ugyldig verdi - ikke treff mot kodeverk
+D94	Ugyldig verdi - ikke treff mot kodeverk
+D95	Ugyldig verdi - ikke treff mot kodeverk
+D99	Ugyldig verdi - ikke treff mot kodeverk
 E000	Medfødt jodmangelsyndrom, nevrologisk type
 E001	Medfødt jodmangelsyndrom, myksødematøs type
 E002	Medfødt jodmangelsyndrom, blandet type
@@ -2152,6 +2207,7 @@ E896	Hypofunksjon av binyre etter kirurgiske og medisinske pros.
 E898	Andre spes. endokrine og metab. forst. e. kir. og med. pros.
 E899	Uspes. endokrin og metab. forstyrrelse e. kir. og med. pros.
 E90	Ernærings- og metabolske forst. ved sykd. klass. anet sted
+E987	Ugyldig verdi - ikke treff mot kodeverk
 F000	Demens ved Alzheimers sykdom med tidlig debut
 F0000	Alzheimer-demens med tidlig debut uten tilleggssymptomer
 F0001	Alzheimer-demens, tidl. debut, med i hovedsak vrangforestil.
@@ -2818,6 +2874,7 @@ F316	Bipolar affektiv lidelse, aktuell episode blandet
 F317	Bipolar affektiv lidelse i remisjon
 F318	Andre spesifiserte bipolare affektive lidelser
 F319	Uspesifisert bipolar affektiv lidelse
+F32	Ugyldig verdi - ikke treff mot kodeverk
 F320	Mild depressiv episode
 F3200	Mild depressiv episode uten somatisk syndrom
 F3201	Mild depressiv episode med somatisk syndrom
@@ -3022,6 +3079,7 @@ F711	Moderat psykisk utviklingshemming, betyd atferdsproblemer
 F718	Moderat psykisk utviklingshemming, annen angiv atferdsprobl
 F719	Moderat psykisk utviklingshemming, atferdsprobl ikke angitt
 F720	Alvorlig psykisk utviklingshemming, ingen/minim atferdsprobl
+F7200	Ugyldig verdi - ikke treff mot kodeverk
 F721	Alvorlig psykisk utviklingshemming, betyd atferdsproblemer
 F728	Alvorlig psykisk utviklingshemming, annen angiv atferdsprobl
 F729	Alvorlig psykisk utviklingshemming, atferdsprobl ikke angitt
@@ -3294,6 +3352,7 @@ G552	Kompr. av n.røtter og nervepleksus ved spondylose
 G553	Kompr. av n.røtter og nervepleksus ved andre rygglidelser
 G558	Kompr. av n.røtter og n.pleksus ved a. sykd. klass. a. sted
 G560	Karpaltunnelsyndrom
+G560 "	Ugyldig verdi - ikke treff mot kodeverk
 G561	Andre lesjoner i nervus medianus
 G562	Lesjon i nervus ulnaris
 G563	Lesjon i nervus radialis
@@ -3308,12 +3367,14 @@ G575	Tarsaltunnelsyndrom
 G576	Lesjon i nerve i fotens underside
 G578	Andre spesifiserte mononevropatier i underekstremitet
 G579	Uspesifisert mononevropati i underekstremitet
+G58	Ugyldig verdi - ikke treff mot kodeverk
 G580	Interkostal nevropati
 G587	Mononeuritis multiplex
 G588	Andre spesifiserte mononevropatier
 G589	Uspesifisert mononevropati
 G590	Diabetisk mononevropati
 G598	Andre mononevropatier ved sykdommer klassifisert annet sted
+G60	Ugyldig verdi - ikke treff mot kodeverk
 G600	Arvelig motorisk og sensorisk nevropati
 G601	Refsums sykdom
 G602	Nevropati i tilknytning til arvelig ataksi
@@ -3324,10 +3385,12 @@ G610	Guillain-Barrés syndrom
 G611	Serumnevropati
 G618	Andre spesifiserte inflammatoriske polynevropatier
 G619	Uspesifisert inflammatorisk polynevropati
+G62	Ugyldig verdi - ikke treff mot kodeverk
 G620	Legemiddelutløst polynevropati
 G621	Alkoholisk polynevropati
 G622	Polynevropati som skyldes andre giftstoffer
 G628	Andre spesifiserte polynevropatier
+G6281	Ugyldig verdi - ikke treff mot kodeverk
 G629	Uspesifisert polynevropati
 G630	Polynevropati ved infek.- og parasittsykd. klass. a. sted
 G631	Polynevropati ved neoplastisk sykdom
@@ -3475,6 +3538,7 @@ H054	Enoftalmus
 H055	Retinert fremmedlegeme etter penetrerende sår i øyehule
 H058	Andre spesifiserte tilstander i øyehule
 H059	Uspesifisert tilstand i øyehule
+H06	Ugyldig verdi - ikke treff mot kodeverk
 H060	Lidelser i tåreapparat ved sykdommer klassifisert annet sted
 H061	Parasittinfestasjoner i øyehule ved sykd. klass. annet sted
 H062	Endokrin eksoftalmus
@@ -3790,6 +3854,7 @@ H833	Virkninger av støy på indre øre
 H834	Buegangsdehiscens
 H838	Andre spesifiserte sykdommer i indre øre
 H839	Uspesifisert sykdom i indre øre
+H86	Ugyldig verdi - ikke treff mot kodeverk
 H900	Bilateralt mekanisk hørselstap
 H901	Unilat. mek. hørselstap uten nedsatt hørsel på motsatt side
 H902	Uspesifisert mekanisk hørselstap
@@ -3869,10 +3934,13 @@ I151	Hypertensjon sekundær til andre nyresykdommer
 I152	Hypertensjon sekundær til endokrine sykdommer
 I158	Annen spesifisert sekundær hypertensjon
 I159	Uspesifisert sekundær hypertensjon
+I20	Ugyldig verdi - ikke treff mot kodeverk
 I200	Ustabil angina
+I200 u	Ugyldig verdi - ikke treff mot kodeverk
 I201	Angina pectoris med dokumentert spasme
 I208	Andre spesifiserte former for angina pectoris
 I209	Uspesifisert angina pectoris
+I21	Ugyldig verdi - ikke treff mot kodeverk
 I210	Akutt transmuralt hjerteinfarkt i fremre vegg
 I2101	Akutt transmuralt hjerteinfarkt type 1 i fremre vegg
 I2102	Akutt transmuralt hjerteinfarkt type 2 i fremre vegg
@@ -3957,6 +4025,7 @@ I248	A. spes. former for ak. eller subak. iskemisk hjertesykdom
 I249	Uspesifisert akutt eller subakutt iskemisk hjertesykdom
 I251	Aterosklerotisk hjertesykdom
 I252	Gammelt hjerteinfarkt
+I252 g	Ugyldig verdi - ikke treff mot kodeverk
 I253	Hjerteaneurisme
 I254	Koronararterieaneurisme og koronararteriedisseksjon
 I255	Iskemisk kardiomyopati
@@ -4076,9 +4145,11 @@ I494	Annen og uspesifisert prematur depolarisasjon
 I495	Syk-sinus-syndrom (SSS)
 I498	Andre spesifiserte hjertearytmier
 I499	Uspesifisert hjertearytmi
+I50	Ugyldig verdi - ikke treff mot kodeverk
 I500	Kongestiv hjertesvikt
 I501	Venstresidig ventrikkelsvikt, inkludert kardiogent lungeødem
 I509	Uspesifisert hjertesvikt
+I509 u	Ugyldig verdi - ikke treff mot kodeverk
 I510	Ervervet septumperforasjon i hjerte
 I511	Senestrengruptur, ikke klassifisert annet sted
 I512	Papillær muskelruptur, ikke klassifisert annet sted
@@ -4124,6 +4195,7 @@ I636	Hj.inf. forårsaket av cerebral venøs trombose, ikke-pyogen
 I638	Annet spesifisert hjerneinfarkt
 I639	Uspesifisert hjerneinfarkt
 I64	Hjerneslag, ikke spesifisert som blødning eller infarkt
+I649	Ugyldig verdi - ikke treff mot kodeverk
 I650	Okklusjon og stenose av arteria vertebralis
 I651	Okklusjon og stenose av arteria basilaris
 I652	Okklusjon og stenose av arteria carotis
@@ -4273,6 +4345,9 @@ I982	Øsofagusvaricer uten blødning ved sykd. klass. annet sted
 I983	Øsofagusvaricer med blødning ved sykd. klass. annet sted
 I988	Andre spes. forst. i sirk.syst. ved sykd. klass. annet sted
 I99	Andre og uspesifiserte forstyrrelser i sirkulasjonssystemet
+Icpc l	Ugyldig verdi - ikke treff mot kodeverk
+Innta	Ugyldig verdi - ikke treff mot kodeverk
+J.18.9	Ugyldig verdi - ikke treff mot kodeverk
 J00	Akutt nasofaryngitt
 J010	Akutt maksillarsinusitt
 J011	Akutt frontalsinusitt
@@ -4526,6 +4601,8 @@ J989	Uspesifisert åndedrettsforstyrrelse
 J990	Reumatoid lungesykdom
 J991	Åndedrettsforstyrrelser ved andre diffuse bindevevssykdommer
 J998	Å.dr.forst. ved andre sykdommer klassifisert annet sted
+Jud02	Ugyldig verdi - ikke treff mot kodeverk
+Juf32	Ugyldig verdi - ikke treff mot kodeverk
 K000	Tannagenesi
 K001	Overtallige tenner
 K002	Unormal størrelse og form på tenner
@@ -4536,8 +4613,10 @@ K006	Forstyrrelser i tannfrembrudd
 K007	Plager ved tannfrembrudd
 K008	Andre spesifiserte forstyrrelser i tannutvikling
 K009	Uspesifisert forstyrrelse i tannutvikling
+K01	Ugyldig verdi - ikke treff mot kodeverk
 K010	Retinert tann uten frembruddshinder
 K011	Retinert tann med frembruddshinder fra annen tann
+K02	Ugyldig verdi - ikke treff mot kodeverk
 K020	Emaljekaries
 K021	Dentinkaries
 K022	Rotkaries
@@ -4555,6 +4634,7 @@ K036	Tannbelegg og tannstein
 K037	Posteruptiv misfarging i tennenes hardvev
 K038	Andre spesifiserte sykdommer i tennenes hardvev
 K039	Uspesifisert sykdom i tennenes hardvev
+K04	Ugyldig verdi - ikke treff mot kodeverk
 K040	Pulpitt
 K041	Pulpanekrose
 K042	Pulpadegenerasjon
@@ -4634,9 +4714,12 @@ K145	Foldet tunge
 K146	Glossodyni
 K148	Andre spesifiserte sykdommer i tunge
 K149	Uspesifisert sykdom i tunge
+K198	Ugyldig verdi - ikke treff mot kodeverk
 K20	Øsofagitt
+K21	Ugyldig verdi - ikke treff mot kodeverk
 K210	Gastroøsofageal reflukssykdom med øsofagitt
 K219	Gastroøsofageal reflukssykdom uten øsofagitt
+K22	Ugyldig verdi - ikke treff mot kodeverk
 K220	Akalasi av magemunn
 K221	Sår i spiserør
 K222	Obstruksjon av spiserør
@@ -4668,6 +4751,7 @@ K265	Sår i tolvfingertarm / kronisk el uspes m/perf
 K266	Sår i tolvfingertarm / kronisk el uspes m/blødn og perf
 K267	Sår i tolvfingertarm / kronisk uten blødn el perf
 K269	Sår i tolvfingertarm / uspes som akutt/kron, u/blødn el perf
+K27	Ugyldig verdi - ikke treff mot kodeverk
 K270	Magesår, uspes lok / akutt m/blødning
 K271	Magesår, uspes lok / akutt m/perforasjon
 K272	Magesår, uspes lok / akutt m/blødn og perf
@@ -4707,6 +4791,7 @@ K316	Fistel i magesekk og tolvfingertarm
 K317	Polypp i magesekk og tolvfingertarm
 K318	Andre spesifiserte sykdommer i magesekk og tolvfingertarm
 K319	Uspesifisert sykdom i magesekk og tolvfingertarm
+K35	Ugyldig verdi - ikke treff mot kodeverk
 K352	Akutt appendisitt med generalisert peritonitt
 K353	Akutt appendisitt med lokalisert peritonitt
 K358	Akutt appendisitt, annen og uspesifisert
@@ -4736,6 +4821,7 @@ K4041	Enkelts. el. uspes. lyskebrokk med gangren, residivbrokk
 K409	Enkelts. el. uspes. lyskebrokk uten obstruksjon el. gangren
 K4090	Enkelts. el. uspes. lyskebrokk u/obstr el gangr. prim. brokk
 K4091	Enkelts. el. uspes. lyskebrokk u/obst el gangr. residivbrokk
+K4092	Ugyldig verdi - ikke treff mot kodeverk
 K410	Dobbeltsidig lårbrokk med obstruksjon, uten gangren
 K4100	Dobbeltsidig lårbrokk med obstr. u/gangren, prim. brokk
 K4101	Dobbeltsidig lårbrokk med obstr. u/gangren, residivbrokk
@@ -4860,6 +4946,8 @@ K581	Irritabel tarm-syndrom med hovedsakelig diaré [IBS-D]
 K582	Irritabel tarm-syndrom med hovedsakelig obstipasjon [IBS-C]
 K583	Irritabel tarm-syndrom, blandet forstyrr. i avf.mønst[IBS-M]
 K588	Irritabel tarm-syndrom, annet og uspesifisert
+K589 i	Ugyldig verdi - ikke treff mot kodeverk
+K59	Ugyldig verdi - ikke treff mot kodeverk
 K590	Forstoppelse
 K591	Funksjonell diaré
 K592	Nevrogen tarmlidelse, ikke klassifisert annet sted
@@ -4919,6 +5007,7 @@ K671	Gonokokkperitonitt
 K672	Syfilitisk peritonitt
 K673	Tuberkuløs peritonitt
 K678	A. spes. manifest. i bukhinne av infek.sykd. klass. a. sted
+K70	Ugyldig verdi - ikke treff mot kodeverk
 K700	Alkoholisk fettlever
 K701	Alkoholisk hepatitt
 K702	Alkoholisk fibrose og sklerose i lever
@@ -4943,6 +5032,7 @@ K731	Kronisk lobær hepatitt, ikke klassifisert annet sted
 K732	Kronisk aktiv hepatitt, ikke klassifisert annet sted
 K738	Annen spesifisert kronisk hepatitt IKAS
 K739	Uspesifisert kronisk hepatitt
+K74	Ugyldig verdi - ikke treff mot kodeverk
 K740	Leverfibrose
 K741	Leversklerose
 K742	Leverfibrose med leversklerose
@@ -4950,6 +5040,7 @@ K743	Primær biliær cirrhose
 K744	Sekundær biliær cirrhose
 K745	Uspesifisert biliær cirrhose
 K746	Annen og uspesifisert cirrhose i lever
+K75	Ugyldig verdi - ikke treff mot kodeverk
 K750	Leverabscess
 K751	Flebitt i portvene
 K752	Uspesifikk reaktiv hepatitt
@@ -4957,6 +5048,7 @@ K753	Granulomatøs hepatitt, ikke klassifisert annet sted
 K754	Autoimmun hepatitt
 K758	Annen spesifisert inflammatorisk leversykdom
 K759	Uspesifisert inflammatorisk leversykdom
+K76	Ugyldig verdi - ikke treff mot kodeverk
 K760	Fettlever, ikke klassifisert annet sted
 K761	Sekundær leverstuvning
 K762	Sentral hemoragisk levernekrose
@@ -4967,8 +5059,11 @@ K766	Portal hypertensjon
 K767	Hepatorenalt syndrom
 K768	Andre spesifiserte leversykdommer
 K769	Uspesifisert leversykdom
+K77	Ugyldig verdi - ikke treff mot kodeverk
 K770	Leveraff. ved infek.- og paras.sykd. klassifisert annet sted
 K778	Leveraffeksjoner ved andre sykdommer klassifisert annet sted
+K78	Ugyldig verdi - ikke treff mot kodeverk
+K80	Ugyldig verdi - ikke treff mot kodeverk
 K800	Gallesten med akutt galleblærebetennelse
 K801	Gallesten med annen galleblærebetennelse
 K802	Gallesten uten galleblærebetennelse
@@ -4976,10 +5071,12 @@ K803	Sten i gallegang med kolangitt
 K804	Sten i gallegang med galleblærebetennelse
 K805	Sten i gallegang uten kolangitt eller galleblærebetennelse
 K808	Annen spesifisert gallesten
+K81	Ugyldig verdi - ikke treff mot kodeverk
 K810	Akutt galleblærebetennelse
 K811	Kronisk galleblærebetennelse
 K818	Annen spesifisert galleblærebetennelse
 K819	Uspesifisert galleblærebetennelse
+K82	Ugyldig verdi - ikke treff mot kodeverk
 K820	Obstruksjon i galleblære
 K821	Hydrops i galleblære
 K822	Perforasjon av galleblære
@@ -4987,6 +5084,7 @@ K823	Fistel i galleblære
 K824	Kolesterolnedslag i galleblærevegg
 K828	Andre spesifiserte sykdommer i galleblære
 K829	Uspesifisert sykdom i galleblære
+K83	Ugyldig verdi - ikke treff mot kodeverk
 K830	Kolangitt
 K8300	Primær skleroserende kolangitt
 K831	Obstruksjon av gallegang
@@ -4996,12 +5094,14 @@ K834	Spasme i sfinkter Oddi
 K835	Biliær cyste
 K838	Andre spesifiserte sykdommer i galleveier
 K839	Uspesifisert sykdom i galleveier
+K84	Ugyldig verdi - ikke treff mot kodeverk
 K850	Idiopatisk akutt pankreatitt
 K851	Biliær akutt pankreatitt
 K852	Alkoholindusert akutt pankreatitt
 K853	Legemiddelutløst akutt pankreatitt
 K858	Annen spesifisert akutt pankreatitt
 K859	Upesifisert akutt pankreatitt
+K86	Ugyldig verdi - ikke treff mot kodeverk
 K860	Alkoholutløst kronisk pankreatitt
 K861	Annen kronisk pankreatitt
 K862	Cyste i bukspyttkjertel
@@ -5010,6 +5110,8 @@ K868	Andre spes. ikke-infeksiøse sykdommer i bukspyttkjertel
 K869	Uspesifisert ikke-infeksiøs sykdom i bukspyttkjertel
 K870	Aff. i galleblære og galleveier av sykd. klass. annet sted
 K871	Affeksjoner i bukspyttkjertel av sykdommer klass. annet sted
+K88	Ugyldig verdi - ikke treff mot kodeverk
+K90	Ugyldig verdi - ikke treff mot kodeverk
 K900	Cøliaki
 K901	Tropisk sprue
 K902	«Blind loop»-syndrom, ikke klassifisert annet sted
@@ -5017,6 +5119,7 @@ K903	Pankreatisk steatoré
 K904	Malabsorpsjon som skyldes intoleranse IKAS
 K908	Annen spesifisert intestinal malabsorpsjon
 K909	Uspesifisert intestinal malabsorpsjon
+K91	Ugyldig verdi - ikke treff mot kodeverk
 K910	Oppkast etter gastrointestinal kirurgi
 K911	Funksjonelle forstyrrelser etter kirurgi på magesekk
 K912	Postoperativ malabsorpsjon, ikke klassifisert annet sted
@@ -5025,6 +5128,7 @@ K914	Funksjonssvikt i kolostomi og enterostomi
 K915	Postkolecystektomisyndrom
 K918	A. spes. forst. i fordøy.syst. som følge av prosedyrer IKAS
 K919	Uspes. forst. i fordøyelsessystemet som følge av prosedyrer
+K92	Ugyldig verdi - ikke treff mot kodeverk
 K920	Hematemese
 K921	Melena
 K922	Uspesifisert gastrointestinal blødning
@@ -5033,9 +5137,14 @@ K929	Uspesifisert sykdom i fordøyelsessystemet
 K930	Tub. sykd. i tarmer, bukhinne og lymfeknuter i mesenterium
 K931	Megacolon ved Chagas' sykdom
 K938	Sykdommer i andre spes. fordøy.org. ved sykd. klass. a. sted
+K95	Ugyldig verdi - ikke treff mot kodeverk
+K96	Ugyldig verdi - ikke treff mot kodeverk
+K99	Ugyldig verdi - ikke treff mot kodeverk
 L00	Hud-syndrom som skyldes stafylokokker
+L01	Ugyldig verdi - ikke treff mot kodeverk
 L010	Impetigo (enhver organisme) (enhver lokalisasjon)
 L011	Impetiginisering av andre dermatoser
+L02	Ugyldig verdi - ikke treff mot kodeverk
 L020	Kutan abscess, furunkel og karbunkel i ansikt
 L021	Kutan abscess, furunkel og karbunkel på hals
 L022	Kutan abscess, furunkel og karbunkel på trunkus
@@ -5043,12 +5152,14 @@ L023	Kutan abscess, furunkel og karbunkel på sete
 L024	Kutan abscess, furunkel og karbunkel på ekstremitet
 L028	Kutan abscess/furunkel/karbunkel med annen spes.lokalisasjon
 L029	Uspesifisert kutan abscess, furunkel og karbunkel
+L03	Ugyldig verdi - ikke treff mot kodeverk
 L030	Cellulitt på finger og tå
 L031	Cellulitt på andre deler av ekstremiteter
 L032	Cellulitt i ansikt
 L033	Cellulitt på trunkus
 L038	Cellulitt med annen spesifisert lokalisasjon
 L039	Uspesifisert cellulitt
+L04	Ugyldig verdi - ikke treff mot kodeverk
 L040	Akutt lymfadenitt i ansikt, hode og på hals
 L041	Akutt lymfadenitt på trunkus
 L042	Akutt lymfadenitt på overekstremitet
@@ -5057,10 +5168,12 @@ L048	Akutt lymfadenitt med andre spesifiserte lokalisasjoner
 L049	Uspesifisert akutt lymfadenitt
 L050	Pilonidalcyste med abscess
 L059	Pilonidalcyste uten abscess
+L08	Ugyldig verdi - ikke treff mot kodeverk
 L080	Pyodermi
 L081	Erythrasma
 L088	Andre spesifiserte lokale infeksjoner i hud og underhud
 L089	Uspesifisert lokal infeksjon i hud og underhud
+L10	Ugyldig verdi - ikke treff mot kodeverk
 L100	Pemphigus vulgaris
 L101	Pemphigus vegetans
 L102	Pemphigus foliaceus
@@ -5069,21 +5182,30 @@ L104	Pemphigus erythematosus
 L105	Legemiddelutløst pemfigus
 L108	Annen spesifisert pemfigus
 L109	Uspesifisert pemfigus
+L11	Ugyldig verdi - ikke treff mot kodeverk
 L110	Ervervet follikulær keratose
 L111	Forbigående akantolytisk dermatose
 L118	Andre spesifiserte akantolytiske lidelser
 L119	Uspesifisert akantolytisk lidelse
+L12	Ugyldig verdi - ikke treff mot kodeverk
 L120	Bulløs pemfigoid
 L121	Arrdannende pemfigoid
 L122	Kronisk bulløs sykdom hos barn
 L123	Ervervet epidermolysis bullosa
 L128	Annen spesifisert pemfigoid
 L129	Uspesifisert pemfigoid
+L13	Ugyldig verdi - ikke treff mot kodeverk
 L130	Dermatitis herpetiformis
 L131	Dermatosis pustulosa subcornealis
 L138	Andre spesifiserte bulløse lidelser
 L139	Uspesifisert bulløs lidelse
 L14	Bulløse lidelser ved sykdommer klassifisert annet sted
+L15	Ugyldig verdi - ikke treff mot kodeverk
+L16	Ugyldig verdi - ikke treff mot kodeverk
+L17	Ugyldig verdi - ikke treff mot kodeverk
+L18	Ugyldig verdi - ikke treff mot kodeverk
+L19	Ugyldig verdi - ikke treff mot kodeverk
+L20	Ugyldig verdi - ikke treff mot kodeverk
 L200	Besniers prurigo
 L208	Annen spesifisert atopisk dermatitt
 L209	Uspesifisert atopisk dermatitt
@@ -5126,9 +5248,11 @@ L271	Lokalisert hudreaksjon som skyldes legemidler
 L272	Dermatitt som skyldes fortærte matvarer
 L278	Dermatitt som skyldes andre spesifiserte inntatte stoffer
 L279	Dermatitt som skyldes uspesifisert inntatt stoff
+L28	Ugyldig verdi - ikke treff mot kodeverk
 L280	Lichen simplex chronicus
 L281	Prurigo nodularis
 L282	Annen prurigo
+L29	Ugyldig verdi - ikke treff mot kodeverk
 L290	Pruritus ani
 L291	Pruritus scroti
 L292	Pruritus vulvae
@@ -5279,6 +5403,7 @@ L721	Retensjonscyste i talgkjertel eller hårsekk
 L722	Steatocystoma multiplex
 L728	Andre spesifiserte follikulære cyster i hud og underhud
 L729	Uspesifisert follikulær cyste i hud og underhud
+L73	Ugyldig verdi - ikke treff mot kodeverk
 L730	Keloid akne
 L731	Pseudofolliculitis barbae
 L732	Purulent hidradenitt
@@ -5296,6 +5421,8 @@ L751	Kromhidrose
 L752	Apokrin miliaria
 L758	Andre spesifiserte lidelser i apokrine svettekjertler
 L759	Uspesifisert lidelse i apokrine svettekjertler
+L78	Ugyldig verdi - ikke treff mot kodeverk
+L79	Ugyldig verdi - ikke treff mot kodeverk
 L80	Vitiligo
 L810	Postinflammatorisk hyperpigmentering
 L811	Kloasme
@@ -5317,6 +5444,7 @@ L853	Xerosis cutis
 L858	Annen spesifisert epidermal fortykkelse
 L859	Uspesifisert epidermal fortykkelse
 L86	Keratoderma ved sykdommer klassifisert annet sted
+L87	Ugyldig verdi - ikke treff mot kodeverk
 L870	Keratosis follicularis et parafollicularis in cutem penetr.
 L871	Reaktiv perforerende kollagenose
 L872	Elastosis perforans serpiginosa
@@ -5328,6 +5456,7 @@ L891	Dekubitalsår stadium II
 L892	Dekubitalsår stadium III
 L893	Dekubitalsår stadium IV
 L899	Uspesifisert dekubitalsår og trykkskade
+L90	Ugyldig verdi - ikke treff mot kodeverk
 L900	Lichen sclerosus et atrophicus
 L901	Schweninger-Buzzis anetodermi
 L902	Jadassohn-Pellizzaris anetodermi
@@ -5337,15 +5466,18 @@ L905	Arrtilstander og fibrose i hud
 L906	Striae atrophicae
 L908	Andre spesifiserte atrofiske hudlidelser
 L909	Uspesifisert atrofisk hudlidelse
+L91	Ugyldig verdi - ikke treff mot kodeverk
 L910	Hypertrofisk arr
 L918	Andre spesifiserte hypertrofiske hudlidelser
 L919	Uspesifisert hypertrofisk hudlidelse
+L92	Ugyldig verdi - ikke treff mot kodeverk
 L920	Granuloma annulare
 L921	Lipoid nekrobiose, ikke klassifisert annet sted
 L922	Ansiktsgranulom
 L923	Fremmedlegemegranulom i hud og underhud
 L928	Andre spesifiserte granulomatøse lidelser i hud og underhud
 L929	Uspesifisert granulomatøs lidelse i hud og underhud
+L93	Ugyldig verdi - ikke treff mot kodeverk
 L930	Lupus erythematosus discoides
 L931	Subakutt kutan lupus erythematosus
 L932	Annen lokal lupus erythematosus
@@ -5358,11 +5490,13 @@ L945	Atrofisk vaskulær poikiloderma
 L946	Ainhum
 L948	Andre spesifiserte lokaliserte bindevevssykdommer
 L949	Uspesifisert lokalisert bindevevssykdom
+L95	Ugyldig verdi - ikke treff mot kodeverk
 L950	Livedoid vaskulitt
 L951	Erythema elevatum diutinum
 L958	Annen spesifisert vaskulitt begrenset til hud
 L959	Uspesifisert vaskulitt begrenset til hud
 L97	Sår på underekstremitet, ikke klassifisert annet sted
+L98	Ugyldig verdi - ikke treff mot kodeverk
 L980	Pyogent granulom
 L981	Dermatitis factitia
 L982	Febril nøytrofil dermatose
@@ -5373,7 +5507,9 @@ L986	Andre infiltrative lidelser i hud og underhud
 L987	Mye eller overflødig hud og underhudsvev
 L988	Andre spesifiserte lidelser i hud og underhud
 L989	Uspesifisert lidelse i hud og underhud
+L99	Ugyldig verdi - ikke treff mot kodeverk
 L990	Hudamyloidose
+L99010	Ugyldig verdi - ikke treff mot kodeverk
 L998	Andre spes. lid. i hud og underhud ved sykd. klass. a. sted
 M000	Stafylokokkartritt og -polyartritt
 M0000	Stafartritt/polyartritt / flere lokalis
@@ -6226,6 +6362,7 @@ M153	Sekundær multippel artrose
 M154	Eroderende (osteo)artrose
 M158	Andre spesifiserte polyartroser
 M159	Uspesifisert polyartrose
+M16	Ugyldig verdi - ikke treff mot kodeverk
 M160	Primær hofteleddsartrose, bilateral
 M161	Annen primær hofteleddsartrose
 M162	Hofteleddsartrose som følge av dysplasi, bilateral
@@ -6235,6 +6372,7 @@ M165	Posttraumatisk hoftel.artr., uten oppl. om bilat. manifest.
 M166	Annen sekundær hofteleddsartrose, bilateral
 M167	Annen sekundær hoftel.artr., uten oppl. om bilat. manifest.
 M169	Uspesifisert hofteleddsartrose
+M17	Ugyldig verdi - ikke treff mot kodeverk
 M170	Primær kneleddsartrose, bilateral
 M171	Primær kneleddsartrose, uten opplysning om bilat. manifest.
 M172	Posttraumatisk kneleddsartrose, bilateral
@@ -6299,6 +6437,7 @@ M1995	Uspesifisert artrose / bekken/lår
 M1997	Uspesifisert artrose / ankel/fot/tå
 M1998	Uspesifisert artrose / andre lokalis
 M1999	Uspesifisert artrose / uspes lokalis
+M20	Ugyldig verdi - ikke treff mot kodeverk
 M200	Fingerdeformitet
 M201	Hallux valgus (ervervet)
 M202	Stiv stortå
@@ -6656,6 +6795,7 @@ M330	Juvenil dermatomyositt
 M331	Annen dermatomyositt
 M332	Polymyositt
 M339	Uspesifisert dermatopolymyositt
+M34	Ugyldig verdi - ikke treff mot kodeverk
 M340	Progressiv systemisk sklerose
 M341	CR[E]ST-syndrom
 M342	Systemisk sklerose utløst av legemidler og kjemikalier
@@ -6743,6 +6883,7 @@ M4056	Uspesifisert lordose / lumbal
 M4057	Uspesifisert lordose / lumbosakr
 M4058	Uspesifisert lordose / sakral/sakrcocc
 M4059	Uspesifisert lordose / uspesif lokal
+M41	Ugyldig verdi - ikke treff mot kodeverk
 M410	Infantil idiopatisk skoliose
 M4100	Infant idiop skoliose / fler lokal column
 M4101	Infant idiop skoliose / occip/atlant/axial
@@ -7274,6 +7415,7 @@ M5396	Uspesifisert rygglidelse / lumbal
 M5397	Uspesifisert rygglidelse / lumbosakr
 M5398	Uspesifisert rygglidelse / sakral/sakrcocc
 M5399	Uspesifisert rygglidelse / uspesif lokal
+M54	Ugyldig verdi - ikke treff mot kodeverk
 M540	Pannikulitt som angår nakke- og ryggregion
 M5400	Pannikulitt nakke/ryggreg / fler lokal column
 M5401	Pannikulitt nakke/ryggreg / occip/atlant/axial
@@ -7920,6 +8062,7 @@ M7199	Uspesifisert lidelse i slimpose / uspes lokalis
 M720	Dupuytrens kontraktur
 M721	Garrods puter
 M722	Plantar fascial fibromatose
+M723	Ugyldig verdi - ikke treff mot kodeverk
 M724	Pseudosarkomatøs fibromatose
 M7240	Pseudosarkomatøs fibromatose / flere lokalis
 M7241	Pseudosarkomatøs fibromatose / skulderreg
@@ -8332,6 +8475,7 @@ M8216	Osteoporose v/endokr forst / legg/kne
 M8217	Osteoporose v/endokr forst / ankel/fot/tå
 M8218	Osteoporose v/endokr forst / andre lokalis
 M8219	Osteoporose v/endokr forst / uspes lokalis
+M827	Ugyldig verdi - ikke treff mot kodeverk
 M828	Osteoporose ved andre sykdommer klassifisert annet sted
 M8280	Osteoporose v/and sykd KAS / flere lokalis
 M8281	Osteoporose v/and sykd KAS / skulderreg
@@ -9205,6 +9349,7 @@ N006	Akutt nefrittisk syndrom med «dense deposit disease»
 N007	Akutt nefrittisk syndrom med diffus halvmåne-glom.nefritt
 N008	Akutt nefrittisk syndrom, annet
 N009	Akutt nefrittisk syndrom, uspesifisert
+N01	Ugyldig verdi - ikke treff mot kodeverk
 N010	Raskt progr. nefr. syndrom m. mindre glom. abnormitet
 N011	Raskt progr. nefr. syndrom m. fokal og segm. glomulusskade
 N012	Raskt progr. nefr. syndr. m. diff. membranøs glom.nefr.
@@ -9314,6 +9459,7 @@ N163	Tubulointerstitielle nyresykdommer ved metabolske forst.
 N164	Tubulointerstitielle nyresykd. ved systemisk bindevevsforst.
 N165	Tubulointerstitielle nyresykdommer ved transplantatavstøting
 N168	Tubulointerst. nyresykd. ved andre sykd. klass. annet sted
+N17	Ugyldig verdi - ikke treff mot kodeverk
 N170	Akutt nyresvikt med tubulær nekrose
 N171	Akutt nyresvikt med akutt kortikal nekrose
 N172	Akutt nyresvikt med medullær nekrose
@@ -9342,6 +9488,7 @@ N251	Nefrogen diabetes insipidus
 N258	Andre spes. forst. s. sk. svekket tubulær funksjon i nyre
 N259	Uspes. forst. som skyldes svekket tubulær funksjon i nyre
 N26	Uspesifisert skrumpnyre
+N27	Ugyldig verdi - ikke treff mot kodeverk
 N270	Liten nyre, ensidig
 N271	Liten nyre, dobbeltsidig
 N279	Uspesifisert liten nyre
@@ -9349,6 +9496,7 @@ N280	Nyreiskemi og nyreinfarkt
 N281	Nyrecyste
 N288	Andre spesifiserte forstyrrelser i nyre og urinleder
 N289	Uspesifisert forstyrrelse i nyre og urinleder
+N29	Ugyldig verdi - ikke treff mot kodeverk
 N290	Sensyfilis i nyre
 N291	A. forst., nyre/u.leder v. infek.-/paras.sykd. klass. a.sted
 N298	A. forst. i nyre/u.leder ved andre sykd. klass. annet sted
@@ -9451,6 +9599,7 @@ N609	Uspesifisert godartet mammadysplasi
 N61	Betennelsestilstander i bryst
 N62	Hypertrofi av bryst
 N63	Uspesifisert klump i bryst
+N64	Ugyldig verdi - ikke treff mot kodeverk
 N640	Fissur og fistel i brystvorte
 N641	Fettnekrose i bryst
 N642	Brystatrofi
@@ -9459,6 +9608,7 @@ N644	Mastodyni
 N645	Andre tegn og symptomer i bryst
 N648	Andre spesifiserte tilstander i bryst
 N649	Uspesifisert tilstand i bryst
+N70	Ugyldig verdi - ikke treff mot kodeverk
 N700	Akutt salpingitt og ooforitt
 N701	Kronisk salpingitt og ooforitt
 N709	Uspesifisert salpingitt og ooforitt
@@ -9481,6 +9631,7 @@ N742	Syfilitisk infeksjon i kvinnelige bekkenorganer
 N743	Gonokokkinfeksjon i kvinnelige bekkenorganer
 N744	Klamydiainfeksjon i kvinnelige bekkenorganer
 N748	Infek.sykd. i kv. bk.org. ved andre sykdommer klass. a. sted
+N75	Ugyldig verdi - ikke treff mot kodeverk
 N750	Cyste i Bartholins kjertel
 N751	Abscess i Bartholins kjertel
 N758	Andre spesifiserte sykdommer i Bartholins kjertel
@@ -9496,6 +9647,8 @@ N768	Andre spes. betennelser i skjede og ytre kv. kjønnsorganer
 N770	Sård., ytre kv. kj.org. v. infek.-/paras.sykd. klass. a.sted
 N771	Vag./vulvitt/vulvovag. ved infek.-/paras.sykd. klass. a.sted
 N778	Vulvovag. sård. og betennelse ved andre sykd. klass. a. sted
+N7787	Ugyldig verdi - ikke treff mot kodeverk
+N80	Ugyldig verdi - ikke treff mot kodeverk
 N800	Endometriose i livmor
 N801	Endometriose i eggstokk
 N802	Endometriose i eggleder
@@ -9505,6 +9658,7 @@ N805	Endometriose i tarm
 N806	Endometriose i hudarr
 N808	Annen spesifisert endometriose
 N809	Uspesifisert endometriose
+N81	Ugyldig verdi - ikke treff mot kodeverk
 N810	Uretrocele hos kvinne
 N811	Cystocele
 N812	Ufullstendig uterovaginalt fremfall
@@ -9549,10 +9703,12 @@ N857	Hematometra
 N858	Andre spesifiserte ikke-inflammatoriske lidelser i livmor
 N859	Uspesifisert ikke-inflammatorisk lidelse i livmor
 N86	Erosjon og ektropion i livmorhals
+N87	Ugyldig verdi - ikke treff mot kodeverk
 N870	Lett dysplasi i livmorhals
 N871	Moderat dysplasi i livmorhals
 N872	Alvorlig dysplasi i livmorhals, ikke klassifisert annet sted
 N879	Uspesifisert dysplasi i livmorhals
+N88	Ugyldig verdi - ikke treff mot kodeverk
 N880	Leukoplaki i livmorhals
 N881	Gammel rift i livmorhals
 N882	Striktur og stenose i livmorhals
@@ -9560,6 +9716,7 @@ N883	Svekkelse av livmorhals
 N884	Hypertrofisk forlengelse av livmorhals
 N888	Andre spes. ikke-inflammatoriske lidelser i livmorhals
 N889	Uspesifisert ikke-inflammatorisk lidelse i livmorhals
+N89	Ugyldig verdi - ikke treff mot kodeverk
 N890	Lett dysplasi i skjede
 N891	Moderat dysplasi i skjede
 N892	Alvorlig dysplasi i skjede, ikke klassifisert annet sted
@@ -9586,6 +9743,7 @@ N912	Uspesifisert amenoré
 N913	Primær oligomenoré
 N914	Sekundær oligomenoré
 N915	Uspesifisert oligomenoré
+N92	Ugyldig verdi - ikke treff mot kodeverk
 N920	Kraftig og hyppig menstruasjon med regelmessig syklus
 N921	Kraftig og hyppig menstruasjon med uregelmessig syklus
 N922	Kraftig menstruasjon i pubertet
@@ -9593,9 +9751,11 @@ N923	Ovulasjonsblødning
 N924	Kraftig blødning i premenopausal periode
 N925	Annen spesifisert uregelmessig menstruasjon
 N926	Uspesifisert uregelmessig menstruasjon
+N93	Ugyldig verdi - ikke treff mot kodeverk
 N930	Postkoital blødning og kontaktblødning
 N938	Annen spesifisert unormal blødning fra livmor og skjede
 N939	Uspesifisert unormal blødning fra livmor og skjede
+N94	Ugyldig verdi - ikke treff mot kodeverk
 N940	«Mittelschmerz»
 N941	Dyspareuni
 N942	Vaginisme
@@ -9605,6 +9765,7 @@ N945	Sekundær dysmenoré
 N946	Uspesifisert dysmenoré
 N948	Andre spes. tilst. med tilkn. til kv. kj.org. og mens.sykl.
 N949	Uspes. tilst. med tilknytning til kv. kj.org. og mens.sykl.
+N95	Ugyldig verdi - ikke treff mot kodeverk
 N950	Postmenopausal blødning
 N951	Tilstander i forbindelse med klimakterium og menopause
 N952	Postmenopausal atrofisk vaginitt
@@ -9625,6 +9786,7 @@ N982	Komp. ved fors. på innf. av befr. egg etter in vitro-fert.
 N983	Komp. ved fors. på innføring av embryo ved embryo-overføring
 N988	Andre spes. komplikasjoner i forb. med kunstig befruktning
 N989	Uspes. komplikasjon i forbindelse med kunstig befruktning
+N99	Ugyldig verdi - ikke treff mot kodeverk
 N990	Nyresvikt etter kirurgiske og medisinske prosedyrer
 N991	Urinrørsstriktur etter kirurgiske og medisinske prosedyrer
 N992	Adheranser i skjede etter operasjon
@@ -9633,6 +9795,8 @@ N994	Bukhinneadheranser i bekkenet etter kir. og med. pros.
 N995	Funksjonssvikt i urostomi
 N998	Andre spes. forst. i urinv. og kj.org. e. kir. og med. pros.
 N999	Uspes. forstyrr. i urinv. og kj.org. e. kir. og med. pros.
+NA	Ikke rapportert (missing)
+Nz1	Ugyldig verdi - ikke treff mot kodeverk
 O000	Svangerskap i bukhule
 O001	Svangerskap i eggleder
 O002	Svangerskap i eggstokk
@@ -10040,6 +10204,7 @@ O995	Sykdommer i å.dr.syst. som komp. sv.sk., fødsel og barseltid
 O996	Sykdommer i fordøy.syst. som komp. sv.sk./fødsel/barseltid
 O997	Sykd. i hud og underhud s. komp. sv.sk., fødsel og barseltid
 O998	Andre spes. sykd. og tilst. som komp. sv.sk., føds. og b.tid
+Oabb00	Ugyldig verdi - ikke treff mot kodeverk
 P000	Foster og nyfødt påvirket av høyt blodtrykk hos mor
 P001	Foster og nyfødt påv. av nyresykd. og urinveissykd. hos mor
 P002	Foster/nyfødt påv. av infeksjons- og parasittsykd. hos mor
@@ -10050,6 +10215,7 @@ P006	Foster og nyfødt påvirket av kirurgiske inngrep på mor
 P007	Foster og nyfødt påv. av annen med. behandling av mor IKAS
 P008	Foster og nyfødt påvirket av andre spes. tilstander hos mor
 P009	Foster og nyfødt påvirket av uspesifisert tilstand hos mor
+P01	Ugyldig verdi - ikke treff mot kodeverk
 P010	Foster og nyfødt påvirket av livmorhalsinsuffisiens
 P011	Foster og nyfødt påvirket av for tidlig vannavgang
 P012	Foster og nyfødt påvirket av oligohydramnion
@@ -10060,6 +10226,7 @@ P016	Foster og nyfødt påvirket av mors død
 P017	Foster og nyfødt påvirket av feil leie før fødsel
 P018	Foster og nyfødt påvirket av andre spes. sv.sk.komp. hos mor
 P019	Foster og nyfødt påvirket av uspes. sv.sk.komp. hos mor
+P02	Ugyldig verdi - ikke treff mot kodeverk
 P020	Foster og nyfødt påvirket av forliggende morkake
 P021	Foster/nyf. påv. av a. former for morkakeløsn. og -blødning
 P022	Foster/nyf. påv. av a./uspes. morf./funksj. avv. ved morkake
@@ -10070,6 +10237,7 @@ P026	Foster/nyf. påv. av andre og uspes. forhold ved navlesnor
 P027	Foster og nyfødt påvirket av korioamnionitt
 P028	Foster/nyf. påv. av annen spes. patologi ved fosterhinner
 P029	Foster og nyfødt påv. av uspes. patologi ved fosterhinner
+P03	Ugyldig verdi - ikke treff mot kodeverk
 P030	Foster og nyfødt påvirket av setefødsel og seteekstraksjon
 P031	Fos./nyf. påv.av a.feil leie/innst./a.mek.misforh,føds/forl.
 P032	Foster og nyfødt påvirket av tangforløsning
@@ -10092,6 +10260,7 @@ P050	Lett i forhold til svangerskapslengde
 P051	Liten i forhold til svangerskapslengde
 P052	Feilern., fost. u. oppl. om lett/liten m.h.t. sv.sk.lengde
 P059	Uspesifisert langsom fostervekst
+P06	Ugyldig verdi - ikke treff mot kodeverk
 P070	Ekstremt lav fødselsvekt
 P0701	Ekstremt lav fødselsvekt, < 500g
 P0702	Ekstremt lav fødselsvekt, 500-749g
@@ -10175,6 +10344,7 @@ P242	Aspirasjon av blod hos nyfødt
 P243	Aspirasjon av melk og oppgulpet føde hos nyfødt
 P248	Andre spesifiserte aspirasjonssyndromer hos nyfødt
 P249	Uspesifisert aspirasjonssyndrom hos nyfødt
+P25	Ugyldig verdi - ikke treff mot kodeverk
 P250	Interstitielt emfysem som oppstår i perinatalperioden
 P251	Pneumotoraks som oppstår i perinatalperioden
 P252	Pneumomediastinum som oppstår i perinatalperioden
@@ -10196,6 +10366,7 @@ P284	Annen apné hos nyfødt
 P285	Respirasjonssvikt hos nyfødt
 P288	Andre spesifiserte åndedrettstilstander hos nyfødt
 P289	Uspesifisert åndedrettstilstand hos nyfødt
+P29	Ugyldig verdi - ikke treff mot kodeverk
 P290	Hjertesvikt hos nyfødt
 P291	Hjertearytmi hos nyfødt
 P292	Hypertensjon hos nyfødt
@@ -10318,6 +10489,8 @@ P721	Forbigående hypertyreose hos nyfødt
 P722	Andre forbig. forst. i tyreoideafunksjon hos nyfødt IKAS
 P728	Andre spes. forbigående endokrine forstyrrelser hos nyfødt
 P729	Uspesifisert forbigående endokrin forstyrrelse hos nyfødt
+P73	Ugyldig verdi - ikke treff mot kodeverk
+P74	Ugyldig verdi - ikke treff mot kodeverk
 P740	Sen metabolsk acidose hos nyfødt
 P741	Dehydrering hos nyfødt
 P742	Forstyrrelser av natriumbalansen hos nyfødt
@@ -10327,24 +10500,29 @@ P745	Forbigående tyrosinemi hos nyfødt
 P748	Andre spesifiserte forbigående metabolske forst. hos nyfødt
 P749	Uspesifisert forbigående metabolsk forstyrrelse hos nyfødt
 P75	Mekoniumileus ved cystisk fibrose
+P76	Ugyldig verdi - ikke treff mot kodeverk
 P760	Mekoniumpluggsyndrom
 P761	Forbigående ileus hos nyfødt
 P762	Tarmobstruksjon som skyldes inspissasjon av melk
 P768	Annen spesifisert tarmobstruksjon hos nyfødt
 P769	Uspesifisert tarmobstruksjon hos nyfødt
 P77	Nekrotiserende enterokolitt hos foster og nyfødt
+P78	Ugyldig verdi - ikke treff mot kodeverk
 P780	Tarmperforasjon i perinatalperioden
 P781	Annen peritonitt hos nyfødt
 P782	Hematemese og melena hos nyf. s.f.a. nedsvelget blod fra mor
 P783	Ikke-infeksiøs diaré hos nyfødt
 P788	Annen spes. forst. i fordøyelsessystemet i perinatalperioden
 P789	Uspes. forst. i fordøyelsessystemet i perinatalperioden
+P79	Ugyldig verdi - ikke treff mot kodeverk
 P800	Kuldeskadesyndrom
 P808	Annen spesifisert hypotermi hos nyfødt
 P809	Uspesifisert hypotermi hos nyfødt
+P81	Ugyldig verdi - ikke treff mot kodeverk
 P810	Omgivelsesbetinget hypertermi hos nyfødt
 P818	Andre spes. forstyrrelser i temperaturregulering hos nyfødt
 P819	Uspesifisert forstyrrelse i temperaturregulering hos nyfødt
+P82	Ugyldig verdi - ikke treff mot kodeverk
 P830	Sclerema neonatorum
 P831	Erythema toxicum neonatorum
 P832	Føtal hydrops som ikke skyldes hemolytisk sykdom
@@ -10354,6 +10532,7 @@ P835	Medfødt hydrocele
 P836	Navlepolypp hos nyfødt
 P838	Andre spes. tilst. som angår hud spes. for foster og nyfødt
 P839	Uspes. tilstand som angår hud spesifikk for foster og nyfødt
+P85	Ugyldig verdi - ikke treff mot kodeverk
 P90	Kramper hos nyfødt
 P910	Cerebral iskemi hos nyfødt
 P911	Ervervede periventrikulære cyster hos nyfødt
@@ -10395,6 +10574,8 @@ P964	Foster og nyfødt påvirket av avbrutt svangerskap
 P965	Komplikasjoner etter intrauterine inngrep IKAS
 P968	Andre spes. tilstander som oppstår i perinatalperioden
 P969	Uspesifisert tilstand som oppstår i perinatalperioden
+P98	Ugyldig verdi - ikke treff mot kodeverk
+P99	Ugyldig verdi - ikke treff mot kodeverk
 Q000	Anencephalus
 Q001	Craniorachischisis
 Q002	Iniencefali
@@ -10778,6 +10959,7 @@ Q655	Uspesifisert medfødt subluksasjon av hofte
 Q656	Ustabil hofte
 Q658	Andre spesifiserte medfødte deformiteter i hofte
 Q659	Uspesifisert medfødt deformitet i hofte
+Q66	Ugyldig verdi - ikke treff mot kodeverk
 Q660	Klumpfot
 Q661	Pes calcaneovarus
 Q662	Metatarsus varus
@@ -10935,6 +11117,7 @@ Q862	Dysmorfisme som skyldes warfarin
 Q868	Andre spes. medf. misd.syndr. s. sk. kjente eksogene årsaker
 Q870	Medfødte misd.syndr. som hoveds. påvirker ansiktets utseende
 Q871	Medfødte misd.syndr. som hovedsakelig fører til kortvoksthet
+Q8711	Ugyldig verdi - ikke treff mot kodeverk
 Q872	Medfødte misd.syndr. som hovedsakelig omfatter ekstremiteter
 Q873	Medfødte misd.syndr. som omfatter tidlig eksessiv vekst
 Q874	Marfans syndrom
@@ -11034,6 +11217,7 @@ R048	Blødning fra andre spesifiserte lokalisasjoner i luftveiene
 R049	Uspesifisert blødning fra luftveiene
 R05	Hoste
 R053	Kronisk hoste
+R055	Ugyldig verdi - ikke treff mot kodeverk
 R060	Dyspné
 R061	Stridor
 R062	Hvesende respirasjon
@@ -11053,6 +11237,7 @@ R091	Pleuritt
 R092	Respirasjonsstans
 R093	Unormalt oppspytt
 R098	Andre spes. symp./tegn tilkn. sirk.- og åndedrettssystemet
+R10	Ugyldig verdi - ikke treff mot kodeverk
 R100	Akutt abdomen
 R101	Smerte lokalisert til øvre abdomen
 R102	Smerte i bekken og perineum
@@ -11096,6 +11281,7 @@ R232	Eksessiv rødming
 R233	Spontane blødninger i hud
 R234	Forandringer i hudstruktur
 R238	Andre og uspesifiserte hudforandringer
+R25	Ugyldig verdi - ikke treff mot kodeverk
 R250	Unormale hodebevegelser
 R251	Uspesifisert tremor
 R252	Krampe og spasme
@@ -11106,6 +11292,7 @@ R261	Paretisk gange
 R262	Vanskeligheter med å gå, ikke klassifisert annet sted
 R263	Immobilitet
 R268	Annen og uspesifisert unormal gange og bevegelighet
+R27	Ugyldig verdi - ikke treff mot kodeverk
 R270	Uspesifisert ataksi
 R278	Annen og uspesifisert koordinasjonssvikt
 R290	Tetani
@@ -11179,6 +11366,7 @@ R502	Legemiddelutløst feber
 R508	Annen spesifisert feber
 R509	Uspesifisert feber
 R51	Hodepine
+R52	Ugyldig verdi - ikke treff mot kodeverk
 R520	Akutt smerte
 R521	Kronisk intraktabel smerte
 R522	Annen kronisk smerte
@@ -11281,6 +11469,7 @@ R836	Unormale funn i cerebrospinalvæske, unorm. cyt. funn
 R837	Unormale funn i cerebrospinalvæske, unorm. hist. funn
 R838	Unormale funn i csv., spesifiserte unormale funn IKAS
 R839	Unorm. funn i cerebrospinalvæske, uspesifisert unorm. funn
+R84	Ugyldig verdi - ikke treff mot kodeverk
 R840	Unormale funn i pr. fra å.dr.org./toraks, unorm. enzymnivå
 R841	Unormale funn i pr. fra å.dr.org./toraks, unorm. hormonnivå
 R842	Unorm. funn å.dr.org./toraks, unorm. legem. og biol. stoffer
@@ -11291,6 +11480,7 @@ R846	Unorm. funn i pr. fra å.dr.org./toraks, unorm. cyt. funn
 R847	Unorm. funn i pr. fra å.dr.org./toraks, unorm. hist. funn
 R848	Unorm. funn i pr. fra å.dr.org./toraks, unormale funn IKAS
 R849	Unorm. funn i pr. fra å.dr.org./toraks, uspes. unorm. funn
+R85	Ugyldig verdi - ikke treff mot kodeverk
 R850	Unormale funn i pr. fra ford.organer, unorm. enzymnivå
 R851	Unormale funn i pr. fra ford.organer, unorm. hormonnivå
 R852	Unorm. funn ford.organer, unorm. legem. og biol. stoffer
@@ -11331,6 +11521,7 @@ R896	Unorm. funn i pr. fra org./syst./vev IKAS, unorm. cyt. funn
 R897	Unorm. funn i pr. fra org./syst./vev IKAS, unorm. hist. funn
 R898	Unorm. funn i pr. fra org./syst./vev IKAS, unorm. funn IKAS
 R899	Unorm. funn i pr. fra org./syst./vev IKAS, uspes.unorm. funn
+R90	Ugyldig verdi - ikke treff mot kodeverk
 R900	Intrakraniell ekspansiv prosess
 R908	Andre spes. unormale funn ved diagnostisk avbildning av CNS
 R91	Unormale funn ved diagnostisk avbildning av lunge
@@ -11359,6 +11550,7 @@ R960	Plutselig død
 R961	Død av ukj. års. mindre enn 24 t e. sympt. beg., i.f.p.a.m.
 R98	Funnet død
 R99	Andre dårlig definerte og uspesifiserte dødsårsaker
+R992	Ugyldig verdi - ikke treff mot kodeverk
 S000	Overflateskade i hodebunn
 S001	Kontusjon av øyelokk og område omkring øye
 S002	Andre overflateskader på øyelokk og i område omkring øye
@@ -11368,6 +11560,7 @@ S005	Overflateskade på leppe og i munnhule
 S007	Flere overflateskader på hode
 S008	Overflateskade på andre spesifiserte deler av hode
 S009	Overflateskade på hode, uspesifisert del
+S01	Ugyldig verdi - ikke treff mot kodeverk
 S010	Åpent sår i hodebunn
 S011	Åpent sår i øyelokk og område omkring øye
 S012	Åpent sår i nese
@@ -11377,6 +11570,7 @@ S015	Åpent sår i leppe og munnhule
 S017	Flere åpne sår i hode
 S018	Åpent sår i andre spesifiserte deler av hode
 S019	Åpent sår i hode, uspesifisert del
+S02	Ugyldig verdi - ikke treff mot kodeverk
 S020	Brudd på skalletak
 S0200	Brudd på skalletak / lukket
 S0201	Brudd på skalletak / åpent
@@ -11433,6 +11627,7 @@ S056	Penetrerende sår i øyeeple uten fremmedlegeme
 S057	Utriving av øye
 S058	Andre spesifiserte skader på øye og øyehule
 S059	Uspesifisert skade på øye og øyehule
+S06	Ugyldig verdi - ikke treff mot kodeverk
 S060	Hjernerystelse
 S0600	Hjernerystelse uten åpen intrakraniell skade
 S0601	Hjernerystelse med åpen intrakraniell skade
@@ -11535,6 +11730,7 @@ S18	Traumatisk amputasjon på halsnivå
 S197	Flere skader i halsregionen
 S198	Andre spesifiserte skader i halsregionen
 S199	Uspesifisert skade i halsregionen
+S20	Ugyldig verdi - ikke treff mot kodeverk
 S200	Kontusjon av bryst
 S201	Andre og uspesifiserte overflateskader på bryst
 S202	Kontusjon av brystkasse
@@ -11653,6 +11849,7 @@ S314	Åpent sår i skjede og på ytre kvinnelige kjønnsorganer
 S315	Åpent sår på annet og uspesifisert ytre kjønnsorgan
 S317	Flere åpne sår i buk, nedre del av rygg og bekken
 S318	Åpent sår i andre og uspesifiserte deler av bukregionen
+S32	Ugyldig verdi - ikke treff mot kodeverk
 S320	Brudd i lumbalvirvel
 S3200	Brudd i lumbalvirvel / lukket
 S3201	Brudd i lumbalvirvel / åpent
@@ -12035,6 +12232,7 @@ S7290	Brudd i lårben, uspesifisert del / lukket
 S7291	Brudd i lårben, uspesifisert del / åpent
 S730	Dislokasjon av hofte
 S731	Forstuving og forstrekking av hofte
+S74	Ugyldig verdi - ikke treff mot kodeverk
 S740	Skade på nervus ischiadicus i hofte- og lårregionen
 S741	Skade på nervus femoralis i hofte- og lårregionen
 S742	Skade på sensorisk hudnerve i hofte- og lårregionen
@@ -12146,6 +12344,7 @@ S903	Kontusjon av andre og uspesifiserte deler av fot
 S907	Flere overflateskader på ankel og fot
 S908	Andre spesifiserte overflateskader på ankel og fot
 S909	Uspesifisert overflateskade på ankel og fot
+S91	Ugyldig verdi - ikke treff mot kodeverk
 S910	Åpent sår på ankel
 S911	Åpent sår på tå uten skade på negl
 S912	Åpent sår på tå med skade på negl
@@ -12182,6 +12381,7 @@ S933	Dislokasjon av andre og uspesifiserte deler av fot
 S934	Forstuving og forstrekking av ankelligament
 S935	Forstuving og forstrekking av tå
 S936	Forstuving og forstrekking av andre og uspes. deler av fot
+S94	Ugyldig verdi - ikke treff mot kodeverk
 S940	Skade på nervus plantaris lateralis
 S941	Skade på nervus plantaris medialis
 S942	Skade på nervus fibularis profundus i ankel og fot
@@ -12212,6 +12412,8 @@ S984	Traumatisk amputasjon av fot, uspesifisert del
 S997	Flere skader i ankel og fot
 S998	Andre spesifiserte skader i ankel og fot
 S999	Uspesifisert skade i ankel og fot
+Sallas	Ugyldig verdi - ikke treff mot kodeverk
+Svulst	Ugyldig verdi - ikke treff mot kodeverk
 T000	Overflateskader som omfatter hode med hals
 T001	O.fl.sk. s. omf. br.kasse med buk/nedre del av rygg og bk.
 T002	O.fl.sk. som omfatter flere regioner av overekstremitet(er)
@@ -12263,6 +12465,7 @@ T033	Dislok./forstuv./forstrekk. som omf. flere reg. av u.eks.
 T034	Dislok./forstuv./forstrekk., omf. fl. reg. o.eks. m. u.eks.
 T038	Dislok./forstuv./forstrekk., andre spes. komb. av kroppsreg.
 T039	Flere dislokasjoner, forstuvinger og forstrekkinger, uspes.
+T04	Ugyldig verdi - ikke treff mot kodeverk
 T040	Knusningsskader som omfatter hode med hals
 T041	Knus.sk. som omf. br.kasse med buk, nedre del av rygg og bk.
 T042	Knusningsskader som omfatter flere regioner av o.eks.
@@ -12682,6 +12885,7 @@ T816	Ak. reak. mot fremmed stoff utils.etterl. under kir/med.pros
 T817	Komplikasjoner i blodkar etter kirurgiske og med. pros. IKAS
 T818	Andre spes. komplikasjoner til kir. og med. pros. IKAS
 T819	Uspes. komplikasjon til kirurgiske og medisinske prosedyrer
+T82	Ugyldig verdi - ikke treff mot kodeverk
 T820	Mekaniske komplikasjoner ved hjerteklaffprotese
 T821	Mekaniske komplikasjoner av elektronisk hjertestimulator
 T822	Mek. komp. ved koronarart.bypass el. klaffebærende transpl.
@@ -12711,6 +12915,7 @@ T846	Infek. og bet.reak. som skyldes innv. fiksasjonsanordning
 T847	Infek./bet.reak. s. sk. a. innv. ortop. prot./impl./transpl.
 T848	Andre spes. komp. ved innvendig ortop. prot./impl./transpl.
 T849	Uspes. komp. ved innvendig ortopedisk prot./impl./transpl.
+T85	Ugyldig verdi - ikke treff mot kodeverk
 T850	Mekanisk komplikasjon til shunt fra hjerneventrikkel
 T851	Mek. komp. ved impl. elektronisk stimulator i nervesystemet
 T852	Mekaniske komplikasjoner ved kunstig linse
@@ -12721,6 +12926,7 @@ T856	Mek. komp. ved andre spes. innvendige prot./impl./transpl.
 T857	Infek. og bet.reak. s. sk. andre innv. prot./impl./transpl.
 T858	Andre spes. komp. ved innv. prot./impl./transpl. IKAS
 T859	Uspes. komp. ved innvendig protese/implantat/transplantat
+T86	Ugyldig verdi - ikke treff mot kodeverk
 T860	Transplantat-mot-vert-sykdom
 T861	Funksjonssvikt og avstøting av nyretransplantat
 T862	Funksjonssvikt og avstøting av hjertetransplantat
@@ -12744,6 +12950,8 @@ T885	Andre komplikasjoner ved anestesi
 T886	Anafyl. sjokk s.sk. bivirk. av riktig legem. i ter. dose
 T888	Andre spes. komp. til kirurgisk og medisinsk behandling IKAS
 T889	Ikke spes. komp. til kirurgisk og medisinsk behandling
+T89	Ugyldig verdi - ikke treff mot kodeverk
+T90	Ugyldig verdi - ikke treff mot kodeverk
 T900	Følgetilstander etter overflateskade på hode
 T901	Følgetilstander etter åpent sår i hode
 T902	F.tilst. etter brudd på hjerneskalle og ansiktsknokler
@@ -12769,6 +12977,7 @@ T925	Følgetilstander etter skade i muskel og sene i o.eks.
 T926	F.tilst. etter knusningsskade og traum. amp. av o.eks.
 T928	Følgetilstander etter andre spes. skader i overekstremitet
 T929	Følgetilstander etter uspesifisert skade i overekstremitet
+T93	Ugyldig verdi - ikke treff mot kodeverk
 T930	Følgetilstander etter åpent sår på underekstremitet
 T931	Følgetilstander etter brudd i lårben
 T932	Følgetilstander etter andre brudd i underekstremitet
@@ -12793,7 +13002,10 @@ T980	F.tilst. etter fr.leg. trengt inn gjennom naturlig åpning
 T981	Følgetilstander etter andre og uspes. ytre påvirkninger
 T982	Følgetilstander etter visse tidlige komp. til traume
 T983	F.tilst. e. komp. til kir. og medisinsk behandling IKAS
+T99	Ugyldig verdi - ikke treff mot kodeverk
+U01	Ugyldig verdi - ikke treff mot kodeverk
 U049	Alvorlig, akutt luftveissyndrom (sars), uspesifisert
+U05	Ugyldig verdi - ikke treff mot kodeverk
 U070	Forstyrrelse rel. til e-sigarett «Vaping related disorder»
 U071	Covid-19 med påvist virus
 U072	Covid-19 uten påvist virus
@@ -12804,11 +13016,13 @@ U076	Bruk av U07.6 for beredskapsformål
 U077	Bruk av U07.7 for beredskapsformål
 U078	Bruk av U07.8 for beredskapsformål
 U079	Bruk av U07.9 for beredskapsformål
+U08	Ugyldig verdi - ikke treff mot kodeverk
 U089	Opplysning om covid-19 i egen sykehistorie
 U099	Postinfeksiøs tilstand etter covid-19
 U109	Multiorgan inflammatorisk syndrom assosiert med covid-19
 U119	Bruk av U11.9 for beredskapsformål
 U129	Bruk av U12.9 for beredskapsformål
+U13	Ugyldig verdi - ikke treff mot kodeverk
 U139	Bruk av U13.9 for beredskapsformål
 U149	Bruk av U14.9 for beredskapsformål
 U159	Bruk av U15.9 for beredskapsformål
@@ -12846,6 +13060,9 @@ U469	Bruk av U46.9 for beredskapsformål
 U479	Bruk av U47.9 for beredskapsformål
 U489	Bruk av U48.9 for beredskapsformål
 U499	Bruk av U49.9 for beredskapsformål
+U71	Ugyldig verdi - ikke treff mot kodeverk
+U78	Ugyldig verdi - ikke treff mot kodeverk
+U79	Ugyldig verdi - ikke treff mot kodeverk
 U820	Resistens mot penicillin
 U821	Resistens mot methicillin
 U822	Ekstendert spektrum betalaktamaseresistens (ESBL)
@@ -12865,6 +13082,7 @@ U847	Resistens mot multiple antimikrobielle legemidler
 U848	Resistens mot annet spesifisert antimikrobielt legemiddel
 U849	Resistens mot uspesifisert antimikrobielt legemiddel
 U85	Resistens mot antineoplastiske legemidler
+U99	Ugyldig verdi - ikke treff mot kodeverk
 V0n0a	Fotgjskad tr uly / bolig / Industri
 V0n0b	Fotgjskad tr uly / bolig / Bygg/anl
 V0n0c	Fotgjskad tr uly / bolig / Olje/gassutv
@@ -16825,6 +17043,7 @@ W6nxm	Skadd av torn/skarp plante / ukjent sted / Idrett v/utd/vernepl
 W6nxp	Skadd av torn/skarp plante / ukjent sted / Annen idrett
 W6nxr	Skadd av torn/skarp plante / ukjent sted / Annen aktivitet
 W6nxy	Skadd av torn/skarp plante / ukjent sted / Ukjent aktivitet
+W7n	Ugyldig verdi - ikke treff mot kodeverk
 W7n0a	Drukn/kveln / bolig / Industri
 W7n0b	Drukn/kveln / bolig / Bygg/anl
 W7n0c	Drukn/kveln / bolig / Olje/gassutv
@@ -17155,6 +17374,8 @@ W8nxm	Ulykke el/strål/temp/trykk / ukjent sted / Idrett v/utd/vernepl
 W8nxp	Ulykke el/strål/temp/trykk / ukjent sted / Annen idrett
 W8nxr	Ulykke el/strål/temp/trykk / ukjent sted / Annen aktivitet
 W8nxy	Ulykke el/strål/temp/trykk / ukjent sted / Ukjent aktivitet
+Wdal15	Ugyldig verdi - ikke treff mot kodeverk
+Wz1	Ugyldig verdi - ikke treff mot kodeverk
 X0n0a	Uly røyk/brann / bolig / Industri
 X0n0b	Uly røyk/brann / bolig / Bygg/anl
 X0n0c	Uly røyk/brann / bolig / Olje/gassutv
@@ -17485,6 +17706,7 @@ X1nxm	Uly m/varm væske mv / ukjent sted / Idrett v/utd/vernepl
 X1nxp	Uly m/varm væske mv / ukjent sted / Annen idrett
 X1nxr	Uly m/varm væske mv / ukjent sted / Annen aktivitet
 X1nxy	Uly m/varm væske mv / ukjent sted / Ukjent aktivitet
+X21	Ugyldig verdi - ikke treff mot kodeverk
 X2n0a	Kontakt m/giftig dyr/plante / bolig / Industri
 X2n0b	Kontakt m/giftig dyr/plante / bolig / Bygg/anl
 X2n0c	Kontakt m/giftig dyr/plante / bolig / Olje/gassutv
@@ -18486,6 +18708,7 @@ X6n7	Villet egenskade / idrettsanl
 X6n8	Villet egenskade / friluftsliv
 X6n9	Villet egenskade / annet sted
 X6nx	Villet egenskade / ukjent sted
+X76	Ugyldig verdi - ikke treff mot kodeverk
 X8n0a	Kroppskrenk./overfall / bolig / Industri
 X8n0b	Kroppskrenk./overfall / bolig / Bygg/anl
 X8n0c	Kroppskrenk./overfall / bolig / Olje/gassutv
@@ -18651,6 +18874,14 @@ X8nxm	Kroppskrenk./overfall / ukjent sted / Idrett v/utd/vernepl
 X8nxp	Kroppskrenk./overfall / ukjent sted / Annen idrett
 X8nxr	Kroppskrenk./overfall / ukjent sted / Annen aktivitet
 X8nxy	Kroppskrenk./overfall / ukjent sted / Ukjent aktivitet
+X9	Ugyldig verdi - ikke treff mot kodeverk
+X99	Ugyldig verdi - ikke treff mot kodeverk
+X9cj3	Ugyldig verdi - ikke treff mot kodeverk
+X9hb3	Ugyldig verdi - ikke treff mot kodeverk
+X9hb4	Ugyldig verdi - ikke treff mot kodeverk
+X9nn5	Ugyldig verdi - ikke treff mot kodeverk
+Xiii	Ugyldig verdi - ikke treff mot kodeverk
+Y05	Ugyldig verdi - ikke treff mot kodeverk
 Y1n0a	Uklart om skad m/hensikt / bolig / Industri
 Y1n0b	Uklart om skad m/hensikt / bolig / Bygg/anl
 Y1n0c	Uklart om skad m/hensikt / bolig / Olje/gassutv
@@ -18923,6 +19154,7 @@ Y761	Svikt ved obst./gyn. utst., til terap. og rehab. formål
 Y762	Sv. v. obst./gyn. utst., prot./impl./impl.mat./tilh. utst.
 Y763	Sv. v. obst./gyn. utst., kir. instr./mat./utst. (sut.mat.)
 Y768	Svikt ved obst./gyn. utst., div. med.-tek.-utst., IKAS
+Y77	Ugyldig verdi - ikke treff mot kodeverk
 Y770	Svikt ved oftalmol. utst., diagn. el. monitoreringsutstyr
 Y771	Svikt ved oftalmol. utst., til terap. og rehab. formål
 Y772	Sv. v. oftalmol. utst., prot./impl./impl.mat./tilh. utst.
@@ -18943,6 +19175,7 @@ Y801	Svikt ved fys-med. utst., til terap. og rehab. formål
 Y802	Sv. v. fys-med. utst., prot./impl./impl.mat./tilh. utst.
 Y803	Sv. v. fys-med. utst., kir. instr./mat./utst. (sut.mat.)
 Y808	Svikt ved fys-med. utst., div. med.-tek.-utst., IKAS
+Y81	Ugyldig verdi - ikke treff mot kodeverk
 Y810	Svikt ved kir./plast. kir., diagn. el. monitoreringsutst.
 Y811	Svikt v. kir./plast. kir., utst. til terap. og rehab. formål
 Y812	Sv. v. kir./plast. kir., prot./impl./impl.mat./tilh. utst.
@@ -19132,6 +19365,7 @@ Z243	Behov for immunisering mot gulfeber
 Z244	Behov for immunisering mot meslinger alene
 Z245	Behov for immunisering mot rubella alene
 Z246	Behov for immunisering mot virushepatitt
+Z25	Ugyldig verdi - ikke treff mot kodeverk
 Z250	Behov for immunisering mot kusma alene
 Z251	Behov for immunisering mot influensa
 Z258	Behov for imm. mot annen spes. enkeltstående virussykdom
@@ -19150,6 +19384,7 @@ Z281	Imm. ikke utf. pga. overbev.års. pas./pår., el. gruppepress
 Z282	Imm. ikke utf. pga. besl. hos pas./pår. av a., uspes. års.
 Z288	Immunisering ikke utført av andre spesifiserte årsaker
 Z289	Immunisering ikke utført av uspesifisert årsak
+Z29	Ugyldig verdi - ikke treff mot kodeverk
 Z291	Forebyggende immunterapi
 Z292	Annen forebyggende kjemoterapi
 Z298	Annet spesifisert forebyggende tiltak
@@ -19286,6 +19521,7 @@ Z508	Beh. som omfatter bruk av annet spes. rehabiliteringstiltak
 Z5080	Kompleks rehabilitering
 Z5089	Enkel rehabilitering
 Z509	Behandling som omfatter bruk av uspes. rehabiliteringstiltak
+Z509,	Ugyldig verdi - ikke treff mot kodeverk
 Z514	Forberedelse til videre undersøkelse og behandling IKAS
 Z518	Annet spesifisert behandlingstiltak
 Z519	Uspesifisert behandlingstiltak
@@ -19432,6 +19668,7 @@ Z725	Seksuell høyrisikoatferd
 Z726	Hasardspill og vedding
 Z728	Annet spesifisert problem i forbindelse med levevaner
 Z729	Uspesifisert problem i forbindelse med levevaner
+Z73	Ugyldig verdi - ikke treff mot kodeverk
 Z730	Utbrenthet
 Z731	Fremheving av personlighetstrekk
 Z732	Mangel på avslapning og fritid
@@ -19633,241 +19870,4 @@ Z993	Avhengighet av rullestol
 Z994	Avhengighet av kunstig hjerte
 Z998	Avhengighet av andre tekniske hjelpemidler og innretninger
 Z999	Avhengighet av ikke spes. teknisk hjelpemiddel og innretning
--	Ugyldig verdi - ikke treff mot kodeverk
-0045	Ugyldig verdi - ikke treff mot kodeverk
-1000	Ugyldig verdi - ikke treff mot kodeverk
-23.2	Ugyldig verdi - ikke treff mot kodeverk
-2999	Ugyldig verdi - ikke treff mot kodeverk
-3000	Ugyldig verdi - ikke treff mot kodeverk
-4000	Ugyldig verdi - ikke treff mot kodeverk
-4999	Ugyldig verdi - ikke treff mot kodeverk
-4h	Ugyldig verdi - ikke treff mot kodeverk
-802	Ugyldig verdi - ikke treff mot kodeverk
-9990	Ugyldig verdi - ikke treff mot kodeverk
-A01	Ugyldig verdi - ikke treff mot kodeverk
-A04	Ugyldig verdi - ikke treff mot kodeverk
-A05	Ugyldig verdi - ikke treff mot kodeverk
-A06	Ugyldig verdi - ikke treff mot kodeverk
-A07	Ugyldig verdi - ikke treff mot kodeverk
-A11	Ugyldig verdi - ikke treff mot kodeverk
-A13	Ugyldig verdi - ikke treff mot kodeverk
-A23	Ugyldig verdi - ikke treff mot kodeverk
-A62	Ugyldig verdi - ikke treff mot kodeverk
-A63	Ugyldig verdi - ikke treff mot kodeverk
-A82	Ugyldig verdi - ikke treff mot kodeverk
-A97	Ugyldig verdi - ikke treff mot kodeverk
-A98	Ugyldig verdi - ikke treff mot kodeverk
-B27	Ugyldig verdi - ikke treff mot kodeverk
-B74	Ugyldig verdi - ikke treff mot kodeverk
-B82	Ugyldig verdi - ikke treff mot kodeverk
-C.55	Ugyldig verdi - ikke treff mot kodeverk
-C339	Ugyldig verdi - ikke treff mot kodeverk
-C49	Ugyldig verdi - ikke treff mot kodeverk
-D01	Ugyldig verdi - ikke treff mot kodeverk
-D02	Ugyldig verdi - ikke treff mot kodeverk
-D06	Ugyldig verdi - ikke treff mot kodeverk
-D07	Ugyldig verdi - ikke treff mot kodeverk
-D09	Ugyldig verdi - ikke treff mot kodeverk
-D11	Ugyldig verdi - ikke treff mot kodeverk
-D12	Ugyldig verdi - ikke treff mot kodeverk
-D16	Ugyldig verdi - ikke treff mot kodeverk
-D17	Ugyldig verdi - ikke treff mot kodeverk
-D18	Ugyldig verdi - ikke treff mot kodeverk
-D21	Ugyldig verdi - ikke treff mot kodeverk
-D23	Ugyldig verdi - ikke treff mot kodeverk
-D74	Ugyldig verdi - ikke treff mot kodeverk
-D75	Ugyldig verdi - ikke treff mot kodeverk
-D78	Ugyldig verdi - ikke treff mot kodeverk
-D84	Ugyldig verdi - ikke treff mot kodeverk
-D85	Ugyldig verdi - ikke treff mot kodeverk
-D86	Ugyldig verdi - ikke treff mot kodeverk
-D87	Ugyldig verdi - ikke treff mot kodeverk
-D90	Ugyldig verdi - ikke treff mot kodeverk
-D92	Ugyldig verdi - ikke treff mot kodeverk
-D93	Ugyldig verdi - ikke treff mot kodeverk
-D94	Ugyldig verdi - ikke treff mot kodeverk
-D95	Ugyldig verdi - ikke treff mot kodeverk
-D99	Ugyldig verdi - ikke treff mot kodeverk
-E987	Ugyldig verdi - ikke treff mot kodeverk
-F32	Ugyldig verdi - ikke treff mot kodeverk
-F7200	Ugyldig verdi - ikke treff mot kodeverk
-G560 "	Ugyldig verdi - ikke treff mot kodeverk
-G58	Ugyldig verdi - ikke treff mot kodeverk
-G60	Ugyldig verdi - ikke treff mot kodeverk
-G62	Ugyldig verdi - ikke treff mot kodeverk
-G6281	Ugyldig verdi - ikke treff mot kodeverk
-H06	Ugyldig verdi - ikke treff mot kodeverk
-H86	Ugyldig verdi - ikke treff mot kodeverk
-I20	Ugyldig verdi - ikke treff mot kodeverk
-I200 u	Ugyldig verdi - ikke treff mot kodeverk
-I21	Ugyldig verdi - ikke treff mot kodeverk
-I252 g	Ugyldig verdi - ikke treff mot kodeverk
-I50	Ugyldig verdi - ikke treff mot kodeverk
-I509 u	Ugyldig verdi - ikke treff mot kodeverk
-I649	Ugyldig verdi - ikke treff mot kodeverk
-Icpc l	Ugyldig verdi - ikke treff mot kodeverk
-Innta	Ugyldig verdi - ikke treff mot kodeverk
-J.18.9	Ugyldig verdi - ikke treff mot kodeverk
-Jud02	Ugyldig verdi - ikke treff mot kodeverk
-Juf32	Ugyldig verdi - ikke treff mot kodeverk
-K01	Ugyldig verdi - ikke treff mot kodeverk
-K02	Ugyldig verdi - ikke treff mot kodeverk
-K04	Ugyldig verdi - ikke treff mot kodeverk
-K198	Ugyldig verdi - ikke treff mot kodeverk
-K21	Ugyldig verdi - ikke treff mot kodeverk
-K22	Ugyldig verdi - ikke treff mot kodeverk
-K27	Ugyldig verdi - ikke treff mot kodeverk
-K35	Ugyldig verdi - ikke treff mot kodeverk
-K4092	Ugyldig verdi - ikke treff mot kodeverk
-K589 i	Ugyldig verdi - ikke treff mot kodeverk
-K59	Ugyldig verdi - ikke treff mot kodeverk
-K70	Ugyldig verdi - ikke treff mot kodeverk
-K74	Ugyldig verdi - ikke treff mot kodeverk
-K75	Ugyldig verdi - ikke treff mot kodeverk
-K76	Ugyldig verdi - ikke treff mot kodeverk
-K77	Ugyldig verdi - ikke treff mot kodeverk
-K78	Ugyldig verdi - ikke treff mot kodeverk
-K80	Ugyldig verdi - ikke treff mot kodeverk
-K81	Ugyldig verdi - ikke treff mot kodeverk
-K82	Ugyldig verdi - ikke treff mot kodeverk
-K83	Ugyldig verdi - ikke treff mot kodeverk
-K84	Ugyldig verdi - ikke treff mot kodeverk
-K86	Ugyldig verdi - ikke treff mot kodeverk
-K88	Ugyldig verdi - ikke treff mot kodeverk
-K90	Ugyldig verdi - ikke treff mot kodeverk
-K91	Ugyldig verdi - ikke treff mot kodeverk
-K92	Ugyldig verdi - ikke treff mot kodeverk
-K95	Ugyldig verdi - ikke treff mot kodeverk
-K96	Ugyldig verdi - ikke treff mot kodeverk
-K99	Ugyldig verdi - ikke treff mot kodeverk
-L01	Ugyldig verdi - ikke treff mot kodeverk
-L02	Ugyldig verdi - ikke treff mot kodeverk
-L03	Ugyldig verdi - ikke treff mot kodeverk
-L04	Ugyldig verdi - ikke treff mot kodeverk
-L08	Ugyldig verdi - ikke treff mot kodeverk
-L10	Ugyldig verdi - ikke treff mot kodeverk
-L11	Ugyldig verdi - ikke treff mot kodeverk
-L12	Ugyldig verdi - ikke treff mot kodeverk
-L13	Ugyldig verdi - ikke treff mot kodeverk
-L15	Ugyldig verdi - ikke treff mot kodeverk
-L16	Ugyldig verdi - ikke treff mot kodeverk
-L17	Ugyldig verdi - ikke treff mot kodeverk
-L18	Ugyldig verdi - ikke treff mot kodeverk
-L19	Ugyldig verdi - ikke treff mot kodeverk
-L20	Ugyldig verdi - ikke treff mot kodeverk
-L28	Ugyldig verdi - ikke treff mot kodeverk
-L29	Ugyldig verdi - ikke treff mot kodeverk
-L73	Ugyldig verdi - ikke treff mot kodeverk
-L78	Ugyldig verdi - ikke treff mot kodeverk
-L79	Ugyldig verdi - ikke treff mot kodeverk
-L87	Ugyldig verdi - ikke treff mot kodeverk
-L90	Ugyldig verdi - ikke treff mot kodeverk
-L91	Ugyldig verdi - ikke treff mot kodeverk
-L92	Ugyldig verdi - ikke treff mot kodeverk
-L93	Ugyldig verdi - ikke treff mot kodeverk
-L95	Ugyldig verdi - ikke treff mot kodeverk
-L98	Ugyldig verdi - ikke treff mot kodeverk
-L99	Ugyldig verdi - ikke treff mot kodeverk
-L99010	Ugyldig verdi - ikke treff mot kodeverk
-M16	Ugyldig verdi - ikke treff mot kodeverk
-M17	Ugyldig verdi - ikke treff mot kodeverk
-M20	Ugyldig verdi - ikke treff mot kodeverk
-M34	Ugyldig verdi - ikke treff mot kodeverk
-M41	Ugyldig verdi - ikke treff mot kodeverk
-M54	Ugyldig verdi - ikke treff mot kodeverk
-M723	Ugyldig verdi - ikke treff mot kodeverk
-M827	Ugyldig verdi - ikke treff mot kodeverk
-N01	Ugyldig verdi - ikke treff mot kodeverk
-N17	Ugyldig verdi - ikke treff mot kodeverk
-N27	Ugyldig verdi - ikke treff mot kodeverk
-N29	Ugyldig verdi - ikke treff mot kodeverk
-N64	Ugyldig verdi - ikke treff mot kodeverk
-N70	Ugyldig verdi - ikke treff mot kodeverk
-N75	Ugyldig verdi - ikke treff mot kodeverk
-N7787	Ugyldig verdi - ikke treff mot kodeverk
-N80	Ugyldig verdi - ikke treff mot kodeverk
-N81	Ugyldig verdi - ikke treff mot kodeverk
-N87	Ugyldig verdi - ikke treff mot kodeverk
-N88	Ugyldig verdi - ikke treff mot kodeverk
-N89	Ugyldig verdi - ikke treff mot kodeverk
-N92	Ugyldig verdi - ikke treff mot kodeverk
-N93	Ugyldig verdi - ikke treff mot kodeverk
-N94	Ugyldig verdi - ikke treff mot kodeverk
-N95	Ugyldig verdi - ikke treff mot kodeverk
-N99	Ugyldig verdi - ikke treff mot kodeverk
-Nz1	Ugyldig verdi - ikke treff mot kodeverk
-Oabb00	Ugyldig verdi - ikke treff mot kodeverk
-P01	Ugyldig verdi - ikke treff mot kodeverk
-P02	Ugyldig verdi - ikke treff mot kodeverk
-P03	Ugyldig verdi - ikke treff mot kodeverk
-P06	Ugyldig verdi - ikke treff mot kodeverk
-P25	Ugyldig verdi - ikke treff mot kodeverk
-P29	Ugyldig verdi - ikke treff mot kodeverk
-P73	Ugyldig verdi - ikke treff mot kodeverk
-P74	Ugyldig verdi - ikke treff mot kodeverk
-P76	Ugyldig verdi - ikke treff mot kodeverk
-P78	Ugyldig verdi - ikke treff mot kodeverk
-P79	Ugyldig verdi - ikke treff mot kodeverk
-P81	Ugyldig verdi - ikke treff mot kodeverk
-P82	Ugyldig verdi - ikke treff mot kodeverk
-P85	Ugyldig verdi - ikke treff mot kodeverk
-P98	Ugyldig verdi - ikke treff mot kodeverk
-P99	Ugyldig verdi - ikke treff mot kodeverk
-Q66	Ugyldig verdi - ikke treff mot kodeverk
-Q8711	Ugyldig verdi - ikke treff mot kodeverk
-R055	Ugyldig verdi - ikke treff mot kodeverk
-R10	Ugyldig verdi - ikke treff mot kodeverk
-R25	Ugyldig verdi - ikke treff mot kodeverk
-R27	Ugyldig verdi - ikke treff mot kodeverk
-R52	Ugyldig verdi - ikke treff mot kodeverk
-R84	Ugyldig verdi - ikke treff mot kodeverk
-R85	Ugyldig verdi - ikke treff mot kodeverk
-R90	Ugyldig verdi - ikke treff mot kodeverk
-R992	Ugyldig verdi - ikke treff mot kodeverk
-S01	Ugyldig verdi - ikke treff mot kodeverk
-S02	Ugyldig verdi - ikke treff mot kodeverk
-S06	Ugyldig verdi - ikke treff mot kodeverk
-S20	Ugyldig verdi - ikke treff mot kodeverk
-S32	Ugyldig verdi - ikke treff mot kodeverk
-S74	Ugyldig verdi - ikke treff mot kodeverk
-S91	Ugyldig verdi - ikke treff mot kodeverk
-S94	Ugyldig verdi - ikke treff mot kodeverk
-Sallas	Ugyldig verdi - ikke treff mot kodeverk
-Svulst	Ugyldig verdi - ikke treff mot kodeverk
-T04	Ugyldig verdi - ikke treff mot kodeverk
-T82	Ugyldig verdi - ikke treff mot kodeverk
-T85	Ugyldig verdi - ikke treff mot kodeverk
-T86	Ugyldig verdi - ikke treff mot kodeverk
-T89	Ugyldig verdi - ikke treff mot kodeverk
-T90	Ugyldig verdi - ikke treff mot kodeverk
-T93	Ugyldig verdi - ikke treff mot kodeverk
-T99	Ugyldig verdi - ikke treff mot kodeverk
-U01	Ugyldig verdi - ikke treff mot kodeverk
-U05	Ugyldig verdi - ikke treff mot kodeverk
-U08	Ugyldig verdi - ikke treff mot kodeverk
-U13	Ugyldig verdi - ikke treff mot kodeverk
-U71	Ugyldig verdi - ikke treff mot kodeverk
-U78	Ugyldig verdi - ikke treff mot kodeverk
-U79	Ugyldig verdi - ikke treff mot kodeverk
-U99	Ugyldig verdi - ikke treff mot kodeverk
-W7n	Ugyldig verdi - ikke treff mot kodeverk
-Wdal15	Ugyldig verdi - ikke treff mot kodeverk
-Wz1	Ugyldig verdi - ikke treff mot kodeverk
-X21	Ugyldig verdi - ikke treff mot kodeverk
-X76	Ugyldig verdi - ikke treff mot kodeverk
-X9	Ugyldig verdi - ikke treff mot kodeverk
-X99	Ugyldig verdi - ikke treff mot kodeverk
-X9cj3	Ugyldig verdi - ikke treff mot kodeverk
-X9hb3	Ugyldig verdi - ikke treff mot kodeverk
-X9hb4	Ugyldig verdi - ikke treff mot kodeverk
-X9nn5	Ugyldig verdi - ikke treff mot kodeverk
-Xiii	Ugyldig verdi - ikke treff mot kodeverk
-Y05	Ugyldig verdi - ikke treff mot kodeverk
-Y77	Ugyldig verdi - ikke treff mot kodeverk
-Y81	Ugyldig verdi - ikke treff mot kodeverk
-Z25	Ugyldig verdi - ikke treff mot kodeverk
-Z29	Ugyldig verdi - ikke treff mot kodeverk
-Z509,	Ugyldig verdi - ikke treff mot kodeverk
-Z73	Ugyldig verdi - ikke treff mot kodeverk
 |i209	Ugyldig verdi - ikke treff mot kodeverk
-NA	Ikke rapportert (missing)

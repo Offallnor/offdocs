@@ -44,7 +44,7 @@
  "dataStore": "no.fhi.npr",
  "globalTemporalCoverage": {
   "start": -1096,
-  "stop": 20778
+  "stop": 20785
  },
  "id": "SOM_EP_PERSONID@no.fhi.npr",
  "identifierVariables": [
@@ -89,7 +89,7 @@
   "notPseudonym": false,
   "representedVariables": [
    {
-    "description": "Pseudonymisert personidentifikator ved somatiske sykehus og klinikker. Brukes som koblingsnøkkel for å knytte NPR-Episoder til Person",
+    "description": "Pseudonymisert personidentifikator ved somatiske sykehus og klinikker. Brukes som koblingsnøkkel for å knytte NPR-Episoder til Person.",
     "validPeriod": {
      "start": -25567,
      "stop": 20754
@@ -114,5 +114,5 @@
  },
  "temporality": "FIXED",
  "updatedAt": 1794904626,
- "version": "1.0.0.0"
+ "version": "1.0.1.0"
 }

@@ -1,4 +1,5 @@
 kode	kategori
+5089	Ugyldig verdi - ikke treff mot kodeverk
 A000	Kolera som skyldes Vibrio cholerae 01, biovar cholerae
 A001	Kolera som skyldes Vibrio cholerae 01, biovar eltor
 A009	Uspesifisert kolera
@@ -1839,6 +1840,7 @@ E106	Diabetes mellitus type 1 med andre spes. komplikasjoner
 E107	Diabetes mellitus type 1 med flere komplikasjoner
 E108	Diabetes mellitus type 1 med uspes. komplikasjoner
 E109	Diabetes mellitus type 1 uten komplikasjoner
+E11	Ugyldig verdi - ikke treff mot kodeverk
 E110	Diabetes mellitus type 2 med koma
 E111	Diabetes mellitus type 2 med ketoacidose
 E112	Diabetes mellitus type 2 med nyrekomplikasjoner
@@ -3017,6 +3019,7 @@ F700	Lett psykisk utviklingshemming, ingen/minimale atferdsprobl
 F701	Lett psykisk utviklingshemming, betydelige atferdsproblemer
 F708	Lett psykisk utviklingshemming, annen angiv av atferdsprobl
 F709	Lett psykisk utviklingshemming, atferdsproblemer ikke angitt
+F71	Ugyldig verdi - ikke treff mot kodeverk
 F710	Moderat psykisk utviklingshemming, ingen/minim atferdsprobl
 F711	Moderat psykisk utviklingshemming, betyd atferdsproblemer
 F718	Moderat psykisk utviklingshemming, annen angiv atferdsprobl
@@ -4046,6 +4049,7 @@ I444	Venstresidig fremre fascikkelblokk
 I445	Venstresidig bakre fascikkelblokk
 I446	Annet og uspesifisert fascikkelblokk
 I447	Uspesifisert venstresidig grenblokk
+I449	Ugyldig verdi - ikke treff mot kodeverk
 I450	Høyresidig fascikkelblokk
 I451	Annet og uspesifisert høyresidig grenblokk
 I452	Bifascikulært blokk
@@ -4310,6 +4314,7 @@ J128	Annen spesifisert viruspneumoni
 J129	Uspesifisert viruspneumoni
 J13	Pneumoni som skyldes Streptococcus pneumoniae
 J14	Pneumoni som skyldes Haemophilus influenzae
+J15	Ugyldig verdi - ikke treff mot kodeverk
 J150	Pneumoni som skyldes Klebsiella pneumoniae
 J151	Pneumoni som skyldes Pseudomonas
 J152	Pneumoni som skyldes Staphylococcus
@@ -4957,6 +4962,7 @@ K753	Granulomatøs hepatitt, ikke klassifisert annet sted
 K754	Autoimmun hepatitt
 K758	Annen spesifisert inflammatorisk leversykdom
 K759	Uspesifisert inflammatorisk leversykdom
+K76	Ugyldig verdi - ikke treff mot kodeverk
 K760	Fettlever, ikke klassifisert annet sted
 K761	Sekundær leverstuvning
 K762	Sentral hemoragisk levernekrose
@@ -5297,6 +5303,7 @@ L752	Apokrin miliaria
 L758	Andre spesifiserte lidelser i apokrine svettekjertler
 L759	Uspesifisert lidelse i apokrine svettekjertler
 L80	Vitiligo
+L81	Ugyldig verdi - ikke treff mot kodeverk
 L810	Postinflammatorisk hyperpigmentering
 L811	Kloasme
 L812	Fregner
@@ -5328,6 +5335,7 @@ L891	Dekubitalsår stadium II
 L892	Dekubitalsår stadium III
 L893	Dekubitalsår stadium IV
 L899	Uspesifisert dekubitalsår og trykkskade
+L90	Ugyldig verdi - ikke treff mot kodeverk
 L900	Lichen sclerosus et atrophicus
 L901	Schweninger-Buzzis anetodermi
 L902	Jadassohn-Pellizzaris anetodermi
@@ -5375,6 +5383,7 @@ L988	Andre spesifiserte lidelser i hud og underhud
 L989	Uspesifisert lidelse i hud og underhud
 L990	Hudamyloidose
 L998	Andre spes. lid. i hud og underhud ved sykd. klass. a. sted
+M 170	Ugyldig verdi - ikke treff mot kodeverk
 M000	Stafylokokkartritt og -polyartritt
 M0000	Stafartritt/polyartritt / flere lokalis
 M0001	Stafartritt/polyartritt / skulderreg
@@ -5969,6 +5978,7 @@ M0986	Juvenil artritt v/and sykd KAS / legg/kne
 M0987	Juvenil artritt v/and sykd KAS / ankel/fot/tå
 M0988	Juvenil artritt v/and sykd KAS / andre lokalis
 M0989	Juvenil artritt v/and sykd KAS / uspes lokalis
+M10	Ugyldig verdi - ikke treff mot kodeverk
 M100	Idiopatisk urinsyregikt
 M1000	Idiopatisk urinsyregikt / flere lokalis
 M1001	Idiopatisk urinsyregikt / skulderreg
@@ -6226,6 +6236,7 @@ M153	Sekundær multippel artrose
 M154	Eroderende (osteo)artrose
 M158	Andre spesifiserte polyartroser
 M159	Uspesifisert polyartrose
+M16	Ugyldig verdi - ikke treff mot kodeverk
 M160	Primær hofteleddsartrose, bilateral
 M161	Annen primær hofteleddsartrose
 M162	Hofteleddsartrose som følge av dysplasi, bilateral
@@ -6235,6 +6246,7 @@ M165	Posttraumatisk hoftel.artr., uten oppl. om bilat. manifest.
 M166	Annen sekundær hofteleddsartrose, bilateral
 M167	Annen sekundær hoftel.artr., uten oppl. om bilat. manifest.
 M169	Uspesifisert hofteleddsartrose
+M17	Ugyldig verdi - ikke treff mot kodeverk
 M170	Primær kneleddsartrose, bilateral
 M171	Primær kneleddsartrose, uten opplysning om bilat. manifest.
 M172	Posttraumatisk kneleddsartrose, bilateral
@@ -7225,6 +7237,7 @@ M4986	Lidelse columna v/an sykd KAS / lumbal
 M4987	Lidelse columna v/an sykd KAS / lumbosakr
 M4988	Lidelse columna v/an sykd KAS / sakral/sakrcocc
 M4989	Lidelse columna v/an sykd KAS / uspesif lokal
+M50	Ugyldig verdi - ikke treff mot kodeverk
 M500	Lidelse i cervikalskive, med myelopati
 M501	Lidelse i cervikalskive, med radikulopati
 M502	Annen forskyvning av cervikalskive
@@ -7274,6 +7287,7 @@ M5396	Uspesifisert rygglidelse / lumbal
 M5397	Uspesifisert rygglidelse / lumbosakr
 M5398	Uspesifisert rygglidelse / sakral/sakrcocc
 M5399	Uspesifisert rygglidelse / uspesif lokal
+M54	Ugyldig verdi - ikke treff mot kodeverk
 M540	Pannikulitt som angår nakke- og ryggregion
 M5400	Pannikulitt nakke/ryggreg / fler lokal column
 M5401	Pannikulitt nakke/ryggreg / occip/atlant/axial
@@ -8123,6 +8137,7 @@ M7996	Uspesifisert bløtvevssykd / legg/kne
 M7997	Uspesifisert bløtvevssykd / ankel/fot/tå
 M7998	Uspesifisert bløtvevssykd / andre lokalis
 M7999	Uspesifisert bløtvevssykd / uspes lokalis
+M80	Ugyldig verdi - ikke treff mot kodeverk
 M800	Osteoporose etter menopause, med patologisk brudd
 M8000	Postmenopaus osteopor m/pat brudd / flere lokalis
 M8001	Postmenopaus osteopor m/pat brudd / skulderreg
@@ -9633,6 +9648,8 @@ N994	Bukhinneadheranser i bekkenet etter kir. og med. pros.
 N995	Funksjonssvikt i urostomi
 N998	Andre spes. forst. i urinv. og kj.org. e. kir. og med. pros.
 N999	Uspes. forstyrr. i urinv. og kj.org. e. kir. og med. pros.
+NA	Ikke rapportert (missing)
+Nfb40	Ugyldig verdi - ikke treff mot kodeverk
 O000	Svangerskap i bukhule
 O001	Svangerskap i eggleder
 O002	Svangerskap i eggstokk
@@ -11179,6 +11196,7 @@ R502	Legemiddelutløst feber
 R508	Annen spesifisert feber
 R509	Uspesifisert feber
 R51	Hodepine
+R52	Ugyldig verdi - ikke treff mot kodeverk
 R520	Akutt smerte
 R521	Kronisk intraktabel smerte
 R522	Annen kronisk smerte
@@ -18475,6 +18493,7 @@ X5nxm	Ovranstr/reisesyk/matmangel / ukjent sted / Idrett v/utd/vernepl
 X5nxp	Ovranstr/reisesyk/matmangel / ukjent sted / Annen idrett
 X5nxr	Ovranstr/reisesyk/matmangel / ukjent sted / Annen aktivitet
 X5nxy	Ovranstr/reisesyk/matmangel / ukjent sted / Ukjent aktivitet
+X6n	Ugyldig verdi - ikke treff mot kodeverk
 X6n0	Villet egenskade / bolig
 X6n1	Villet egenskade / veitrafikk
 X6n2	Villet egenskade / ann gt/vei
@@ -19633,22 +19652,3 @@ Z993	Avhengighet av rullestol
 Z994	Avhengighet av kunstig hjerte
 Z998	Avhengighet av andre tekniske hjelpemidler og innretninger
 Z999	Avhengighet av ikke spes. teknisk hjelpemiddel og innretning
-5089	Ugyldig verdi - ikke treff mot kodeverk
-E11	Ugyldig verdi - ikke treff mot kodeverk
-F71	Ugyldig verdi - ikke treff mot kodeverk
-I449	Ugyldig verdi - ikke treff mot kodeverk
-J15	Ugyldig verdi - ikke treff mot kodeverk
-K76	Ugyldig verdi - ikke treff mot kodeverk
-L81	Ugyldig verdi - ikke treff mot kodeverk
-L90	Ugyldig verdi - ikke treff mot kodeverk
-M 170	Ugyldig verdi - ikke treff mot kodeverk
-M10	Ugyldig verdi - ikke treff mot kodeverk
-M16	Ugyldig verdi - ikke treff mot kodeverk
-M17	Ugyldig verdi - ikke treff mot kodeverk
-M50	Ugyldig verdi - ikke treff mot kodeverk
-M54	Ugyldig verdi - ikke treff mot kodeverk
-M80	Ugyldig verdi - ikke treff mot kodeverk
-Nfb40	Ugyldig verdi - ikke treff mot kodeverk
-R52	Ugyldig verdi - ikke treff mot kodeverk
-X6n	Ugyldig verdi - ikke treff mot kodeverk
-NA	Ikke rapportert (missing)

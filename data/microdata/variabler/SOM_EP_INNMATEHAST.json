@@ -44,7 +44,7 @@
  "dataStore": "no.fhi.npr",
  "globalTemporalCoverage": {
   "start": -1096,
-  "stop": 20778
+  "stop": 20785
  },
  "id": "SOM_EP_INNMATEHAST@no.fhi.npr",
  "identifierVariables": [
@@ -83,7 +83,7 @@
   "notPseudonym": true,
   "representedVariables": [
    {
-    "description": "Innmåte hastegrad, knyttet til episode ved somatiske sykehus. For mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://helsedata.no/)",
+    "description": "Innmåte hastegrad knyttet til episode ved somatiske sykehus og klinikker. For mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://www.helsedata.no/variabelutforsker/?kildeIds=e6b863c9-8269-4e10-a80b-a818d0251082&search=V_NPR.INNMATEHAST&variabelId=db2bc9df-8b04-4034-8c4b-24744625e13c&datasamlingId=7660a95f-5901-4127-a1c3-02cfc09d0cb5).",
     "validPeriod": {
      "start": 13879,
      "stop": 15705
@@ -117,7 +117,7 @@
     }
    },
    {
-    "description": "Innmåte hastegrad, knyttet til episode ved somatiske sykehus. For mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://helsedata.no/)",
+    "description": "Innmåte hastegrad knyttet til episode ved somatiske sykehus og klinikker. For mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://www.helsedata.no/variabelutforsker/?kildeIds=e6b863c9-8269-4e10-a80b-a818d0251082&search=V_NPR.INNMATEHAST&variabelId=db2bc9df-8b04-4034-8c4b-24744625e13c&datasamlingId=7660a95f-5901-4127-a1c3-02cfc09d0cb5).",
     "validPeriod": {
      "start": 15706,
      "stop": 16800
@@ -140,7 +140,7 @@
     }
    },
    {
-    "description": "Innmåte hastegrad, knyttet til episode ved somatiske sykehus. For mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://helsedata.no/)",
+    "description": "Innmåte hastegrad knyttet til episode ved somatiske sykehus og klinikker. For mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://www.helsedata.no/variabelutforsker/?kildeIds=e6b863c9-8269-4e10-a80b-a818d0251082&search=V_NPR.INNMATEHAST&variabelId=db2bc9df-8b04-4034-8c4b-24744625e13c&datasamlingId=7660a95f-5901-4127-a1c3-02cfc09d0cb5).",
     "validPeriod": {
      "start": 16801,
      "stop": 17531
@@ -171,7 +171,7 @@
     }
    },
    {
-    "description": "Innmåte hastegrad, knyttet til episode ved somatiske sykehus. For mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://helsedata.no/)",
+    "description": "Innmåte hastegrad knyttet til episode ved somatiske sykehus og klinikker. For mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://www.helsedata.no/variabelutforsker/?kildeIds=e6b863c9-8269-4e10-a80b-a818d0251082&search=V_NPR.INNMATEHAST&variabelId=db2bc9df-8b04-4034-8c4b-24744625e13c&datasamlingId=7660a95f-5901-4127-a1c3-02cfc09d0cb5).",
     "validPeriod": {
      "start": 17532,
      "stop": 17896
@@ -194,7 +194,7 @@
     }
    },
    {
-    "description": "Innmåte hastegrad, knyttet til episode ved somatiske sykehus. For mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://helsedata.no/)",
+    "description": "Innmåte hastegrad knyttet til episode ved somatiske sykehus og klinikker. For mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://www.helsedata.no/variabelutforsker/?kildeIds=e6b863c9-8269-4e10-a80b-a818d0251082&search=V_NPR.INNMATEHAST&variabelId=db2bc9df-8b04-4034-8c4b-24744625e13c&datasamlingId=7660a95f-5901-4127-a1c3-02cfc09d0cb5).",
     "validPeriod": {
      "start": 17897
     },
@@ -230,5 +230,5 @@
  },
  "temporality": "FIXED",
  "updatedAt": 1794904626,
- "version": "1.0.0.0"
+ "version": "1.0.1.0"
 }

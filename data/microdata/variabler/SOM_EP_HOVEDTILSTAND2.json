@@ -44,7 +44,7 @@
  "dataStore": "no.fhi.npr",
  "globalTemporalCoverage": {
   "start": -1096,
-  "stop": 20778
+  "stop": 20785
  },
  "id": "SOM_EP_HOVEDTILSTAND2@no.fhi.npr",
  "identifierVariables": [
@@ -83,13 +83,17 @@
   "notPseudonym": true,
   "representedVariables": [
    {
-    "description": "Hovedtilstand 2 knyttet til episode ved somatiske sykehus. Hovedtilstand 2 bør ses i sammenheng med hovedtilstand 1. \n                       \nFor mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://helsedata.no/).  \n                         \nFor mer informasjon spesifikke om ICD-10-koder, gå inn på [Finnkode](https://finnkode.helsedirektoratet.no/icd10/chapter/).",
+    "description": "Hovedtilstand 2 knyttet til episode ved somatiske sykehus og klinikker. Hovedtilstand 2 bør ses i sammenheng med hovedtilstand 1. \n                       \nFor mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://www.helsedata.no/variabelutforsker/?kildeIds=e6b863c9-8269-4e10-a80b-a818d0251082&search=V_NPR.TILSTAND&variabelId=c9ae8fc7-e629-4c18-813b-ea2625a50eb4&datasamlingId=04d70276-43a5-4195-9d00-bfda830ec569).  \n                         \nFor mer informasjon spesifikke om ICD-10-koder, gå inn på [Finnkode.no](https://finnkode.helsedirektoratet.no/icd10/chapter/).",
     "validPeriod": {
      "start": 13879,
      "stop": 14244
     },
     "valueDomain": {
      "codeList": [
+      {
+       "category": "Ugyldig verdi - ikke treff mot kodeverk",
+       "code": "5089"
+      },
       {
        "category": "Kolera som skyldes Vibrio cholerae 01, biovar cholerae",
        "code": "A000"
@@ -6975,6 +6979,10 @@
        "code": "E109"
       },
       {
+       "category": "Ugyldig verdi - ikke treff mot kodeverk",
+       "code": "E11"
+      },
+      {
        "category": "Diabetes mellitus type 2 med koma",
        "code": "E110"
       },
@@ -12007,6 +12015,10 @@
        "code": "F709"
       },
       {
+       "category": "Ugyldig verdi - ikke treff mot kodeverk",
+       "code": "F71"
+      },
+      {
        "category": "Moderat psykisk utviklingshemming, ingen/minim atferdsprobl",
        "code": "F710"
       },
@@ -15847,6 +15859,10 @@
        "code": "I447"
       },
       {
+       "category": "Ugyldig verdi - ikke treff mot kodeverk",
+       "code": "I449"
+      },
+      {
        "category": "Høyresidig fascikkelblokk",
        "code": "I450"
       },
@@ -16865,6 +16881,10 @@
       {
        "category": "Pneumoni som skyldes Haemophilus influenzae",
        "code": "J14"
+      },
+      {
+       "category": "Ugyldig verdi - ikke treff mot kodeverk",
+       "code": "J15"
       },
       {
        "category": "Pneumoni som skyldes Klebsiella pneumoniae",
@@ -19235,6 +19255,10 @@
        "code": "K759"
       },
       {
+       "category": "Ugyldig verdi - ikke treff mot kodeverk",
+       "code": "K76"
+      },
+      {
        "category": "Fettlever, ikke klassifisert annet sted",
        "code": "K760"
       },
@@ -20595,6 +20619,10 @@
        "code": "L80"
       },
       {
+       "category": "Ugyldig verdi - ikke treff mot kodeverk",
+       "code": "L81"
+      },
+      {
        "category": "Postinflammatorisk hyperpigmentering",
        "code": "L810"
       },
@@ -20701,6 +20729,10 @@
       {
        "category": "Dekubitalsår",
        "code": "L89"
+      },
+      {
+       "category": "Ugyldig verdi - ikke treff mot kodeverk",
+       "code": "L90"
       },
       {
        "category": "Lichen sclerosus et atrophicus",
@@ -20885,6 +20917,10 @@
       {
        "category": "Andre spes. lid. i hud og underhud ved sykd. klass. a. sted",
        "code": "L998"
+      },
+      {
+       "category": "Ugyldig verdi - ikke treff mot kodeverk",
+       "code": "M 170"
       },
       {
        "category": "Stafylokokkartritt og -polyartritt",
@@ -23263,6 +23299,10 @@
        "code": "M0989"
       },
       {
+       "category": "Ugyldig verdi - ikke treff mot kodeverk",
+       "code": "M10"
+      },
+      {
        "category": "Idiopatisk urinsyregikt",
        "code": "M100"
       },
@@ -24291,6 +24331,10 @@
        "code": "M159"
       },
       {
+       "category": "Ugyldig verdi - ikke treff mot kodeverk",
+       "code": "M16"
+      },
+      {
        "category": "Primær hofteleddsartrose, bilateral",
        "code": "M160"
       },
@@ -24325,6 +24369,10 @@
       {
        "category": "Uspesifisert hofteleddsartrose",
        "code": "M169"
+      },
+      {
+       "category": "Ugyldig verdi - ikke treff mot kodeverk",
+       "code": "M17"
       },
       {
        "category": "Primær kneleddsartrose, bilateral",
@@ -28575,6 +28623,10 @@
        "code": "M4989"
       },
       {
+       "category": "Ugyldig verdi - ikke treff mot kodeverk",
+       "code": "M50"
+      },
+      {
        "category": "Lidelse i cervikalskive, med myelopati",
        "code": "M500"
       },
@@ -28889,6 +28941,10 @@
       {
        "category": "Uspesifisert rygglidelse / uspesif lokal",
        "code": "M5399"
+      },
+      {
+       "category": "Ugyldig verdi - ikke treff mot kodeverk",
+       "code": "M54"
       },
       {
        "category": "Pannikulitt som angår nakke- og ryggregion",
@@ -32213,6 +32269,10 @@
       {
        "category": "Uspesifisert bløtvevssykd / uspes lokalis",
        "code": "M7999"
+      },
+      {
+       "category": "Ugyldig verdi - ikke treff mot kodeverk",
+       "code": "M80"
       },
       {
        "category": "Osteoporose etter menopause, med patologisk brudd",
@@ -38165,6 +38225,14 @@
       {
        "category": "Uspes. forstyrr. i urinv. og kj.org. e. kir. og med. pros.",
        "code": "N999"
+      },
+      {
+       "category": "Ikke rapportert (missing)",
+       "code": "NA"
+      },
+      {
+       "category": "Ugyldig verdi - ikke treff mot kodeverk",
+       "code": "Nfb40"
       },
       {
        "category": "Svangerskap i bukhule",
@@ -44277,6 +44345,10 @@
       {
        "category": "Hodepine",
        "code": "R51"
+      },
+      {
+       "category": "Ugyldig verdi - ikke treff mot kodeverk",
+       "code": "R52"
       },
       {
        "category": "Akutt smerte",
@@ -73155,6 +73227,10 @@
        "code": "X5nxy"
       },
       {
+       "category": "Ugyldig verdi - ikke treff mot kodeverk",
+       "code": "X6n"
+      },
+      {
        "category": "Villet egenskade / bolig",
        "code": "X6n0"
       },
@@ -77809,82 +77885,6 @@
       {
        "category": "Avhengighet av ikke spes. teknisk hjelpemiddel og innretning",
        "code": "Z999"
-      },
-      {
-       "category": "Ugyldig verdi - ikke treff mot kodeverk",
-       "code": "5089"
-      },
-      {
-       "category": "Ugyldig verdi - ikke treff mot kodeverk",
-       "code": "E11"
-      },
-      {
-       "category": "Ugyldig verdi - ikke treff mot kodeverk",
-       "code": "F71"
-      },
-      {
-       "category": "Ugyldig verdi - ikke treff mot kodeverk",
-       "code": "I449"
-      },
-      {
-       "category": "Ugyldig verdi - ikke treff mot kodeverk",
-       "code": "J15"
-      },
-      {
-       "category": "Ugyldig verdi - ikke treff mot kodeverk",
-       "code": "K76"
-      },
-      {
-       "category": "Ugyldig verdi - ikke treff mot kodeverk",
-       "code": "L81"
-      },
-      {
-       "category": "Ugyldig verdi - ikke treff mot kodeverk",
-       "code": "L90"
-      },
-      {
-       "category": "Ugyldig verdi - ikke treff mot kodeverk",
-       "code": "M 170"
-      },
-      {
-       "category": "Ugyldig verdi - ikke treff mot kodeverk",
-       "code": "M10"
-      },
-      {
-       "category": "Ugyldig verdi - ikke treff mot kodeverk",
-       "code": "M16"
-      },
-      {
-       "category": "Ugyldig verdi - ikke treff mot kodeverk",
-       "code": "M17"
-      },
-      {
-       "category": "Ugyldig verdi - ikke treff mot kodeverk",
-       "code": "M50"
-      },
-      {
-       "category": "Ugyldig verdi - ikke treff mot kodeverk",
-       "code": "M54"
-      },
-      {
-       "category": "Ugyldig verdi - ikke treff mot kodeverk",
-       "code": "M80"
-      },
-      {
-       "category": "Ugyldig verdi - ikke treff mot kodeverk",
-       "code": "Nfb40"
-      },
-      {
-       "category": "Ugyldig verdi - ikke treff mot kodeverk",
-       "code": "R52"
-      },
-      {
-       "category": "Ugyldig verdi - ikke treff mot kodeverk",
-       "code": "X6n"
-      },
-      {
-       "category": "Ikke rapportert (missing)",
-       "code": "NA"
       }
      ],
      "missingValues": [
@@ -77911,7 +77911,7 @@
     }
    },
    {
-    "description": "Hovedtilstand 2 knyttet til episode ved somatiske sykehus. Hovedtilstand 2 bør ses i sammenheng med hovedtilstand 1. \n                       \nFor mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://helsedata.no/).  \n                         \nFor mer informasjon spesifikke om ICD-10-koder, gå inn på [Finnkode](https://finnkode.helsedirektoratet.no/icd10/chapter/).",
+    "description": "Hovedtilstand 2 knyttet til episode ved somatiske sykehus og klinikker. Hovedtilstand 2 bør ses i sammenheng med hovedtilstand 1. \n                       \nFor mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://www.helsedata.no/variabelutforsker/?kildeIds=e6b863c9-8269-4e10-a80b-a818d0251082&search=V_NPR.TILSTAND&variabelId=c9ae8fc7-e629-4c18-813b-ea2625a50eb4&datasamlingId=04d70276-43a5-4195-9d00-bfda830ec569).  \n                         \nFor mer informasjon spesifikke om ICD-10-koder, gå inn på [Finnkode.no](https://finnkode.helsedirektoratet.no/icd10/chapter/).",
     "validPeriod": {
      "start": 14245,
      "stop": 14609
@@ -77919,126 +77919,126 @@
     "valueDomain": {
      "delta": {
       "insert": {
-       "10979": {
+       "10996": {
         "category": "Immobilitet",
         "code": "R263"
        },
-       "11086": {
+       "11104": {
         "category": "Utilstrekkelig inntak av mat eller væske",
         "code": "R636"
        },
-       "11089": {
+       "11107": {
         "category": "System. inflam. responssyndr. av infeks. årsak u/organsvikt",
         "code": "R650"
        },
-       "11090": {
+       "11108": {
         "category": "System. inflam. responssyndr. av infeks. årsak m/organsvikt",
         "code": "R651"
        },
-       "11091": {
+       "11109": {
         "category": "Syst. inflam. responssyndr. av ikke-infek. års. u/organsv.",
         "code": "R652"
        },
-       "11092": {
+       "11110": {
         "category": "Syst. inflam. responssyndr. av ikke-infek. års. m/organsv.",
         "code": "R653"
        },
-       "11093": {
+       "11111": {
         "category": "Uspesifisert systemisk inflammatorisk responssyndrom",
         "code": "R659"
        },
-       "1587": {
+       "1588": {
         "category": "Primær trombofili",
         "code": "D685"
        },
-       "1588": {
+       "1589": {
         "category": "Annen trombofili",
         "code": "D686"
        },
-       "2783": {
+       "2785": {
         "category": "Moderat depressiv episode uten somatisk syndrom",
         "code": "F3210"
        },
-       "2784": {
+       "2786": {
         "category": "Moderat depressiv episode med somatisk syndrom",
         "code": "F3211"
        },
-       "2790": {
+       "2792": {
         "category": "Tilbakevend depress lid, mild episode u/somatisk syndrom",
         "code": "F3300"
        },
-       "2791": {
+       "2793": {
         "category": "Tilbakevend depress lid, mild episode m/somatisk syndrom",
         "code": "F3301"
        },
-       "3122": {
+       "3125": {
         "category": "Vaskulær parkinsonisme",
         "code": "G214"
        },
-       "3658": {
+       "3661": {
         "category": "Uspesifisert svekket syn, begge øyne",
         "code": "H549"
        },
-       "4165": {
+       "4169": {
         "category": "Øsofagusvaricer med blødning ved sykd. klass. annet sted",
         "code": "I983"
        },
-       "445": {
+       "446": {
         "category": "Akutt uspesifisert virushepatitt.<br/>Akutt infeksiøs hepatitt INA",
         "code": "B179"
        },
-       "4684": {
+       "4689": {
         "category": "Ubestemt kolitt",
         "code": "K523"
        },
-       "5162": {
+       "5169": {
         "category": "Dekubitalsår og trykkskade stadium I",
         "code": "L890"
        },
-       "5163": {
+       "5170": {
         "category": "Dekubitalsår stadium II",
         "code": "L891"
        },
-       "5164": {
+       "5171": {
         "category": "Dekubitalsår stadium III",
         "code": "L892"
        },
-       "5165": {
+       "5172": {
         "category": "Dekubitalsår stadium IV",
         "code": "L893"
        },
-       "5166": {
+       "5173": {
         "category": "Uspesifisert dekubitalsår og trykkskade",
         "code": "L899"
        },
-       "58": {
+       "59": {
         "category": "Annen og uspes. gastroenteritt og kolitt av infeksiøs årsak",
         "code": "A090"
        },
-       "59": {
+       "60": {
         "category": "Gastroenteritt og kolitt av uspesifisert årsak",
         "code": "A099"
        },
-       "9759": {
+       "9776": {
         "category": "For tidlig fødsel uten spontan start av fødselsarbeid",
         "code": "O603"
        }
       },
       "remove": [
-       58,
-       3649,
-       4665,
-       5152,
-       6181,
-       6191,
-       6201,
-       6211,
-       6221,
-       6231,
-       6241,
-       6251,
-       6261,
-       19084
+       59,
+       3652,
+       4670,
+       5159,
+       6193,
+       6203,
+       6213,
+       6223,
+       6233,
+       6243,
+       6253,
+       6263,
+       6273,
+       19103
       ],
       "reorder": [],
       "replace": {}
@@ -78067,7 +78067,7 @@
     }
    },
    {
-    "description": "Hovedtilstand 2 knyttet til episode ved somatiske sykehus. Hovedtilstand 2 bør ses i sammenheng med hovedtilstand 1. \n                       \nFor mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://helsedata.no/).  \n                         \nFor mer informasjon spesifikke om ICD-10-koder, gå inn på [Finnkode](https://finnkode.helsedirektoratet.no/icd10/chapter/).",
+    "description": "Hovedtilstand 2 knyttet til episode ved somatiske sykehus og klinikker. Hovedtilstand 2 bør ses i sammenheng med hovedtilstand 1. \n                       \nFor mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://www.helsedata.no/variabelutforsker/?kildeIds=e6b863c9-8269-4e10-a80b-a818d0251082&search=V_NPR.TILSTAND&variabelId=c9ae8fc7-e629-4c18-813b-ea2625a50eb4&datasamlingId=04d70276-43a5-4195-9d00-bfda830ec569).  \n                         \nFor mer informasjon spesifikke om ICD-10-koder, gå inn på [Finnkode.no](https://finnkode.helsedirektoratet.no/icd10/chapter/).",
     "validPeriod": {
      "start": 14610,
      "stop": 14974
@@ -78075,338 +78075,338 @@
     "valueDomain": {
      "delta": {
       "insert": {
-       "11114": {
+       "11132": {
         "category": "Septisk sjokk",
         "code": "R572"
        },
-       "1148": {
+       "1149": {
         "category": "Ondartet svulst med utgangspunkt angitt som ukjent",
         "code": "C800"
        },
-       "1149": {
+       "1150": {
         "category": "Ondartet svulst med uspesifisert utgangspunkt",
         "code": "C809"
        },
-       "1154": {
+       "1155": {
         "category": "(Klassisk) Hodgkin lymfom, lymfocyttrikt",
         "code": "C814"
        },
-       "1155": {
+       "1156": {
         "category": "Andre typer av (klassisk) Hodgkin lymfom",
         "code": "C817"
        },
-       "1157": {
+       "1158": {
         "category": "Follikulært lymfom grad 1",
         "code": "C820"
        },
-       "1160": {
+       "1161": {
         "category": "Follikulært lymfom grad 3a",
         "code": "C823"
        },
-       "1161": {
+       "1162": {
         "category": "Follikulært lymfom grad 3b",
         "code": "C824"
        },
-       "1162": {
+       "1163": {
         "category": "Diffust follikkelsenterlymfom",
         "code": "C825"
        },
-       "1163": {
+       "1164": {
         "category": "Kutant follikkelsenterlymfom",
         "code": "C826"
        },
-       "1177": {
+       "1178": {
         "category": "Anaplastisk storcellet ALK-positivt lymfom",
         "code": "C846"
        },
-       "1178": {
+       "1179": {
         "category": "Anaplastisk storcellet ALK-negativt lymfom",
         "code": "C847"
        },
-       "1179": {
+       "1180": {
         "category": "Uspesifisert kutant T-cellelymfom",
         "code": "C848"
        },
-       "1180": {
+       "1181": {
         "category": "Uspesifisert modent T/NK-cellelymfom",
         "code": "C849"
        },
-       "1182": {
+       "1183": {
         "category": "Mediastinalt (thymisk) storcellet B-cellelymfom",
         "code": "C852"
        },
-       "1185": {
+       "1186": {
         "category": "Ekstranodalt NK/T nasal type T-cellelymfom",
         "code": "C860"
        },
-       "1186": {
+       "1187": {
         "category": "Hepatosplenisk T-celle lymfom",
         "code": "C861"
        },
-       "1187": {
+       "1188": {
         "category": "Enteropati-type (intestinalt) T-cellelymfom",
         "code": "C862"
        },
-       "1188": {
+       "1189": {
         "category": "Subkutant pannikulitt-liknende T-cellelymfom",
         "code": "C863"
        },
-       "1189": {
+       "1190": {
         "category": "Blastisk NK-cellelymfom",
         "code": "C864"
        },
-       "1190": {
+       "1191": {
         "category": "Angioimmunoblastisk T-cellelymfom",
         "code": "C865"
        },
-       "1191": {
+       "1192": {
         "category": "Primære kutane CD30-positive T-celleproliferasjoner",
         "code": "C866"
        },
-       "1195": {
+       "1196": {
         "category": "Ekstranod.margin.sone B-cellelymfom i muk.ass.lymf.vev(MALT)",
         "code": "C884"
        },
-       "1201": {
+       "1202": {
         "category": "Solitært plasmocytom",
         "code": "C903"
        },
-       "1207": {
+       "1208": {
         "category": "Prolymfocyttleukemi av T-celletype",
         "code": "C916"
        },
-       "1209": {
+       "1210": {
         "category": "Burkitt leukemi (moden B-celle ALL)",
         "code": "C918"
        },
-       "1213": {
+       "1214": {
         "category": "Atypisk kronisk myelogen leukemi, BCR/ABL-negativ",
         "code": "C922"
        },
-       "1217": {
+       "1218": {
         "category": "Akutt myelogen leukemi med 11q23-aberrasjon",
         "code": "C926"
        },
-       "1219": {
+       "1220": {
         "category": "Akutt myelogen leukemi med multilineær dysplasi",
         "code": "C928"
        },
-       "1223": {
+       "1224": {
         "category": "Juvenil myelomonocyttleukemi",
         "code": "C933"
        },
-       "1230": {
+       "1231": {
         "category": "Myelodysplastisk og myeloprolif. sykdom, ikke klassifiserbar",
         "code": "C946"
        },
-       "1238": {
+       "1239": {
         "category": "Sarkom med dendrittiske celler (aksessoriske celler)",
         "code": "C964"
        },
-       "1239": {
+       "1240": {
         "category": "Multifokal og unisystemisk Langerhanscellehistiocytose",
         "code": "C965"
        },
-       "1240": {
+       "1241": {
         "category": "Unifokal Langerhanscellehistiocytose",
         "code": "C966"
        },
-       "1242": {
+       "1243": {
         "category": "Histiocytært sarkom",
         "code": "C968"
        },
-       "1515": {
+       "1516": {
         "category": "Refraktær anemi med dysplasi i flere linjer",
         "code": "D465"
        },
-       "1516": {
+       "1517": {
         "category": "Myelodysplastisk syndrom med isolert del(5q) kromosomdefekt",
         "code": "D466"
        },
-       "1523": {
+       "1524": {
         "category": "Osteomyelofibrose",
         "code": "D474"
        },
-       "1524": {
+       "1525": {
         "category": "Kronisk eosinofil leukemi [hypereosinofilt syndrom]",
         "code": "D475"
        },
-       "1698": {
+       "1699": {
         "category": "Immunrekonstitusjonssyndrom",
         "code": "D893"
        },
-       "2044": {
+       "2046": {
         "category": "Tumorlysesyndrom",
         "code": "E883"
        },
-       "3140": {
+       "3143": {
         "category": "Postpoliosyndrom",
         "code": "G14"
        },
-       "4079": {
+       "4083": {
         "category": "Aterosklerose i aorta, uten gangren",
         "code": "I7000"
        },
-       "4080": {
+       "4084": {
         "category": "Aterosklerose i aorta, med gangren",
         "code": "I7001"
        },
-       "4082": {
+       "4086": {
         "category": "Aterosklerose i arteria renalis, uten gangren",
         "code": "I7010"
        },
-       "4083": {
+       "4087": {
         "category": "Aterosklerose i arteria renalis, med gangren",
         "code": "I7011"
        },
-       "4085": {
+       "4089": {
         "category": "Aterosklerose i arterie i ekstremitet, uten gangren",
         "code": "I7020"
        },
-       "4086": {
+       "4090": {
         "category": "Aterosklerose i arterie i ekstremitet, med gangren",
         "code": "I7021"
        },
-       "4088": {
+       "4092": {
         "category": "Aterosklerose i andre spesifiserte arterier, uten gangren",
         "code": "I7080"
        },
-       "4089": {
+       "4093": {
         "category": "Aterosklerose i andre spesifiserte arterier, med gangren",
         "code": "I7081"
        },
-       "4091": {
+       "4095": {
         "category": "Generalisert og uspesifisert aterosklerose, uten gangren",
         "code": "I7090"
        },
-       "4092": {
+       "4096": {
         "category": "Generalisert og uspesifisert aterosklerose, med gangren",
         "code": "I7091"
        },
-       "4107": {
+       "4111": {
         "category": "Aneurisme og disseksjon i andre precerebrale arterier",
         "code": "I725"
        },
-       "4235": {
+       "4239": {
         "category": "Pneumoni som skyldes humant metapneumovirus",
         "code": "J123"
        },
-       "4273": {
+       "4278": {
         "category": "Akutt bronkiolitt som skyldes humant metapneumovirus",
         "code": "J211"
        },
-       "4525": {
+       "4530": {
         "category": "Oral mukositt (ulcerøs)",
         "code": "K123"
        },
-       "4616": {
+       "4621": {
         "category": "Akutt appendisitt med generalisert peritonitt",
         "code": "K352"
        },
-       "4617": {
+       "4622": {
         "category": "Akutt appendisitt med lokalisert peritonitt",
         "code": "K353"
        },
-       "4618": {
+       "4623": {
         "category": "Akutt appendisitt, annen og uspesifisert",
         "code": "K358"
        },
-       "4865": {
+       "4871": {
         "category": "Primær skleroserende kolangitt",
         "code": "K8300"
        },
-       "778": {
+       "779": {
         "category": "Helicobacter pylori som års. til sykd. klass. i andre kap.",
         "code": "B980"
        },
-       "779": {
+       "780": {
         "category": "Vibrio vulnificus som års. til sykd. klass. i andre kap.",
         "code": "B981"
        },
-       "9253": {
+       "9268": {
         "category": "Kronisk nyresykdom, stadium 1",
         "code": "N181"
        },
-       "9254": {
+       "9269": {
         "category": "Kronisk nyresykdom, stadium 2",
         "code": "N182"
        },
-       "9255": {
+       "9270": {
         "category": "Kronisk nyresykdom, stadium 3",
         "code": "N183"
        },
-       "9256": {
+       "9271": {
         "category": "Kronisk nyresykdom, stadium 4",
         "code": "N184"
        },
-       "9257": {
+       "9272": {
         "category": "Kronisk nyresykdom, stadium 5",
         "code": "N185"
        },
-       "9340": {
+       "9355": {
         "category": "Prostatadysplasi",
         "code": "N423"
        },
-       "9785": {
+       "9802": {
         "category": "Patologisk fastsittende morkake (placenta)",
         "code": "O432"
        },
-       "9949": {
+       "9966": {
         "category": "Dødsfall av dir. obstetrisk årsak, >42d men <1 år e. fødsel",
         "code": "O960"
        },
-       "9950": {
+       "9967": {
         "category": "Dødsfall av indir. obstetr. årsak, >42d men <1 år e. fødsel",
         "code": "O961"
        },
-       "9951": {
+       "9968": {
         "category": "Dødsfall av uspes. obstetr. årsak, >42d men <1 år e. fødsel",
         "code": "O969"
        },
-       "9952": {
+       "9969": {
         "category": "Dødsfall som følge av senvirk. av direkte obstetrisk årsak",
         "code": "O970"
        },
-       "9953": {
+       "9970": {
         "category": "Dødsfall som følge av senvirk. av indirekte obstetrisk årsak",
         "code": "O971"
        },
-       "9954": {
+       "9971": {
         "category": "Dødsfall som følge av senvirk. av uspes. obstetrisk årsak",
         "code": "O979"
        },
-       "9962": {
+       "9979": {
         "category": "Hiv-sykdom som kompliserer svangerskap, fødsel og barseltid",
         "code": "O987"
        }
       },
       "remove": [
-       1146,
-       1158,
-       1160,
-       1162,
-       1168,
+       1147,
+       1159,
+       1161,
+       1163,
        1169,
-       1176,
-       1203,
-       1207,
-       1214,
-       1216,
-       1489,
-       1619,
-       1622,
-       2941,
-       2945,
-       2946,
-       2950,
-       2951,
-       4578,
-       4579,
-       4580,
-       9214,
-       9215,
-       9905,
-       9906
+       1170,
+       1177,
+       1204,
+       1208,
+       1215,
+       1217,
+       1490,
+       1620,
+       1623,
+       2943,
+       2947,
+       2948,
+       2952,
+       2953,
+       4583,
+       4584,
+       4585,
+       9229,
+       9230,
+       9922,
+       9923
       ],
       "reorder": [],
       "replace": {}
@@ -78435,7 +78435,7 @@
     }
    },
    {
-    "description": "Hovedtilstand 2 knyttet til episode ved somatiske sykehus. Hovedtilstand 2 bør ses i sammenheng med hovedtilstand 1. \n                       \nFor mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://helsedata.no/).  \n                         \nFor mer informasjon spesifikke om ICD-10-koder, gå inn på [Finnkode](https://finnkode.helsedirektoratet.no/icd10/chapter/).",
+    "description": "Hovedtilstand 2 knyttet til episode ved somatiske sykehus og klinikker. Hovedtilstand 2 bør ses i sammenheng med hovedtilstand 1. \n                       \nFor mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://www.helsedata.no/variabelutforsker/?kildeIds=e6b863c9-8269-4e10-a80b-a818d0251082&search=V_NPR.TILSTAND&variabelId=c9ae8fc7-e629-4c18-813b-ea2625a50eb4&datasamlingId=04d70276-43a5-4195-9d00-bfda830ec569).  \n                         \nFor mer informasjon spesifikke om ICD-10-koder, gå inn på [Finnkode.no](https://finnkode.helsedirektoratet.no/icd10/chapter/).",
     "validPeriod": {
      "start": 14975,
      "stop": 15705
@@ -78443,72 +78443,72 @@
     "valueDomain": {
      "delta": {
       "insert": {
-       "1148": {
+       "1149": {
         "category": "Metastase med uspesifisert lokalisasjon",
         "code": "C799"
        },
-       "12196": {
+       "12214": {
         "category": "Lukket brudd i ryggsøyle (columna vertebralis), uspes. del",
         "code": "T0890"
        },
-       "12197": {
+       "12215": {
         "category": "Åpent brudd i ryggsøyle (columna vertebralis), uspes. del",
         "code": "T0891"
        },
-       "12208": {
+       "12226": {
         "category": "Lukket brudd i overekstremitet, uspesifisert del",
         "code": "T1090"
        },
-       "12209": {
+       "12227": {
         "category": "Åpent brudd i overekstremitet, uspesifisert del",
         "code": "T1091"
        },
-       "12220": {
+       "12238": {
         "category": "Lukket brudd i underekstremitet, uspesifisert del",
         "code": "T1290"
        },
-       "12221": {
+       "12239": {
         "category": "Åpent brudd i underekstremitet, uspesifisert del",
         "code": "T1291"
        },
-       "1881": {
+       "1883": {
         "category": "Alvorlig underernæring",
         "code": "E4300"
        },
-       "1883": {
+       "1885": {
         "category": "Moderat underernæring",
         "code": "E4400"
        },
-       "1887": {
+       "1889": {
         "category": "Risiko for underernæring",
         "code": "E4600"
        },
-       "19126": {
+       "19145": {
         "category": "Rehabilitering med arbeid som mål",
         "code": "Z5070"
        }
       },
       "remove": [
-       7613,
-       7614,
-       7615,
-       7616,
-       7617,
-       7618,
-       7619,
-       7620,
-       7621,
-       7622,
-       7624,
-       7625,
-       7626,
        7627,
        7628,
        7629,
        7630,
        7631,
        7632,
-       7633
+       7633,
+       7634,
+       7635,
+       7636,
+       7638,
+       7639,
+       7640,
+       7641,
+       7642,
+       7643,
+       7644,
+       7645,
+       7646,
+       7647
       ],
       "reorder": [],
       "replace": {}
@@ -78537,7 +78537,7 @@
     }
    },
    {
-    "description": "Hovedtilstand 2 knyttet til episode ved somatiske sykehus. Hovedtilstand 2 bør ses i sammenheng med hovedtilstand 1. \n                       \nFor mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://helsedata.no/).  \n                         \nFor mer informasjon spesifikke om ICD-10-koder, gå inn på [Finnkode](https://finnkode.helsedirektoratet.no/icd10/chapter/).",
+    "description": "Hovedtilstand 2 knyttet til episode ved somatiske sykehus og klinikker. Hovedtilstand 2 bør ses i sammenheng med hovedtilstand 1. \n                       \nFor mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://www.helsedata.no/variabelutforsker/?kildeIds=e6b863c9-8269-4e10-a80b-a818d0251082&search=V_NPR.TILSTAND&variabelId=c9ae8fc7-e629-4c18-813b-ea2625a50eb4&datasamlingId=04d70276-43a5-4195-9d00-bfda830ec569).  \n                         \nFor mer informasjon spesifikke om ICD-10-koder, gå inn på [Finnkode.no](https://finnkode.helsedirektoratet.no/icd10/chapter/).",
     "validPeriod": {
      "start": 15706,
      "stop": 16070
@@ -78545,486 +78545,486 @@
     "valueDomain": {
      "delta": {
       "insert": {
-       "11320": {
+       "11338": {
         "category": "Krybbedød med anmerkning om likundersøkelse",
         "code": "R950"
        },
-       "11321": {
+       "11339": {
         "category": "Krybbedød uten anmerkning om likundersøkelse",
         "code": "R959"
        },
-       "12761": {
+       "12779": {
         "category": "Bruk av U06.0 for beredskapsformål",
         "code": "U060"
        },
-       "12762": {
+       "12780": {
         "category": "Bruk av U06.1 for beredskapsformål",
         "code": "U061"
        },
-       "12763": {
+       "12781": {
         "category": "Bruk av U06.2 for beredskapsformål",
         "code": "U062"
        },
-       "12764": {
+       "12782": {
         "category": "Bruk av U06.3 for beredskapsformål",
         "code": "U063"
        },
-       "12765": {
+       "12783": {
         "category": "Bruk av U06.4 for beredskapsformål",
         "code": "U064"
        },
-       "12766": {
+       "12784": {
         "category": "Bruk av U06.5 for beredskapsformål",
         "code": "U065"
        },
-       "12767": {
+       "12785": {
         "category": "Bruk av U06.6 for beredskapsformål",
         "code": "U066"
        },
-       "12768": {
+       "12786": {
         "category": "Bruk av U06.7 for beredskapsformål",
         "code": "U067"
        },
-       "12769": {
+       "12787": {
         "category": "Bruk av U06.8 for beredskapsformål",
         "code": "U068"
        },
-       "12770": {
+       "12788": {
         "category": "Uspesifisert Zikavirussykdom",
         "code": "U069"
        },
-       "12771": {
+       "12789": {
         "category": "Forstyrrelse rel. til e-sigarett «Vaping related disorder»",
         "code": "U070"
        },
-       "12772": {
+       "12790": {
         "category": "Covid-19 med påvist virus",
         "code": "U071"
        },
-       "12773": {
+       "12791": {
         "category": "Covid-19 uten påvist virus",
         "code": "U072"
        },
-       "12774": {
+       "12792": {
         "category": "Bruk av U07.3 for beredskapsformål",
         "code": "U073"
        },
-       "12775": {
+       "12793": {
         "category": "Bruk av U07.4 for beredskapsformål",
         "code": "U074"
        },
-       "12776": {
+       "12794": {
         "category": "Bruk av U07.5 for beredskapsformål",
         "code": "U075"
        },
-       "12777": {
+       "12795": {
         "category": "Bruk av U07.6 for beredskapsformål",
         "code": "U076"
        },
-       "12778": {
+       "12796": {
         "category": "Bruk av U07.7 for beredskapsformål",
         "code": "U077"
        },
-       "12779": {
+       "12797": {
         "category": "Bruk av U07.8 for beredskapsformål",
         "code": "U078"
        },
-       "12780": {
+       "12798": {
         "category": "Bruk av U07.9 for beredskapsformål",
         "code": "U079"
        },
-       "12781": {
+       "12799": {
         "category": "Resistens mot penicillin",
         "code": "U820"
        },
-       "12782": {
+       "12800": {
         "category": "Resistens mot methicillin",
         "code": "U821"
        },
-       "12783": {
+       "12801": {
         "category": "Ekstendert spektrum betalaktamaseresistens (ESBL)",
         "code": "U822"
        },
-       "12784": {
+       "12802": {
         "category": "Resistens mot andre betalaktamantibiotika",
         "code": "U828"
        },
-       "12785": {
+       "12803": {
         "category": "Resistens mot uspesifiserte betalaktamantibiotika",
         "code": "U829"
        },
-       "12786": {
+       "12804": {
         "category": "Resistens mot vancomycin",
         "code": "U830"
        },
-       "12787": {
+       "12805": {
         "category": "Resistens mot andre vancomycinrelaterte antibiotika",
         "code": "U831"
        },
-       "12788": {
+       "12806": {
         "category": "Resistens mot kinoloner",
         "code": "U832"
        },
-       "12789": {
+       "12807": {
         "category": "Resistens mot multiple antibiotika",
         "code": "U837"
        },
-       "12790": {
+       "12808": {
         "category": "Resistens mot annet spesifisert enkeltantibiotikum",
         "code": "U838"
        },
-       "12791": {
+       "12809": {
         "category": "Resistens mot uspesifisert antibiotikum",
         "code": "U839"
        },
-       "12792": {
+       "12810": {
         "category": "Resistens mot antiparasittmiddel",
         "code": "U840"
        },
-       "12793": {
+       "12811": {
         "category": "Resistens mot antimykotisk legemiddel",
         "code": "U841"
        },
-       "12794": {
+       "12812": {
         "category": "Resistens mot antiviralt legemiddel",
         "code": "U842"
        },
-       "12795": {
+       "12813": {
         "category": "Resistens mot tuberkulostatikum",
         "code": "U843"
        },
-       "12796": {
+       "12814": {
         "category": "Resistens mot multiple antimikrobielle legemidler",
         "code": "U847"
        },
-       "12797": {
+       "12815": {
         "category": "Resistens mot annet spesifisert antimikrobielt legemiddel",
         "code": "U848"
        },
-       "12798": {
+       "12816": {
         "category": "Resistens mot uspesifisert antimikrobielt legemiddel",
         "code": "U849"
        },
-       "12799": {
+       "12817": {
         "category": "Resistens mot antineoplastiske legemidler",
         "code": "U85"
        },
-       "19094": {
+       "19113": {
         "category": "Postkoital antikonsepsjon",
         "code": "Z303"
        },
-       "19572": {
+       "19591": {
         "category": "Avhengighet av kunstig hjerte",
         "code": "Z994"
        },
-       "3992": {
+       "3996": {
         "category": "Paroksysmal atrieflimmer",
         "code": "I480"
        },
-       "3993": {
+       "3997": {
         "category": "Persisterende atrieflimmer",
         "code": "I481"
        },
-       "3994": {
+       "3998": {
         "category": "Kronisk atrieflimmer",
         "code": "I482"
        },
-       "3995": {
+       "3999": {
         "category": "Typisk atrieflutter",
         "code": "I483"
        },
-       "3996": {
+       "4000": {
         "category": "Atypisk atrieflutter",
         "code": "I484"
        },
-       "3997": {
+       "4001": {
         "category": "Uspesifisert atrieflimmer og atrieflutter",
         "code": "I489"
        },
-       "4117": {
+       "4121": {
         "category": "Aneurisme og disseksjon i arteria vertebralis",
         "code": "I726"
        },
-       "4422": {
+       "4427": {
         "category": "Akutt respirasjonssvikt av type I [hypoksi uten hyperkapni]",
         "code": "J9600"
        },
-       "4423": {
+       "4428": {
         "category": "Akutt respirasjonssvikt av type II [hypoksi med hyperkapni]",
         "code": "J9601"
        },
-       "4424": {
+       "4429": {
         "category": "Akutt respirasjonssvikt av uspesifisert type",
         "code": "J9609"
        },
-       "4426": {
+       "4431": {
         "category": "Kronisk respirasjonssvikt type I [hypoksi uten hyperkapni]",
         "code": "J9610"
        },
-       "4427": {
+       "4432": {
         "category": "Kronisk respirasjonssvikt type II [hypoksi med hyperkapni]",
         "code": "J9611"
        },
-       "4428": {
+       "4433": {
         "category": "Kronisk respirasjonssvikt av uspesifisert type",
         "code": "J9619"
        },
-       "4430": {
+       "4435": {
         "category": "Uspesifisert resp.svikt type I [hypoksi uten hyperkapni]",
         "code": "J9690"
        },
-       "4431": {
+       "4436": {
         "category": "Uspesifisert resp.svikt type II [hypoksi med hyperkapni]",
         "code": "J9691"
        },
-       "4432": {
+       "4437": {
         "category": "Uspesifisert respirasjonssvikt av uspesifisert type",
         "code": "J9699"
        },
-       "4461": {
+       "4466": {
         "category": "Karies med pulpaeksponering",
         "code": "K025"
        },
-       "4688": {
+       "4693": {
         "category": "Arrbrokk uten obstruksjon eller gangren",
         "code": "K432"
        },
-       "4689": {
+       "4694": {
         "category": "Parastomalt brokk med obstruksjon, uten gangren",
         "code": "K433"
        },
-       "4690": {
+       "4695": {
         "category": "Parastomalt brokk med gangren",
         "code": "K434"
        },
-       "4691": {
+       "4696": {
         "category": "Parastomalt brokk uten obstruksjon eller gangren",
         "code": "K435"
        },
-       "4692": {
+       "4697": {
         "category": "Annet og uspes. ventralt brokk med obstruksjon, uten gangren",
         "code": "K436"
        },
-       "4693": {
+       "4698": {
         "category": "Annet og uspes. ventralt brokk med gangren",
         "code": "K437"
        },
-       "4800": {
+       "4805": {
         "category": "Hemoroider grad 1",
         "code": "K640"
        },
-       "4801": {
+       "4806": {
         "category": "Hemoroider grad 2",
         "code": "K641"
        },
-       "4802": {
+       "4807": {
         "category": "Hemoroider grad 3",
         "code": "K642"
        },
-       "4803": {
+       "4808": {
         "category": "Hemoroider grad 4",
         "code": "K643"
        },
-       "4804": {
+       "4809": {
         "category": "Marisker",
         "code": "K644"
        },
-       "4805": {
+       "4810": {
         "category": "Perianal venøs trombose",
         "code": "K645"
        },
-       "4806": {
+       "4811": {
         "category": "Andre spesifiserte hemoroider",
         "code": "K648"
        },
-       "4807": {
+       "4812": {
         "category": "Uspesifiserte hemoroider",
         "code": "K649"
        },
-       "9014": {
+       "9029": {
         "category": "Pseudartrose etter fusjon el. artrodese i flere lok.",
         "code": "M9600"
        },
-       "9015": {
+       "9030": {
         "category": "Pseudartrose etter fusjon eller artrodese i skulderregion",
         "code": "M9601"
        },
-       "9016": {
+       "9031": {
         "category": "Pseudartrose etter fusjon eller artrodese i overarm",
         "code": "M9602"
        },
-       "9017": {
+       "9032": {
         "category": "Pseudartrose etter fusjon eller artrodese i underarm",
         "code": "M9603"
        },
-       "9018": {
+       "9033": {
         "category": "Pseudartrose etter fusjon eller artrodese i hånd",
         "code": "M9604"
        },
-       "9019": {
+       "9034": {
         "category": "Pseudartrose etter fusjon el. artrodese i bekkenreg. og lår",
         "code": "M9605"
        },
-       "9020": {
+       "9035": {
         "category": "Pseudartrose etter fusjon eller artrodese i legg",
         "code": "M9606"
        },
-       "9021": {
+       "9036": {
         "category": "Pseudartrose etter fusjon eller artrodese i ankel og fot",
         "code": "M9607"
        },
-       "9022": {
+       "9037": {
         "category": "Pseudartrose etter fusjon el. artrodese i annen lokalisasjon",
         "code": "M9608"
        },
-       "9023": {
+       "9038": {
         "category": "Pseudartrose etter fusjon el. artrodese i uspes. lok.",
         "code": "M9609"
        },
-       "9030": {
+       "9045": {
         "category": "Benbr.e.innsett.av ort.impl.,leddprot.el.benplate, flere lok",
         "code": "M9660"
        },
-       "9031": {
+       "9046": {
         "category": "Benbr.e.innsett.av ort.impl.,leddprot.el.benplate,skulderreg",
         "code": "M9661"
        },
-       "9032": {
+       "9047": {
         "category": "Benbr.e.innsett.av ort.impl.,leddprot.el.benplate, overarm",
         "code": "M9662"
        },
-       "9033": {
+       "9048": {
         "category": "Benbr.e.innsett.av ort.impl.,leddprot.el.benplate, underarm",
         "code": "M9663"
        },
-       "9034": {
+       "9049": {
         "category": "Benbr.e.innsett.av ort.impl.,leddprot.el.benplate i hånd",
         "code": "M9664"
        },
-       "9035": {
+       "9050": {
         "category": "Benbr.e.innsett.av ort.impl.,leddprot.el.benplate,bekken/lår",
         "code": "M9665"
        },
-       "9036": {
+       "9051": {
         "category": "Benbr.e.innsett.av ort.impl.,leddprot.el.benplate, i legg",
         "code": "M9666"
        },
-       "9037": {
+       "9052": {
         "category": "Benbr.e.innsett.av ort.impl.,leddprot.el.benplate, ankel/fot",
         "code": "M9667"
        },
-       "9038": {
+       "9053": {
         "category": "Benbr.e.innsett.av ort.impl.,leddprot.el.benplate, annen lok",
         "code": "M9668"
        },
-       "9039": {
+       "9054": {
         "category": "Benbr.e.innsett.av ort.impl.,leddprot.el.benplate, uspes lok",
         "code": "M9669"
        },
-       "9041": {
+       "9056": {
         "category": "Andre spes. musk/skjel.lid. et. kir/med pros. i flere lok.",
         "code": "M9680"
        },
-       "9042": {
+       "9057": {
         "category": "Andre spes. musk/skjel.lid. et. kir/med pros. i skulderreg.",
         "code": "M9681"
        },
-       "9043": {
+       "9058": {
         "category": "Andre spes. musk/skjel.lid. et. kir/med pros. i overarm",
         "code": "M9682"
        },
-       "9044": {
+       "9059": {
         "category": "Andre spes. musk/skjel.lid. et. kir/med pros. i underarm",
         "code": "M9683"
        },
-       "9045": {
+       "9060": {
         "category": "Andre spes. musk/skjel.lid. et. kir/med pros. i hånd",
         "code": "M9684"
        },
-       "9046": {
+       "9061": {
         "category": "Andre spes. musk/skjel.lid. et. kir/med pros. i bekken/lår",
         "code": "M9685"
        },
-       "9047": {
+       "9062": {
         "category": "Andre spes. musk/skjel.lid. et. kir/med pros. i legg",
         "code": "M9686"
        },
-       "9048": {
+       "9063": {
         "category": "Andre spes. musk/skjel.lid. et. kir/med pros. i ankel og fot",
         "code": "M9687"
        },
-       "9049": {
+       "9064": {
         "category": "Andre spes. musk/skjel.lid. et. kir/med pros. i annen lok.",
         "code": "M9688"
        },
-       "9050": {
+       "9065": {
         "category": "Andre spes. musk/skjel.lid. et. kir/med pros. i uspes. lok.",
         "code": "M9689"
        },
-       "9052": {
+       "9067": {
         "category": "Uspes. musk/skjel.lid. et. kir/med pros. i flere lok.",
         "code": "M9690"
        },
-       "9053": {
+       "9068": {
         "category": "Uspes. musk/skjel.lid. et. kir/med pros. i skulderregion",
         "code": "M9691"
        },
-       "9054": {
+       "9069": {
         "category": "Uspes. musk/skjel.lid. et. kir/med pros. i overarm",
         "code": "M9692"
        },
-       "9055": {
+       "9070": {
         "category": "Uspes. musk/skjel.lid. et. kir/med pros. i underarm",
         "code": "M9693"
        },
-       "9056": {
+       "9071": {
         "category": "Uspes. musk/skjel.lid. et. kir/med pros. i hånd",
         "code": "M9694"
        },
-       "9057": {
+       "9072": {
         "category": "Uspes. musk/skjel.lid. et. kir/med pros. i bekkenregion/lår",
         "code": "M9695"
        },
-       "9058": {
+       "9073": {
         "category": "Uspes. musk/skjel.lid. et. kir/med pros. i legg",
         "code": "M9696"
        },
-       "9059": {
+       "9074": {
         "category": "Uspes. musk/skjel.lid. et. kir/med pros. i ankel og fot",
         "code": "M9697"
        },
-       "9060": {
+       "9075": {
         "category": "Uspes. musk/skjel.lid. et. kir/med pros. i annen lok.",
         "code": "M9698"
        },
-       "9061": {
+       "9076": {
         "category": "Uspes. musk/skjel.lid. et. kir/med pros. i uspes. lok.",
         "code": "M9699"
        }
       },
       "remove": [
-       3992,
-       4160,
-       4161,
-       4162,
-       4163,
+       3996,
        4164,
        4165,
        4166,
        4167,
        4168,
        4169,
-       5034,
-       11261,
-       12701,
-       12702,
-       12703,
-       12704,
-       12705,
-       12706,
-       12707,
-       12708,
-       19131
+       4170,
+       4171,
+       4172,
+       4173,
+       5040,
+       11279,
+       12719,
+       12720,
+       12721,
+       12722,
+       12723,
+       12724,
+       12725,
+       12726,
+       19150
       ],
       "reorder": [],
       "replace": {}
@@ -79053,7 +79053,7 @@
     }
    },
    {
-    "description": "Hovedtilstand 2 knyttet til episode ved somatiske sykehus. Hovedtilstand 2 bør ses i sammenheng med hovedtilstand 1. \n                       \nFor mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://helsedata.no/).  \n                         \nFor mer informasjon spesifikke om ICD-10-koder, gå inn på [Finnkode](https://finnkode.helsedirektoratet.no/icd10/chapter/).",
+    "description": "Hovedtilstand 2 knyttet til episode ved somatiske sykehus og klinikker. Hovedtilstand 2 bør ses i sammenheng med hovedtilstand 1. \n                       \nFor mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://www.helsedata.no/variabelutforsker/?kildeIds=e6b863c9-8269-4e10-a80b-a818d0251082&search=V_NPR.TILSTAND&variabelId=c9ae8fc7-e629-4c18-813b-ea2625a50eb4&datasamlingId=04d70276-43a5-4195-9d00-bfda830ec569).  \n                         \nFor mer informasjon spesifikke om ICD-10-koder, gå inn på [Finnkode.no](https://finnkode.helsedirektoratet.no/icd10/chapter/).",
     "validPeriod": {
      "start": 16071,
      "stop": 16435
@@ -79061,755 +79061,744 @@
     "valueDomain": {
      "delta": {
       "insert": {
-       "10848": {
+       "10865": {
         "category": "Nevrofibromatose type 1",
         "code": "Q8501"
        },
-       "10849": {
+       "10866": {
         "category": "Nevrofibromatose type 2",
         "code": "Q8502"
        },
-       "1123": {
+       "1124": {
         "category": "Mikromet. og uspes. ondart. svu. i lymfekn. hode/ansikt/hals",
         "code": "C7700"
        },
-       "1125": {
+       "1126": {
         "category": "Mikromet. og uspes. ondart. svu. i intratorakale lymfeknuter",
         "code": "C7710"
        },
-       "1127": {
+       "1128": {
         "category": "Mikromet. og uspes. ondart. svu. i intraabdominale lymfekn.",
         "code": "C7720"
        },
-       "1129": {
+       "1130": {
         "category": "Mikromet. og uspes. ondart. svu. i lymfekn., aksille/o.eks.",
         "code": "C7730"
        },
-       "1131": {
+       "1132": {
         "category": "Mikromet. og uspes. ondart. svu. i lymfekn., lyske og u.eks.",
         "code": "C7740"
        },
-       "1133": {
+       "1134": {
         "category": "Mikromet. og uspes. ondartet svulst i lymfeknuter i bekken",
         "code": "C7750"
        },
-       "1135": {
+       "1136": {
         "category": "Mikromet. og uspes.ondart. svu. i lymfekn., flere kroppsreg.",
         "code": "C7780"
        },
-       "1137": {
+       "1138": {
         "category": "Mikrometastase og uspes. ondartet svulst i uspes. lymfeknute",
         "code": "C7790"
        },
-       "1139": {
+       "1140": {
         "category": "Mikrometastase i lunge",
         "code": "C7800"
        },
-       "1141": {
+       "1142": {
         "category": "Mikrometastase i mediastinum",
         "code": "C7810"
        },
-       "1143": {
+       "1144": {
         "category": "Mikrometastase i brysthinne",
         "code": "C7820"
        },
-       "1145": {
+       "1146": {
         "category": "Mikrometastase i andre og uspesifiserte åndedrettsorganer",
         "code": "C7830"
        },
-       "1147": {
+       "1148": {
         "category": "Mikrometastase i tynntarm",
         "code": "C7840"
        },
-       "1149": {
+       "1150": {
         "category": "Mikromet. i tykktarm, endetarm, analkanal og endetarmsåpning",
         "code": "C7850"
        },
-       "1151": {
+       "1152": {
         "category": "Mikrometastase i retroperitoneum og bukhinne",
         "code": "C7860"
        },
-       "1153": {
+       "1154": {
         "category": "Mikrometastase i lever og intrahepatiske galleganger",
         "code": "C7870"
        },
-       "1155": {
+       "1156": {
         "category": "Mikrometastase i andre og uspesifiserte fordøyelsesorganer",
         "code": "C7880"
        },
-       "1157": {
+       "1158": {
         "category": "Mikrometastase i nyre og nyrebekken",
         "code": "C7900"
        },
-       "1159": {
+       "1160": {
         "category": "Mikrometastase i urinblære og andre og uspes. urinveier",
         "code": "C7910"
        },
-       "1161": {
+       "1162": {
         "category": "Mikrometastase i hud",
         "code": "C7920"
        },
-       "1163": {
+       "1164": {
         "category": "Mikrometastase i hjerne og hjernehinner",
         "code": "C7930"
        },
-       "1165": {
+       "1166": {
         "category": "Mikrometastase i andre og uspes. deler av nervesystemet",
         "code": "C7940"
        },
-       "1167": {
+       "1168": {
         "category": "Mikrometastase i knokler og benmarg",
         "code": "C7950"
        },
-       "1169": {
+       "1170": {
         "category": "Mikrometastase i eggstokk",
         "code": "C7960"
        },
-       "1171": {
+       "1172": {
         "category": "Mikrometastase i binyre",
         "code": "C7970"
        },
-       "1173": {
+       "1174": {
         "category": "Mikrometastase med annen spesifisert lokalisasjon",
         "code": "C7980"
        },
-       "1175": {
+       "1176": {
         "category": "Mikrometastase med uspesifisert lokalisasjon",
         "code": "C7990"
        },
-       "18895": {
+       "18914": {
         "category": "Kontakt med helsetjen. for rutinemessig helseus. av nyfødt",
         "code": "Z0011"
        },
-       "19000": {
+       "19019": {
         "category": "Latent tuberkulose",
         "code": "Z2230"
        },
-       "7492": {
+       "7506": {
         "category": "Myositt ved bakt.sykd. klassifisert annet sted / flere lokalis",
         "code": "M6300"
        },
-       "7493": {
+       "7507": {
         "category": "Myositt ved bakt.sykd. klassifisert annet sted / skulderreg",
         "code": "M6301"
        },
-       "7494": {
+       "7508": {
         "category": "Myositt ved bakt.sykd. klassifisert annet sted / overarm/albue",
         "code": "M6302"
        },
-       "7495": {
+       "7509": {
         "category": "Myositt ved bakt.sykd. klass. annet sted / underarm/håndledd",
         "code": "M6303"
        },
-       "7496": {
+       "7510": {
         "category": "Myositt ved bakt.sykd. klassifisert annet sted / hånd/fingre",
         "code": "M6304"
        },
-       "7497": {
+       "7511": {
         "category": "Myositt ved bakt.sykd. klassifisert annet sted / bekken/lår",
         "code": "M6305"
        },
-       "7498": {
+       "7512": {
         "category": "Myositt ved bakt.sykd. klassifisert annet sted / legg/kne",
         "code": "M6306"
        },
-       "7499": {
+       "7513": {
         "category": "Myositt ved bakt.sykd. klassifisert annet sted / ankel/fot/tå",
         "code": "M6307"
        },
-       "7500": {
+       "7514": {
         "category": "Myositt ved bakt.sykd. klassifisert annet sted / andre lokalis",
         "code": "M6308"
        },
-       "7501": {
+       "7515": {
         "category": "Myositt ved bakt.sykd. klassifisert annet sted / uspes lokalis",
         "code": "M6309"
        },
-       "7503": {
+       "7517": {
         "category": "Myositt v/protozo-/parasittsykd. klass. an. sted / flere lok.",
         "code": "M6310"
        },
-       "7504": {
+       "7518": {
         "category": "Myositt v/protozo-/parasittsykd. klass. an. sted / skulderreg",
         "code": "M6311"
        },
-       "7505": {
+       "7519": {
         "category": "Myositt v/protozo-/parasittsykd. klass. an. sted / overarm/alb",
         "code": "M6312"
        },
-       "7506": {
+       "7520": {
         "category": "Myositt v/protozo-/parasittsykd. klass. an. sted / u.arm/håndl",
         "code": "M6313"
        },
-       "7507": {
+       "7521": {
         "category": "Myositt v/protozo-/parasittsykd. klass. an. sted / hånd/fingre",
         "code": "M6314"
        },
-       "7508": {
+       "7522": {
         "category": "Myositt v/protozo-/parasittsykd. klass. an. sted / bekken/lår",
         "code": "M6315"
        },
-       "7509": {
+       "7523": {
         "category": "Myositt v/protozo-/parasittsykd. klass. an. sted / legg/kne",
         "code": "M6316"
        },
-       "7510": {
+       "7524": {
         "category": "Myositt v/protozo-/parasittsykd. klass. an.sted / ankel/fot/tå",
         "code": "M6317"
        },
-       "7511": {
+       "7525": {
         "category": "Myositt v/protozo-/parasittsykd. klass. an.sted / andre lokal",
         "code": "M6318"
        },
-       "7512": {
+       "7526": {
         "category": "Myositt v/protozo-/parasittsykd. klass. an.sted / uspes lokal",
         "code": "M6319"
        },
-       "7514": {
+       "7528": {
         "category": "Myositt ved andre inf.sykd. klass. annet sted / flere lokalis",
         "code": "M6320"
        },
-       "7515": {
+       "7529": {
         "category": "Myositt ved andre inf.sykd. klass. annet sted / skulderreg",
         "code": "M6321"
        },
-       "7516": {
+       "7530": {
         "category": "Myositt ved andre inf.sykd. klass. annet sted / overarm/albue",
         "code": "M6322"
        },
-       "7517": {
+       "7531": {
         "category": "Myositt ved andre inf.sykd. klass. annet sted / u.arm/håndledd",
         "code": "M6323"
        },
-       "7518": {
+       "7532": {
         "category": "Myositt ved andre inf.sykd. klass. annet sted / hånd/fingre",
         "code": "M6324"
        },
-       "7519": {
+       "7533": {
         "category": "Myositt ved andre inf.sykd. klass. annet sted / bekken/lår",
         "code": "M6325"
        },
-       "7520": {
+       "7534": {
         "category": "Myositt ved andre inf.sykd. klass. annet sted / legg/kne",
         "code": "M6326"
        },
-       "7521": {
+       "7535": {
         "category": "Myositt ved andre inf.sykd. klass. annet sted / ankel/fot/tå",
         "code": "M6327"
        },
-       "7522": {
+       "7536": {
         "category": "Myositt ved andre inf.sykd. klass. annet sted / andre lokalis",
         "code": "M6328"
        },
-       "7523": {
+       "7537": {
         "category": "Myositt ved andre inf.sykd. klass. annet sted / uspes lokalis",
         "code": "M6329"
        },
-       "7525": {
+       "7539": {
         "category": "Myositt ved sarkoidose / flere lokalis",
         "code": "M6330"
        },
-       "7526": {
+       "7540": {
         "category": "Myositt ved sarkoidose / skulderreg",
         "code": "M6331"
        },
-       "7527": {
+       "7541": {
         "category": "Myositt ved sarkoidose / overarm/albue",
         "code": "M6332"
        },
-       "7528": {
+       "7542": {
         "category": "Myositt ved sarkoidose / underarm/håndl",
         "code": "M6333"
        },
-       "7529": {
+       "7543": {
         "category": "Myositt ved sarkoidose / hånd/fingre",
         "code": "M6334"
        },
-       "7530": {
+       "7544": {
         "category": "Myositt ved sarkoidose / bekken/lår",
         "code": "M6335"
        },
-       "7531": {
+       "7545": {
         "category": "Myositt ved sarkoidose / legg/kne",
         "code": "M6336"
        },
-       "7532": {
+       "7546": {
         "category": "Myositt ved sarkoidose / ankel/fot/tå",
         "code": "M6337"
        },
-       "7533": {
+       "7547": {
         "category": "Myositt ved sarkoidose / andre lokalis",
         "code": "M6338"
        },
-       "7534": {
+       "7548": {
         "category": "Myositt ved sarkoidose / uspes lokalis",
         "code": "M6339"
        },
-       "7536": {
+       "7550": {
         "category": "Andre muskelsykd. ved sykd. klass. annet sted / flere lokalis",
         "code": "M6380"
        },
-       "7537": {
+       "7551": {
         "category": "Andre muskelsykd. ved sykd. klass. annet sted / skulderreg",
         "code": "M6381"
        },
-       "7538": {
+       "7552": {
         "category": "Andre muskelsykd. ved sykd. klass. annet sted / overarm/albue",
         "code": "M6382"
        },
-       "7539": {
+       "7553": {
         "category": "Andre muskelsykd. ved sykd. klass. annet sted / u.arm/håndledd",
         "code": "M6383"
        },
-       "7540": {
+       "7554": {
         "category": "Andre muskelsykd. ved sykd. klass. annet sted / hånd/fingre",
         "code": "M6384"
        },
-       "7541": {
+       "7555": {
         "category": "Andre muskelsykd. ved sykd. klass. annet sted / bekken/lår",
         "code": "M6385"
        },
-       "7542": {
+       "7556": {
         "category": "Andre muskelsykd. ved sykd. klass. annet sted / legg/kne",
         "code": "M6386"
        },
-       "7543": {
+       "7557": {
         "category": "Andre muskelsykd. ved sykd. klass. annet sted / ankel/fot/tå",
         "code": "M6387"
        },
-       "7544": {
+       "7558": {
         "category": "Andre muskelsykd. ved sykd. klass. annet sted / andre lokalis",
         "code": "M6388"
        },
-       "7545": {
+       "7559": {
         "category": "Andre muskelsykd. ved sykd. klass. annet sted / uspes lokalis",
         "code": "M6389"
        },
-       "7661": {
+       "7675": {
         "category": "Annen kontraktur i sene(skjede) / flere lokalis",
         "code": "M6710"
        },
-       "7662": {
+       "7676": {
         "category": "Annen kontraktur i sene(skjede) / skulderreg",
         "code": "M6711"
        },
-       "7663": {
+       "7677": {
         "category": "Annen kontraktur i sene(skjede) / overarm/albue",
         "code": "M6712"
        },
-       "7664": {
+       "7678": {
         "category": "Annen kontraktur i sene(skjede) / underarm/håndl",
         "code": "M6713"
        },
-       "7665": {
+       "7679": {
         "category": "Annen kontraktur i sene(skjede) / hånd/fingre",
         "code": "M6714"
        },
-       "7666": {
+       "7680": {
         "category": "Annen kontraktur i sene(skjede) / bekken/lår",
         "code": "M6715"
        },
-       "7667": {
+       "7681": {
         "category": "Annen kontraktur i sene(skjede) / legg/kne",
         "code": "M6716"
        },
-       "7668": {
+       "7682": {
         "category": "Annen kontraktur i sene(skjede) / ankel/fot/tå",
         "code": "M6717"
        },
-       "7669": {
+       "7683": {
         "category": "Annen kontraktur i sene(skjede) / andre lokalis",
         "code": "M6718"
        },
-       "7670": {
+       "7684": {
         "category": "Annen kontraktur i sene(skjede) / uspes lokalis",
         "code": "M6719"
        },
-       "7672": {
+       "7686": {
         "category": "Hypertrofi av synov.hinne, ikke klass.an.sted / flere lokalis",
         "code": "M6720"
        },
-       "7673": {
+       "7687": {
         "category": "Hypertrofi av synov.hinne, ikke klass.an.sted / skulderreg",
         "code": "M6721"
        },
-       "7674": {
+       "7688": {
         "category": "Hypertrofi av synov.hinne, ikke klass.an.sted / overarm/albue",
         "code": "M6722"
        },
-       "7675": {
+       "7689": {
         "category": "Hypertrofi av synov.hinne, ikke klass.an.sted / underarm/håndl",
         "code": "M6723"
        },
-       "7676": {
+       "7690": {
         "category": "Hypertrofi av synov.hinne, ikke klass.an.sted / hånd/fingre",
         "code": "M6724"
        },
-       "7677": {
+       "7691": {
         "category": "Hypertrofi av synov.hinne, ikke klass.an.sted / bekken/lår",
         "code": "M6725"
        },
-       "7678": {
+       "7692": {
         "category": "Hypertrofi av synov.hinne, ikke klass.an.sted / legg/kne",
         "code": "M6726"
        },
-       "7679": {
+       "7693": {
         "category": "Hypertrofi av synov.hinne, ikke klass.an.sted / ankel/fot/tå",
         "code": "M6727"
        },
-       "7680": {
+       "7694": {
         "category": "Hypertrofi av synov.hinne, ikke klass.an.sted / andre lokalis",
         "code": "M6728"
        },
-       "7681": {
+       "7695": {
         "category": "Hypertrofi av synov.hinne, ikke klass.an.sted / uspes lokalis",
         "code": "M6729"
        },
-       "7683": {
+       "7697": {
         "category": "Forbigående synovitt / flere lokalis",
         "code": "M6730"
        },
-       "7684": {
+       "7698": {
         "category": "Forbigående synovitt / skulderreg",
         "code": "M6731"
        },
-       "7685": {
+       "7699": {
         "category": "Forbigående synovitt / overarm/albue",
         "code": "M6732"
        },
-       "7686": {
+       "7700": {
         "category": "Forbigående synovitt / underarm/håndl",
         "code": "M6733"
        },
-       "7687": {
+       "7701": {
         "category": "Forbigående synovitt / hånd/fingre",
         "code": "M6734"
        },
-       "7688": {
+       "7702": {
         "category": "Forbigående synovitt / bekken/lår",
         "code": "M6735"
        },
-       "7689": {
+       "7703": {
         "category": "Forbigående synovitt / legg/kne",
         "code": "M6736"
        },
-       "7690": {
+       "7704": {
         "category": "Forbigående synovitt / ankel/fot/tå",
         "code": "M6737"
        },
-       "7691": {
+       "7705": {
         "category": "Forbigående synovitt / andre lokalis",
         "code": "M6738"
        },
-       "7692": {
+       "7706": {
         "category": "Forbigående synovitt / uspes lokalis",
         "code": "M6739"
        },
-       "7694": {
+       "7708": {
         "category": "Ganglion / flere lokalis",
         "code": "M6740"
        },
-       "7695": {
+       "7709": {
         "category": "Ganglion / skulderreg",
         "code": "M6741"
        },
-       "7696": {
+       "7710": {
         "category": "Ganglion / overarm/albue",
         "code": "M6742"
        },
-       "7697": {
+       "7711": {
         "category": "Ganglion / underarm/håndl",
         "code": "M6743"
        },
-       "7698": {
+       "7712": {
         "category": "Ganglion / hånd/fingre",
         "code": "M6744"
        },
-       "7699": {
+       "7713": {
         "category": "Ganglion / bekken/lår",
         "code": "M6745"
        },
-       "7700": {
+       "7714": {
         "category": "Ganglion / legg/kne",
         "code": "M6746"
        },
-       "7701": {
+       "7715": {
         "category": "Ganglion / ankel/fot/tå",
         "code": "M6747"
        },
-       "7702": {
+       "7716": {
         "category": "Ganglion / andre lokalis",
         "code": "M6748"
        },
-       "7703": {
+       "7717": {
         "category": "Ganglion / uspes lokalis",
         "code": "M6749"
        },
-       "7705": {
+       "7719": {
         "category": "Andre spes. lidelser i synov.hinne og sene / flere lokalis",
         "code": "M6780"
        },
-       "7706": {
+       "7720": {
         "category": "Andre spes. lidelser i synov.hinne og sene / skulderreg",
         "code": "M6781"
        },
-       "7707": {
+       "7721": {
         "category": "Andre spes. lidelser i synov.hinne og sene / overarm/albue",
         "code": "M6782"
        },
-       "7708": {
+       "7722": {
         "category": "Andre spes. lidelser i synov.hinne og sene / underarm/håndl",
         "code": "M6783"
        },
-       "7709": {
+       "7723": {
         "category": "Andre spes. lidelser i synov.hinne og sene / hånd/fingre",
         "code": "M6784"
        },
-       "7710": {
+       "7724": {
         "category": "Andre spes. lidelser i synov.hinne og sene / bekken/lår",
         "code": "M6785"
        },
-       "7711": {
+       "7725": {
         "category": "Andre spes. lidelser i synov.hinne og sene / legg/kne",
         "code": "M6786"
        },
-       "7712": {
+       "7726": {
         "category": "Andre spes. lidelser i synov.hinne og sene / ankel/fot/tå",
         "code": "M6787"
        },
-       "7713": {
+       "7727": {
         "category": "Andre spes. lidelser i synov.hinne og sene / andre lokalis",
         "code": "M6788"
        },
-       "7714": {
+       "7728": {
         "category": "Andre spes. lidelser i synov.hinne og sene / uspes lokalis",
         "code": "M6789"
        },
-       "7716": {
+       "7730": {
         "category": "Uspesifisert lidelse i synovialhinne og sene / flere lokalis",
         "code": "M6790"
        },
-       "7717": {
+       "7731": {
         "category": "Uspesifisert lidelse i synovialhinne og sene / skulderreg",
         "code": "M6791"
        },
-       "7718": {
+       "7732": {
         "category": "Uspesifisert lidelse i synovialhinne og sene / overarm/albue",
         "code": "M6792"
        },
-       "7719": {
+       "7733": {
         "category": "Uspesifisert lidelse i synovialhinne og sene / underarm/håndl",
         "code": "M6793"
        },
-       "7720": {
+       "7734": {
         "category": "Uspesifisert lidelse i synovialhinne og sene / hånd/fingre",
         "code": "M6794"
        },
-       "7721": {
+       "7735": {
         "category": "Uspesifisert lidelse i synovialhinne og sene / bekken/lår",
         "code": "M6795"
        },
-       "7722": {
+       "7736": {
         "category": "Uspesifisert lidelse i synovialhinne og sene / legg/kne",
         "code": "M6796"
        },
-       "7723": {
+       "7737": {
         "category": "Uspesifisert lidelse i synovialhinne og sene / ankel/fot/tå",
         "code": "M6797"
        },
-       "7724": {
+       "7738": {
         "category": "Uspesifisert lidelse i synovialhinne og sene / andre lokalis",
         "code": "M6798"
        },
-       "7725": {
+       "7739": {
         "category": "Uspesifisert lidelse i synovialhinne og sene / uspes lokalis",
         "code": "M6799"
        },
-       "7727": {
+       "7741": {
         "category": "Synovitt/tenosynov. v/bakt.sykd. klass.an.sted / flere lokalis",
         "code": "M6800"
        },
-       "7728": {
+       "7742": {
         "category": "Synovitt/tenosynov. v/bakt.sykd. klass.an.sted / skulderreg",
         "code": "M6801"
        },
-       "7729": {
+       "7743": {
         "category": "Synovitt/tenosynov. v/bakt.sykd. klass.an.sted / overarm/albue",
         "code": "M6802"
        },
-       "7730": {
+       "7744": {
         "category": "Synovitt/tenosynov. v/bakt.sykd. klass.an.sted / und.arm/håndl",
         "code": "M6803"
        },
-       "7731": {
+       "7745": {
         "category": "Synovitt/tenosynov. v/bakt.sykd. klass.an.sted / hånd/fingre",
         "code": "M6804"
        },
-       "7732": {
+       "7746": {
         "category": "Synovitt/tenosynov. v/bakt.sykd. klass.an.sted / bekken/lår",
         "code": "M6805"
        },
-       "7733": {
+       "7747": {
         "category": "Synovitt/tenosynov. v/bakt.sykd. klass.an.sted / legg/kne",
         "code": "M6806"
        },
-       "7734": {
+       "7748": {
         "category": "Synovitt/tenosynov. v/bakt.sykd. klass.an.sted / ankel/fot/tå",
         "code": "M6807"
        },
-       "7735": {
+       "7749": {
         "category": "Synovitt/tenosynov. v/bakt.sykd. klass.an.sted / andre lokalis",
         "code": "M6808"
        },
-       "7736": {
+       "7750": {
         "category": "Synovitt/tenosynov. v/bakt.sykd. klass.an.sted / uspes lokalis",
         "code": "M6809"
        },
-       "7738": {
+       "7752": {
         "category": "An.affek. synov.hinne/-sene v/sykd.klass.an.sted / flere lok.",
         "code": "M6880"
        },
-       "7739": {
+       "7753": {
         "category": "An.affek. synov.hinne/-sene v/sykd.klass.an.sted / skulderreg",
         "code": "M6881"
        },
-       "7740": {
+       "7754": {
         "category": "An.affek. synov.hinne/-sene v/sykd.klass.an.sted / ov./albue",
         "code": "M6882"
        },
-       "7741": {
+       "7755": {
         "category": "An.affek. synov.hinne/-sene v/sykd.klass.an.sted / u.arm/håndl",
         "code": "M6883"
        },
-       "7742": {
+       "7756": {
         "category": "An.affek. synov.hinne/-sene v/sykd.klass.an.sted / hånd/fingre",
         "code": "M6884"
        },
-       "7743": {
+       "7757": {
         "category": "An.affek. synov.hinne/-sene v/sykd.klass.an.sted / bekken/lår",
         "code": "M6885"
        },
-       "7744": {
+       "7758": {
         "category": "An.affek. synov.hinne/-sene v/sykd.klass.an.sted / legg/kne",
         "code": "M6886"
        },
-       "7745": {
+       "7759": {
         "category": "An.affek. synov.hinne/-sene v/sykd.klass.an.sted / ank./fot/tå",
         "code": "M6887"
        },
-       "7746": {
+       "7760": {
         "category": "An.affek. synov.hinne/-sene v/sykd.klass.an.sted / andre lok",
         "code": "M6888"
        },
-       "7747": {
+       "7761": {
         "category": "An.affek. synov.hinne/-sene v/sykd.klass.an.sted / uspes lok",
         "code": "M6889"
        },
-       "8908": {
+       "8923": {
         "category": "Osteochondritis dissecans i flere lokalisasjoner",
         "code": "M9320"
        },
-       "8909": {
+       "8924": {
         "category": "Osteochondritis dissecans i skulderregionen",
         "code": "M9321"
        },
-       "8910": {
+       "8925": {
         "category": "Osteochondritis dissecans i overarm eller albue",
         "code": "M9322"
        },
-       "8911": {
+       "8926": {
         "category": "Osteochondritis dissecans i underarm eller håndledd",
         "code": "M9323"
        },
-       "8912": {
+       "8927": {
         "category": "Osteochondritis dissecans i hånd eller fingre",
         "code": "M9324"
        },
-       "8913": {
+       "8928": {
         "category": "Osteochondritis dissecans i bekkenregion eller lår",
         "code": "M9325"
        },
-       "8914": {
+       "8929": {
         "category": "Osteochondritis dissecans i legg eller kne",
         "code": "M9326"
        },
-       "8915": {
+       "8930": {
         "category": "Osteochondritis dissecans i ankel, fot eller tå",
         "code": "M9327"
        },
-       "8916": {
+       "8931": {
         "category": "Osteochondritis dissecans i annen lokalisasjon",
         "code": "M9328"
        },
-       "8917": {
+       "8932": {
         "category": "Osteochondritis dissecans i uspesifisert lokalisasjon",
         "code": "M9329"
        },
-       "8919": {
+       "8934": {
         "category": "Annen spesifisert osteokondropati i flere lokalisasjoner",
         "code": "M9380"
        },
-       "8920": {
+       "8935": {
         "category": "Annen spesifisert osteokondropati i skulderregionen",
         "code": "M9381"
        },
-       "8921": {
+       "8936": {
         "category": "Annen spesifisert osteokondropati i overarm eller albue",
         "code": "M9382"
        },
-       "8922": {
+       "8937": {
         "category": "Annen spesifisert osteokondropati i underarm eller håndledd",
         "code": "M9383"
        },
-       "8923": {
+       "8938": {
         "category": "Annen spesifisert osteokondropati i hånd eller fingre",
         "code": "M9384"
        },
-       "8924": {
+       "8939": {
         "category": "Annen spesifisert osteokondropati i bekkenregion eller lår",
         "code": "M9385"
        },
-       "8925": {
+       "8940": {
         "category": "Annen spesifisert osteokondropati i legg eller kne",
         "code": "M9386"
        },
-       "8926": {
+       "8941": {
         "category": "Annen spesifisert osteokondropati i ankel, fot eller tå",
         "code": "M9387"
        },
-       "8927": {
+       "8942": {
         "category": "Annen spesifisert osteokondropati i annen lokalisasjon",
         "code": "M9388"
        },
-       "8928": {
+       "8943": {
         "category": "Annen spesifisert osteokondropati i uspesifisert lokalis.",
         "code": "M9389"
        }
       },
       "remove": [
-       6407,
-       6408,
-       6409,
-       6410,
-       6411,
-       6412,
-       6413,
-       6414,
-       6415,
-       6416,
-       6800,
-       6811,
-       6814,
-       6815,
-       6816,
-       6817,
-       6818,
-       6819,
-       6820,
-       6821,
-       6822,
+       6419,
+       6420,
+       6421,
+       6422,
+       6423,
+       6424,
+       6425,
+       6426,
+       6427,
+       6428,
+       6812,
        6823,
-       6825,
        6826,
        6827,
        6828,
@@ -79819,39 +79808,38 @@
        6832,
        6833,
        6834,
+       6835,
+       6837,
+       6838,
+       6839,
+       6840,
+       6841,
+       6842,
+       6843,
        6844,
-       6847,
-       6848,
-       6849,
-       6850,
-       6851,
-       6852,
-       6853,
-       6854,
-       6855,
+       6845,
+       6846,
        6856,
-       6892,
-       6893,
-       6894,
-       6895,
-       6896,
-       6897,
-       6898,
-       6899,
-       6900,
-       6901,
-       7202,
-       7203,
-       7204,
-       7205,
-       7206,
-       7207,
-       7208,
-       7209,
-       7210,
-       7211,
-       7213,
-       7214,
+       6859,
+       6860,
+       6861,
+       6862,
+       6863,
+       6864,
+       6865,
+       6866,
+       6867,
+       6868,
+       6904,
+       6905,
+       6906,
+       6907,
+       6908,
+       6909,
+       6910,
+       6911,
+       6912,
+       6913,
        7215,
        7216,
        7217,
@@ -79860,29 +79848,28 @@
        7220,
        7221,
        7222,
+       7223,
+       7224,
+       7226,
+       7227,
+       7228,
+       7229,
+       7230,
+       7231,
+       7232,
+       7233,
+       7234,
        7235,
-       7236,
-       7237,
-       7238,
-       7239,
-       7240,
-       7241,
-       7242,
-       7243,
-       7244,
-       7290,
-       7291,
-       7292,
-       7293,
-       7294,
-       7295,
-       7296,
-       7297,
-       7298,
-       7299,
-       7301,
-       7302,
-       7303,
+       7248,
+       7249,
+       7250,
+       7251,
+       7252,
+       7253,
+       7254,
+       7255,
+       7256,
+       7257,
        7304,
        7305,
        7306,
@@ -79890,9 +79877,9 @@
        7308,
        7309,
        7310,
+       7311,
        7312,
        7313,
-       7314,
        7315,
        7316,
        7317,
@@ -79900,9 +79887,9 @@
        7319,
        7320,
        7321,
+       7322,
        7323,
        7324,
-       7325,
        7326,
        7327,
        7328,
@@ -79910,9 +79897,9 @@
        7330,
        7331,
        7332,
+       7333,
        7334,
        7335,
-       7336,
        7337,
        7338,
        7339,
@@ -79920,21 +79907,21 @@
        7341,
        7342,
        7343,
-       7790,
-       7801,
-       7834,
-       7835,
-       7836,
-       7837,
-       7838,
-       7839,
-       7840,
-       7841,
-       7842,
-       7843,
-       7845,
-       7846,
-       7847,
+       7344,
+       7345,
+       7346,
+       7348,
+       7349,
+       7350,
+       7351,
+       7352,
+       7353,
+       7354,
+       7355,
+       7356,
+       7357,
+       7804,
+       7815,
        7848,
        7849,
        7850,
@@ -79942,78 +79929,91 @@
        7852,
        7853,
        7854,
-       7958,
-       7959,
-       7960,
-       7961,
-       7962,
-       7963,
-       7964,
-       7965,
-       7966,
-       7967,
-       8013,
-       8014,
-       8015,
-       8016,
-       8017,
-       8018,
-       8019,
-       8020,
-       8021,
-       8022,
-       8043,
-       8046,
-       8047,
-       8048,
-       8049,
-       8050,
-       8051,
-       8052,
-       8053,
-       8054,
-       8055,
-       8486,
-       8487,
-       8488,
-       8489,
-       8490,
-       8491,
-       8492,
-       8493,
-       8494,
-       8495,
-       9079,
-       9080,
-       9081,
-       9082,
-       9090,
-       9091,
-       9092,
-       9093,
-       9101,
-       9102,
-       9103,
-       9104,
-       9112,
-       9113,
-       9114,
-       9115,
-       9122,
-       9123,
-       9124,
-       9125,
-       9126,
-       9134,
-       9135,
-       9136,
+       7855,
+       7856,
+       7857,
+       7859,
+       7860,
+       7861,
+       7862,
+       7863,
+       7864,
+       7865,
+       7866,
+       7867,
+       7868,
+       7972,
+       7973,
+       7974,
+       7975,
+       7976,
+       7977,
+       7978,
+       7979,
+       7980,
+       7981,
+       8027,
+       8028,
+       8029,
+       8030,
+       8031,
+       8032,
+       8033,
+       8034,
+       8035,
+       8036,
+       8057,
+       8060,
+       8061,
+       8062,
+       8063,
+       8064,
+       8065,
+       8066,
+       8067,
+       8068,
+       8069,
+       8501,
+       8502,
+       8503,
+       8504,
+       8505,
+       8506,
+       8507,
+       8508,
+       8509,
+       8510,
+       9094,
+       9095,
+       9096,
+       9097,
+       9105,
+       9106,
+       9107,
+       9108,
+       9116,
+       9117,
+       9118,
+       9119,
+       9127,
+       9128,
+       9129,
+       9130,
        9137,
-       9145,
-       9146,
-       9147,
-       9148,
-       18975,
-       18984
+       9138,
+       9139,
+       9140,
+       9141,
+       9149,
+       9150,
+       9151,
+       9152,
+       9160,
+       9161,
+       9162,
+       9163,
+       18994,
+       19003
       ],
       "reorder": [],
       "replace": {}
@@ -80042,7 +80042,7 @@
     }
    },
    {
-    "description": "Hovedtilstand 2 knyttet til episode ved somatiske sykehus. Hovedtilstand 2 bør ses i sammenheng med hovedtilstand 1. \n                       \nFor mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://helsedata.no/).  \n                         \nFor mer informasjon spesifikke om ICD-10-koder, gå inn på [Finnkode](https://finnkode.helsedirektoratet.no/icd10/chapter/).",
+    "description": "Hovedtilstand 2 knyttet til episode ved somatiske sykehus og klinikker. Hovedtilstand 2 bør ses i sammenheng med hovedtilstand 1. \n                       \nFor mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://www.helsedata.no/variabelutforsker/?kildeIds=e6b863c9-8269-4e10-a80b-a818d0251082&search=V_NPR.TILSTAND&variabelId=c9ae8fc7-e629-4c18-813b-ea2625a50eb4&datasamlingId=04d70276-43a5-4195-9d00-bfda830ec569).  \n                         \nFor mer informasjon spesifikke om ICD-10-koder, gå inn på [Finnkode.no](https://finnkode.helsedirektoratet.no/icd10/chapter/).",
     "validPeriod": {
      "start": 16436,
      "stop": 16800
@@ -80050,250 +80050,250 @@
     "valueDomain": {
      "delta": {
       "insert": {
-       "3891": {
+       "3894": {
         "category": "Akutt transmuralt hjerteinfarkt type 1 i fremre vegg",
         "code": "I2101"
        },
-       "3892": {
+       "3895": {
         "category": "Akutt transmuralt hjerteinfarkt type 2 i fremre vegg",
         "code": "I2102"
        },
-       "3893": {
+       "3896": {
         "category": "Akutt transmuralt hjerteinfarkt type 3 i fremre vegg",
         "code": "I2103"
        },
-       "3894": {
+       "3897": {
         "category": "Akutt transmuralt hjerteinfarkt type 5 i fremre vegg",
         "code": "I2105"
        },
-       "3895": {
+       "3898": {
         "category": "Akutt transmuralt hjerteinfarkt type 4a i fremre vegg",
         "code": "I210a"
        },
-       "3896": {
+       "3899": {
         "category": "Akutt transmuralt hjerteinfarkt type 4b i fremre vegg",
         "code": "I210b"
        },
-       "3898": {
+       "3901": {
         "category": "Akutt transmuralt hjerteinfarkt type 1 i nedre vegg",
         "code": "I2111"
        },
-       "3899": {
+       "3902": {
         "category": "Akutt transmuralt hjerteinfarkt type 2 i nedre vegg",
         "code": "I2112"
        },
-       "3900": {
+       "3903": {
         "category": "Akutt transmuralt hjerteinfarkt type 3 i nedre vegg",
         "code": "I2113"
        },
-       "3901": {
+       "3904": {
         "category": "Akutt transmuralt hjerteinfarkt type 5 i nedre vegg",
         "code": "I2115"
        },
-       "3902": {
+       "3905": {
         "category": "Akutt transmuralt hjerteinfarkt type 4a i nedre vegg",
         "code": "I211a"
        },
-       "3903": {
+       "3906": {
         "category": "Akutt transmuralt hjerteinfarkt type 4b i nedre vegg",
         "code": "I211b"
        },
-       "3905": {
+       "3908": {
         "category": "Akutt transmuralt hjerteinfarkt type 1 med annen spes. lok.",
         "code": "I2121"
        },
-       "3906": {
+       "3909": {
         "category": "Akutt transmuralt hjerteinfarkt type 2 med annen spes. lok",
         "code": "I2122"
        },
-       "3907": {
+       "3910": {
         "category": "Akutt transmuralt hjerteinfarkt type 3 med annen spes. lok",
         "code": "I2123"
        },
-       "3908": {
+       "3911": {
         "category": "Akutt transmuralt hjerteinfarkt type 5 med annen spes. lok",
         "code": "I2125"
        },
-       "3909": {
+       "3912": {
         "category": "Akutt transmuralt hjerteinfarkt type 4a med annen spes. lok",
         "code": "I212a"
        },
-       "3910": {
+       "3913": {
         "category": "Akutt transmuralt hjerteinfarkt type 4b med annen spes. lok",
         "code": "I212b"
        },
-       "3912": {
+       "3915": {
         "category": "Akutt transmuralt hjerteinfarkt type 1 med uspesifisert lok.",
         "code": "I2131"
        },
-       "3913": {
+       "3916": {
         "category": "Akutt transmuralt hjerteinfarkt type 2 med uspesifisert lok.",
         "code": "I2132"
        },
-       "3914": {
+       "3917": {
         "category": "Akutt transmuralt hjerteinfarkt type 3 med uspesifisert lok.",
         "code": "I2133"
        },
-       "3915": {
+       "3918": {
         "category": "Akutt transmuralt hjerteinfarkt type 5 med uspesifisert lok.",
         "code": "I2135"
        },
-       "3916": {
+       "3919": {
         "category": "Akutt transmuralt hjerteinfarkt type 4a med uspesifisert lok",
         "code": "I213a"
        },
-       "3917": {
+       "3920": {
         "category": "Akutt transmuralt hjerteinfarkt type 4b med uspesifisert lok",
         "code": "I213b"
        },
-       "3919": {
+       "3922": {
         "category": "Akutt subendokardialt hjerteinfarkt type 1",
         "code": "I2141"
        },
-       "3920": {
+       "3923": {
         "category": "Akutt subendokardialt hjerteinfarkt type 2",
         "code": "I2142"
        },
-       "3921": {
+       "3924": {
         "category": "Akutt subendokardialt hjerteinfarkt type 3",
         "code": "I2143"
        },
-       "3922": {
+       "3925": {
         "category": "Akutt subendokardialt hjerteinfarkt type 5",
         "code": "I2145"
        },
-       "3923": {
+       "3926": {
         "category": "Akutt subendokardialt hjerteinfarkt type 4a",
         "code": "I214a"
        },
-       "3924": {
+       "3927": {
         "category": "Akutt subendokardialt hjerteinfarkt type 4b",
         "code": "I214b"
        },
-       "3926": {
+       "3929": {
         "category": "Uspesifisert akutt hjerteinfarkt type 1",
         "code": "I2191"
        },
-       "3927": {
+       "3930": {
         "category": "Uspesifisert akutt hjerteinfarkt type 2",
         "code": "I2192"
        },
-       "3928": {
+       "3931": {
         "category": "Uspesifisert akutt hjerteinfarkt type 3",
         "code": "I2193"
        },
-       "3929": {
+       "3932": {
         "category": "Uspesifisert akutt hjerteinfarkt type 5",
         "code": "I2195"
        },
-       "3930": {
+       "3933": {
         "category": "Uspesifisert akutt hjerteinfarkt type 4a",
         "code": "I219a"
        },
-       "3931": {
+       "3934": {
         "category": "Uspesifisert akutt hjerteinfarkt type 4b",
         "code": "I219b"
        },
-       "3933": {
+       "3936": {
         "category": "Påfølgende hjerteinfarkt type 1 i fremre vegg",
         "code": "I2201"
        },
-       "3934": {
+       "3937": {
         "category": "Påfølgende hjerteinfarkt type 2 i fremre vegg",
         "code": "I2202"
        },
-       "3935": {
+       "3938": {
         "category": "Påfølgende hjerteinfarkt type 3 i fremre vegg",
         "code": "I2203"
        },
-       "3936": {
+       "3939": {
         "category": "Påfølgende hjerteinfarkt type 5 i fremre vegg",
         "code": "I2205"
        },
-       "3937": {
+       "3940": {
         "category": "Påfølgende hjerteinfarkt type 4a i fremre vegg",
         "code": "I220a"
        },
-       "3938": {
+       "3941": {
         "category": "Påfølgende hjerteinfarkt type 4b i fremre vegg",
         "code": "I220b"
        },
-       "3940": {
+       "3943": {
         "category": "Påfølgende hjerteinfarkt type 1 i nedre vegg",
         "code": "I2211"
        },
-       "3941": {
+       "3944": {
         "category": "Påfølgende hjerteinfarkt type 2 i nedre vegg",
         "code": "I2212"
        },
-       "3942": {
+       "3945": {
         "category": "Påfølgende hjerteinfarkt type 3 i nedre vegg",
         "code": "I2213"
        },
-       "3943": {
+       "3946": {
         "category": "Påfølgende hjerteinfarkt type 5 i nedre vegg",
         "code": "I2215"
        },
-       "3944": {
+       "3947": {
         "category": "Påfølgende hjerteinfarkt type 4a i nedre vegg",
         "code": "I221a"
        },
-       "3945": {
+       "3948": {
         "category": "Påfølgende hjerteinfarkt type 4b i nedre vegg",
         "code": "I221b"
        },
-       "3947": {
+       "3950": {
         "category": "Påfølgende hjerteinfarkt type 1 med annen spesifisert lok.",
         "code": "I2281"
        },
-       "3948": {
+       "3951": {
         "category": "Påfølgende hjerteinfarkt type 2 med annen spesifisert lok.",
         "code": "I2282"
        },
-       "3949": {
+       "3952": {
         "category": "Påfølgende hjerteinfarkt type 3 med annen spesifisert lok.",
         "code": "I2283"
        },
-       "3950": {
+       "3953": {
         "category": "Påfølgende hjerteinfarkt type 5 med annen spesifisert lok.",
         "code": "I2285"
        },
-       "3951": {
+       "3954": {
         "category": "Påfølgende hjerteinfarkt type 4a med annen spesifisert lok.",
         "code": "I228a"
        },
-       "3952": {
+       "3955": {
         "category": "Påfølgende hjerteinfarkt type 4b med annen spesifisert lok.",
         "code": "I228b"
        },
-       "3954": {
+       "3957": {
         "category": "Påfølgende hjerteinfarkt type 1 med uspesifisert lok.",
         "code": "I2291"
        },
-       "3955": {
+       "3958": {
         "category": "Påfølgende hjerteinfarkt type 2 med uspesifisert lok.",
         "code": "I2292"
        },
-       "3956": {
+       "3959": {
         "category": "Påfølgende hjerteinfarkt type 3 med uspesifisert lok.",
         "code": "I2293"
        },
-       "3957": {
+       "3960": {
         "category": "Påfølgende hjerteinfarkt type 5 med uspesifisert lok.",
         "code": "I2295"
        },
-       "3958": {
+       "3961": {
         "category": "Påfølgende hjerteinfarkt type 4a med uspesifisert lok.",
         "code": "I229a"
        },
-       "3959": {
+       "3962": {
         "category": "Påfølgende hjerteinfarkt type 4b med uspesifisert lok.",
         "code": "I229b"
        }
       },
       "remove": [
-       10175,
-       10176
+       10192,
+       10193
       ],
       "reorder": [],
       "replace": {}
@@ -80322,7 +80322,7 @@
     }
    },
    {
-    "description": "Hovedtilstand 2 knyttet til episode ved somatiske sykehus. Hovedtilstand 2 bør ses i sammenheng med hovedtilstand 1. \n                       \nFor mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://helsedata.no/).  \n                         \nFor mer informasjon spesifikke om ICD-10-koder, gå inn på [Finnkode](https://finnkode.helsedirektoratet.no/icd10/chapter/).",
+    "description": "Hovedtilstand 2 knyttet til episode ved somatiske sykehus og klinikker. Hovedtilstand 2 bør ses i sammenheng med hovedtilstand 1. \n                       \nFor mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://www.helsedata.no/variabelutforsker/?kildeIds=e6b863c9-8269-4e10-a80b-a818d0251082&search=V_NPR.TILSTAND&variabelId=c9ae8fc7-e629-4c18-813b-ea2625a50eb4&datasamlingId=04d70276-43a5-4195-9d00-bfda830ec569).  \n                         \nFor mer informasjon spesifikke om ICD-10-koder, gå inn på [Finnkode.no](https://finnkode.helsedirektoratet.no/icd10/chapter/).",
     "validPeriod": {
      "start": 16801,
      "stop": 17166
@@ -80330,120 +80330,120 @@
     "valueDomain": {
      "delta": {
       "insert": {
-       "10364": {
+       "10381": {
         "category": "Mild hypoksisk iskemisk encefalopati hos nyfødt",
         "code": "P9161"
        },
-       "10365": {
+       "10382": {
         "category": "Moderat hypoksisk iskemisk encefalopati hos nyfødt",
         "code": "P9162"
        },
-       "10366": {
+       "10383": {
         "category": "Alvorlig hypoksisk iskemisk encefalopati hos nyfødt",
         "code": "P9163"
        },
-       "10367": {
+       "10384": {
         "category": "Erhvervet hydrocephalus hos nyfødt",
         "code": "P917"
        },
-       "19529": {
+       "19548": {
         "category": "Opplysn. om kvinnelig kjønnslemlestelse i egen sykehistorie",
         "code": "Z917"
        },
-       "3186": {
+       "3189": {
         "category": "Multippel systematrofi, cerebellære sympt. dominerer [MSA-c]",
         "code": "G233"
        },
-       "3412": {
+       "3415": {
         "category": "«Locked-in»-syndrom",
         "code": "G835"
        },
-       "383": {
+       "384": {
         "category": "Dengue uten varselstegn",
         "code": "A970"
        },
-       "384": {
+       "385": {
         "category": "Dengue med varselstegn",
         "code": "A971"
        },
-       "385": {
+       "386": {
         "category": "Alvorlig Dengue",
         "code": "A972"
        },
-       "386": {
+       "387": {
         "category": "Dengue, uspesifisert",
         "code": "A979"
        },
-       "4779": {
+       "4784": {
         "category": "Primært arrbrokk uten obstruksjon eller gangren",
         "code": "K4320"
        },
-       "4780": {
+       "4785": {
         "category": "Residiverende arrbrokk uten obstruksjon eller gangren",
         "code": "K4321"
        },
-       "4782": {
+       "4787": {
         "category": "Primært parastomalt brokk med obstruksjon, uten gangren",
         "code": "K4330"
        },
-       "4783": {
+       "4788": {
         "category": "Residiverende parastomalt brokk m/obstruksjon, uten gangren",
         "code": "K4331"
        },
-       "4785": {
+       "4790": {
         "category": "Primært parastomalt brokk med gangren",
         "code": "K4340"
        },
-       "4786": {
+       "4791": {
         "category": "Residiverende parastomalt brokk med gangren",
         "code": "K4341"
        },
-       "4788": {
+       "4793": {
         "category": "Primært parastomalt brokk uten obstruksjon eller gangren",
         "code": "K4350"
        },
-       "4789": {
+       "4794": {
         "category": "Residiverende parastomalt brokk uten obstruksjon el. gangren",
         "code": "K4351"
        },
-       "4791": {
+       "4796": {
         "category": "Primært annet el uspes. ventralt brokk m/obstruk, u/gangren",
         "code": "K4360"
        },
-       "4792": {
+       "4797": {
         "category": "Residiv. annet el uspes. ventralt brokk m/obstruk. u/gangren",
         "code": "K4361"
        },
-       "4794": {
+       "4799": {
         "category": "Primært annet eller uspesifisert ventralt brokk med gangren",
         "code": "K4370"
        },
-       "4795": {
+       "4800": {
         "category": "Residiverende annet el uspesifisert ventralt brokk m/gangren",
         "code": "K4371"
        },
-       "5373": {
+       "5381": {
         "category": "Mye eller overflødig hud og underhudsvev",
         "code": "L987"
        }
       },
       "remove": [
-       363,
        364,
-       3414,
-       7044,
-       7055,
-       7066,
-       7077,
-       12720,
-       19060,
-       19235,
-       19236,
-       19237,
-       19238,
-       19239,
-       19240,
-       19244
+       365,
+       3417,
+       7056,
+       7067,
+       7078,
+       7089,
+       12738,
+       19079,
+       19254,
+       19255,
+       19256,
+       19257,
+       19258,
+       19259,
+       19263
       ],
       "reorder": [],
       "replace": {}
@@ -80472,7 +80472,7 @@
     }
    },
    {
-    "description": "Hovedtilstand 2 knyttet til episode ved somatiske sykehus. Hovedtilstand 2 bør ses i sammenheng med hovedtilstand 1. \n                       \nFor mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://helsedata.no/).  \n                         \nFor mer informasjon spesifikke om ICD-10-koder, gå inn på [Finnkode](https://finnkode.helsedirektoratet.no/icd10/chapter/).",
+    "description": "Hovedtilstand 2 knyttet til episode ved somatiske sykehus og klinikker. Hovedtilstand 2 bør ses i sammenheng med hovedtilstand 1. \n                       \nFor mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://www.helsedata.no/variabelutforsker/?kildeIds=e6b863c9-8269-4e10-a80b-a818d0251082&search=V_NPR.TILSTAND&variabelId=c9ae8fc7-e629-4c18-813b-ea2625a50eb4&datasamlingId=04d70276-43a5-4195-9d00-bfda830ec569).  \n                         \nFor mer informasjon spesifikke om ICD-10-koder, gå inn på [Finnkode.no](https://finnkode.helsedirektoratet.no/icd10/chapter/).",
     "validPeriod": {
      "start": 17167,
      "stop": 17531
@@ -80480,23 +80480,23 @@
     "valueDomain": {
      "delta": {
       "insert": {
-       "19239": {
+       "19258": {
         "category": "Oppmøte for utlev. av legemid. i LAR, uten samtidig konsult.",
         "code": "Z5030"
        },
-       "4846": {
+       "4851": {
         "category": "Angiodysplasi i tynntarm",
         "code": "K553"
        },
-       "4916": {
+       "4921": {
         "category": "Retroperitoneal fibrose",
         "code": "K662"
        }
       },
       "remove": [
-       6649,
-       19112,
-       19116
+       6661,
+       19131,
+       19135
       ],
       "reorder": [],
       "replace": {}
@@ -80525,7 +80525,7 @@
     }
    },
    {
-    "description": "Hovedtilstand 2 knyttet til episode ved somatiske sykehus. Hovedtilstand 2 bør ses i sammenheng med hovedtilstand 1. \n                       \nFor mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://helsedata.no/).  \n                         \nFor mer informasjon spesifikke om ICD-10-koder, gå inn på [Finnkode](https://finnkode.helsedirektoratet.no/icd10/chapter/).",
+    "description": "Hovedtilstand 2 knyttet til episode ved somatiske sykehus og klinikker. Hovedtilstand 2 bør ses i sammenheng med hovedtilstand 1. \n                       \nFor mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://www.helsedata.no/variabelutforsker/?kildeIds=e6b863c9-8269-4e10-a80b-a818d0251082&search=V_NPR.TILSTAND&variabelId=c9ae8fc7-e629-4c18-813b-ea2625a50eb4&datasamlingId=04d70276-43a5-4195-9d00-bfda830ec569).  \n                         \nFor mer informasjon spesifikke om ICD-10-koder, gå inn på [Finnkode.no](https://finnkode.helsedirektoratet.no/icd10/chapter/).",
     "validPeriod": {
      "start": 17532,
      "stop": 17896
@@ -80533,11 +80533,11 @@
     "valueDomain": {
      "delta": {
       "insert": {
-       "1164": {
+       "1165": {
         "category": "Metastase i stikkanal og portkanal i hud",
         "code": "C7921"
        },
-       "1177": {
+       "1178": {
         "category": "Metastase i stikkanal og portkanal i muskel og bindevev",
         "code": "C7981"
        }
@@ -80570,7 +80570,7 @@
     }
    },
    {
-    "description": "Hovedtilstand 2 knyttet til episode ved somatiske sykehus. Hovedtilstand 2 bør ses i sammenheng med hovedtilstand 1. \n                       \nFor mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://helsedata.no/).  \n                         \nFor mer informasjon spesifikke om ICD-10-koder, gå inn på [Finnkode](https://finnkode.helsedirektoratet.no/icd10/chapter/).",
+    "description": "Hovedtilstand 2 knyttet til episode ved somatiske sykehus og klinikker. Hovedtilstand 2 bør ses i sammenheng med hovedtilstand 1. \n                       \nFor mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://www.helsedata.no/variabelutforsker/?kildeIds=e6b863c9-8269-4e10-a80b-a818d0251082&search=V_NPR.TILSTAND&variabelId=c9ae8fc7-e629-4c18-813b-ea2625a50eb4&datasamlingId=04d70276-43a5-4195-9d00-bfda830ec569).  \n                         \nFor mer informasjon spesifikke om ICD-10-koder, gå inn på [Finnkode.no](https://finnkode.helsedirektoratet.no/icd10/chapter/).",
     "validPeriod": {
      "start": 17897,
      "stop": 18261
@@ -80578,111 +80578,111 @@
     "valueDomain": {
      "delta": {
       "insert": {
-       "10224": {
+       "10241": {
         "category": "Medfødt zikavirussykdom",
         "code": "P354"
        },
-       "10241": {
+       "10258": {
         "category": "Medfødt mukokutan candidainfeksjon",
         "code": "P3750"
        },
-       "10242": {
+       "10259": {
         "category": "Medfødt invasiv candidainfeksjon",
         "code": "P3751"
        },
-       "11081": {
+       "11098": {
         "category": "Hyperbilirubinemi med icterus, ikke klassifisert annet sted",
         "code": "R170"
        },
-       "11082": {
+       "11099": {
         "category": "Hyperbilirubinemi uten opplysning om icterus, IKAS",
         "code": "R179"
        },
-       "12660": {
+       "12678": {
         "category": "Uspesifiserte virkninger av ytre årsaker",
         "code": "T76"
        },
-       "3419": {
+       "3422": {
         "category": "Sentral facialisparese",
         "code": "G836"
        },
-       "3426": {
+       "3429": {
         "category": "Komplekst regionalt smertesyndrom type I",
         "code": "G905"
        },
-       "3427": {
+       "3430": {
         "category": "Komplekst regionalt smertesyndrom type II",
         "code": "G906"
        },
-       "3428": {
+       "3431": {
         "category": "Komplekst regionalt smertesyndrom, annen/uspesifisert type",
         "code": "G907"
        },
-       "368": {
+       "369": {
         "category": "Zikavirussykdom",
         "code": "A925"
        },
-       "3842": {
+       "3845": {
         "category": "Auditive prosesseringsvansker (APD)",
         "code": "H9325"
        },
-       "450": {
+       "451": {
         "category": "Kronisk virushepatitt B med delta-agens, immuntolerant fase",
         "code": "B1800"
        },
-       "451": {
+       "452": {
         "category": "Kronisk virushepatitt B med delta-agens, annen og uspes fase",
         "code": "B1809"
        },
-       "453": {
+       "454": {
         "category": "Kronisk virushepatitt B uten delta-agens, immuntolerant fase",
         "code": "B1810"
        },
-       "454": {
-        "category": "Kronisk virushepatitt B uten delta-agens, annen/uspes. fase",
-        "code": "B1819"
-       },
-       "4541": {
+       "4546": {
         "category": "Luftveisinfeksjon, ikke klassifisert annet sted",
         "code": "J987"
        },
-       "4877": {
+       "455": {
+        "category": "Kronisk virushepatitt B uten delta-agens, annen/uspes. fase",
+        "code": "B1819"
+       },
+       "4882": {
         "category": "Irritabel tarm-syndrom med hovedsakelig diaré [IBS-D]",
         "code": "K581"
        },
-       "4878": {
+       "4883": {
         "category": "Irritabel tarm-syndrom med hovedsakelig obstipasjon [IBS-C]",
         "code": "K582"
        },
-       "4879": {
+       "4884": {
         "category": "Irritabel tarm-syndrom, blandet forstyrr. i avf.mønst[IBS-M]",
         "code": "K583"
        },
-       "4880": {
+       "4885": {
         "category": "Irritabel tarm-syndrom, annet og uspesifisert",
         "code": "K588"
        },
-       "8017": {
+       "8031": {
         "category": "Labrumruptur i degenerativt skulderledd",
         "code": "M756"
        }
       },
       "remove": [
-       3325,
-       4867,
-       4868,
-       11065,
-       12791,
-       12792,
-       12793,
-       12794,
-       12795,
-       12796,
-       12797,
-       12798,
-       12799,
-       12800,
-       19253
+       3328,
+       4872,
+       4873,
+       11082,
+       12809,
+       12810,
+       12811,
+       12812,
+       12813,
+       12814,
+       12815,
+       12816,
+       12817,
+       12818,
+       19272
       ],
       "reorder": [],
       "replace": {}
@@ -80711,7 +80711,7 @@
     }
    },
    {
-    "description": "Hovedtilstand 2 knyttet til episode ved somatiske sykehus. Hovedtilstand 2 bør ses i sammenheng med hovedtilstand 1. \n                       \nFor mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://helsedata.no/).  \n                         \nFor mer informasjon spesifikke om ICD-10-koder, gå inn på [Finnkode](https://finnkode.helsedirektoratet.no/icd10/chapter/).",
+    "description": "Hovedtilstand 2 knyttet til episode ved somatiske sykehus og klinikker. Hovedtilstand 2 bør ses i sammenheng med hovedtilstand 1. \n                       \nFor mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://www.helsedata.no/variabelutforsker/?kildeIds=e6b863c9-8269-4e10-a80b-a818d0251082&search=V_NPR.TILSTAND&variabelId=c9ae8fc7-e629-4c18-813b-ea2625a50eb4&datasamlingId=04d70276-43a5-4195-9d00-bfda830ec569).  \n                         \nFor mer informasjon spesifikke om ICD-10-koder, gå inn på [Finnkode.no](https://finnkode.helsedirektoratet.no/icd10/chapter/).",
     "validPeriod": {
      "start": 18262,
      "stop": 18539
@@ -80719,151 +80719,151 @@
     "valueDomain": {
      "delta": {
       "insert": {
-       "10949": {
+       "10966": {
         "category": "Pulsløs elektrisk aktivitet, ikke klassifisert annet sted",
         "code": "R003"
        },
-       "19000": {
+       "19019": {
         "category": "Latent tuberkulose",
         "code": "Z227"
        },
-       "19350": {
+       "19369": {
         "category": "Kjønnsinkongruens i ungdom og voksen alder",
         "code": "Z7680"
        },
-       "19351": {
+       "19370": {
         "category": "Kjønnsinkongruens i barndom",
         "code": "Z7681"
        },
-       "19352": {
+       "19371": {
         "category": "Uspesifisert kjønnsinkongruens",
         "code": "Z7689"
        },
-       "2194": {
+       "2196": {
         "category": "Uspesifisert demens uten tilleggssymptom",
         "code": "F0300"
        },
-       "2195": {
+       "2197": {
         "category": "Uspesifisert demens, med i hovedsak vrangforestillinger",
         "code": "F0301"
        },
-       "2196": {
+       "2198": {
         "category": "Uspesifisert demens, med i hovedsak hallusinasjoner",
         "code": "F0302"
        },
-       "2197": {
+       "2199": {
         "category": "Uspesifisert demens med i hovedsak depressive symptomer",
         "code": "F0303"
        },
-       "2198": {
+       "2200": {
         "category": "Uspesifisert demens med andre blandede symptomer",
         "code": "F0304"
        },
-       "3363": {
+       "3366": {
         "category": "Encefalopati ved sykdommer klassifisert annet sted",
         "code": "G943"
        },
-       "610": {
+       "611": {
         "category": "Pneumocystose",
         "code": "B485"
        }
       },
       "remove": [
-       645,
-       2196,
-       2197,
+       646,
        2198,
        2199,
        2200,
+       2201,
        2202,
-       2203,
        2204,
        2205,
        2206,
+       2207,
        2208,
-       2209,
        2210,
        2211,
        2212,
+       2213,
        2214,
-       2215,
        2216,
        2217,
        2218,
+       2219,
        2220,
-       2221,
        2222,
        2223,
+       2224,
        2225,
-       2226,
        2227,
        2228,
        2229,
+       2230,
        2231,
-       2232,
        2233,
        2234,
        2235,
-       2242,
-       2243,
+       2236,
+       2237,
        2244,
        2245,
        2246,
+       2247,
        2248,
-       2249,
        2250,
        2251,
        2252,
+       2253,
        2254,
-       2255,
        2256,
        2257,
        2258,
+       2259,
        2260,
-       2261,
        2262,
        2263,
        2264,
+       2265,
        2266,
-       2267,
        2268,
        2269,
        2270,
+       2271,
        2272,
-       2273,
        2274,
        2275,
        2276,
+       2277,
        2278,
-       2279,
        2280,
        2281,
        2282,
+       2283,
        2284,
-       2285,
        2286,
        2287,
        2288,
+       2289,
        2290,
-       2291,
        2292,
        2293,
        2294,
+       2295,
        2296,
-       2297,
        2298,
        2299,
        2300,
+       2301,
        2302,
-       2303,
        2304,
        2305,
        2306,
-       3008,
-       3009,
+       2307,
+       2308,
        3010,
        3011,
-       19084
+       3012,
+       3013,
+       19103
       ],
       "reorder": [],
       "replace": {}
@@ -80892,7 +80892,7 @@
     }
    },
    {
-    "description": "Hovedtilstand 2 knyttet til episode ved somatiske sykehus. Hovedtilstand 2 bør ses i sammenheng med hovedtilstand 1. \n                       \nFor mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://helsedata.no/).  \n                         \nFor mer informasjon spesifikke om ICD-10-koder, gå inn på [Finnkode](https://finnkode.helsedirektoratet.no/icd10/chapter/).",
+    "description": "Hovedtilstand 2 knyttet til episode ved somatiske sykehus og klinikker. Hovedtilstand 2 bør ses i sammenheng med hovedtilstand 1. \n                       \nFor mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://www.helsedata.no/variabelutforsker/?kildeIds=e6b863c9-8269-4e10-a80b-a818d0251082&search=V_NPR.TILSTAND&variabelId=c9ae8fc7-e629-4c18-813b-ea2625a50eb4&datasamlingId=04d70276-43a5-4195-9d00-bfda830ec569).  \n                         \nFor mer informasjon spesifikke om ICD-10-koder, gå inn på [Finnkode.no](https://finnkode.helsedirektoratet.no/icd10/chapter/).",
     "validPeriod": {
      "start": 18540,
      "stop": 18627
@@ -80900,15 +80900,15 @@
     "valueDomain": {
      "delta": {
       "insert": {
-       "12733": {
+       "12751": {
         "category": "Opplysning om covid-19 i egen sykehistorie",
         "code": "U089"
        },
-       "12734": {
+       "12752": {
         "category": "Postinfeksiøs tilstand etter covid-19",
         "code": "U099"
        },
-       "12735": {
+       "12753": {
         "category": "Multiorgan inflammatorisk syndrom assosiert med covid-19",
         "code": "U109"
        }
@@ -80941,7 +80941,7 @@
     }
    },
    {
-    "description": "Hovedtilstand 2 knyttet til episode ved somatiske sykehus. Hovedtilstand 2 bør ses i sammenheng med hovedtilstand 1. \n                       \nFor mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://helsedata.no/).  \n                         \nFor mer informasjon spesifikke om ICD-10-koder, gå inn på [Finnkode](https://finnkode.helsedirektoratet.no/icd10/chapter/).",
+    "description": "Hovedtilstand 2 knyttet til episode ved somatiske sykehus og klinikker. Hovedtilstand 2 bør ses i sammenheng med hovedtilstand 1. \n                       \nFor mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://www.helsedata.no/variabelutforsker/?kildeIds=e6b863c9-8269-4e10-a80b-a818d0251082&search=V_NPR.TILSTAND&variabelId=c9ae8fc7-e629-4c18-813b-ea2625a50eb4&datasamlingId=04d70276-43a5-4195-9d00-bfda830ec569).  \n                         \nFor mer informasjon spesifikke om ICD-10-koder, gå inn på [Finnkode.no](https://finnkode.helsedirektoratet.no/icd10/chapter/).",
     "validPeriod": {
      "start": 18628,
      "stop": 18992
@@ -80949,51 +80949,51 @@
     "valueDomain": {
      "delta": {
       "insert": {
-       "12746": {
+       "12764": {
         "category": "Bruk av U11.9 for beredskapsformål",
         "code": "U119"
        },
-       "12747": {
+       "12765": {
         "category": "Bruk av U12.9 for beredskapsformål",
         "code": "U129"
        },
-       "4332": {
+       "4337": {
         "category": "Induserbar laryngeal obstruksjon (ILO)",
         "code": "J388"
        },
-       "4333": {
+       "4338": {
         "category": "Anstr.utløst komb. glott/supraglott induserbar laryng obstr",
         "code": "J3880"
        },
-       "4334": {
+       "4339": {
         "category": "Irritantutløst komb glott/supraglott induserb. laryng obstr",
         "code": "J3881"
        },
-       "4335": {
+       "4340": {
         "category": "Psykogen komb. glott./supraglott. induserbar laryngeal obstr",
         "code": "J3882"
        },
-       "4336": {
+       "4341": {
         "category": "Anstrengelsesutløst glottisk induserbar laryngeal obstruk.",
         "code": "J3883"
        },
-       "4337": {
+       "4342": {
         "category": "Irritantutløst glottisk induserbar laryngeal obstruksjon",
         "code": "J3884"
        },
-       "4338": {
+       "4343": {
         "category": "Psykogen glottisk induserbar laryngeal obstruksjon",
         "code": "J3885"
        },
-       "4339": {
+       "4344": {
         "category": "Anstrengelsesutløst supraglott. induserbar laryngeal obstr.",
         "code": "J3886"
        },
-       "4340": {
+       "4345": {
         "category": "Irritantutløst supraglottisk induserbar laryngeal obstruk.",
         "code": "J3887"
        },
-       "4341": {
+       "4346": {
         "category": "Psykogen supraglottisk induserbar laryngeal obstruksjon",
         "code": "J3888"
        }
@@ -81026,7 +81026,7 @@
     }
    },
    {
-    "description": "Hovedtilstand 2 knyttet til episode ved somatiske sykehus. Hovedtilstand 2 bør ses i sammenheng med hovedtilstand 1. \n                       \nFor mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://helsedata.no/).  \n                         \nFor mer informasjon spesifikke om ICD-10-koder, gå inn på [Finnkode](https://finnkode.helsedirektoratet.no/icd10/chapter/).",
+    "description": "Hovedtilstand 2 knyttet til episode ved somatiske sykehus og klinikker. Hovedtilstand 2 bør ses i sammenheng med hovedtilstand 1. \n                       \nFor mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://www.helsedata.no/variabelutforsker/?kildeIds=e6b863c9-8269-4e10-a80b-a818d0251082&search=V_NPR.TILSTAND&variabelId=c9ae8fc7-e629-4c18-813b-ea2625a50eb4&datasamlingId=04d70276-43a5-4195-9d00-bfda830ec569).  \n                         \nFor mer informasjon spesifikke om ICD-10-koder, gå inn på [Finnkode.no](https://finnkode.helsedirektoratet.no/icd10/chapter/).",
     "validPeriod": {
      "start": 18993,
      "stop": 19357
@@ -81034,589 +81034,588 @@
     "valueDomain": {
      "delta": {
       "insert": {
-       "12805": {
+       "12823": {
         "category": "Bruk av U13.9 for beredskapsformål",
         "code": "U139"
        },
-       "12806": {
+       "12824": {
         "category": "Bruk av U14.9 for beredskapsformål",
         "code": "U149"
        },
-       "12807": {
+       "12825": {
         "category": "Bruk av U15.9 for beredskapsformål",
         "code": "U159"
        },
-       "12808": {
+       "12826": {
         "category": "Bruk av U16.9 for beredskapsformål",
         "code": "U169"
        },
-       "12809": {
+       "12827": {
         "category": "Bruk av U17.9 for beredskapsformål",
         "code": "U179"
        },
-       "12810": {
+       "12828": {
         "category": "Bruk av U18.9 for beredskapsformål",
         "code": "U189"
        },
-       "12811": {
+       "12829": {
         "category": "Bruk av U19.9 for beredskapsformål",
         "code": "U199"
        },
-       "12812": {
+       "12830": {
         "category": "Bruk av U20.9 for beredskapsformål",
         "code": "U209"
        },
-       "12813": {
+       "12831": {
         "category": "Bruk av U21.9 for beredskapsformål",
         "code": "U219"
        },
-       "12814": {
+       "12832": {
         "category": "Bruk av U22.9 for beredskapsformål",
         "code": "U229"
        },
-       "12815": {
+       "12833": {
         "category": "Bruk av U23.9 for beredskapsformål",
         "code": "U239"
        },
-       "12816": {
+       "12834": {
         "category": "Bruk av U24.9 for beredskapsformål",
         "code": "U249"
        },
-       "12817": {
+       "12835": {
         "category": "Bruk av U25.9 for beredskapsformål",
         "code": "U259"
        },
-       "12818": {
+       "12836": {
         "category": "Bruk av U26.9 for beredskapsformål",
         "code": "U269"
        },
-       "12819": {
+       "12837": {
         "category": "Bruk av U27.9 for beredskapsformål",
         "code": "U279"
        },
-       "12820": {
+       "12838": {
         "category": "Bruk av U28.9 for beredskapsformål",
         "code": "U289"
        },
-       "12821": {
+       "12839": {
         "category": "Bruk av U29.9 for beredskapsformål",
         "code": "U299"
        },
-       "12822": {
+       "12840": {
         "category": "Bruk av U30.9 for beredskapsformål",
         "code": "U309"
        },
-       "12823": {
+       "12841": {
         "category": "Bruk av U31.9 for beredskapsformål",
         "code": "U319"
        },
-       "12824": {
+       "12842": {
         "category": "Bruk av U32.9 for beredskapsformål",
         "code": "U329"
        },
-       "12825": {
+       "12843": {
         "category": "Bruk av U33.9 for beredskapsformål",
         "code": "U339"
        },
-       "12826": {
+       "12844": {
         "category": "Bruk av U34.9 for beredskapsformål",
         "code": "U349"
        },
-       "12827": {
+       "12845": {
         "category": "Bruk av U35.9 for beredskapsformål",
         "code": "U359"
        },
-       "12828": {
+       "12846": {
         "category": "Bruk av U36.9 for beredskapsformål",
         "code": "U369"
        },
-       "12829": {
+       "12847": {
         "category": "Bruk av U37.9 for beredskapsformål",
         "code": "U379"
        },
-       "12830": {
+       "12848": {
         "category": "Bruk av U38.9 for beredskapsformål",
         "code": "U389"
        },
-       "12831": {
+       "12849": {
         "category": "Bruk av U39.9 for beredskapsformål",
         "code": "U399"
        },
-       "12832": {
+       "12850": {
         "category": "Bruk av U40.9 for beredskapsformål",
         "code": "U409"
        },
-       "12833": {
+       "12851": {
         "category": "Bruk av U41.9 for beredskapsformål",
         "code": "U419"
        },
-       "12834": {
+       "12852": {
         "category": "Bruk av U42.9 for beredskapsformål",
         "code": "U429"
        },
-       "12835": {
+       "12853": {
         "category": "Bruk av U43.9 for beredskapsformål",
         "code": "U439"
        },
-       "12836": {
+       "12854": {
         "category": "Bruk av U44.9 for beredskapsformål",
         "code": "U449"
        },
-       "12837": {
+       "12855": {
         "category": "Bruk av U45.9 for beredskapsformål",
         "code": "U459"
        },
-       "12838": {
+       "12856": {
         "category": "Bruk av U46.9 for beredskapsformål",
         "code": "U469"
        },
-       "12839": {
+       "12857": {
         "category": "Bruk av U47.9 for beredskapsformål",
         "code": "U479"
        },
-       "12840": {
+       "12858": {
         "category": "Bruk av U48.9 for beredskapsformål",
         "code": "U489"
        },
-       "12841": {
+       "12859": {
         "category": "Bruk av U49.9 for beredskapsformål",
         "code": "U499"
        },
-       "1495": {
+       "1496": {
         "category": "Svulst m/pat. anat. usikkert mal.pot. i leppe/munnhule/svelg",
         "code": "D3700"
        },
-       "1496": {
+       "1497": {
         "category": "Svulst m/klinisk usikkert mal.pot. i leppe/munnhule/svelg",
         "code": "D3701"
        },
-       "1497": {
+       "1498": {
         "category": "Svulst m/pat.anat. usikkert malignitetspotensial i magesekk",
         "code": "D3710"
        },
-       "1498": {
+       "1499": {
         "category": "Svulst med klinisk usikkert malignitetspotensial i magesekk",
         "code": "D3711"
        },
-       "1499": {
+       "1500": {
         "category": "Svulst m/pat.anat. usikkert malignitetspotensial i tynntarm",
         "code": "D3720"
        },
-       "1500": {
+       "1501": {
         "category": "Svulst med klinisk usikkert malignitetspotensial i tynntarm",
         "code": "D3721"
        },
-       "1501": {
+       "1502": {
         "category": "Svulst m/pat.anat. usikkert mal.pot. i blindtarmsvedheng",
         "code": "D3730"
        },
-       "1502": {
+       "1503": {
         "category": "Svulst med klinisk usikkert mal.pot. i blindtarmsvedheng",
         "code": "D3731"
        },
-       "1503": {
+       "1504": {
         "category": "Svulst m/pat.anat. usikkert malignitetspotensial i tykktarm",
         "code": "D3740"
        },
-       "1504": {
+       "1505": {
         "category": "Svulst med klinisk usikkert malignitetspotensial i tykktarm",
         "code": "D3741"
        },
-       "1505": {
+       "1506": {
         "category": "Svulst m/pat.anat. usikkert malignitetspotensial i endetarm",
         "code": "D3750"
        },
-       "1506": {
+       "1507": {
         "category": "Svulst med klinisk usikkert malignitetspotensial i endetarm",
         "code": "D3751"
        },
-       "1507": {
+       "1508": {
         "category": "Svulst m/pat.anat. usikk.mal.pot. lever/galleblære/gallegang",
         "code": "D3760"
        },
-       "1508": {
+       "1509": {
         "category": "Svulst m/klinisk usikk. mal.pot. lever/galleblære/gallegang",
         "code": "D3761"
        },
-       "1509": {
+       "1510": {
         "category": "Svulst m/pat.anat. usikk. mal.pot. i an.spes. fordøyelsesorg",
         "code": "D3770"
        },
-       "1510": {
+       "1511": {
         "category": "Svulst med klinisk usikk. mal.pot. i an.spes. fordøyelsesorg",
         "code": "D3771"
        },
-       "1512": {
+       "1513": {
         "category": "Svulst m/pat.anat. usikkert malignitetspotensial i strupe",
         "code": "D3800"
        },
-       "1513": {
+       "1514": {
         "category": "Svulst med klinisk usikkert malignitetspotensial i strupe",
         "code": "D3801"
        },
-       "1514": {
+       "1515": {
         "category": "Svulst m/pat.anat. usikkert mal.pot. i luftrør/bronkie/lunge",
         "code": "D3810"
        },
-       "1515": {
+       "1516": {
         "category": "Svulst med klinisk usikkert mal.pot. i luftrør/bronkie/lunge",
         "code": "D3811"
        },
-       "1516": {
+       "1517": {
         "category": "Svulst m/pat.anat. usikk. malignitetspotensial i brysthinne",
         "code": "D3820"
        },
-       "1517": {
+       "1518": {
         "category": "Svulst med klinisk usikk. malignitetspotensial i brysthinne",
         "code": "D3821"
        },
-       "1518": {
+       "1519": {
         "category": "Svulst m/pat.anat. usikkert malignitetspot. i mediastinum",
         "code": "D3830"
        },
-       "1519": {
+       "1520": {
         "category": "Svulst med klinisk usikkert malignitetspot. i mediastinum",
         "code": "D3831"
        },
-       "1520": {
+       "1521": {
         "category": "Svulst m/pat.anat. usikkert malignitetspotensial i thymus",
         "code": "D3840"
        },
-       "1521": {
+       "1522": {
         "category": "Svulst med klinisk usikkert malignitetspotensial i thymus",
         "code": "D3841"
        },
-       "1522": {
+       "1523": {
         "category": "Svulst m/pat.anat. usikk. mal.pot. i an.spes.åndedrettsorgan",
         "code": "D3850"
        },
-       "1523": {
+       "1524": {
         "category": "Svulst med klinisk usikk. mal.pot. i an.spes.åndedrettsorgan",
         "code": "D3851"
        },
-       "1525": {
+       "1526": {
         "category": "Svulst m/pat.anat. usikkert malignitetspotensial i livmor",
         "code": "D3900"
        },
-       "1526": {
+       "1527": {
         "category": "Svulst med klinisk usikkert malignitetspotensial i livmor",
         "code": "D3901"
        },
-       "1527": {
+       "1528": {
         "category": "Svulst m/pat.anat. usikkert malignitetspotensial i eggstokk",
         "code": "D3910"
        },
-       "1528": {
+       "1529": {
         "category": "Svulst med klinisk usikkert malignitetspotensial i eggstokk",
         "code": "D3911"
        },
-       "1529": {
+       "1530": {
         "category": "Svulst m/pat.anat. usikkert malignitetspotensial i morkake",
         "code": "D3920"
        },
-       "1530": {
+       "1531": {
         "category": "Svulst med klinisk usikkert malignitetspotensial i morkake",
         "code": "D3921"
        },
-       "1531": {
+       "1532": {
         "category": "Svulst m/pat.anat. usikk. mal.pot. i an.spes.kvinn.kjønnsorg",
         "code": "D3970"
        },
-       "1532": {
+       "1533": {
         "category": "Svulst med klinisk usikk. mal.pot. i an.spes.kvinn.kjønnsorg",
         "code": "D3971"
        },
-       "1534": {
+       "1535": {
         "category": "Svulst m/pat.anat. usikkert mal.pot. i blærehalskjertel",
         "code": "D4000"
        },
-       "1535": {
+       "1536": {
         "category": "Svulst med klinisk usikkert mal.pot. i blærehalskjertel",
         "code": "D4001"
        },
-       "1536": {
+       "1537": {
         "category": "Svulst m/pat.anat. usikkert malignitetspotensial i testikkel",
         "code": "D4010"
        },
-       "1537": {
+       "1538": {
         "category": "Svulst med klinisk usikkert malignitetspotensial i testikkel",
         "code": "D4011"
        },
-       "1538": {
+       "1539": {
         "category": "Svulst m/pat.anat. usikk. mal.pot. i an.spes.mannl.kjønnsorg",
         "code": "D4070"
        },
-       "1539": {
+       "1540": {
         "category": "Svulst med klinisk usikk. mal.pot. i an.spes.mannl.kjønnsorg",
         "code": "D4071"
        },
-       "1541": {
+       "1542": {
         "category": "Svulst m/pat.anat. usikkert malignitetspotensial i nyre",
         "code": "D4100"
        },
-       "1542": {
+       "1543": {
         "category": "Svulst med klinisk usikkert malignitetspotensial i nyre",
         "code": "D4101"
        },
-       "1543": {
+       "1544": {
         "category": "Svulst m/pat.anat. usikkert malignitetspot. i nyrebekken",
         "code": "D4110"
        },
-       "1544": {
+       "1545": {
         "category": "Svulst med klinisk usikkert malignitetspot. i nyrebekken",
         "code": "D4111"
        },
-       "1545": {
+       "1546": {
         "category": "Svulst m/pat.anat. usikkert malignitetspotensial i urinleder",
         "code": "D4120"
        },
-       "1546": {
+       "1547": {
         "category": "Svulst med klinisk usikkert malignitetspotensial i urinleder",
         "code": "D4121"
        },
-       "1547": {
+       "1548": {
         "category": "Svulst m/pat.anat. usikkert malignitetspotensial i urinrør",
         "code": "D4130"
        },
-       "1548": {
+       "1549": {
         "category": "Svulst med klinisk usikkert malignitetspotensial i urinrør",
         "code": "D4131"
        },
-       "1549": {
+       "1550": {
         "category": "Svulst m/pat.anat. usikkert malignitetspotensial i urinblære",
         "code": "D4140"
        },
-       "1550": {
+       "1551": {
         "category": "Svulst med klinisk usikkert malignitetspotensial i urinblære",
         "code": "D4141"
        },
-       "1551": {
+       "1552": {
         "category": "Svulst m/pat.anat. usikkert mal.pot. i an.spes.urinveisorgan",
         "code": "D4170"
        },
-       "1552": {
+       "1553": {
         "category": "Svulst med klinisk usikkert mal.pot. i an.spes.urinveisorgan",
         "code": "D4171"
        },
-       "1554": {
+       "1555": {
         "category": "Svulst m/pat.anat. usikk. malignitetspotensial i hjernehinne",
         "code": "D4200"
        },
-       "1555": {
+       "1556": {
         "category": "Svulst med klinisk usikk. malignitetspotensial i hjernehinne",
         "code": "D4201"
        },
-       "1556": {
+       "1557": {
         "category": "Svulst m/pat.anat. usikkert mal.pot. i ryggmargshinne",
         "code": "D4210"
        },
-       "1557": {
+       "1558": {
         "category": "Svulst med klinisk usikkert mal.pot. i ryggmargshinne",
         "code": "D4211"
        },
-       "1559": {
+       "1560": {
         "category": "Svulst m/pat.anat. usikk. mal.pot. supratentorielt i hjerne",
         "code": "D4300"
        },
-       "1560": {
+       "1561": {
         "category": "Svulst med klinisk usikk. mal.pot. supratentorielt i hjerne",
         "code": "D4301"
        },
-       "1561": {
+       "1562": {
         "category": "Svulst m/pat.anat. usikkert mal.pot.infratentorielt i hjerne",
         "code": "D4310"
        },
-       "1562": {
+       "1563": {
         "category": "Svulst med klinisk usikkert mal.pot.infratentorielt i hjerne",
         "code": "D4311"
        },
-       "1564": {
+       "1565": {
         "category": "Svulst m/pat.anat. usikkert malignitetspot. i hjernenerve",
         "code": "D4330"
        },
-       "1565": {
+       "1566": {
         "category": "Svulst med klinisk usikkert malignitetspot. i hjernenerve",
         "code": "D4331"
        },
-       "1566": {
+       "1567": {
         "category": "Svulst m/pat.anat. usikkert malignitetspotensial i ryggmarg",
         "code": "D4340"
        },
-       "1567": {
+       "1568": {
         "category": "Svulst med klinisk usikkert malignitetspotensial i ryggmarg",
         "code": "D4341"
        },
-       "1568": {
+       "1569": {
         "category": "Svulst m/pat.anat. usikk.mal.pot. i annen spesif. del av CNS",
         "code": "D4370"
        },
-       "1569": {
+       "1570": {
         "category": "Svulst med klinisk usikk.mal.pot. i annen spesif. del av CNS",
         "code": "D4371"
        },
-       "1571": {
+       "1572": {
         "category": "Svulst m/pat.anat. usikkert mal.pot. i skjoldbruskkjertel",
         "code": "D4400"
        },
-       "1572": {
+       "1573": {
         "category": "Svulst med klinisk usikkert mal.pot. i skjoldbruskkjertel",
         "code": "D4401"
        },
-       "1573": {
+       "1574": {
         "category": "Svulst m/pat.anat. usikkert malignitetspotensial i binyre",
         "code": "D4410"
        },
-       "1574": {
+       "1575": {
         "category": "Svulst med klinisk usikkert malignitetspotensial i binyre",
         "code": "D4411"
        },
-       "1575": {
+       "1576": {
         "category": "Svulst m/pat.anat. usikkert mal.pot. i biskjoldbruskkjertel",
         "code": "D4420"
        },
-       "1576": {
+       "1577": {
         "category": "Svulst med klinisk usikkert mal.pot. i biskjoldbruskkjertel",
         "code": "D4421"
        },
-       "1577": {
+       "1578": {
         "category": "Svulst m/pat.anat. usikkert malignitetspotensial i hypofyse",
         "code": "D4430"
        },
-       "1578": {
+       "1579": {
         "category": "Svulst med klinisk usikkert malignitetspotensial i hypofyse",
         "code": "D4431"
        },
-       "1579": {
+       "1580": {
         "category": "Svulst m/pat.anat. usikk. mal.pot. i duct.craniopharyngealis",
         "code": "D4440"
        },
-       "1580": {
+       "1581": {
         "category": "Svulst med klinisk usikk. mal.pot. i duct.craniopharyngealis",
         "code": "D4441"
        },
-       "1581": {
+       "1582": {
         "category": "Svulst m/pat.anat. usikkert mal.pot. i corpus pineale",
         "code": "D4450"
        },
-       "1582": {
+       "1583": {
         "category": "Svulst med klinisk usikkert mal.pot. i corpus pineale",
         "code": "D4451"
        },
-       "1583": {
+       "1584": {
         "category": "Svulst m/pat.anat. usikkert mal.pot. i glomus caroticum",
         "code": "D4460"
        },
-       "1584": {
+       "1585": {
         "category": "Svulst med klinisk usikkert mal.pot. i glomus caroticum",
         "code": "D4461"
        },
-       "1585": {
+       "1586": {
         "category": "Svulst m/pat.anat. usikk.mal.pot. i aortalegeme/an.paragangl",
         "code": "D4470"
        },
-       "1586": {
+       "1587": {
         "category": "Svulst med klinisk usikk.mal.pot. i aortalegeme/an.paragangl",
         "code": "D4471"
        },
-       "1587": {
+       "1588": {
         "category": "Svulst m/pat.anat. usikk.mal.pot. i mult.endokr.kjertler",
         "code": "D4480"
        },
-       "1588": {
+       "1589": {
         "category": "Svulst m/klinisk usikkert mal.pot. i mult.endokr.kjertler",
         "code": "D4481"
        },
-       "1607": {
+       "1608": {
         "category": "Svulst m/pat.anat. usikkert mal.pot. i knokkel el. leddbrusk",
         "code": "D4800"
        },
-       "1608": {
+       "1609": {
         "category": "Svulst med klinisk usikkert mal.pot. i knokkel el. leddbrusk",
         "code": "D4801"
        },
-       "1609": {
+       "1610": {
         "category": "Svulst m/pat.anat.usikkert mal.pot. i bindevev/annet bløtvev",
         "code": "D4810"
        },
-       "1610": {
+       "1611": {
         "category": "Svulst m/klinisk usikkert mal.pot. i bindevev/annet bløtvev",
         "code": "D4811"
        },
-       "1611": {
+       "1612": {
         "category": "Svulst m/pat.anat.usikk.mal.pot. perif.nerve/auton.nervesys.",
         "code": "D4820"
        },
-       "1612": {
+       "1613": {
         "category": "Svulst med klin. usikk. mal.pot. perif.nerve/auton.nervesys.",
         "code": "D4821"
        },
-       "1613": {
+       "1614": {
         "category": "Svulst m/pat.anat. usikkert mal.pot. i retroperitoneum",
         "code": "D4830"
        },
-       "1614": {
+       "1615": {
         "category": "Svulst med klinisk usikkert mal.pot. i retroperitoneum",
         "code": "D4831"
        },
-       "1615": {
+       "1616": {
         "category": "Svulst m/pat.anat. usikkert malignitetspotensial i bukhinne",
         "code": "D4840"
        },
-       "1616": {
+       "1617": {
         "category": "Svulst med klinisk usikkert malignitetspotensial i bukhinne",
         "code": "D4841"
        },
-       "1617": {
+       "1618": {
         "category": "Svulst m/pat.anat. usikkert malignitetspotensial i hud",
         "code": "D4850"
        },
-       "1618": {
+       "1619": {
         "category": "Svulst med klinisk usikkert malignitetspotensial i hud",
         "code": "D4851"
        },
-       "1619": {
+       "1620": {
         "category": "Svulst m/pat.anat. usikkert malignitetspotensial i bryst",
         "code": "D4860"
        },
-       "1620": {
+       "1621": {
         "category": "Svulst med klinisk usikkert malignitetspotensial i bryst",
         "code": "D4861"
        },
-       "1621": {
+       "1622": {
         "category": "Svulst m/pat.anat. usikkert mal.pot. m/annen spes. lokalis.",
         "code": "D4870"
        },
-       "1622": {
+       "1623": {
         "category": "Svulst med klinisk usikkert mal.pot. m/annen spes. lokalis.",
         "code": "D4871"
        },
-       "2083": {
+       "2085": {
         "category": "Heterozygot familiær hyperkolesterolem",
         "code": "E7801"
        },
-       "2084": {
+       "2086": {
         "category": "Homozygot familiær hyperkolesterolemi",
         "code": "E7802"
        },
-       "2089": {
+       "2091": {
         "category": "Familiær kombinert hyperlipidemi",
         "code": "E7840"
        },
-       "2090": {
+       "2092": {
         "category": "Forhøyet lipoprotein(a)",
         "code": "E7841"
        },
-       "2140": {
+       "2142": {
         "category": "Reernæringssyndrom",
         "code": "E884"
        },
-       "3788": {
+       "3791": {
         "category": "Buegangsdehiscens",
         "code": "H834"
        }
       },
       "remove": [
-       1495,
        1496,
        1497,
        1498,
@@ -81624,33 +81623,33 @@
        1500,
        1501,
        1502,
-       1504,
+       1503,
        1505,
        1506,
        1507,
        1508,
        1509,
-       1511,
+       1510,
        1512,
        1513,
        1514,
-       1516,
+       1515,
        1517,
        1518,
-       1520,
+       1519,
        1521,
        1522,
        1523,
        1524,
        1525,
-       1527,
+       1526,
        1528,
-       1530,
+       1529,
        1531,
-       1533,
+       1532,
        1534,
        1535,
-       1537,
+       1536,
        1538,
        1539,
        1540,
@@ -81659,14 +81658,15 @@
        1543,
        1544,
        1545,
-       1564,
+       1546,
        1565,
        1566,
        1567,
        1568,
        1569,
        1570,
-       1571
+       1571,
+       1572
       ],
       "reorder": [],
       "replace": {}
@@ -81695,7 +81695,7 @@
     }
    },
    {
-    "description": "Hovedtilstand 2 knyttet til episode ved somatiske sykehus. Hovedtilstand 2 bør ses i sammenheng med hovedtilstand 1. \n                       \nFor mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://helsedata.no/).  \n                         \nFor mer informasjon spesifikke om ICD-10-koder, gå inn på [Finnkode](https://finnkode.helsedirektoratet.no/icd10/chapter/).",
+    "description": "Hovedtilstand 2 knyttet til episode ved somatiske sykehus og klinikker. Hovedtilstand 2 bør ses i sammenheng med hovedtilstand 1. \n                       \nFor mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://www.helsedata.no/variabelutforsker/?kildeIds=e6b863c9-8269-4e10-a80b-a818d0251082&search=V_NPR.TILSTAND&variabelId=c9ae8fc7-e629-4c18-813b-ea2625a50eb4&datasamlingId=04d70276-43a5-4195-9d00-bfda830ec569).  \n                         \nFor mer informasjon spesifikke om ICD-10-koder, gå inn på [Finnkode.no](https://finnkode.helsedirektoratet.no/icd10/chapter/).",
     "validPeriod": {
      "start": 19358,
      "stop": 20088
@@ -81703,56 +81703,56 @@
     "valueDomain": {
      "delta": {
       "insert": {
-       "11037": {
+       "11054": {
         "category": "Kronisk hoste",
         "code": "R053"
        },
-       "7936": {
+       "7950": {
         "category": "Nekrotiserende fasciitt i flere lokalisasjoner",
         "code": "M7260"
        },
-       "7937": {
+       "7951": {
         "category": "Nekrotiserende fasciitt i skulderregionen",
         "code": "M7261"
        },
-       "7938": {
+       "7952": {
         "category": "Nekrotiserende fasciitt i overarm",
         "code": "M7262"
        },
-       "7939": {
+       "7953": {
         "category": "Nekrotiserende fasciitt i underarm",
         "code": "M7263"
        },
-       "7940": {
+       "7954": {
         "category": "Nekrotiserende fasciitt i hånd",
         "code": "M7264"
        },
-       "7941": {
+       "7955": {
         "category": "Nekrotiserende fasciitt i bekkenregion eller lår",
         "code": "M7265"
        },
-       "7942": {
+       "7956": {
         "category": "Nekrotiserende fasciitt i legg",
         "code": "M7266"
        },
-       "7943": {
+       "7957": {
         "category": "Nekrotiserende fasciitt i ankel eller fot",
         "code": "M7267"
        },
-       "7944": {
+       "7958": {
         "category": "Nekrotiserende fasciitt i annen lokalisasjon",
         "code": "M7268"
        },
-       "7945": {
+       "7959": {
         "category": "Nekrotiserende fasciitt i uspesifisert lokalisasjon",
         "code": "M7269"
        }
       },
       "remove": [
-       9155,
-       9162,
-       9169,
-       19283
+       9170,
+       9177,
+       9184,
+       19302
       ],
       "reorder": [],
       "replace": {}
@@ -81781,7 +81781,7 @@
     }
    },
    {
-    "description": "Hovedtilstand 2 knyttet til episode ved somatiske sykehus. Hovedtilstand 2 bør ses i sammenheng med hovedtilstand 1. \n                       \nFor mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://helsedata.no/).  \n                         \nFor mer informasjon spesifikke om ICD-10-koder, gå inn på [Finnkode](https://finnkode.helsedirektoratet.no/icd10/chapter/).",
+    "description": "Hovedtilstand 2 knyttet til episode ved somatiske sykehus og klinikker. Hovedtilstand 2 bør ses i sammenheng med hovedtilstand 1. \n                       \nFor mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://www.helsedata.no/variabelutforsker/?kildeIds=e6b863c9-8269-4e10-a80b-a818d0251082&search=V_NPR.TILSTAND&variabelId=c9ae8fc7-e629-4c18-813b-ea2625a50eb4&datasamlingId=04d70276-43a5-4195-9d00-bfda830ec569).  \n                         \nFor mer informasjon spesifikke om ICD-10-koder, gå inn på [Finnkode.no](https://finnkode.helsedirektoratet.no/icd10/chapter/).",
     "validPeriod": {
      "start": 20089,
      "stop": 20453
@@ -81789,11 +81789,11 @@
     "valueDomain": {
      "delta": {
       "insert": {
-       "4896": {
+       "4901": {
         "category": "Kort tarm-syndrom (SBS)",
         "code": "K6380"
        },
-       "4897": {
+       "4902": {
         "category": "Tarmsvikt",
         "code": "K6381"
        }
@@ -81826,7 +81826,7 @@
     }
    },
    {
-    "description": "Hovedtilstand 2 knyttet til episode ved somatiske sykehus. Hovedtilstand 2 bør ses i sammenheng med hovedtilstand 1. \n                       \nFor mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://helsedata.no/).  \n                         \nFor mer informasjon spesifikke om ICD-10-koder, gå inn på [Finnkode](https://finnkode.helsedirektoratet.no/icd10/chapter/).",
+    "description": "Hovedtilstand 2 knyttet til episode ved somatiske sykehus og klinikker. Hovedtilstand 2 bør ses i sammenheng med hovedtilstand 1. \n                       \nFor mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://www.helsedata.no/variabelutforsker/?kildeIds=e6b863c9-8269-4e10-a80b-a818d0251082&search=V_NPR.TILSTAND&variabelId=c9ae8fc7-e629-4c18-813b-ea2625a50eb4&datasamlingId=04d70276-43a5-4195-9d00-bfda830ec569).  \n                         \nFor mer informasjon spesifikke om ICD-10-koder, gå inn på [Finnkode.no](https://finnkode.helsedirektoratet.no/icd10/chapter/).",
     "validPeriod": {
      "start": 20454
     },
@@ -81834,11 +81834,11 @@
      "delta": {
       "insert": {},
       "remove": [
-       6257,
-       6268,
-       6279,
-       6290,
-       6301
+       6269,
+       6280,
+       6291,
+       6302,
+       6313
       ],
       "reorder": [],
       "replace": {}
@@ -81881,5 +81881,5 @@
  },
  "temporality": "FIXED",
  "updatedAt": 1794904626,
- "version": "1.0.0.0"
+ "version": "1.0.1.0"
 }

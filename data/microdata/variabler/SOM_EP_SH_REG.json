@@ -44,7 +44,7 @@
  "dataStore": "no.fhi.npr",
  "globalTemporalCoverage": {
   "start": -1096,
-  "stop": 20778
+  "stop": 20785
  },
  "id": "SOM_EP_SH_REG@no.fhi.npr",
  "identifierVariables": [
@@ -83,7 +83,7 @@
   "notPseudonym": true,
   "representedVariables": [
    {
-    "description": "Regionalt helseforetak, knyttet til episode ved somatiske sykehus. For mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://helsedata.no/)",
+    "description": "Regionalt helseforetak knyttet til episode ved somatiske sykehus og klinikker. For mer informasjon om variabelen, gå inn på variabelutforskeren på [Helsedata.no](https://www.helsedata.no/variabelutforsker/?kildeIds=e6b863c9-8269-4e10-a80b-a818d0251082&search=V_NPR.SH_REG&variabelId=0bcdea9b-a4a4-4964-9f51-80cfd592117a&datasamlingId=c405cd5b-aa0a-4c7c-a698-aa69dc081e21).",
     "validPeriod": {
      "start": -719162
     },
@@ -150,5 +150,5 @@
  },
  "temporality": "FIXED",
  "updatedAt": 1794904626,
- "version": "1.0.0.0"
+ "version": "1.0.1.0"
 }
