@@ -1,9 +1,9 @@
 {
   "sesjon": "2026-2027",
   "sporsmal": {
-    "nye": 1,
-    "oppdatert": 11,
-    "total": 40562
+    "nye": 44,
+    "oppdatert": 26,
+    "total": 40606
   },
   "anmodningsvedtak": {
     "nye": 0,
@@ -29,5 +29,5 @@
     "endret": 0,
     "total": 813
   },
-  "dato": "2026-11-28"
+  "dato": "2026-11-30"
 }
