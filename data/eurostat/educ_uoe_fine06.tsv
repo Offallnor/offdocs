@@ -1,7 +1,7 @@
 # Kilde: Eurostat, tabell educ_uoe_fine06
 # Tabell: Offentlige utgifter til utdanning etter utdanningsnivå, prosent av BNP
 # Eurostat-tittel: Public expenditure on education by education level and programme orientation - % of GDP
-# Oppdatert hos Eurostat: 2026-10-28T11:00:00+0100
+# Oppdatert hos Eurostat: 2026-11-25T23:00:00+0100
 # Spørring: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/educ_uoe_fine06?format=JSON&lang=EN&sinceTimePeriod=2005&geo=NO&geo=SE&geo=DK&geo=FI&geo=IS&geo=DE&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=EE&geo=FR&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=EU27_2020&unit=PC_GDP
 # geo: EU27_2020=European Union - 27 countries (from 2020); BE=Belgium; BG=Bulgaria; CZ=Czechia; DK=Denmark; DE=Germany; EE=Estonia; IE=Ireland; EL=Greece; ES=Spain; FR=France; HR=Croatia; IT=Italy; CY=Cyprus; LV=Latvia; LT=Lithuania; LU=Luxembourg; HU=Hungary; MT=Malta; NL=Netherlands; AT=Austria; PL=Poland; PT=Portugal; RO=Romania; SI=Slovenia; SK=Slovakia; FI=Finland; SE=Sweden; IS=Iceland; NO=Norway
 # unit: PC_GDP=Percentage of gross domestic product (GDP)
