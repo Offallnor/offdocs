@@ -1,7 +1,7 @@
 # Kilde: Nav
 # Tabell: Legemeldt sykefravær etter enkeltdiagnoser (SYFRA2401)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/sykefravar-statistikk/sykefravar
-# Lagt inn: 2026-10-17
+# Lagt inn: 2026-11-30
 # Kvartaler: K1 K2 K3 K4
 # Ark: Antall tilfeller
 kvartal	gruppe	rad	kvartal (fra arket)		2015	2016	2017	2018	2019	2020	2021	2022	2023	2024	2025	2026
@@ -161,84 +161,84 @@ K2	I alt	Sykdommer i luftveiene	R83	Luftveisinfeksjon IKA	1285	1263	1389	1419	19
 K2	I alt	Sykdommer i luftveiene	R992	Påvist covid-19	*	*	*	*	*	202	7000	17210	3203	673	274	56
 K2	I alt	Sykdommer i nervesystemet	N01	Hodepine	1551	1580	1534	1576	1636	1577	1950	2290	2380	2574	2372	2353
 K2	I alt	Sykdommer i nervesystemet	N89	Migrene	1131	1157	1221	1258	1461	1204	1557	1689	2000	2388	2488	2651
-K3	I alt			Alle tilfeller	449756	445999	441327	438848	463370	479577	534168	601911	561191	607584	566799	
-K3	Hovedgruppe	Allment og uspesifisert	A04	Slapphet/tretthet	11290	10713	10290	10350	10858	10431	14592	18427	19131	20462	19594	
-K3	Hovedgruppe	Muskel-/skjelettlidelser	L01	Nakke symptomer/plager	6830	6285	5941	5393	5542	5482	5707	5769	6198	6580	6335	
-K3	Hovedgruppe	Muskel-/skjelettlidelser	L02	Rygg symptomer/plager	9757	9341	8243	8674	9342	9834	11955	13461	14999	16501	16685	
-K3	Hovedgruppe	Muskel-/skjelettlidelser	L03	Korsrygg symptomer/plager	12199	11380	11296	10876	10922	11110	11331	10958	10802	10855	10347	
-K3	Hovedgruppe	Muskel-/skjelettlidelser	L08	Skulder symptomer/plager	7384	6970	6731	6869	7368	7453	7996	8643	9747	10580	10396	
-K3	Hovedgruppe	Muskel-/skjelettlidelser	L15	Kne symptomer/plager	6483	6192	6004	6018	6636	6720	7630	8360	8688	9389	9629	
-K3	Hovedgruppe	Muskel-/skjelettlidelser	L18	Utbredte muskelsmerter/fibromyalgi	6767	6688	6670	6378	6403	6230	6736	6356	6310	6211	6265	
-K3	Hovedgruppe	Muskel-/skjelettlidelser	L84	Ryggsyndrom uten smerteutstråling	9545	9410	9208	9306	9494	9484	9767	9360	9474	9953	9372	
-K3	Hovedgruppe	Muskel-/skjelettlidelser	L86	Ryggsyndrom med smerteutstråling	12252	12401	12221	11896	12127	12363	12644	11901	12086	12553	12290	
-K3	Hovedgruppe	Muskel-/skjelettlidelser	L87	Bursitt/tendinitt/synovitt IKA	8952	9027	8718	8503	8794	8790	8971	8362	8518	8891	8699	
-K3	Hovedgruppe	Muskel-/skjelettlidelser	L92	Skuldersyndrom	10623	10264	10318	9562	9326	9553	8834	7806	7597	7540	6819	
-K3	Hovedgruppe	Muskel-/skjelettlidelser	L99	Muskel-skjelettsykdom IKA	5777	5922	5715	5527	5710	5650	5590	5445	5383	5444	5528	
-K3	Hovedgruppe	Psykiske lidelser	P02	Psykisk ubalanse situasjonsbetinget	21481	19889	19471	20877	22005	21562	25569	28878	31848	35070	36498	
-K3	Hovedgruppe	Psykiske lidelser	P03	Depresjonsfølelse	4237	3884	2979	2840	2862	2978	3563	4374	5272	5644	5515	
-K3	Hovedgruppe	Psykiske lidelser	P29	Psykiske symptomer/plager IKA	11803	10767	11402	11324	12427	11887	15174	17190	20499	23972	21864	
-K3	Hovedgruppe	Psykiske lidelser	P74	Angstlidelse	2971	3403	3357	3703	4165	4457	4735	4870	5359	5452	5192	
-K3	Hovedgruppe	Psykiske lidelser	P76	Depressiv lidelse	15877	16843	17954	18406	20009	20337	20506	20511	20627	20316	18525	
-K3	Hovedgruppe	Sykdom i fordøyelsesorganene	D01	Abdominalsmerte/krampe generell	5035	4907	4560	4819	4916	4625	5132	5915	6204	6412	6174	
-K3	Hovedgruppe	Sykdom i fordøyelsesorganene	D73	Gastroenteritt antatt infeksiøs	4694	4367	5119	5242	5568	2785	2791	5931	6838	7859	7091	
-K3	Hovedgruppe	Sykdommer i luftveiene	R74	Akutt øvre luftveisinfeksjon	18530	19700	21092	21708	24683	24295	33113	42733	38910	46664	38689	
-K3	Hovedgruppe	Sykdommer i luftveiene	R80	Influensa	3895	4173	3627	3349	3154	1840	2504	5121	5904	7099	5716	
-K3	Hovedgruppe	Sykdommer i luftveiene	R83	Luftveisinfeksjon IKA	3068	3339	3267	4153	4873	6143	7124	8410	8696	13298	10675	
-K3	Hovedgruppe	Sykdommer i luftveiene	R992	Påvist covid-19	*	*	*	*	*	1677	15478	56680	12132	12165	2193	
-K3	Hovedgruppe	Sykdommer i nervesystemet	N01	Hodepine	4972	4950	4619	4867	5172	5298	6924	6660	7072	7211	6862	
-K3	Hovedgruppe	Sykdommer i nervesystemet	N89	Migrene	4600	4835	5044	5366	6002	6074	7127	7950	9308	10427	11108	
-K3	I alt	Kvinner		Alle tilfeller	277301	275528	271712	268197	282858	291935	324867	363305	339708	367495	342465	
-K3	I alt	Allment og uspesifisert	A04	Slapphet/tretthet	8370	7985	7635	7672	7967	7730	10841	13585	14185	15075	14559	
-K3	I alt	Muskel-/skjelettlidelser	L01	Nakke symptomer/plager	4694	4269	3980	3504	3631	3605	3694	3593	3793	4147	3866	
-K3	I alt	Muskel-/skjelettlidelser	L02	Rygg symptomer/plager	5197	4975	4311	4458	4771	4978	6149	6661	7332	8019	8110	
-K3	I alt	Muskel-/skjelettlidelser	L03	Korsrygg symptomer/plager	6420	6105	5807	5608	5622	5630	5780	5451	5374	5279	5072	
-K3	I alt	Muskel-/skjelettlidelser	L08	Skulder symptomer/plager	4145	3847	3753	3653	3885	4002	4156	4323	4949	5337	5063	
-K3	I alt	Muskel-/skjelettlidelser	L15	Kne symptomer/plager	3100	2964	2894	2758	3129	3158	3564	3880	4064	4399	4566	
-K3	I alt	Muskel-/skjelettlidelser	L18	Utbredte muskelsmerter/fibromyalgi	5451	5416	5396	5201	5182	5043	5479	5138	5066	5031	4983	
-K3	I alt	Muskel-/skjelettlidelser	L84	Ryggsyndrom uten smerteutstråling	4570	4393	4337	4230	4461	4254	4535	4200	4158	4459	4161	
-K3	I alt	Muskel-/skjelettlidelser	L86	Ryggsyndrom med smerteutstråling	5854	5998	5879	5730	5750	5819	5922	5413	5480	5747	5372	
-K3	I alt	Muskel-/skjelettlidelser	L87	Bursitt/tendinitt/synovitt IKA	5554	5670	5464	5320	5424	5495	5599	5057	5109	5345	5193	
-K3	I alt	Muskel-/skjelettlidelser	L92	Skuldersyndrom	6216	6065	6081	5504	5385	5412	4928	4131	4047	3995	3592	
-K3	I alt	Muskel-/skjelettlidelser	L99	Muskel-skjelettsykdom IKA	2963	3142	2901	2841	2899	2878	2790	2564	2688	2617	2690	
-K3	I alt	Psykiske lidelser	P02	Psykisk ubalanse situasjonsbetinget	14932	13910	13744	14566	15259	15008	17969	19697	22039	24189	25050	
-K3	I alt	Psykiske lidelser	P03	Depresjonsfølelse	2849	2702	2082	1953	1889	2052	2371	2842	3423	3619	3610	
-K3	I alt	Psykiske lidelser	P29	Psykiske symptomer/plager IKA	8115	7635	7966	7799	8624	8337	10695	12042	14417	16885	15215	
-K3	I alt	Psykiske lidelser	P74	Angstlidelse	1917	2263	2210	2547	2772	2983	3269	3274	3577	3625	3467	
-K3	I alt	Psykiske lidelser	P76	Depressiv lidelse	10464	11116	11904	12065	13100	13083	13192	12996	13021	12834	11681	
-K3	I alt	Sykdom i fordøyelsesorganene	D01	Abdominalsmerte/krampe generell	3409	3328	3120	3192	3299	3053	3380	3992	4077	4255	4044	
-K3	I alt	Sykdom i fordøyelsesorganene	D73	Gastroenteritt antatt infeksiøs	2593	2339	2793	2783	2912	1387	1438	3169	3750	4297	3806	
-K3	I alt	Sykdommer i luftveiene	R74	Akutt øvre luftveisinfeksjon	11414	12244	12866	13105	14829	15334	20891	25808	22963	26825	22198	
-K3	I alt	Sykdommer i luftveiene	R80	Influensa	2137	2235	1941	1757	1600	975	1346	2816	3198	3768	3007	
-K3	I alt	Sykdommer i luftveiene	R83	Luftveisinfeksjon IKA	1904	2063	2048	2554	2991	3784	4411	5079	5155	7778	6312	
-K3	I alt	Sykdommer i luftveiene	R992	Påvist covid-19	*	*	*	*	*	804	7652	33992	7544	7531	1432	
-K3	I alt	Sykdommer i nervesystemet	N01	Hodepine	3457	3426	3138	3276	3447	3623	4657	4389	4696	4807	4492	
-K3	I alt	Sykdommer i nervesystemet	N89	Migrene	3566	3823	3901	4232	4661	4791	5649	6230	7291	8200	8828	
-K3	I alt	Menn		Alle tilfeller	172451	170469	169613	170651	180511	187641	209299	238606	221483	240089	224334	
-K3	I alt	Allment og uspesifisert	A04	Slapphet/tretthet	2920	2728	2655	2678	2891	2701	3751	4842	4946	5387	5035	
-K3	I alt	Muskel-/skjelettlidelser	L01	Nakke symptomer/plager	2136	2016	1961	1889	1911	1877	2013	2176	2405	2433	2469	
-K3	I alt	Muskel-/skjelettlidelser	L02	Rygg symptomer/plager	4560	4366	3932	4216	4571	4856	5806	6800	7667	8482	8575	
-K3	I alt	Muskel-/skjelettlidelser	L03	Korsrygg symptomer/plager	5779	5275	5489	5268	5300	5480	5551	5507	5428	5576	5275	
-K3	I alt	Muskel-/skjelettlidelser	L08	Skulder symptomer/plager	3239	3123	2978	3216	3483	3451	3840	4320	4798	5243	5333	
-K3	I alt	Muskel-/skjelettlidelser	L15	Kne symptomer/plager	3383	3228	3110	3260	3507	3562	4066	4480	4624	4990	5063	
-K3	I alt	Muskel-/skjelettlidelser	L18	Utbredte muskelsmerter/fibromyalgi	1316	1272	1274	1177	1221	1187	1257	1218	1244	1180	1282	
-K3	I alt	Muskel-/skjelettlidelser	L84	Ryggsyndrom uten smerteutstråling	4975	5016	4871	5076	5033	5230	5232	5160	5316	5494	5211	
-K3	I alt	Muskel-/skjelettlidelser	L86	Ryggsyndrom med smerteutstråling	6398	6403	6342	6166	6377	6544	6722	6488	6606	6806	6918	
-K3	I alt	Muskel-/skjelettlidelser	L87	Bursitt/tendinitt/synovitt IKA	3398	3357	3254	3183	3370	3295	3372	3305	3409	3546	3506	
-K3	I alt	Muskel-/skjelettlidelser	L92	Skuldersyndrom	4407	4199	4237	4058	3941	4141	3906	3675	3550	3545	3227	
-K3	I alt	Muskel-/skjelettlidelser	L99	Muskel-skjelettsykdom IKA	2814	2780	2814	2686	2811	2772	2800	2881	2695	2827	2838	
-K3	I alt	Psykiske lidelser	P02	Psykisk ubalanse situasjonsbetinget	6549	5979	5727	6311	6745	6553	7600	9181	9809	10881	11448	
-K3	I alt	Psykiske lidelser	P03	Depresjonsfølelse	1388	1182	897	887	973	926	1192	1532	1849	2025	1905	
-K3	I alt	Psykiske lidelser	P29	Psykiske symptomer/plager IKA	3688	3132	3436	3525	3803	3550	4479	5148	6082	7087	6649	
-K3	I alt	Psykiske lidelser	P74	Angstlidelse	1054	1140	1147	1156	1393	1474	1466	1596	1782	1827	1725	
-K3	I alt	Psykiske lidelser	P76	Depressiv lidelse	5413	5727	6050	6341	6909	7254	7314	7515	7606	7482	6844	
-K3	I alt	Sykdom i fordøyelsesorganene	D01	Abdominalsmerte/krampe generell	1626	1579	1440	1627	1617	1572	1752	1923	2127	2157	2130	
-K3	I alt	Sykdom i fordøyelsesorganene	D73	Gastroenteritt antatt infeksiøs	2101	2028	2326	2459	2656	1398	1353	2762	3088	3562	3285	
-K3	I alt	Sykdommer i luftveiene	R74	Akutt øvre luftveisinfeksjon	7116	7456	8226	8603	9854	8961	12222	16925	15947	19839	16491	
-K3	I alt	Sykdommer i luftveiene	R80	Influensa	1758	1938	1686	1592	1554	865	1158	2305	2706	3331	2709	
-K3	I alt	Sykdommer i luftveiene	R83	Luftveisinfeksjon IKA	1164	1276	1219	1599	1882	2359	2713	3331	3541	5520	4363	
-K3	I alt	Sykdommer i luftveiene	R992	Påvist covid-19	*	*	*	*	*	873	7824	22688	4588	4634	761	
-K3	I alt	Sykdommer i nervesystemet	N01	Hodepine	1515	1524	1481	1591	1725	1675	2267	2271	2376	2404	2370	
-K3	I alt	Sykdommer i nervesystemet	N89	Migrene	1034	1012	1143	1134	1341	1283	1478	1720	2017	2227	2280	
+K3	I alt			Alle tilfeller	449756	445999	441327	438848	463370	479577	534168	601911	561191	607584	566799	578967
+K3	Hovedgruppe	Allment og uspesifisert	A04	Slapphet/tretthet	11290	10713	10290	10350	10858	10431	14592	18427	19131	20462	19594	20573
+K3	Hovedgruppe	Muskel-/skjelettlidelser	L01	Nakke symptomer/plager	6830	6285	5941	5393	5542	5482	5707	5769	6198	6580	6335	6442
+K3	Hovedgruppe	Muskel-/skjelettlidelser	L02	Rygg symptomer/plager	9757	9341	8243	8674	9342	9834	11955	13461	14999	16501	16685	16590
+K3	Hovedgruppe	Muskel-/skjelettlidelser	L03	Korsrygg symptomer/plager	12199	11380	11296	10876	10922	11110	11331	10958	10802	10855	10347	10406
+K3	Hovedgruppe	Muskel-/skjelettlidelser	L08	Skulder symptomer/plager	7384	6970	6731	6869	7368	7453	7996	8643	9747	10580	10396	10973
+K3	Hovedgruppe	Muskel-/skjelettlidelser	L15	Kne symptomer/plager	6483	6192	6004	6018	6636	6720	7630	8360	8688	9389	9629	10197
+K3	Hovedgruppe	Muskel-/skjelettlidelser	L18	Utbredte muskelsmerter/fibromyalgi	6767	6688	6670	6378	6403	6230	6736	6356	6310	6211	6265	6074
+K3	Hovedgruppe	Muskel-/skjelettlidelser	L84	Ryggsyndrom uten smerteutstråling	9545	9410	9208	9306	9494	9484	9767	9360	9474	9953	9372	9491
+K3	Hovedgruppe	Muskel-/skjelettlidelser	L86	Ryggsyndrom med smerteutstråling	12252	12401	12221	11896	12127	12363	12644	11901	12086	12553	12290	12086
+K3	Hovedgruppe	Muskel-/skjelettlidelser	L87	Bursitt/tendinitt/synovitt IKA	8952	9027	8718	8503	8794	8790	8971	8362	8518	8891	8699	8395
+K3	Hovedgruppe	Muskel-/skjelettlidelser	L92	Skuldersyndrom	10623	10264	10318	9562	9326	9553	8834	7806	7597	7540	6819	6546
+K3	Hovedgruppe	Muskel-/skjelettlidelser	L99	Muskel-skjelettsykdom IKA	5777	5922	5715	5527	5710	5650	5590	5445	5383	5444	5528	5694
+K3	Hovedgruppe	Psykiske lidelser	P02	Psykisk ubalanse situasjonsbetinget	21481	19889	19471	20877	22005	21562	25569	28878	31848	35070	36498	38389
+K3	Hovedgruppe	Psykiske lidelser	P03	Depresjonsfølelse	4237	3884	2979	2840	2862	2978	3563	4374	5272	5644	5515	5546
+K3	Hovedgruppe	Psykiske lidelser	P29	Psykiske symptomer/plager IKA	11803	10767	11402	11324	12427	11887	15174	17190	20499	23972	21864	23487
+K3	Hovedgruppe	Psykiske lidelser	P74	Angstlidelse	2971	3403	3357	3703	4165	4457	4735	4870	5359	5452	5192	5164
+K3	Hovedgruppe	Psykiske lidelser	P76	Depressiv lidelse	15877	16843	17954	18406	20009	20337	20506	20511	20627	20316	18525	19142
+K3	Hovedgruppe	Sykdom i fordøyelsesorganene	D01	Abdominalsmerte/krampe generell	5035	4907	4560	4819	4916	4625	5132	5915	6204	6412	6174	6308
+K3	Hovedgruppe	Sykdom i fordøyelsesorganene	D73	Gastroenteritt antatt infeksiøs	4694	4367	5119	5242	5568	2785	2791	5931	6838	7859	7091	7481
+K3	Hovedgruppe	Sykdommer i luftveiene	R74	Akutt øvre luftveisinfeksjon	18530	19700	21092	21708	24683	24295	33113	42733	38910	46664	38689	39340
+K3	Hovedgruppe	Sykdommer i luftveiene	R80	Influensa	3895	4173	3627	3349	3154	1840	2504	5121	5904	7099	5716	4640
+K3	Hovedgruppe	Sykdommer i luftveiene	R83	Luftveisinfeksjon IKA	3068	3339	3267	4153	4873	6143	7124	8410	8696	13298	10675	10032
+K3	Hovedgruppe	Sykdommer i luftveiene	R992	Påvist covid-19	*	*	*	*	*	1677	15478	56680	12132	12165	2193	232
+K3	Hovedgruppe	Sykdommer i nervesystemet	N01	Hodepine	4972	4950	4619	4867	5172	5298	6924	6660	7072	7211	6862	6747
+K3	Hovedgruppe	Sykdommer i nervesystemet	N89	Migrene	4600	4835	5044	5366	6002	6074	7127	7950	9308	10427	11108	12258
+K3	I alt	Kvinner		Alle tilfeller	277301	275528	271712	268197	282858	291935	324867	363305	339708	367495	342465	350307
+K3	I alt	Allment og uspesifisert	A04	Slapphet/tretthet	8370	7985	7635	7672	7967	7730	10841	13585	14185	15075	14559	15306
+K3	I alt	Muskel-/skjelettlidelser	L01	Nakke symptomer/plager	4694	4269	3980	3504	3631	3605	3694	3593	3793	4147	3866	3960
+K3	I alt	Muskel-/skjelettlidelser	L02	Rygg symptomer/plager	5197	4975	4311	4458	4771	4978	6149	6661	7332	8019	8110	8199
+K3	I alt	Muskel-/skjelettlidelser	L03	Korsrygg symptomer/plager	6420	6105	5807	5608	5622	5630	5780	5451	5374	5279	5072	5228
+K3	I alt	Muskel-/skjelettlidelser	L08	Skulder symptomer/plager	4145	3847	3753	3653	3885	4002	4156	4323	4949	5337	5063	5520
+K3	I alt	Muskel-/skjelettlidelser	L15	Kne symptomer/plager	3100	2964	2894	2758	3129	3158	3564	3880	4064	4399	4566	4819
+K3	I alt	Muskel-/skjelettlidelser	L18	Utbredte muskelsmerter/fibromyalgi	5451	5416	5396	5201	5182	5043	5479	5138	5066	5031	4983	4903
+K3	I alt	Muskel-/skjelettlidelser	L84	Ryggsyndrom uten smerteutstråling	4570	4393	4337	4230	4461	4254	4535	4200	4158	4459	4161	4174
+K3	I alt	Muskel-/skjelettlidelser	L86	Ryggsyndrom med smerteutstråling	5854	5998	5879	5730	5750	5819	5922	5413	5480	5747	5372	5466
+K3	I alt	Muskel-/skjelettlidelser	L87	Bursitt/tendinitt/synovitt IKA	5554	5670	5464	5320	5424	5495	5599	5057	5109	5345	5193	5116
+K3	I alt	Muskel-/skjelettlidelser	L92	Skuldersyndrom	6216	6065	6081	5504	5385	5412	4928	4131	4047	3995	3592	3480
+K3	I alt	Muskel-/skjelettlidelser	L99	Muskel-skjelettsykdom IKA	2963	3142	2901	2841	2899	2878	2790	2564	2688	2617	2690	2780
+K3	I alt	Psykiske lidelser	P02	Psykisk ubalanse situasjonsbetinget	14932	13910	13744	14566	15259	15008	17969	19697	22039	24189	25050	26159
+K3	I alt	Psykiske lidelser	P03	Depresjonsfølelse	2849	2702	2082	1953	1889	2052	2371	2842	3423	3619	3610	3540
+K3	I alt	Psykiske lidelser	P29	Psykiske symptomer/plager IKA	8115	7635	7966	7799	8624	8337	10695	12042	14417	16885	15215	16379
+K3	I alt	Psykiske lidelser	P74	Angstlidelse	1917	2263	2210	2547	2772	2983	3269	3274	3577	3625	3467	3432
+K3	I alt	Psykiske lidelser	P76	Depressiv lidelse	10464	11116	11904	12065	13100	13083	13192	12996	13021	12834	11681	11889
+K3	I alt	Sykdom i fordøyelsesorganene	D01	Abdominalsmerte/krampe generell	3409	3328	3120	3192	3299	3053	3380	3992	4077	4255	4044	4253
+K3	I alt	Sykdom i fordøyelsesorganene	D73	Gastroenteritt antatt infeksiøs	2593	2339	2793	2783	2912	1387	1438	3169	3750	4297	3806	3956
+K3	I alt	Sykdommer i luftveiene	R74	Akutt øvre luftveisinfeksjon	11414	12244	12866	13105	14829	15334	20891	25808	22963	26825	22198	22817
+K3	I alt	Sykdommer i luftveiene	R80	Influensa	2137	2235	1941	1757	1600	975	1346	2816	3198	3768	3007	2328
+K3	I alt	Sykdommer i luftveiene	R83	Luftveisinfeksjon IKA	1904	2063	2048	2554	2991	3784	4411	5079	5155	7778	6312	5805
+K3	I alt	Sykdommer i luftveiene	R992	Påvist covid-19	*	*	*	*	*	804	7652	33992	7544	7531	1432	146
+K3	I alt	Sykdommer i nervesystemet	N01	Hodepine	3457	3426	3138	3276	3447	3623	4657	4389	4696	4807	4492	4410
+K3	I alt	Sykdommer i nervesystemet	N89	Migrene	3566	3823	3901	4232	4661	4791	5649	6230	7291	8200	8828	9797
+K3	I alt	Menn		Alle tilfeller	172451	170469	169613	170651	180511	187641	209299	238606	221483	240089	224334	228660
+K3	I alt	Allment og uspesifisert	A04	Slapphet/tretthet	2920	2728	2655	2678	2891	2701	3751	4842	4946	5387	5035	5267
+K3	I alt	Muskel-/skjelettlidelser	L01	Nakke symptomer/plager	2136	2016	1961	1889	1911	1877	2013	2176	2405	2433	2469	2482
+K3	I alt	Muskel-/skjelettlidelser	L02	Rygg symptomer/plager	4560	4366	3932	4216	4571	4856	5806	6800	7667	8482	8575	8391
+K3	I alt	Muskel-/skjelettlidelser	L03	Korsrygg symptomer/plager	5779	5275	5489	5268	5300	5480	5551	5507	5428	5576	5275	5178
+K3	I alt	Muskel-/skjelettlidelser	L08	Skulder symptomer/plager	3239	3123	2978	3216	3483	3451	3840	4320	4798	5243	5333	5453
+K3	I alt	Muskel-/skjelettlidelser	L15	Kne symptomer/plager	3383	3228	3110	3260	3507	3562	4066	4480	4624	4990	5063	5378
+K3	I alt	Muskel-/skjelettlidelser	L18	Utbredte muskelsmerter/fibromyalgi	1316	1272	1274	1177	1221	1187	1257	1218	1244	1180	1282	1171
+K3	I alt	Muskel-/skjelettlidelser	L84	Ryggsyndrom uten smerteutstråling	4975	5016	4871	5076	5033	5230	5232	5160	5316	5494	5211	5317
+K3	I alt	Muskel-/skjelettlidelser	L86	Ryggsyndrom med smerteutstråling	6398	6403	6342	6166	6377	6544	6722	6488	6606	6806	6918	6620
+K3	I alt	Muskel-/skjelettlidelser	L87	Bursitt/tendinitt/synovitt IKA	3398	3357	3254	3183	3370	3295	3372	3305	3409	3546	3506	3279
+K3	I alt	Muskel-/skjelettlidelser	L92	Skuldersyndrom	4407	4199	4237	4058	3941	4141	3906	3675	3550	3545	3227	3066
+K3	I alt	Muskel-/skjelettlidelser	L99	Muskel-skjelettsykdom IKA	2814	2780	2814	2686	2811	2772	2800	2881	2695	2827	2838	2914
+K3	I alt	Psykiske lidelser	P02	Psykisk ubalanse situasjonsbetinget	6549	5979	5727	6311	6745	6553	7600	9181	9809	10881	11448	12230
+K3	I alt	Psykiske lidelser	P03	Depresjonsfølelse	1388	1182	897	887	973	926	1192	1532	1849	2025	1905	2006
+K3	I alt	Psykiske lidelser	P29	Psykiske symptomer/plager IKA	3688	3132	3436	3525	3803	3550	4479	5148	6082	7087	6649	7108
+K3	I alt	Psykiske lidelser	P74	Angstlidelse	1054	1140	1147	1156	1393	1474	1466	1596	1782	1827	1725	1732
+K3	I alt	Psykiske lidelser	P76	Depressiv lidelse	5413	5727	6050	6341	6909	7254	7314	7515	7606	7482	6844	7253
+K3	I alt	Sykdom i fordøyelsesorganene	D01	Abdominalsmerte/krampe generell	1626	1579	1440	1627	1617	1572	1752	1923	2127	2157	2130	2055
+K3	I alt	Sykdom i fordøyelsesorganene	D73	Gastroenteritt antatt infeksiøs	2101	2028	2326	2459	2656	1398	1353	2762	3088	3562	3285	3525
+K3	I alt	Sykdommer i luftveiene	R74	Akutt øvre luftveisinfeksjon	7116	7456	8226	8603	9854	8961	12222	16925	15947	19839	16491	16523
+K3	I alt	Sykdommer i luftveiene	R80	Influensa	1758	1938	1686	1592	1554	865	1158	2305	2706	3331	2709	2312
+K3	I alt	Sykdommer i luftveiene	R83	Luftveisinfeksjon IKA	1164	1276	1219	1599	1882	2359	2713	3331	3541	5520	4363	4227
+K3	I alt	Sykdommer i luftveiene	R992	Påvist covid-19	*	*	*	*	*	873	7824	22688	4588	4634	761	86
+K3	I alt	Sykdommer i nervesystemet	N01	Hodepine	1515	1524	1481	1591	1725	1675	2267	2271	2376	2404	2370	2337
+K3	I alt	Sykdommer i nervesystemet	N89	Migrene	1034	1012	1143	1134	1341	1283	1478	1720	2017	2227	2280	2461
 K4	I alt			Alle tilfeller	508531	514058	519490	507476	535032	537216	689254	684467	699644	654634	637385	
 K4	Hovedgruppe	Allment og uspesifisert	A04	Slapphet/tretthet	12723	11946	12487	12316	12311	13065	16756	20644	22541	20962	21753	
 K4	Hovedgruppe	Muskel-/skjelettlidelser	L01	Nakke symptomer/plager	7509	6764	6831	6146	6092	6404	6124	6398	6636	6750	6660	

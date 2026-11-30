@@ -1,15 +1,14 @@
 # Kilde: Nav
-# Tabell: Legemeldt sykefravær per kvartal, tidsserie 2002–2026
+# Tabell: Legemeldt sykefravær per kvartal, tidsserie fra 2002 (SYFRA2002)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/sykefravar-statistikk/sykefravar
-# Oppdatert: 04.09.2026
-# Neste publisering: 26.11.2026
+# Lagt inn: 2026-11-30
 # Ark: Sykefraværsprosent
 # Legemeldt sykefravær per kvartal
 # Sykefraværsprosent
 # Merknad: *Sesongvariasjon: Det er tydelig innslag av sesongvariasjon i sykefraværet. Derfor sammenliknes sykefraværet i et kvartal best med samme kvartal i tidligere år. *Brudd i statistikken: Det er viktig å ta hensynt til følgende brudd i statistikken når man kommenterer utviklingen: - 2009: Ny næringsgruppering (SN2007) - 2015: Innføring av A - ordningen Les mer her:
 # Merknad: https://www.nav.no/no/nav-og-samfunn/statistikk/sykefravar-statistikk/sykefravar/om-statistikken-sykefravaer
 gruppe	år	1. kvartal	2. kvartal	3. kvartal	4. kvartal
-I alt	2026	6.1	5.7	****	****
+I alt	2026	6.1	5.7	4.9	****
 I alt	2025	6.1	5.6	4.8	5.8
 I alt	2024	6.2	5.9	5.1	5.8
 I alt	2023	6.1	5.5	4.8	6
@@ -34,7 +33,7 @@ I alt	2005	5.6	5.3	4.7	5.6
 I alt	2004	7	6.2	4.7	5.3
 I alt	2003	7.1	6.8	6.1	7.2
 I alt	2002	6.8	6.4	5.8	6.8
-Kvinner	2026	8	7.5	****	****
+Kvinner	2026	8	7.5	6.3	****
 Kvinner	2025	7.9	7.3	6.1	7.5
 Kvinner	2024	8.1	7.7	6.5	7.6
 Kvinner	2023	7.9	7.1	6.1	7.8
@@ -59,7 +58,7 @@ Kvinner	2005	7.1	6.7	5.7	7.1
 Kvinner	2004	8.7	7.8	5.7	6.6
 Kvinner	2003	8.8	8.5	7.4	8.9
 Kvinner	2002	8.5	7.9	7	8.4
-Menn	2026	4.5	4.1	****	****
+Menn	2026	4.5	4.1	3.7	****
 Menn	2025	4.5	4	3.7	4.3
 Menn	2024	4.6	4.2	3.9	4.4
 Menn	2023	4.5	4	3.7	4.5

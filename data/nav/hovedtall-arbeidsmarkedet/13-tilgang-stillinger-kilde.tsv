@@ -1,13 +1,13 @@
 # Kilde: Nav
 # Tabell: Hovedtall om arbeidsmarkedet
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/hovedtall-om-arbeidsmarkedet
-# Lagt inn: 2026-11-02
+# Lagt inn: 2026-11-30
 # Ark: 13. Tilgang stillinger kilde
-# Hovedtall om arbeidsmarkedet. Oktober 2026
+# Hovedtall om arbeidsmarkedet. November 2026
 # 13. Tilgang av registrerte ledige stillinger fordelt på registreringskilde
-# Oktober 2026
+# November 2026
 # Merknad: Virkedager denne måned: 20 Virkedager denne måned i fjor: 20
 rad		Antall	Endring fra i fjor per virkedag Prosent
-I alt		34224	10
-Offentlig utlyst		30688	9
-Meldt til NAV		3536	13
+I alt		31972	-5
+Offentlig utlyst		28743	-5
+Meldt til NAV		3229	-3

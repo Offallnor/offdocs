@@ -1,7 +1,7 @@
 # Kilde: Nav
 # Tabell: Legemeldt sykefravær etter fødeland
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/sykefravar-statistikk/sykefravar
-# Lagt inn: 2026-10-17
+# Lagt inn: 2026-11-30
 # Kvartaler: K1 K2 K3 K4
 # Ark: Sykefraværsprosent
 kvartal	kategori	2010	2011	2012	2013	2014	2015	2016	2017	2018	2019	2020	2021	2022	2023	2024	2025	2026	Endringsprosent
@@ -41,24 +41,24 @@ K2	Landgruppe 1: Vest-Europa (utenom Norge), USA, Canada, Australia og New Zeala
 K2	Landgruppe 2: Østeuropeiske EU-land	2.7	2.7	2.6	2.9	3	2.9	3.2	3.4	3.6	3.7	4.9	5	4.6	5.4	5.8	5.9	6.1	4.1
 K2	Landgruppe 3: Asia, Afrika, Amerika (utenom USA og Canada), Øst-Europa (utenfor EU), Oseania (utenom Australia og New Zealand)	6.5	6	5.3	5.3	5.2	4.6	4.5	4.3	4.2	4	5	4.5	4.4	5	5.3	5	5.1	1.4
 K2	Ukjent	9.6	7.7	7.1	7.2	6.6	7.1	6	6.3	7.1	6.5	6.3	5.7	6	5.3	5.7	6.6	6.1	-7.5
-K3	I alt	4.8	4.5	4.4	4.3	4.4	4.2	4.1	4.2	4.1	4.2	4.4	4.5	4.6	4.8	5.1	4.8		-6.3
-K3	Landgruppe 0: Norge	4.7	4.4	4.4	4.2	4.3	4.2	4.1	4.2	4.1	4.1	4.3	4.4	4.5	4.7	5	4.6		-7.3
-K3	Landgruppe 1: Vest-Europa (utenom Norge), USA, Canada, Australia og New Zealand	4.2	4.1	4	3.9	4	3.7	3.7	3.9	3.7	3.8	3.9	3.9	4.1	4.3	4.6	4.2		-9
-K3	Landgruppe 2: Østeuropeiske EU-land	3.5	3.3	3.4	3.4	3.8	3.4	3.6	3.8	3.9	4.1	4.9	5.2	5.1	5.8	6.3	6.3		0.4
-K3	Landgruppe 3: Asia, Afrika, Amerika (utenom USA og Canada), Øst-Europa (utenfor EU), Oseania (utenom Australia og New Zealand)	6.8	6.1	5.9	5.7	5.6	5	4.9	4.8	4.6	4.6	5.1	5	5.1	5.5	5.9	5.7		-3
-K3	Ukjent	5.2	4.1	4	3.9	3.9	6.3	5.3	3.4	6	4.8	6.8	4.5	4.1	4.8	6.5	6.3		-4.2
-K3	Kvinner	5.9	5.6	5.6	5.4	5.5	5.3	5.2	5.4	5.2	5.3	5.5	5.8	5.8	6.1	6.5	6.1		-6.6
-K3	Landgruppe 0: Norge	5.8	5.6	5.6	5.4	5.5	5.3	5.2	5.4	5.2	5.4	5.5	5.8	5.8	6.1	6.5	6		-7.3
-K3	Landgruppe 1: Vest-Europa (utenom Norge), USA, Canada, Australia og New Zealand	5.2	5.1	4.9	4.8	5	4.7	4.6	4.9	4.7	4.9	4.9	5	5.3	5.5	5.9	5.2		-12.2
-K3	Landgruppe 2: Østeuropeiske EU-land	5.4	5.2	5.3	5.1	5.5	4.7	4.6	5.1	5	5.2	5.5	6	5.9	6.7	7.1	7.1		0.4
-K3	Landgruppe 3: Asia, Afrika, Amerika (utenom USA og Canada), Øst-Europa (utenfor EU), Oseania (utenom Australia og New Zealand)	7.4	6.8	6.8	6.6	6.5	5.9	5.7	5.8	5.4	5.5	5.9	6	6	6.4	6.8	6.6		-3.5
-K3	Ukjent	7.1	6	5.7	5.4	5.6	6.8	6.6	3.3	4	5.3	10.4	3.7	5.5	5.7	9	7.6		-15.3
-K3	Menn	3.9	3.5	3.5	3.4	3.4	3.2	3.2	3.2	3.1	3.2	3.4	3.4	3.6	3.7	3.9	3.7		-5.9
-K3	Landgruppe 0: Norge	3.8	3.5	3.4	3.3	3.4	3.2	3.1	3.2	3.1	3.1	3.3	3.3	3.5	3.5	3.7	3.4		-7.4
-K3	Landgruppe 1: Vest-Europa (utenom Norge), USA, Canada, Australia og New Zealand	3.5	3.3	3.3	3.2	3.2	3	3	3.1	3	3	3.1	3.1	3.2	3.5	3.6	3.5		-5.1
-K3	Landgruppe 2: Østeuropeiske EU-land	2.7	2.4	2.6	2.7	3	2.8	3	3.2	3.4	3.5	4.5	4.7	4.6	5.3	5.7	5.8		0.1
-K3	Landgruppe 3: Asia, Afrika, Amerika (utenom USA og Canada), Øst-Europa (utenfor EU), Oseania (utenom Australia og New Zealand)	6.2	5.3	5.1	4.9	4.8	4.3	4.1	4	3.8	3.8	4.3	4.2	4.4	4.7	5	4.9		-2.6
-K3	Ukjent	4.3	3.3	3.2	3.2	3.3	6	4.8	3.4	6.7	4.4	4.5	5	3.6	4.5	5.2	5.5		5.3
+K3	I alt	4.8	4.5	4.4	4.3	4.4	4.2	4.1	4.2	4.1	4.2	4.4	4.5	4.6	4.8	5.1	4.8	4.9	1.9
+K3	Landgruppe 0: Norge	4.7	4.4	4.4	4.2	4.3	4.2	4.1	4.2	4.1	4.1	4.3	4.4	4.5	4.7	5	4.6	4.7	2.7
+K3	Landgruppe 1: Vest-Europa (utenom Norge), USA, Canada, Australia og New Zealand	4.2	4	3.9	3.9	3.9	3.7	3.7	3.9	3.7	3.8	3.9	3.9	4.1	4.3	4.6	4.2	4.4	4.3
+K3	Landgruppe 2: Østeuropeiske EU-land	3.4	3	3.2	3.3	3.6	3.4	3.5	3.8	3.9	4.1	4.9	5.2	5.1	5.8	6.3	6.3	6.1	-3.7
+K3	Landgruppe 3: Asia, Afrika, Amerika (utenom USA og Canada), Øst-Europa (utenfor EU), Oseania (utenom Australia og New Zealand)	6.9	6.1	5.9	5.7	5.6	5	4.9	4.8	4.6	4.6	5.1	5	5.1	5.5	5.9	5.7	5.6	-1.1
+K3	Ukjent	8	7	6	6.5	6.1	6.7	5.7	5.9	6.5	4.8	8.8	4.8	5.1	5	6.5	5	6.5	29.4
+K3	Kvinner	5.9	5.6	5.6	5.4	5.5	5.3	5.2	5.4	5.2	5.3	5.5	5.8	5.8	6.1	6.5	6.1	6.3	2.4
+K3	Landgruppe 0: Norge	5.8	5.6	5.6	5.4	5.5	5.3	5.2	5.4	5.2	5.4	5.5	5.8	5.8	6.1	6.5	6	6.2	3
+K3	Landgruppe 1: Vest-Europa (utenom Norge), USA, Canada, Australia og New Zealand	5.1	5	4.9	4.8	5	4.7	4.6	4.9	4.7	4.9	4.9	5	5.3	5.5	5.9	5.2	5.6	7.7
+K3	Landgruppe 2: Østeuropeiske EU-land	5.3	5	5.1	4.9	5.3	4.7	4.6	5.1	5	5.2	5.5	6	5.9	6.7	7.1	7.1	6.8	-4.9
+K3	Landgruppe 3: Asia, Afrika, Amerika (utenom USA og Canada), Øst-Europa (utenfor EU), Oseania (utenom Australia og New Zealand)	7.5	6.9	6.8	6.6	6.5	5.9	5.7	5.7	5.4	5.5	5.9	6	6	6.4	6.8	6.6	6.6	-0.3
+K3	Ukjent	8.8	9.1	8.8	8.8	7.7	6.3	7	5.5	4.3	4.5	13	3.8	6.5	6.4	9.8	5.5	7.7	41
+K3	Menn	3.9	3.5	3.5	3.4	3.4	3.2	3.2	3.2	3.1	3.2	3.4	3.4	3.6	3.7	3.9	3.7	3.7	1.1
+K3	Landgruppe 0: Norge	3.8	3.5	3.4	3.3	3.4	3.2	3.1	3.2	3.1	3.1	3.3	3.3	3.5	3.5	3.7	3.4	3.5	2.2
+K3	Landgruppe 1: Vest-Europa (utenom Norge), USA, Canada, Australia og New Zealand	3.5	3.3	3.2	3.2	3.2	3	3	3.1	3	3	3.1	3.1	3.2	3.5	3.6	3.5	3.5	0.5
+K3	Landgruppe 2: Østeuropeiske EU-land	2.6	2.3	2.5	2.6	2.9	2.8	3	3.2	3.4	3.5	4.5	4.7	4.6	5.3	5.7	5.8	5.6	-2.9
+K3	Landgruppe 3: Asia, Afrika, Amerika (utenom USA og Canada), Øst-Europa (utenfor EU), Oseania (utenom Australia og New Zealand)	6.3	5.4	5.1	4.9	4.8	4.3	4.1	3.9	3.8	3.8	4.3	4.2	4.4	4.7	5	4.9	4.8	-2.3
+K3	Ukjent	8	6.7	5.8	6.6	5.8	6.8	5.4	6.1	7.3	4.9	5.9	5.3	4.7	4.2	4.6	4.7	5.8	24.8
 K4	I alt	5.7	5.2	5.3	5.1	5.2	4.9	5	5.1	5	5.1	5.4	5.7	5.7	6	5.8	5.8		-1.1
 K4	Landgruppe 0: Norge	5.6	5.2	5.3	5.1	5.2	5	5	5.1	5	5.2	5.3	5.6	5.7	5.9	5.7	5.6		-1.9
 K4	Landgruppe 1: Vest-Europa (utenom Norge), USA, Canada, Australia og New Zealand	5	4.6	4.7	4.5	4.6	4.3	4.5	4.6	4.4	4.6	4.7	5	5	5.4	5.1	5		-2.2

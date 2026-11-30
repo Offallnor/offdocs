@@ -1,12 +1,12 @@
 # Kilde: Nav
 # Tabell: Hovedtall om arbeidsmarkedet, permitterte (HARB013)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/hovedtall-om-arbeidsmarkedet
-# Lagt inn: 2026-11-02
+# Lagt inn: 2026-11-30
 # Ark: Arbeidsmarkedsstatus
-# Hovedtall om arbeidsmarkedet permitterte. Oktober 2026
+# Hovedtall om arbeidsmarkedet permitterte. November 2026
 # Søkt eller vedtatt dagpenger under permittering
-# Oktober 2026
+# November 2026
 rad		Antall permitterte	Permitterte som andel av arbeidsstyrken
-I alt		5304	0.175553
-Helt ledige, permittert¹		2636	0.087247
-Delvis ledige, permittert¹		2668	0.088306
+I alt		6064	0.200707
+Helt ledige, permittert¹		2969	0.098269
+Delvis ledige, permittert¹		3095	0.102439

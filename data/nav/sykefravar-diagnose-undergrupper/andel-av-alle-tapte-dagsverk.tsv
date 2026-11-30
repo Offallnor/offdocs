@@ -1,8 +1,8 @@
 # Kilde: Nav
 # Tabell: Legemeldt sykefravær etter diagnoseundergrupper (SYFRA2402)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/sykefravar-statistikk/sykefravar
-# Lagt inn: 2026-10-17
-# Kvartaler: K1 K2
+# Lagt inn: 2026-11-30
+# Kvartaler: K1 K2 K3
 # Ark: Andel av alle tapte dagsverk
 kvartal	kategori		2010	2011	2012	2013	2014	2015	2016	2017	2018	2019	2020	2021	2022	2023	2024	2025	2026
 K1	I alt		100.1	99.7	99.9	100.1	99.7	99.9	99.8	100.1	100	100.1	99.9	100	100.2	99.9	100.1	99.9	99.6
@@ -239,3 +239,120 @@ K2	Sykdommer i nervesystemet	Andre lidelser i nervesystemet	2.6	2.8	2.7	2.7	2.8	
 K2	Sykdommer i nervesystemet	Migrene/ hodepine	1.1	1.1	1.1	1.2	1.2	1.2	1.1	1.2	1.1	1.2	1.2	1.3	1.3	1.3	1.4	1.4	1.4
 K2	Sykdommer i nervesystemet	Skader i hode/ nervesystem	0.5	0.5	0.6	0.5	0.6	0.6	0.6	0.6	0.7	0.7	0.6	0.6	0.6	0.7	0.7	0.7	0.6
 K2	Ukjent		*	*	*	*	*	*	*	*	*	*	*	*	*	0.4	*	*	*
+K3	I alt		99.8	100	100.1	100.2	100.1	99.7	100.1	99.7	100.1	100	100	100.1	100.1	100	100	100	100.1
+K3	Hovedgruppe	Undergruppe																	
+K3	Allment	Annet allment inkl. avklaring/prosedyrer	0.7	0.8	0.7	0.7	0.8	0.8	0.8	0.7	0.7	0.6	1	0.8	0.7	0.7	0.7	0.7	0.7
+K3	Allment	Infeksjonssykdommer	0.4	0.5	0.5	0.5	0.5	0.4	0.5	0.4	0.4	0.4	0.3	0.3	0.5	0.4	0.4	0.4	0.4
+K3	Allment	Skader/forgiftning/komplikasjoner	1.2	1.2	1.3	1.4	1.4	1.5	1.6	1.5	1.5	1.4	1.4	1.5	1.4	1.4	1.4	1.4	1.5
+K3	Allment	Slapphet/tretthet inkl. utmattelse etter virusinfeksjon	2.4	2.6	2.8	2.6	2.8	2.8	2.6	2.5	2.6	2.6	2.5	3.2	4	4.3	4.3	4.2	4.4
+K3	Allment	Symptomer på sykdom inkl.smerte/feber	0.7	0.7	0.8	0.7	0.7	0.7	0.6	0.6	0.6	0.6	0.6	0.6	0.6	0.6	0.6	0.6	0.7
+K3	Andre lidelser	Skader/komplikasjoner	0.6	0.5	0.5	0.5	0.5	0.5	0.5	0.5	0.5	0.5	0.5	0.5	0.4	0.4	0.4	0.4	0.4
+K3	Andre lidelser		6.2	6.1	6.3	6.4	6.2	6.6	6.6	6.6	6.4	6.4	6	5.7	5.5	5.6	5.4	5.5	5.5
+K3	Hjerte- og karsykdommer		4.5	4.5	4.6	4.4	4.2	4	4.1	3.9	3.7	3.7	3.6	3.4	3.2	3.1	2.9	3	3
+K3	Kreft		2.8	3.1	3.2	3.3	3.4	3.5	3.8	3.7	3.7	3.7	3.5	3.4	3.4	3.5	3.2	3.5	3.4
+K3	Muskel- og skjelettlidelser	Andre spesifikke sykdommer i muskel- skjelettsystemet	2.2	2.2	2.2	2.2	2.2	2.2	2.3	2.2	2.2	2.2	2.1	1.9	1.8	1.8	1.7	1.8	1.7
+K3	Muskel- og skjelettlidelser	Annet muskel- skjelett inkl. avklaringer/prosedyrer	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*
+K3	Muskel- og skjelettlidelser	Artrose	2.3	2.3	2.3	2.4	2.3	2.4	2.6	2.6	2.5	2.4	2.4	2.3	2.1	2	1.9	1.9	2
+K3	Muskel- og skjelettlidelser	Betennelse/ overbelastning i sener/ ledd/ slimposer	3.2	3.1	3	3.1	3	3	3.1	3.1	3	3	3	2.8	2.4	2.5	2.5	2.4	2.3
+K3	Muskel- og skjelettlidelser	Brudd og skade	5.9	6.1	6.1	6.4	6.2	6.1	6.5	6.5	6.7	6.3	6.1	5.9	5.6	5.4	5.1	5.2	5.2
+K3	Muskel- og skjelettlidelser	Nakke/ skulderlidelser	9	8.9	8.6	8.6	8.5	8.5	8.1	7.9	7.8	7.3	7.4	6.9	6.2	6.4	6.3	6.1	6.1
+K3	Muskel- og skjelettlidelser	Plager i bryst/kjeve/armer/hånd	1.1	1.2	1.2	1.2	1.2	1.1	1.1	1.1	1	1.1	1.1	1.2	1.2	1.3	1.3	1.4	1.4
+K3	Muskel- og skjelettlidelser	Plager i hofte/knær/ben/fot	3.1	3.1	3.3	3.4	3.4	3.3	3	2.9	3	3.1	3.2	3.5	3.4	3.6	3.7	4	4
+K3	Muskel- og skjelettlidelser	Revmatiske lidelser, inkl. leddgikt	0.9	0.9	0.9	0.8	0.8	0.9	0.9	0.9	0.8	0.8	0.7	0.6	0.6	0.6	0.5	0.5	0.5
+K3	Muskel- og skjelettlidelser	Rygglidelser	11.2	10.4	10.3	10.3	10.3	10	9.8	9.5	9.5	9.4	9.7	9.3	8.6	9.1	8.8	9	8.6
+K3	Muskel- og skjelettlidelser	Smerter og plager i muskler/ledd inkl. fibromyalgi	2.6	2.6	2.5	2.5	2.4	2.4	2.3	2.4	2.4	2.3	2.2	2.3	2	1.9	1.9	1.9	1.8
+K3	Psykiske lidelser	Andre psykiske plager	1.8	1.8	1.8	1.6	1.8	1.9	2	1.7	1.7	1.7	1.6	1.7	1.9	2.2	2.2	2.3	2.4
+K3	Psykiske lidelser	Andre spesifikke psykiske sykdommer inkl. adhd/autisme	0.8	0.7	0.7	0.7	0.6	0.6	0.7	0.7	0.7	0.8	0.7	0.8	0.9	0.9	1	1.1	1.1
+K3	Psykiske lidelser	Angst-, tvangs- og stresslidelser	1.4	1.4	1.4	1.4	1.4	1.4	1.6	1.7	1.9	2.2	2.2	2.2	2.3	2.5	2.5	2.5	2.6
+K3	Psykiske lidelser	Depresjon/bipolar lidelse	6.8	6.5	6.1	6.2	6	5.9	6.6	7	7.3	7.6	7.5	6.8	6.6	6.8	6.4	6.1	6.1
+K3	Psykiske lidelser	Hukommelsesforstyrrelse/demens	*	*	*	*	*	0.2	0.2	0.2	0.2	0.2	0.2	0.2	0.3	0.3	0.3	0.3	0.3
+K3	Psykiske lidelser	Misbruk av alkohol/narkotika/legemidler	0.3	0.2	0.3	0.3	0.2	0.2	0.2	0.3	0.3	0.3	0.3	0.2	0.3	0.3	0.3	0.3	0.3
+K3	Psykiske lidelser	Psykiske symptomer/ utbrenthet/ reaksjon på belastende hendelser	7.2	7.8	7.8	8.1	8.5	8.4	7.5	7.6	7.9	8.1	7.7	8.7	9.3	11.2	12.3	12.5	12.8
+K3	Psykiske lidelser	Psykose/schizofreni	*	*	*	*	*	*	*	*	*	0.2	*	*	0.2	*	*	0.2	*
+K3	Psykiske lidelser	Søvnforstyrrelse	0.5	0.6	0.6	0.7	0.7	0.7	0.8	0.8	0.8	0.9	0.8	0.9	0.8	0.9	0.9	1	1.1
+K3	Svangerskapssykdommer		5.5	5.2	5.1	5.1	4.8	4.9	4.7	5	5.2	5	4.6	4.8	4.3	4.6	4.6	5	5.1
+K3	Sykdommer i fordøyelsesorganene		4.1	4.2	4.4	4.5	4.7	4.5	4.5	4.5	4.5	4.5	4	3.8	4	4.1	4.1	4.1	4.1
+K3	Sykdommer i luftveiene	Andre lidelser i luftveiene	1.7	1.7	1.7	1.6	1.6	1.6	1.5	1.5	1.5	1.5	2.5	1.7	1.4	1.2	1.3	1.1	1.1
+K3	Sykdommer i luftveiene	Luftveisinfeksjoner	3.6	3.8	3.7	3.1	3.3	3.3	3.4	3.4	3.2	3.4	4.8	6.2	8.8	4.7	5.3	3.7	3.3
+K3	Sykdommer i nervesystemet	Andre lidelser i nervesystemet	2.7	2.8	2.8	2.9	2.9	2.9	3	3.1	3	3	2.9	2.9	2.7	2.7	2.7	2.7	2.7
+K3	Sykdommer i nervesystemet	Migrene/ hodepine	1.5	1.5	1.6	1.6	1.7	1.7	1.8	1.8	1.9	1.9	2	2.2	2	2.2	2.3	2.5	2.7
+K3	Sykdommer i nervesystemet	Skader i hode/ nervesystem	0.4	0.4	0.5	0.5	0.5	0.5	0.5	0.6	0.7	0.7	0.7	0.6	0.6	0.6	0.6	0.7	0.7
+K3	Ukjent		0.3	0.4	0.3	0.3	0.4	0.2	0.2	0.2	0.2	0.2	*	0.2	*	*	*	*	*
+K3	Kvinner		99.8	99.7	99.9	100.3	99.7	100	100.1	100	99.9	99.7	100.1	100.3	99.9	100	100	99.6	99.8
+K3	Hovedgruppe	Undergruppe																	
+K3	Allment	Annet allment inkl. avklaring/prosedyrer	0.7	0.7	0.7	0.7	0.8	0.8	0.8	0.7	0.7	0.6	0.9	0.8	0.6	0.6	0.6	0.7	0.6
+K3	Allment	Infeksjonssykdommer	0.4	0.5	0.4	0.4	0.4	0.4	0.5	0.4	0.4	0.3	0.3	0.3	0.4	0.4	0.4	0.3	0.3
+K3	Allment	Skader/forgiftning/komplikasjoner	1	0.9	1	1.1	1.1	1.3	1.4	1.2	1.2	1.2	1.1	1.3	1.1	1.2	1.1	1.1	1.2
+K3	Allment	Slapphet/tretthet inkl. utmattelse etter virusinfeksjon	3	3.2	3.5	3.3	3.5	3.5	3.2	3.2	3.2	3.2	3.2	4.1	5.1	5.4	5.4	5.4	5.5
+K3	Allment	Symptomer på sykdom inkl.smerte/feber	0.6	0.6	0.7	0.6	0.6	0.5	0.6	0.5	0.5	0.5	0.5	0.6	0.6	0.6	0.6	0.6	0.6
+K3	Andre lidelser	Skader/komplikasjoner	0.3	0.3	0.3	0.3	0.3	0.3	0.2	0.2	0.3	0.3	0.3	0.3	0.2	0.2	0.2	0.2	0.2
+K3	Andre lidelser		6.4	6.2	6.5	6.7	6.4	6.8	6.8	6.8	6.6	6.6	6.3	5.9	5.7	5.7	5.5	5.6	5.7
+K3	Hjerte- og karsykdommer		2.6	2.7	2.7	2.7	2.5	2.4	2.5	2.5	2.3	2.4	2.2	2.1	1.9	1.9	1.8	1.8	1.8
+K3	Kreft		2.8	3.2	3.2	3.2	3.3	3.6	3.9	3.7	3.6	3.7	3.5	3.4	3.5	3.6	3.3	3.6	3.5
+K3	Muskel- og skjelettlidelser	Andre spesifikke sykdommer i muskel- skjelettsystemet	1.9	1.9	2	2	1.9	2	2.1	1.9	1.9	1.9	1.8	1.5	1.5	1.5	1.3	1.4	1.4
+K3	Muskel- og skjelettlidelser	Annet muskel- skjelett inkl. avklaringer/prosedyrer	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*
+K3	Muskel- og skjelettlidelser	Artrose	2.4	2.4	2.4	2.5	2.4	2.4	2.6	2.6	2.5	2.4	2.2	2.2	2	1.9	1.8	1.8	1.8
+K3	Muskel- og skjelettlidelser	Betennelse/ overbelastning i sener/ ledd/ slimposer	3.1	3	2.9	3.1	3	3	3.1	3.1	3	2.9	3	2.7	2.3	2.3	2.3	2.3	2.2
+K3	Muskel- og skjelettlidelser	Brudd og skade	4	4.2	4.2	4.5	4.1	4.3	4.5	4.6	4.7	4.5	4.4	4.2	3.9	3.8	3.6	3.5	3.5
+K3	Muskel- og skjelettlidelser	Nakke/ skulderlidelser	8.8	8.7	8.4	8.3	8.2	8.1	7.7	7.4	7.1	6.7	6.8	6.1	5.2	5.4	5.2	5	5
+K3	Muskel- og skjelettlidelser	Plager i bryst/kjeve/armer/hånd	1	1	1	1.1	1	1	0.9	0.9	0.9	0.9	1	1	1	1	1	1.1	1.1
+K3	Muskel- og skjelettlidelser	Plager i hofte/knær/ben/fot	2.6	2.5	2.8	2.9	3	2.8	2.5	2.6	2.6	2.7	2.8	3	2.8	3	3	3.3	3.3
+K3	Muskel- og skjelettlidelser	Revmatiske lidelser, inkl. leddgikt	0.9	0.9	0.9	0.9	0.9	0.9	1	0.9	0.9	0.8	0.8	0.7	0.7	0.6	0.6	0.6	0.6
+K3	Muskel- og skjelettlidelser	Rygglidelser	9.1	8.6	8.5	8.4	8.4	8.1	7.9	7.6	7.5	7.4	7.6	7.4	6.6	6.8	6.7	6.7	6.5
+K3	Muskel- og skjelettlidelser	Smerter og plager i muskler/ledd inkl. fibromyalgi	3.5	3.3	3.3	3.3	3.1	3.2	3	3.2	3.1	3.1	2.9	3	2.6	2.5	2.4	2.4	2.4
+K3	Psykiske lidelser	Andre psykiske plager	2	2	1.9	1.8	1.9	2.1	2.2	1.8	1.9	1.9	1.8	1.9	2.1	2.4	2.5	2.5	2.5
+K3	Psykiske lidelser	Andre spesifikke psykiske sykdommer inkl. adhd/autisme	0.8	0.8	0.7	0.7	0.6	0.6	0.7	0.7	0.7	0.8	0.7	0.8	1	1	1.1	1.1	1.2
+K3	Psykiske lidelser	Angst-, tvangs- og stresslidelser	1.4	1.4	1.4	1.5	1.5	1.5	1.8	1.9	2.1	2.4	2.5	2.5	2.6	2.9	3	2.9	3.1
+K3	Psykiske lidelser	Depresjon/bipolar lidelse	7	6.8	6.4	6.4	6.2	6.3	7	7.6	7.8	8.1	7.9	7.2	6.9	7.1	6.6	6.2	6.2
+K3	Psykiske lidelser	Hukommelsesforstyrrelse/demens	*	*	*	*	*	*	0.2	0.2	0.2	0.2	0.2	0.2	0.2	0.3	0.3	0.3	0.3
+K3	Psykiske lidelser	Misbruk av alkohol/narkotika/legemidler	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*
+K3	Psykiske lidelser	Psykiske symptomer/ utbrenthet/ reaksjon på belastende hendelser	8.3	9	9.2	9.4	9.9	9.7	8.8	9	9.2	9.4	9.2	10.2	11	13.2	14.5	14.5	14.8
+K3	Psykiske lidelser	Psykose/schizofreni	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*
+K3	Psykiske lidelser	Søvnforstyrrelse	0.5	0.6	0.6	0.7	0.7	0.8	0.8	0.8	0.8	0.9	0.8	0.9	0.8	0.9	0.9	1	1
+K3	Svangerskapssykdommer		9.9	9.2	8.9	9	8.5	8.5	8.1	8.5	8.8	8.5	8	8.1	7.5	7.8	7.8	8.6	8.6
+K3	Sykdommer i fordøyelsesorganene		3.8	4	4.1	4.2	4.3	4.2	4.2	4.2	4.2	4.2	3.9	3.6	3.7	3.8	3.8	3.9	3.8
+K3	Sykdommer i luftveiene	Andre lidelser i luftveiene	1.6	1.5	1.5	1.4	1.4	1.4	1.4	1.4	1.3	1.3	2.3	1.5	1.2	1	1.1	0.9	0.9
+K3	Sykdommer i luftveiene	Luftveisinfeksjoner	3.8	3.8	3.7	3.1	3.4	3.4	3.5	3.4	3.2	3.4	4.7	5.9	9	4.7	5.1	3.5	3.1
+K3	Sykdommer i nervesystemet	Andre lidelser i nervesystemet	2.8	2.9	2.9	3	3.1	2.9	3	3.2	3.2	3	2.9	2.9	2.7	2.7	2.7	2.6	2.7
+K3	Sykdommer i nervesystemet	Migrene/ hodepine	1.8	1.8	2	1.9	2.1	2.1	2.2	2.3	2.4	2.4	2.6	2.9	2.6	2.9	3	3.3	3.6
+K3	Sykdommer i nervesystemet	Skader i hode/ nervesystem	0.3	0.3	0.4	0.4	0.4	0.4	0.5	0.5	0.6	0.6	0.6	0.6	0.5	0.6	0.6	0.7	0.6
+K3	Ukjent		0.4	0.5	0.5	0.5	0.5	0.4	0.3	0.3	0.3	0.3	0.2	0.3	0.2	*	*	*	*
+K3	Menn		99.8	99.9	99.9	99.9	100.2	100	99.7	100.2	100	99.8	100	100.1	99.6	100	99.9	100	100
+K3	Hovedgruppe	Undergruppe																	
+K3	Allment	Annet allment inkl. avklaring/prosedyrer	0.7	0.8	0.8	0.8	0.8	0.8	0.7	0.7	0.7	0.6	1.1	0.9	0.7	0.8	0.7	0.8	0.8
+K3	Allment	Infeksjonssykdommer	0.5	0.6	0.5	0.6	0.5	0.5	0.5	0.5	0.4	0.5	0.3	0.4	0.5	0.5	0.5	0.4	0.4
+K3	Allment	Skader/forgiftning/komplikasjoner	1.5	1.6	1.6	1.7	1.7	1.8	1.9	1.9	1.8	1.7	1.7	1.8	1.7	1.7	1.7	1.8	1.8
+K3	Allment	Slapphet/tretthet inkl. utmattelse etter virusinfeksjon	1.7	1.8	1.9	1.8	1.9	1.9	1.6	1.6	1.7	1.8	1.6	2.1	2.6	2.8	2.8	2.6	2.8
+K3	Allment	Symptomer på sykdom inkl.smerte/feber	0.8	0.9	0.9	0.8	0.8	0.8	0.7	0.7	0.7	0.6	0.7	0.7	0.7	0.7	0.7	0.6	0.7
+K3	Andre lidelser	Skader/komplikasjoner	0.9	0.9	0.9	0.8	0.9	0.8	0.8	0.8	0.9	0.9	0.8	0.8	0.7	0.7	0.7	0.7	0.7
+K3	Andre lidelser		6	5.9	6	6	6	6.3	6.4	6.4	6.1	6.2	5.7	5.4	5.4	5.3	5.2	5.4	5.3
+K3	Hjerte- og karsykdommer		6.7	6.9	7.1	6.6	6.3	6.3	6.4	6	5.8	5.6	5.4	5.1	4.9	4.7	4.5	4.8	4.6
+K3	Kreft		2.8	3	3.1	3.4	3.4	3.5	3.6	3.8	3.7	3.6	3.5	3.3	3.4	3.4	3	3.3	3.3
+K3	Muskel- og skjelettlidelser	Andre spesifikke sykdommer i muskel- skjelettsystemet	2.5	2.5	2.4	2.5	2.5	2.4	2.5	2.6	2.6	2.6	2.5	2.4	2.2	2.2	2.2	2.2	2.2
+K3	Muskel- og skjelettlidelser	Annet muskel- skjelett inkl. avklaringer/prosedyrer	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*
+K3	Muskel- og skjelettlidelser	Artrose	2.3	2.2	2.2	2.2	2.2	2.3	2.5	2.7	2.6	2.5	2.6	2.4	2.2	2.2	2.1	2.2	2.2
+K3	Muskel- og skjelettlidelser	Betennelse/ overbelastning i sener/ ledd/ slimposer	3.3	3.1	3.1	3.1	3.1	3	3.1	3.2	3	3.1	3	2.9	2.4	2.7	2.7	2.6	2.5
+K3	Muskel- og skjelettlidelser	Brudd og skade	8.3	8.7	8.7	9	8.9	8.6	9.1	9.1	9.4	8.9	8.4	8.3	7.8	7.6	7.2	7.5	7.7
+K3	Muskel- og skjelettlidelser	Nakke/ skulderlidelser	9.2	9.3	8.9	9	8.9	9.1	8.7	8.6	8.8	8.2	8.4	8	7.5	7.8	7.8	7.7	7.6
+K3	Muskel- og skjelettlidelser	Plager i bryst/kjeve/armer/hånd	1.3	1.4	1.5	1.4	1.4	1.3	1.3	1.3	1.2	1.3	1.4	1.5	1.4	1.6	1.6	1.7	1.8
+K3	Muskel- og skjelettlidelser	Plager i hofte/knær/ben/fot	3.7	3.7	3.9	4.1	4.1	4	3.7	3.4	3.7	3.8	3.8	4.1	4.1	4.4	4.7	4.9	4.9
+K3	Muskel- og skjelettlidelser	Revmatiske lidelser, inkl. leddgikt	0.8	0.8	0.9	0.8	0.7	0.8	0.9	0.8	0.7	0.7	0.6	0.5	0.5	0.5	0.4	0.4	0.4
+K3	Muskel- og skjelettlidelser	Rygglidelser	13.7	12.7	12.7	12.6	12.7	12.6	12.4	12.2	12.3	12.1	12.5	12.1	11.3	12.2	11.9	12.2	11.5
+K3	Muskel- og skjelettlidelser	Smerter og plager i muskler/ledd inkl. fibromyalgi	1.6	1.6	1.5	1.5	1.3	1.4	1.2	1.3	1.3	1.2	1.3	1.2	1.1	1.1	1	1.2	1.1
+K3	Psykiske lidelser	Andre psykiske plager	1.6	1.6	1.6	1.3	1.5	1.8	1.7	1.5	1.3	1.4	1.3	1.5	1.6	1.9	1.9	2	2.2
+K3	Psykiske lidelser	Andre spesifikke psykiske sykdommer inkl. adhd/autisme	0.8	0.7	0.6	0.7	0.6	0.6	0.6	0.7	0.6	0.7	0.7	0.7	0.9	0.8	0.9	1	1
+K3	Psykiske lidelser	Angst-, tvangs- og stresslidelser	1.4	1.3	1.3	1.4	1.3	1.3	1.5	1.6	1.6	1.9	1.9	1.8	1.8	1.9	1.9	1.9	2
+K3	Psykiske lidelser	Depresjon/bipolar lidelse	6.5	6	5.8	5.8	5.7	5.5	6	6.3	6.6	6.8	7	6.4	6.2	6.5	6.1	5.9	6
+K3	Psykiske lidelser	Hukommelsesforstyrrelse/demens	*	0.2	0.2	0.2	0.2	0.2	0.2	0.3	0.2	0.3	0.2	0.3	0.3	0.3	0.3	0.3	0.3
+K3	Psykiske lidelser	Misbruk av alkohol/narkotika/legemidler	0.5	0.4	0.5	0.4	0.4	0.4	0.4	0.5	0.5	0.5	0.5	0.4	0.6	0.6	0.6	0.6	0.7
+K3	Psykiske lidelser	Psykiske symptomer/ utbrenthet/ reaksjon på belastende hendelser	5.9	6.2	6	6.5	6.6	6.6	5.7	5.7	6.1	6.2	5.7	6.5	6.9	8.4	9.2	9.6	9.9
+K3	Psykiske lidelser	Psykose/schizofreni	0.2	0.2	0.2	0.2	0.2	0.2	0.2	0.2	0.2	0.2	0.2	0.2	0.2	0.2	0.2	0.2	0.2
+K3	Psykiske lidelser	Søvnforstyrrelse	0.6	0.5	0.6	0.7	0.7	0.7	0.8	0.8	0.8	0.9	0.8	0.8	0.8	0.9	1	1	1.1
+K3	Svangerskapssykdommer		*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*	*
+K3	Sykdommer i fordøyelsesorganene		4.4	4.4	4.7	4.8	5.1	4.9	4.8	4.9	4.8	4.9	4.2	4.1	4.3	4.5	4.4	4.5	4.6
+K3	Sykdommer i luftveiene	Andre lidelser i luftveiene	1.9	1.9	1.8	1.7	1.8	1.8	1.7	1.8	1.7	1.7	2.7	1.9	1.6	1.5	1.6	1.4	1.3
+K3	Sykdommer i luftveiene	Luftveisinfeksjoner	3.4	3.6	3.6	3	3.2	3.1	3.4	3.5	3.3	3.5	4.8	6.7	8.6	4.7	5.6	3.9	3.6
+K3	Sykdommer i nervesystemet	Andre lidelser i nervesystemet	2.6	2.7	2.7	2.7	2.8	3	2.9	3	2.9	2.9	2.9	2.9	2.8	2.7	2.7	2.7	2.7
+K3	Sykdommer i nervesystemet	Migrene/ hodepine	1	1	1	1.1	1.1	1.1	1.1	1.1	1.2	1.2	1.1	1.3	1.3	1.3	1.3	1.3	1.4
+K3	Sykdommer i nervesystemet	Skader i hode/ nervesystem	0.5	0.6	0.6	0.6	0.6	0.6	0.6	0.7	0.8	0.8	0.7	0.7	0.6	0.7	0.7	0.7	0.7
+K3	Ukjent		*	0.2	*	*	0.3	*	*	*	*	*	*	*	*	0.2	*	*	*

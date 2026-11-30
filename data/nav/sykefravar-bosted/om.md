@@ -1,7 +1,7 @@
 # Legemeldt sykefravær etter bosted (SYFRA510)
 
 Kilde: Nav, https://www.nav.no/no/nav-og-samfunn/statistikk/sykefravar-statistikk/sykefravar
-Lagt inn: 2026-10-17
+Lagt inn: 2026-11-30
 
 ## Om statistikken
 

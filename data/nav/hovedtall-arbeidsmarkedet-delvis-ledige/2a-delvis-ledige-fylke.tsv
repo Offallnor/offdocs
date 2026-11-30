@@ -1,27 +1,27 @@
 # Kilde: Nav
 # Tabell: Hovedtall om arbeidsmarkedet, delvis ledige (HARB050)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/hovedtall-om-arbeidsmarkedet
-# Lagt inn: 2026-11-02
+# Lagt inn: 2026-11-30
 # Ark: 2a. Delvis ledige fylke
-# Hovedtall om arbeidsmarkedet delvis ledige. Oktober 2026
+# Hovedtall om arbeidsmarkedet delvis ledige. November 2026
 # 2a. Delvis ledige fordelt på fylke ¹
-# Oktober 2026
+# November 2026
 rad		Antall	Prosent av arbeidsstyrken	Endring fra i fjor Antall	Endring fra i fjor Prosent	Prosent av arbeidsstyrken i fjor
-I alt		23576	0.8	1059	5	0.7
-Oslo - Oslove		3751	0.9	214	6	0.9
-Rogaland		1946	0.7	218	13	0.6
-Møre og Romsdal		1042	0.7	28	3	0.7
-Nordland - Nordlánnda		842	0.7	83	11	0.6
-Østfold		1472	1	50	4	0.9
-Akershus		2958	0.8	-44	-1	0.8
-Buskerud		1084	0.8	-51	-4	0.8
-Innlandet		1435	0.8	-43	-3	0.8
-Vestfold		1194	0.9	55	5	0.9
-Telemark		859	1	31	4	1
-Agder		1342	0.8	89	7	0.8
-Vestland		2340	0.7	122	6	0.6
-Trøndelag - Trööndelage		2028	0.8	181	10	0.7
-Troms - Romsa - Tromssa		503	0.5	42	9	0.5
-Finnmark - Finnmárku - Finmarkku		462	1.2	-37	-7	1.3
-Svalbard og øvrige områder		7	*	1	17	*
-Ukjent		311	*	120	63	*
+I alt		24096	0.8	465	2	0.8
+Oslo - Oslove		3845	0.9	143	4	0.9
+Rogaland		2010	0.7	147	8	0.7
+Møre og Romsdal		1039	0.7	-2	0	0.7
+Nordland - Nordlánnda		830	0.7	36	5	0.6
+Østfold		1465	1	-43	-3	1
+Akershus		2984	0.8	-150	-5	0.8
+Buskerud		1143	0.8	-36	-3	0.8
+Innlandet		1471	0.8	-34	-2	0.8
+Vestfold		1216	1	2	0	1
+Telemark		906	1	39	4	1
+Agder		1365	0.9	58	4	0.8
+Vestland		2307	0.7	-19	-1	0.7
+Trøndelag - Trööndelage		2223	0.9	205	10	0.8
+Troms - Romsa - Tromssa		507	0.6	69	16	0.5
+Finnmark - Finnmárku - Finmarkku		453	1.1	-64	-12	1.3
+Svalbard og øvrige områder		5	*	-4	-44	*
+Ukjent		327	*	118	56	*

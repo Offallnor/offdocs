@@ -1,15 +1,14 @@
 # Kilde: Nav
-# Tabell: Legemeldt sykefravær per kvartal, tidsserie 2002–2026
+# Tabell: Legemeldt sykefravær per kvartal, tidsserie fra 2002 (SYFRA2002)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/sykefravar-statistikk/sykefravar
-# Oppdatert: 04.09.2026
-# Neste publisering: 26.11.2026
+# Lagt inn: 2026-11-30
 # Ark: Antall sykmeldte
 # Legemeldt sykefravær per kvartal
 # Antall sykmeldte
 # Merknad: *Sesongvariasjon: Det er tydelig innslag av sesongvariasjon i sykefraværet. Derfor sammenliknes sykefraværet i et kvartal best med samme kvartal i tidligere år. *Brudd i statistikken: Det er viktig å ta hensynt til følgende brudd i statistikken når man kommenterer utviklingen: - 2009: Ny næringsgruppering (SN2007) - 2015: Innføring av A - ordningen Les mer her:
 # Merknad: https://www.nav.no/no/nav-og-samfunn/statistikk/sykefravar-statistikk/sykefravar/om-statistikken-sykefravaer
 gruppe	år	1. kvartal	2. kvartal	3. kvartal	4. kvartal
-I alt	2026	503465	451027	****	****
+I alt	2026	503465	451027	437935	****
 I alt	2025	533902	452438	430794	480519
 I alt	2024	503135	459032	461934	494748
 I alt	2023	531062	439738	429449	520932
@@ -34,7 +33,7 @@ I alt	2005	375736	340733	311791	346789
 I alt	2004	393328	341471	299429	340861
 I alt	2003	402690	364826	345902	403866
 I alt	2002	406594	366070	351382	387255
-Kvinner	2026	299305	270709	****	****
+Kvinner	2026	299305	270709	258541	****
 Kvinner	2025	314593	271670	253774	284089
 Kvinner	2024	298028	275924	272227	293043
 Kvinner	2023	313645	262550	253242	306957
@@ -59,7 +58,7 @@ Kvinner	2005	219001	200219	181274	204259
 Kvinner	2004	230892	200741	173902	199456
 Kvinner	2003	234637	212361	198712	234233
 Kvinner	2002	235512	209911	199448	224637
-Menn	2026	204160	180318	****	****
+Menn	2026	204160	180318	179394	****
 Menn	2025	219309	180768	177020	196430
 Menn	2024	205107	183108	189707	201705
 Menn	2023	217417	177188	176207	213975

@@ -1,25 +1,25 @@
 # Kilde: Nav
 # Tabell: Hovedtall om arbeidsmarkedet, delvis ledige (HARB050)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/hovedtall-om-arbeidsmarkedet
-# Lagt inn: 2026-11-02
+# Lagt inn: 2026-11-30
 # Ark: 3a. Delvis ledige yrke
-# Hovedtall om arbeidsmarkedet delvis ledige. Oktober 2026
+# Hovedtall om arbeidsmarkedet delvis ledige. November 2026
 # 3a. Delvis ledige fordelt på yrke
-# Oktober 2026
+# November 2026
 rad		Antall	Prosent av arbeidsstyrken	Endring fra i fjor Antall	Endring fra i fjor Prosent	Prosent av arbeidsstyrken i fjor
-I alt		23576	0.8	1059	5	0.7
-Ledere		1191	1.1	103	9	1
-Ingeniør- og ikt-fag		1361	0.5	198	17	0.4
-Undervisning		1214	0.6	146	14	0.5
-Akademiske yrker		537	0.3	28	6	0.3
-Helse, pleie og omsorg		2307	0.5	97	4	0.5
-Barne- og ungdomsarbeid		1616	1.5	-64	-4	1.5
-Meglere og konsulenter		584	0.4	-10	-2	0.4
-Kontorarbeid		1682	0.8	136	9	0.8
-Butikk- og salgsarbeid		2485	0.9	214	9	0.8
-Jordbruk, skogbruk og fiske		285	*	-1	0	*
-Bygg og anlegg		1366	0.6	14	1	0.6
-Industriarbeid		2225	0.9	298	15	0.8
-Reiseliv og transport		2170	1.1	178	9	1
-Serviceyrker og annet arbeid		2811	1.2	-10	0	1.2
-Ingen yrkesbakgrunn eller uoppgitt		1742	*	-268	-13	*
+I alt		24096	0.8	465	2	0.8
+Ledere		1221	1.1	105	9	1
+Ingeniør- og ikt-fag		1387	0.5	197	17	0.4
+Undervisning		1221	0.6	121	11	0.5
+Akademiske yrker		504	0.3	-14	-3	0.3
+Helse, pleie og omsorg		2291	0.5	30	1	0.5
+Barne- og ungdomsarbeid		1552	1.4	-193	-11	1.6
+Meglere og konsulenter		583	0.4	-28	-5	0.5
+Kontorarbeid		1760	0.9	79	5	0.8
+Butikk- og salgsarbeid		2504	0.9	60	2	0.9
+Jordbruk, skogbruk og fiske		316	*	1	0	*
+Bygg og anlegg		1585	0.7	112	8	0.6
+Industriarbeid		2391	1	363	18	0.8
+Reiseliv og transport		2252	1.2	144	7	1.1
+Serviceyrker og annet arbeid		2865	1.2	-126	-4	1.3
+Ingen yrkesbakgrunn eller uoppgitt		1664	*	-386	-19	*

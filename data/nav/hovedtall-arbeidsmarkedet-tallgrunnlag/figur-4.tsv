@@ -1,21 +1,21 @@
 # Kilde: Nav
 # Tabell: Tallgrunnlag for Arbeidsmarkedet nå
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/hovedtall-om-arbeidsmarkedet
-# Lagt inn: 2026-11-02
+# Lagt inn: 2026-11-30
 # Ark: Figur 4
-rad	Prosentvis endring			Figur 4. Prosentvis endring i antall personer registrert som helt ledige og arbeidssøkere på tiltak hos Nav. Etter yrkesbakgrunn.
-Bygg og anlegg	-0.1			
-Jordbruk, skogbruk og fiske	-0.07			
-Ingen yrkesbakgrunn eller uoppgitt	-0.04			
-Barne- og ungdomsarbeid	-0.02			
-Helse, pleie og omsorg	0			
-Serviceyrker og annet arbeid	0.01			
-Undervisning	0.01			
-Kontorarbeid	0.02			
-Butikk- og salgsarbeid	0.03			
-Industriarbeid	0.03			
-Meglere og konsulenter	0.03			
-Reiseliv og transport	0.04			
-Ledere	0.05			
-Akademiske yrker	0.06			
-Ingeniør- og ikt-fag	0.18			
+rad	Helt ledige	Arbeidssøkere på tiltak	Bruttoledighet		Figur 4. Antall personer registrert som helt arbeidsledige og arbeidssøkere på tiltak hos Nav. Etter yrkesbakgrunn.
+Jordbruk, skogbruk og fiske	892	171	1063		
+Akademiske yrker	1333	286	1619		
+Meglere og konsulenter	2002	333	2335		
+Undervisning	1889	448	2337		
+Barne- og ungdomsarbeid	2125	762	2887		
+Ledere	2871	335	3206		
+Helse, pleie og omsorg	3742	939	4681		
+Ingeniør- og ikt-fag	4524	825	5349		
+Kontorarbeid	4434	1121	5555		
+Industriarbeid	5508	1015	6523		
+Bygg og anlegg	5943	690	6633		
+Reiseliv og transport	5739	1200	6939		
+Butikk- og salgsarbeid	5440	1534	6974		
+Serviceyrker og annet arbeid	5836	1580	7416		
+Ingen yrkesbakgrunn eller uoppgitt	6800	2634	9434		

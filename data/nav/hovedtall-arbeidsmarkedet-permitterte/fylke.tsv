@@ -1,27 +1,27 @@
 # Kilde: Nav
 # Tabell: Hovedtall om arbeidsmarkedet, permitterte (HARB013)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/hovedtall-om-arbeidsmarkedet
-# Lagt inn: 2026-11-02
+# Lagt inn: 2026-11-30
 # Ark: Fylke
-# Hovedtall om arbeidsmarkedet permitterte. Oktober 2026
+# Hovedtall om arbeidsmarkedet permitterte. November 2026
 # Søkt eller vedtatt dagpenger under permittering
-# Oktober 2026
+# November 2026
 rad		Antall permitterte	Permitterte som andel av arbeidsstyrken
-I alt		5304	0.175553
-03 Oslo - Oslove		712	0.171637
-11 Rogaland		519	0.192418
-15 Møre og Romsdal		273	0.194318
-18 Nordland - Nordlánnda		259	0.209438
-31 Østfold		271	0.178852
-32 Akershus		598	0.15178
-33 Buskerud		249	0.178946
-34 Innlandet		234	0.124818
-39 Vestfold		207	0.161907
-40 Telemark		158	0.182042
-42 Agder		231	0.144373
-46 Vestland		543	0.155268
-50 Trøndelag - Trööndelage		440	0.172385
-55 Troms - Romsa - Tromssa		179	0.194915
-56 Finnmark - Finnmárku - Finmarkku		288	0.724037
+I alt		6064	0.200707
+03 Oslo - Oslove		770	0.185619
+11 Rogaland		536	0.198721
+15 Møre og Romsdal		326	0.232043
+18 Nordland - Nordlánnda		310	0.250679
+31 Østfold		276	0.182152
+32 Akershus		650	0.164978
+33 Buskerud		306	0.21991
+34 Innlandet		315	0.168024
+39 Vestfold		263	0.205708
+40 Telemark		176	0.202781
+42 Agder		242	0.151248
+46 Vestland		615	0.175856
+50 Trøndelag - Trööndelage		645	0.252701
+55 Troms - Romsa - Tromssa		194	0.211248
+56 Finnmark - Finnmárku - Finmarkku		278	0.698896
 97 Svalbard og øvrige områder		*	*
-Ukjent		143	*
+Ukjent		161	*

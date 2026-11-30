@@ -1,8 +1,8 @@
 # Kilde: Nav
 # Tabell: Helt ledige etter fylke og kommune, én fil per måned fra oktober 2026 (HL301)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/hovedtall-om-arbeidsmarkedet
-# Lagt inn: 2026-11-03
-# Perioder: 2026-10
+# Lagt inn: 2026-11-30
+# Perioder: 2026-10 2026-11
 # Ark: Helt ledige fylke og kommune
 maaned	Fylkenr	Fylkenavn	Kommunenr	Kommunenavn	Antall helt ledige	Helt ledige i prosent av arbeidsstyrken
 2026-10	00	Norge	00	Norge	59142	2
@@ -382,3 +382,380 @@ maaned	Fylkenr	Fylkenavn	Kommunenr	Kommunenavn	Antall helt ledige	Helt ledige i 
 2026-10	97	Svalbard og øvrige områder	97	Svalbard og øvrige områder	20	*
 2026-10	Ukjent	Ukjent	Ukjent	Ukjent	18	*
 2026-10	Ukjent	Ukjent	Ukjent	Ukjent	18	*
+2026-11	00	Norge	00	Norge	59078	2
+2026-11	03	Oslo - Oslove	0301	Oslo - Oslove	10687	2.6
+2026-11	03	Oslo - Oslove	03	Oslo - Oslove	10687	2.6
+2026-11	11	Rogaland	1101	Eigersund	192	2.4
+2026-11	11	Rogaland	1103	Stavanger	1813	2.2
+2026-11	11	Rogaland	1106	Haugesund	425	2.1
+2026-11	11	Rogaland	1108	Sandnes	987	2.2
+2026-11	11	Rogaland	1111	Sokndal	27	1.7
+2026-11	11	Rogaland	1112	Lund	14	0.9
+2026-11	11	Rogaland	1114	Bjerkreim	15	0.9
+2026-11	11	Rogaland	1119	Hå	129	1.2
+2026-11	11	Rogaland	1120	Klepp	167	1.4
+2026-11	11	Rogaland	1121	Time	143	1.3
+2026-11	11	Rogaland	1122	Gjesdal	119	1.7
+2026-11	11	Rogaland	1124	Sola	282	1.8
+2026-11	11	Rogaland	1127	Randaberg	92	1.5
+2026-11	11	Rogaland	1130	Strand	90	1.3
+2026-11	11	Rogaland	1133	Hjelmeland	17	1.2
+2026-11	11	Rogaland	1134	Suldal	18	0.9
+2026-11	11	Rogaland	1135	Sauda	27	1.2
+2026-11	11	Rogaland	1144	Kvitsøy	5	1.6
+2026-11	11	Rogaland	1145	Bokn	8	1.6
+2026-11	11	Rogaland	1146	Tysvær	53	0.9
+2026-11	11	Rogaland	1149	Karmøy	419	1.9
+2026-11	11	Rogaland	1151	Utsira	*	*
+2026-11	11	Rogaland	1160	Vindafjord	61	1.2
+2026-11	11	Rogaland	11	Rogaland	5105	1.9
+2026-11	15	Møre og Romsdal	1505	Kristiansund	225	1.9
+2026-11	15	Møre og Romsdal	1506	Molde	280	1.6
+2026-11	15	Møre og Romsdal	1508	Ålesund	547	1.7
+2026-11	15	Møre og Romsdal	1511	Vanylven	17	1.2
+2026-11	15	Møre og Romsdal	1514	Sande	19	1.6
+2026-11	15	Møre og Romsdal	1515	Herøy (Møre og Romsdal)	90	2
+2026-11	15	Møre og Romsdal	1516	Ulstein	64	1.4
+2026-11	15	Møre og Romsdal	1517	Hareid	69	2.7
+2026-11	15	Møre og Romsdal	1520	Ørsta	97	1.7
+2026-11	15	Møre og Romsdal	1525	Stranda	41	1.8
+2026-11	15	Møre og Romsdal	1528	Sykkylven	56	1.4
+2026-11	15	Møre og Romsdal	1531	Sula	67	1.3
+2026-11	15	Møre og Romsdal	1532	Giske	54	1.2
+2026-11	15	Møre og Romsdal	1535	Vestnes	57	1.6
+2026-11	15	Møre og Romsdal	1539	Rauma	42	1.2
+2026-11	15	Møre og Romsdal	1547	Aukra	21	1.1
+2026-11	15	Møre og Romsdal	1554	Averøy	64	2.1
+2026-11	15	Møre og Romsdal	1557	Gjemnes	31	2.2
+2026-11	15	Møre og Romsdal	1560	Tingvoll	24	1.6
+2026-11	15	Møre og Romsdal	1563	Sunndal	60	1.7
+2026-11	15	Møre og Romsdal	1566	Surnadal	34	1.1
+2026-11	15	Møre og Romsdal	1573	Smøla	16	1.5
+2026-11	15	Møre og Romsdal	1576	Aure	20	1.2
+2026-11	15	Møre og Romsdal	1577	Volda	106	1.9
+2026-11	15	Møre og Romsdal	1578	Fjord	18	1.4
+2026-11	15	Møre og Romsdal	1579	Hustadvika	101	1.4
+2026-11	15	Møre og Romsdal	1580	Haram	82	1.7
+2026-11	15	Møre og Romsdal	15	Møre og Romsdal	2302	1.6
+2026-11	18	Nordland - Nordlánnda	1804	Bodø	369	1.3
+2026-11	18	Nordland - Nordlánnda	1806	Narvik	118	1.1
+2026-11	18	Nordland - Nordlánnda	1811	Bindal	21	3.5
+2026-11	18	Nordland - Nordlánnda	1812	Sømna	11	1.1
+2026-11	18	Nordland - Nordlánnda	1813	Brønnøy	47	1.2
+2026-11	18	Nordland - Nordlánnda	1815	Vega	13	2.2
+2026-11	18	Nordland - Nordlánnda	1816	Vevelstad	6	2.8
+2026-11	18	Nordland - Nordlánnda	1818	Herøy (Nordland)	16	1.8
+2026-11	18	Nordland - Nordlánnda	1820	Alstahaug	61	1.6
+2026-11	18	Nordland - Nordlánnda	1822	Leirfjord	37	3.4
+2026-11	18	Nordland - Nordlánnda	1824	Vefsn	84	1.2
+2026-11	18	Nordland - Nordlánnda	1825	Grane	7	1
+2026-11	18	Nordland - Nordlánnda	1826	Aarborte - Hattfjelldal	16	2.6
+2026-11	18	Nordland - Nordlánnda	1827	Dønna	13	2
+2026-11	18	Nordland - Nordlánnda	1828	Nesna	14	1.7
+2026-11	18	Nordland - Nordlánnda	1832	Hemnes	36	1.8
+2026-11	18	Nordland - Nordlánnda	1833	Rana - Raane	187	1.4
+2026-11	18	Nordland - Nordlánnda	1834	Lurøy	20	2
+2026-11	18	Nordland - Nordlánnda	1835	Træna	7	2.9
+2026-11	18	Nordland - Nordlánnda	1836	Rødøy	12	2.2
+2026-11	18	Nordland - Nordlánnda	1837	Meløy	39	1.3
+2026-11	18	Nordland - Nordlánnda	1838	Gildeskål	30	3.1
+2026-11	18	Nordland - Nordlánnda	1839	Beiarn	16	3.5
+2026-11	18	Nordland - Nordlánnda	1840	Saltdal	36	1.6
+2026-11	18	Nordland - Nordlánnda	1841	Fauske - Fuossko	57	1.2
+2026-11	18	Nordland - Nordlánnda	1845	Sørfold - Fuolldá	9	1.1
+2026-11	18	Nordland - Nordlánnda	1848	Steigen	13	0.9
+2026-11	18	Nordland - Nordlánnda	1851	Lødingen	13	1.5
+2026-11	18	Nordland - Nordlánnda	1853	Evenes - Evenášši	8	1.2
+2026-11	18	Nordland - Nordlánnda	1856	Røst	12	4.6
+2026-11	18	Nordland - Nordlánnda	1857	Værøy	9	2.7
+2026-11	18	Nordland - Nordlánnda	1859	Flakstad	24	3.9
+2026-11	18	Nordland - Nordlánnda	1860	Vestvågøy	103	1.7
+2026-11	18	Nordland - Nordlánnda	1865	Vågan	133	2.6
+2026-11	18	Nordland - Nordlánnda	1866	Hadsel	54	1.3
+2026-11	18	Nordland - Nordlánnda	1867	Bø	14	1.2
+2026-11	18	Nordland - Nordlánnda	1868	Øksnes	74	3.3
+2026-11	18	Nordland - Nordlánnda	1870	Sortland - Suortá	62	1.1
+2026-11	18	Nordland - Nordlánnda	1871	Andøy	28	1.2
+2026-11	18	Nordland - Nordlánnda	1874	Moskenes	28	5.5
+2026-11	18	Nordland - Nordlánnda	1875	Hábmer - Hamarøy	37	2.8
+2026-11	18	Nordland - Nordlánnda	18	Nordland - Nordlánnda	1894	1.5
+2026-11	31	Østfold	3101	Halden	384	2.6
+2026-11	31	Østfold	3103	Moss	692	2.7
+2026-11	31	Østfold	3105	Sarpsborg	849	3
+2026-11	31	Østfold	3107	Fredrikstad	1163	2.8
+2026-11	31	Østfold	3110	Hvaler	49	2.3
+2026-11	31	Østfold	3112	Råde	82	2.1
+2026-11	31	Østfold	3114	Våler (Østfold)	54	1.7
+2026-11	31	Østfold	3116	Skiptvet	36	1.8
+2026-11	31	Østfold	3118	Indre Østfold	504	2.2
+2026-11	31	Østfold	3120	Rakkestad	79	1.9
+2026-11	31	Østfold	3122	Marker	23	1.4
+2026-11	31	Østfold	3124	Aremark	7	1.1
+2026-11	31	Østfold	31	Østfold	3922	2.6
+2026-11	32	Akershus	3201	Bærum	1413	2
+2026-11	32	Akershus	3203	Asker	1024	1.9
+2026-11	32	Akershus	3205	Lillestrøm	1265	2.4
+2026-11	32	Akershus	3207	Nordre Follo	804	2.4
+2026-11	32	Akershus	3209	Ullensaker	792	3.2
+2026-11	32	Akershus	3212	Nesodden	235	2.2
+2026-11	32	Akershus	3214	Frogn	196	2.3
+2026-11	32	Akershus	3216	Vestby	178	1.7
+2026-11	32	Akershus	3218	Ås	350	2.9
+2026-11	32	Akershus	3220	Enebakk	154	2.5
+2026-11	32	Akershus	3222	Lørenskog	844	3.1
+2026-11	32	Akershus	3224	Rælingen	211	1.9
+2026-11	32	Akershus	3226	Aurskog-Høland	172	1.9
+2026-11	32	Akershus	3228	Nes	281	2.2
+2026-11	32	Akershus	3230	Gjerdrum	85	2.1
+2026-11	32	Akershus	3232	Nittedal	283	2
+2026-11	32	Akershus	3234	Lunner	97	2
+2026-11	32	Akershus	3236	Jevnaker	70	2
+2026-11	32	Akershus	3238	Nannestad	199	2.2
+2026-11	32	Akershus	3240	Eidsvoll	351	2.4
+2026-11	32	Akershus	3242	Hurdal	29	2
+2026-11	32	Akershus	32	Akershus	9033	2.3
+2026-11	33	Buskerud	3301	Drammen	1416	2.6
+2026-11	33	Buskerud	3303	Kongsberg	248	1.6
+2026-11	33	Buskerud	3305	Ringerike	313	2
+2026-11	33	Buskerud	3310	Hole	96	2.6
+2026-11	33	Buskerud	3312	Lier	292	1.9
+2026-11	33	Buskerud	3314	Øvre Eiker	179	1.7
+2026-11	33	Buskerud	3316	Modum	141	2
+2026-11	33	Buskerud	3318	Krødsherad	33	2.8
+2026-11	33	Buskerud	3320	Flå	5	0.9
+2026-11	33	Buskerud	3322	Nesbyen	18	1.1
+2026-11	33	Buskerud	3324	Gol	33	1.2
+2026-11	33	Buskerud	3326	Hemsedal	36	2.3
+2026-11	33	Buskerud	3328	Ål	25	1
+2026-11	33	Buskerud	3330	Hol	42	1.7
+2026-11	33	Buskerud	3332	Sigdal	32	1.7
+2026-11	33	Buskerud	3334	Flesberg	20	1.4
+2026-11	33	Buskerud	3336	Rollag	12	1.6
+2026-11	33	Buskerud	3338	Nore og Uvdal	21	1.6
+2026-11	33	Buskerud	33	Buskerud	2962	2.1
+2026-11	34	Innlandet	3401	Kongsvinger	187	2.3
+2026-11	34	Innlandet	3403	Hamar	323	1.9
+2026-11	34	Innlandet	3405	Lillehammer	154	1
+2026-11	34	Innlandet	3407	Gjøvik	318	2
+2026-11	34	Innlandet	3411	Ringsaker	276	1.5
+2026-11	34	Innlandet	3412	Løten	73	1.9
+2026-11	34	Innlandet	3413	Stange	169	1.6
+2026-11	34	Innlandet	3414	Nord-Odal	37	1.6
+2026-11	34	Innlandet	3415	Sør-Odal	85	2.1
+2026-11	34	Innlandet	3416	Eidskog	56	2.1
+2026-11	34	Innlandet	3417	Grue	44	2.3
+2026-11	34	Innlandet	3418	Åsnes	54	1.7
+2026-11	34	Innlandet	3419	Våler (Innlandet)	41	2.5
+2026-11	34	Innlandet	3420	Elverum	195	1.8
+2026-11	34	Innlandet	3421	Trysil	111	3.5
+2026-11	34	Innlandet	3422	Åmot	37	1.8
+2026-11	34	Innlandet	3423	Stor-Elvdal	10	1
+2026-11	34	Innlandet	3424	Rendalen	11	1.3
+2026-11	34	Innlandet	3425	Engerdal	18	3
+2026-11	34	Innlandet	3426	Tolga	17	2
+2026-11	34	Innlandet	3427	Tynset	29	0.9
+2026-11	34	Innlandet	3428	Alvdal	11	0.8
+2026-11	34	Innlandet	3429	Folldal	10	1.3
+2026-11	34	Innlandet	3430	Os	20	2
+2026-11	34	Innlandet	3431	Dovre	11	0.9
+2026-11	34	Innlandet	3432	Lesja	11	1.1
+2026-11	34	Innlandet	3433	Skjåk	13	1.2
+2026-11	34	Innlandet	3434	Lom	8	0.7
+2026-11	34	Innlandet	3435	Vågå	16	0.9
+2026-11	34	Innlandet	3436	Nord-Fron	40	1.4
+2026-11	34	Innlandet	3437	Sel	49	1.8
+2026-11	34	Innlandet	3438	Sør-Fron	23	1.5
+2026-11	34	Innlandet	3439	Ringebu	20	0.9
+2026-11	34	Innlandet	3440	Øyer	33	1.3
+2026-11	34	Innlandet	3441	Gausdal	36	1.1
+2026-11	34	Innlandet	3442	Østre Toten	119	1.6
+2026-11	34	Innlandet	3443	Vestre Toten	126	1.8
+2026-11	34	Innlandet	3446	Gran	118	1.7
+2026-11	34	Innlandet	3447	Søndre Land	61	2.4
+2026-11	34	Innlandet	3448	Nordre Land	54	1.7
+2026-11	34	Innlandet	3449	Sør-Aurdal	20	1.4
+2026-11	34	Innlandet	3450	Etnedal	12	1.9
+2026-11	34	Innlandet	3451	Nord-Aurdal	40	1.2
+2026-11	34	Innlandet	3452	Vestre Slidre	16	1.3
+2026-11	34	Innlandet	3453	Øystre Slidre	25	1.4
+2026-11	34	Innlandet	3454	Vang	15	1.7
+2026-11	34	Innlandet	34	Innlandet	3152	1.7
+2026-11	39	Vestfold	3901	Horten	377	2.8
+2026-11	39	Vestfold	3903	Holmestrand	273	2
+2026-11	39	Vestfold	3905	Tønsberg	720	2.3
+2026-11	39	Vestfold	3907	Sandefjord	733	2.2
+2026-11	39	Vestfold	3909	Larvik	427	1.8
+2026-11	39	Vestfold	3911	Færder	272	2.1
+2026-11	39	Vestfold	39	Vestfold	2802	2.2
+2026-11	40	Telemark	4001	Porsgrunn	482	2.6
+2026-11	40	Telemark	4003	Skien	590	2.1
+2026-11	40	Telemark	4005	Notodden	151	2.3
+2026-11	40	Telemark	4010	Siljan	16	1.3
+2026-11	40	Telemark	4012	Bamble	140	2
+2026-11	40	Telemark	4014	Kragerø	101	2.1
+2026-11	40	Telemark	4016	Drangedal	42	2.2
+2026-11	40	Telemark	4018	Nome	61	2
+2026-11	40	Telemark	4020	Midt-Telemark	135	2.5
+2026-11	40	Telemark	4022	Seljord	28	1.9
+2026-11	40	Telemark	4024	Hjartdal	14	1.7
+2026-11	40	Telemark	4026	Tinn	37	1.3
+2026-11	40	Telemark	4028	Kviteseid	16	1.3
+2026-11	40	Telemark	4030	Nissedal	10	1.4
+2026-11	40	Telemark	4032	Fyresdal	11	1.6
+2026-11	40	Telemark	4034	Tokke	13	1.1
+2026-11	40	Telemark	4036	Vinje	38	1.9
+2026-11	40	Telemark	40	Telemark	1885	2.2
+2026-11	42	Agder	4201	Risør	68	2.3
+2026-11	42	Agder	4202	Grimstad	229	1.8
+2026-11	42	Agder	4203	Arendal	462	2.1
+2026-11	42	Agder	4204	Kristiansand	1236	2.1
+2026-11	42	Agder	4205	Lindesnes	183	1.6
+2026-11	42	Agder	4206	Farsund	63	1.3
+2026-11	42	Agder	4207	Flekkefjord	73	1.6
+2026-11	42	Agder	4211	Gjerstad	27	2.3
+2026-11	42	Agder	4212	Vegårshei	20	1.8
+2026-11	42	Agder	4213	Tvedestrand	73	2.4
+2026-11	42	Agder	4214	Froland	33	1.1
+2026-11	42	Agder	4215	Lillesand	116	2
+2026-11	42	Agder	4216	Birkenes	40	1.5
+2026-11	42	Agder	4217	Åmli	8	1
+2026-11	42	Agder	4218	Iveland	6	0.9
+2026-11	42	Agder	4219	Evje og Hornnes	18	1
+2026-11	42	Agder	4220	Bygland	14	2.5
+2026-11	42	Agder	4221	Valle	9	1.4
+2026-11	42	Agder	4222	Bykle	13	2.2
+2026-11	42	Agder	4223	Vennesla	128	1.6
+2026-11	42	Agder	4224	Åseral	*	*
+2026-11	42	Agder	4225	Lyngdal	67	1.2
+2026-11	42	Agder	4226	Hægebostad	9	0.9
+2026-11	42	Agder	4227	Kvinesdal	47	1.5
+2026-11	42	Agder	4228	Sirdal	18	1.7
+2026-11	42	Agder	42	Agder	2963	1.9
+2026-11	46	Vestland	4601	Bergen	2917	1.8
+2026-11	46	Vestland	4602	Kinn	159	1.7
+2026-11	46	Vestland	4611	Etne	25	1.2
+2026-11	46	Vestland	4612	Sveio	30	1
+2026-11	46	Vestland	4613	Bømlo	92	1.4
+2026-11	46	Vestland	4614	Stord	116	1.2
+2026-11	46	Vestland	4615	Fitjar	17	1
+2026-11	46	Vestland	4616	Tysnes	19	1.4
+2026-11	46	Vestland	4617	Kvinnherad	66	1
+2026-11	46	Vestland	4618	Ullensvang	114	2
+2026-11	46	Vestland	4619	Eidfjord	14	2.7
+2026-11	46	Vestland	4620	Ulvik	11	2.1
+2026-11	46	Vestland	4621	Voss	117	1.4
+2026-11	46	Vestland	4622	Kvam	47	1.1
+2026-11	46	Vestland	4623	Samnanger	13	1.1
+2026-11	46	Vestland	4624	Bjørnafjorden	161	1.2
+2026-11	46	Vestland	4625	Austevoll	46	1.6
+2026-11	46	Vestland	4626	Øygarden	375	1.8
+2026-11	46	Vestland	4627	Askøy	239	1.5
+2026-11	46	Vestland	4628	Vaksdal	33	1.8
+2026-11	46	Vestland	4629	Modalen	4	2.1
+2026-11	46	Vestland	4630	Osterøy	35	0.8
+2026-11	46	Vestland	4631	Alver	168	1.1
+2026-11	46	Vestland	4632	Austrheim	13	0.9
+2026-11	46	Vestland	4633	Fedje	6	2.5
+2026-11	46	Vestland	4634	Masfjorden	9	1.1
+2026-11	46	Vestland	4635	Gulen	11	0.9
+2026-11	46	Vestland	4636	Solund	*	*
+2026-11	46	Vestland	4637	Hyllestad	5	0.8
+2026-11	46	Vestland	4638	Høyanger	33	1.7
+2026-11	46	Vestland	4639	Vik	19	1.4
+2026-11	46	Vestland	4640	Sogndal	90	1.3
+2026-11	46	Vestland	4641	Aurland	23	2.2
+2026-11	46	Vestland	4642	Lærdal	9	0.8
+2026-11	46	Vestland	4643	Årdal	49	1.9
+2026-11	46	Vestland	4644	Luster	59	2.1
+2026-11	46	Vestland	4645	Askvoll	16	1.1
+2026-11	46	Vestland	4646	Fjaler	13	0.9
+2026-11	46	Vestland	4647	Sunnfjord	138	1.1
+2026-11	46	Vestland	4648	Bremanger	26	1.5
+2026-11	46	Vestland	4649	Stad	46	0.9
+2026-11	46	Vestland	4650	Gloppen	41	1.3
+2026-11	46	Vestland	4651	Stryn	56	1.4
+2026-11	46	Vestland	46	Vestland	5482	1.6
+2026-11	50	Trøndelag - Trööndelage	5001	Trondheim - Tråante	2427	2
+2026-11	50	Trøndelag - Trööndelage	5006	Steinkjer - Stïentje	290	2.5
+2026-11	50	Trøndelag - Trööndelage	5007	Namsos - Nåavmesjenjaelmie	112	1.5
+2026-11	50	Trøndelag - Trööndelage	5014	Frøya	52	1.7
+2026-11	50	Trøndelag - Trööndelage	5020	Osen	7	1.7
+2026-11	50	Trøndelag - Trööndelage	5021	Oppdal	42	1.1
+2026-11	50	Trøndelag - Trööndelage	5022	Rennebu	25	2.1
+2026-11	50	Trøndelag - Trööndelage	5025	Røros - Rossen	41	1.4
+2026-11	50	Trøndelag - Trööndelage	5026	Holtålen	7	0.7
+2026-11	50	Trøndelag - Trööndelage	5027	Midtre Gauldal	37	1.2
+2026-11	50	Trøndelag - Trööndelage	5028	Melhus	173	1.8
+2026-11	50	Trøndelag - Trööndelage	5029	Skaun	89	2
+2026-11	50	Trøndelag - Trööndelage	5031	Malvik	160	2
+2026-11	50	Trøndelag - Trööndelage	5032	Selbu	15	0.7
+2026-11	50	Trøndelag - Trööndelage	5033	Tydal	4	1.1
+2026-11	50	Trøndelag - Trööndelage	5034	Meråker	36	3.3
+2026-11	50	Trøndelag - Trööndelage	5035	Stjørdal	248	2
+2026-11	50	Trøndelag - Trööndelage	5036	Frosta	21	1.6
+2026-11	50	Trøndelag - Trööndelage	5037	Levanger - Levangke	155	1.5
+2026-11	50	Trøndelag - Trööndelage	5038	Verdal	193	2.5
+2026-11	50	Trøndelag - Trööndelage	5041	Snåase - Snåsa	10	1
+2026-11	50	Trøndelag - Trööndelage	5042	Lierne	8	1.2
+2026-11	50	Trøndelag - Trööndelage	5043	Raarvihke - Røyrvik	6	2.8
+2026-11	50	Trøndelag - Trööndelage	5044	Namsskogan	17	4.4
+2026-11	50	Trøndelag - Trööndelage	5045	Grong	22	2.1
+2026-11	50	Trøndelag - Trööndelage	5046	Høylandet	16	2.4
+2026-11	50	Trøndelag - Trööndelage	5047	Overhalla	24	1.2
+2026-11	50	Trøndelag - Trööndelage	5049	Flatanger	10	1.7
+2026-11	50	Trøndelag - Trööndelage	5052	Leka	6	2.2
+2026-11	50	Trøndelag - Trööndelage	5053	Inderøy	73	2.1
+2026-11	50	Trøndelag - Trööndelage	5054	Indre Fosen	103	2.1
+2026-11	50	Trøndelag - Trööndelage	5055	Heim	56	1.9
+2026-11	50	Trøndelag - Trööndelage	5056	Hitra	80	2.7
+2026-11	50	Trøndelag - Trööndelage	5057	Ørland	89	1.7
+2026-11	50	Trøndelag - Trööndelage	5058	Åfjord	23	1.1
+2026-11	50	Trøndelag - Trööndelage	5059	Orkland	239	2.5
+2026-11	50	Trøndelag - Trööndelage	5060	Nærøysund	108	2.1
+2026-11	50	Trøndelag - Trööndelage	5061	Rindal	15	1.5
+2026-11	50	Trøndelag - Trööndelage	50	Trøndelag - Trööndelage	5039	2
+2026-11	55	Troms - Romsa - Tromssa	5501	Tromsø	453	1
+2026-11	55	Troms - Romsa - Tromssa	5503	Harstad - Hárstták	140	1.1
+2026-11	55	Troms - Romsa - Tromssa	5510	Kvæfjord	20	1.5
+2026-11	55	Troms - Romsa - Tromssa	5512	Dielddanuorri - Tjeldsund	25	1.2
+2026-11	55	Troms - Romsa - Tromssa	5514	Ibestad	16	2.8
+2026-11	55	Troms - Romsa - Tromssa	5516	Gratangen - Rivtták	11	2.2
+2026-11	55	Troms - Romsa - Tromssa	5518	Loabák - Lavangen	10	2.3
+2026-11	55	Troms - Romsa - Tromssa	5520	Bardu	10	0.5
+2026-11	55	Troms - Romsa - Tromssa	5522	Salangen	22	2.1
+2026-11	55	Troms - Romsa - Tromssa	5524	Målselv	27	0.7
+2026-11	55	Troms - Romsa - Tromssa	5526	Sørreisa	15	0.8
+2026-11	55	Troms - Romsa - Tromssa	5528	Dyrøy	8	1.7
+2026-11	55	Troms - Romsa - Tromssa	5530	Senja	81	1.1
+2026-11	55	Troms - Romsa - Tromssa	5532	Balsfjord	39	1.4
+2026-11	55	Troms - Romsa - Tromssa	5534	Karlsøy	24	2.2
+2026-11	55	Troms - Romsa - Tromssa	5536	Lyngen - Ivgu - Yykeä	21	1.6
+2026-11	55	Troms - Romsa - Tromssa	5538	Storfjord - Omasvuotna - Omasvuono	17	1.9
+2026-11	55	Troms - Romsa - Tromssa	5540	Gáivuotna - Kåfjord - Kaivuono	13	1.5
+2026-11	55	Troms - Romsa - Tromssa	5542	Skjervøy	19	1.4
+2026-11	55	Troms - Romsa - Tromssa	5544	Nordreisa - Ráisa - Raisi	41	1.7
+2026-11	55	Troms - Romsa - Tromssa	5546	Kvænangen	10	1.9
+2026-11	55	Troms - Romsa - Tromssa	55	Troms - Romsa - Tromssa	1022	1.1
+2026-11	56	Finnmark - Finnmárku - Finmarkku	5601	Alta	176	1.5
+2026-11	56	Finnmark - Finnmárku - Finmarkku	5603	Hammerfest - Hámmerfeasta	98	1.6
+2026-11	56	Finnmark - Finnmárku - Finmarkku	5605	Sør-Varanger	97	1.8
+2026-11	56	Finnmark - Finnmárku - Finmarkku	5607	Vadsø	53	1.8
+2026-11	56	Finnmark - Finnmárku - Finmarkku	5610	Kárášjohka - Karasjok	25	1.9
+2026-11	56	Finnmark - Finnmárku - Finmarkku	5612	Guovdageaidnu - Kautokeino	51	3.3
+2026-11	56	Finnmark - Finnmárku - Finmarkku	5614	Loppa	17	4.1
+2026-11	56	Finnmark - Finnmárku - Finmarkku	5616	Hasvik	15	3
+2026-11	56	Finnmark - Finnmárku - Finmarkku	5618	Måsøy	34	6.2
+2026-11	56	Finnmark - Finnmárku - Finmarkku	5620	Nordkapp	44	2.7
+2026-11	56	Finnmark - Finnmárku - Finmarkku	5622	Porsanger - Porsángu - Porsanki	25	1.2
+2026-11	56	Finnmark - Finnmárku - Finmarkku	5624	Lebesby	9	1.4
+2026-11	56	Finnmark - Finnmárku - Finmarkku	5626	Gamvik	16	3.3
+2026-11	56	Finnmark - Finnmárku - Finmarkku	5628	Deatnu - Tana	29	2
+2026-11	56	Finnmark - Finnmárku - Finmarkku	5630	Berlevåg	9	2.2
+2026-11	56	Finnmark - Finnmárku - Finmarkku	5632	Båtsfjord	42	3.9
+2026-11	56	Finnmark - Finnmárku - Finmarkku	5634	Vardø	49	4.9
+2026-11	56	Finnmark - Finnmárku - Finmarkku	5636	Unjárga - Nesseby	4	1
+2026-11	56	Finnmark - Finnmárku - Finmarkku	56	Finnmark - Finnmárku - Finmarkku	793	2
+2026-11	97	Svalbard og øvrige områder	2100	Svalbard	17	
+2026-11	97	Svalbard og øvrige områder	97	Svalbard og øvrige områder	17	*
+2026-11	Ukjent	Ukjent	Ukjent	Ukjent	18	*
+2026-11	Ukjent	Ukjent	Ukjent	Ukjent	18	*

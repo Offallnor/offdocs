@@ -1,45 +1,45 @@
 # Kilde: Nav
 # Tabell: Hovedtall om arbeidsmarkedet
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/hovedtall-om-arbeidsmarkedet
-# Lagt inn: 2026-11-02
+# Lagt inn: 2026-11-30
 # Ark: 11. Tilgang arbeidssøkere regis
-# Hovedtall om arbeidsmarkedet. Oktober 2026
+# Hovedtall om arbeidsmarkedet. November 2026
 # 11. Tilgang: Antall nye registrerte arbeidssøkere i perioden fordelt på registreringsbegrunnelse og kjønn
-# Oktober 2026
+# November 2026
 # Antall
 # Merknad: Kvinner
 # Merknad: Menn
 gruppe	rad	verdi
-I alt	I alt	14580
-I alt	Er permittert eller kommer til å bli permittert	2019
-I alt	Er usikker på jobbsituasjonen min	1340
-I alt	Har akkurat fullført utdanning, militærtjeneste eller annet	890
-I alt	Har aldri vært i jobb	921
-I alt	Har deltidsjobb, men vil jobbe mer	1064
-I alt	Har ikke vært i jobb de siste 2 årene	860
-I alt	Har jobb men vil bytte	414
-I alt	Har mistet eller kommer til å miste jobben	4866
-I alt	Har sagt opp eller kommer til å si opp	1794
-I alt	Ukjent eller ikke oppgitt	412
-Antall	I alt kvinner	5938
-Antall	Er permittert eller kommer til å bli permittert	507
-Antall	Er usikker på jobbsituasjonen min	651
-Antall	Har akkurat fullført utdanning, militærtjeneste eller annet	358
-Antall	Har aldri vært i jobb	496
-Antall	Har deltidsjobb, men vil jobbe mer	556
-Antall	Har ikke vært i jobb de siste 2 årene	432
-Antall	Har jobb men vil bytte	210
-Antall	Har mistet eller kommer til å miste jobben	1772
-Antall	Har sagt opp eller kommer til å si opp	792
-Antall	Ukjent eller ikke oppgitt	164
-Antall	I alt menn	8642
-Antall	Er permittert eller kommer til å bli permittert	1512
-Antall	Er usikker på jobbsituasjonen min	689
-Antall	Har akkurat fullført utdanning, militærtjeneste eller annet	532
-Antall	Har aldri vært i jobb	425
-Antall	Har deltidsjobb, men vil jobbe mer	508
-Antall	Har ikke vært i jobb de siste 2 årene	428
-Antall	Har jobb men vil bytte	204
-Antall	Har mistet eller kommer til å miste jobben	3094
-Antall	Har sagt opp eller kommer til å si opp	1002
-Antall	Ukjent eller ikke oppgitt	248
+I alt	I alt	14117
+I alt	Er permittert eller kommer til å bli permittert	2163
+I alt	Er usikker på jobbsituasjonen min	1265
+I alt	Har akkurat fullført utdanning, militærtjeneste eller annet	710
+I alt	Har aldri vært i jobb	881
+I alt	Har deltidsjobb, men vil jobbe mer	1042
+I alt	Har ikke vært i jobb de siste 2 årene	801
+I alt	Har jobb men vil bytte	391
+I alt	Har mistet eller kommer til å miste jobben	4880
+I alt	Har sagt opp eller kommer til å si opp	1578
+I alt	Ukjent eller ikke oppgitt	406
+Antall	I alt kvinner	5525
+Antall	Er permittert eller kommer til å bli permittert	463
+Antall	Er usikker på jobbsituasjonen min	593
+Antall	Har akkurat fullført utdanning, militærtjeneste eller annet	303
+Antall	Har aldri vært i jobb	478
+Antall	Har deltidsjobb, men vil jobbe mer	539
+Antall	Har ikke vært i jobb de siste 2 årene	410
+Antall	Har jobb men vil bytte	196
+Antall	Har mistet eller kommer til å miste jobben	1652
+Antall	Har sagt opp eller kommer til å si opp	711
+Antall	Ukjent eller ikke oppgitt	180
+Antall	I alt menn	8592
+Antall	Er permittert eller kommer til å bli permittert	1700
+Antall	Er usikker på jobbsituasjonen min	672
+Antall	Har akkurat fullført utdanning, militærtjeneste eller annet	407
+Antall	Har aldri vært i jobb	403
+Antall	Har deltidsjobb, men vil jobbe mer	503
+Antall	Har ikke vært i jobb de siste 2 årene	391
+Antall	Har jobb men vil bytte	195
+Antall	Har mistet eller kommer til å miste jobben	3228
+Antall	Har sagt opp eller kommer til å si opp	867
+Antall	Ukjent eller ikke oppgitt	226

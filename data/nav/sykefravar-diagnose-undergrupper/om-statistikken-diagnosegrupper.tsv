@@ -1,7 +1,7 @@
 # Kilde: Nav
 # Tabell: Legemeldt sykefravær etter diagnoseundergrupper (SYFRA2402)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/sykefravar-statistikk/sykefravar
-# Lagt inn: 2026-10-17
+# Lagt inn: 2026-11-30
 # Ark: Om statistikken_Diagnosegrupper
 gruppe	rad	Diagnose undergrupper	Diagnosene er klassifisert etter ICPC – kodeverket. Hoveddiagnosene er gruppert etter organkapitlene, med unntak av kreftdiagnosene som er en egen hovedgruppe. Gruppene inneholder følgende ICPC2 diagnosekoder:
 Diagnose hovedgrupper	Allment		Organkappittel A, unntatt A79.
@@ -39,5 +39,9 @@ gruppe	rad	Søvnforstyrrelse	P06
 I alt	Sykdommer i luftveiene		Organkapittel R, unntatt R84 og R85.
 gruppe	rad	Andre lidelser i luftveiene	R01 - R09, R21, R23 - R69
 gruppe	rad	Luftveisinfeksjoner	R71, R72, R74, R75, R76, R77, R78, R80, R81, R83, R991, R992, R993, R994, R995, R996, R997, R998 og R999.
+I alt	Sykdommer i nervesystemet		Organkapittel N, unntatt N74
+gruppe	rad	Migrene/ hodepine	N01, N89, N90 og N95
+gruppe	rad	Skader i hode/ nervesystem	N79, N80 og N81
+gruppe	rad	Andre lidelser i nervesystemet	Diagnoser i organkapittel N som ikke inngår i en av de andre gruppene.
 I alt	Svangerskapssykdommer		Organkapittel W, unntatt W72.
 I alt	Ukjent		Sykefravær som mangler diagnosekode.

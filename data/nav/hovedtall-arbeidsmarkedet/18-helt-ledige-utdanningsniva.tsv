@@ -1,27 +1,27 @@
 # Kilde: Nav
 # Tabell: Hovedtall om arbeidsmarkedet
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/hovedtall-om-arbeidsmarkedet
-# Lagt inn: 2026-11-02
+# Lagt inn: 2026-11-30
 # Ark: 18. Helt ledige utdanningsnivå 
-# Hovedtall om arbeidsmarkedet. Oktober 2026
+# Hovedtall om arbeidsmarkedet. November 2026
 # 18. Helt ledige fordelt på kjønn og utdanningsnivå
-# Oktober 2026
+# November 2026
 gruppe	rad		Antall	Prosent av arbeidsstyrken	Endring fra i fjor Antall	Endring fra i fjor Prosent	Prosent av arbeidsstyrken i fjor
-	I alt		59142	2	-2142	-3	2
-	Grunnskolenivå		15947	3.1	-986	-6	3.3
-	Videregående skolenivå		16954	1.6	-241	-1	1.6
-	Universitets- og høgskolenivå, kort inntil 4 år		12439	1.5	-76	-1	1.5
-	Universitets- og høgskolenivå, lang over 4 år		7875	1.7	123	2	1.7
-	Uoppgitt eller ingen fullført utdanning		5927	*	-962	-14	*
-Kvinner	I alt kvinner		23817	1.7	-1776	-7	1.8
-Kvinner	Grunnskolenivå		5369	2.6	-478	-8	2.7
-Kvinner	Videregående skolenivå		5495	1.3	-481	-8	1.4
-Kvinner	Universitets- og høgskolenivå, kort inntil 4 år		6191	1.3	-239	-4	1.3
-Kvinner	Universitets- og høgskolenivå, lang over 4 år		4237	1.7	-55	-1	1.8
-Kvinner	Uoppgitt eller ingen fullført utdanning		2525	*	-523	-17	*
-Menn	I alt menn		35325	2.2	-366	-1	2.2
-Menn	Grunnskolenivå		10578	3.6	-508	-5	3.7
-Menn	Videregående skolenivå		11459	1.8	240	2	1.7
-Menn	Universitets- og høgskolenivå, kort inntil 4 år		6248	1.9	163	3	1.8
-Menn	Universitets- og høgskolenivå, lang over 4 år		3638	1.7	178	5	1.7
-Menn	Uoppgitt eller ingen fullført utdanning		3402	*	-439	-11	*
+	I alt		59078	2	-2932	-5	2.1
+	Grunnskolenivå		15944	3.1	-1308	-8	3.4
+	Videregående skolenivå		16975	1.6	-379	-2	1.6
+	Universitets- og høgskolenivå, kort inntil 4 år		12168	1.5	-271	-2	1.5
+	Universitets- og høgskolenivå, lang over 4 år		7704	1.6	79	1	1.7
+	Uoppgitt eller ingen fullført utdanning		6287	*	-1053	-14	*
+Kvinner	I alt kvinner		23314	1.7	-1822	-7	1.8
+Kvinner	Grunnskolenivå		5226	2.5	-544	-9	2.7
+Kvinner	Videregående skolenivå		5344	1.3	-414	-7	1.4
+Kvinner	Universitets- og høgskolenivå, kort inntil 4 år		5992	1.2	-286	-5	1.3
+Kvinner	Universitets- og høgskolenivå, lang over 4 år		4105	1.6	-99	-2	1.8
+Kvinner	Uoppgitt eller ingen fullført utdanning		2647	*	-479	-15	*
+Menn	I alt menn		35764	2.2	-1110	-3	2.3
+Menn	Grunnskolenivå		10718	3.6	-764	-7	3.8
+Menn	Videregående skolenivå		11631	1.8	35	0	1.8
+Menn	Universitets- og høgskolenivå, kort inntil 4 år		6176	1.9	15	0	1.9
+Menn	Universitets- og høgskolenivå, lang over 4 år		3599	1.6	178	5	1.6
+Menn	Uoppgitt eller ingen fullført utdanning		3640	*	-574	-14	*

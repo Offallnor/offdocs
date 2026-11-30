@@ -1,22 +1,21 @@
 # Kilde: Nav
 # Tabell: Tallgrunnlag for Arbeidsmarkedet nå
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/hovedtall-om-arbeidsmarkedet
-# Lagt inn: 2026-11-02
+# Lagt inn: 2026-11-30
 # Ark: Figur 5
-rad	Helt ledige	Arbeidssøkere på tiltak	Bruttoledighet		Figur 5. Andel av arbeidsstyrken registrert som helt arbeidsledige og arbeidssøkere på tiltak hos Nav. Etter fylke.
-Troms	1.1	0.4	1.5		
-Nordland	1.5	0.4	1.8		
-Møre og Romsdal	1.6	0.4	2		
-Vestland	1.6	0.4	2		
-Innlandet	1.6	0.5	2.1		
-Trøndelag	1.9	0.3	2.2		
-Rogaland	1.9	0.4	2.3		
-Finnmark	2	0.3	2.3		
-I alt	2	0.4	2.4		
-Agder	1.9	0.6	2.5		
-Buskerud	2.1	0.5	2.7		
-Vestfold	2.2	0.5	2.7		
-Akershus	2.3	0.5	2.8		
-Telemark	2.2	0.6	2.8		
-Oslo	2.7	0.5	3.2		
-Østfold	2.6	0.6	3.2		
+rad	Prosentvis endring			Figur 5. Prosentvis endring i antall personer registrert som helt ledige eller arbeidssøkere på tiltak hos Nav. Etter fylke.
+Innlandet	-0.064755			
+Agder	-0.056321			
+Vestland	-0.037368			
+Østfold	-0.034981			
+Telemark	-0.02871			
+Buskerud	-0.02462			
+Finnmark	-0.023555			
+Troms	-0.003709			
+Vestfold	0.004903			
+Oslo	0.009747			
+Akershus	0.013443			
+Nordland	0.016767			
+Møre og Romsdal	0.018473			
+Rogaland	0.047667			
+Trøndelag	0.09096			

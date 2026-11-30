@@ -1,27 +1,27 @@
 # Kilde: Nav
 # Tabell: Hovedtall om arbeidsmarkedet
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/hovedtall-om-arbeidsmarkedet
-# Lagt inn: 2026-11-02
+# Lagt inn: 2026-11-30
 # Ark: 12. Dagpengermottakere kjønn
-# Hovedtall om arbeidsmarkedet. Oktober 2026
+# Hovedtall om arbeidsmarkedet. November 2026
 # 12. Mottakere av dagpenger fordelt på hovedgrupper og kjønn
-# Oktober 2026
+# November 2026
 gruppe	rad		Antall	Endring fra i fjor Antall	Endring fra i fjor Prosent
-	I alt		46292	-1175	-2
-	Helt ledige		27267	-1832	-6
-	Delvis ledige		9840	-596	-6
-	Arbeidssøkere på tiltak		4722	760	19
-	Andre		4463	493	12
-	Andel helt ledige med dagpenger. Prosent		46.104291		
-Kvinner	I alt kvinner		18320	-527	-3
-Kvinner	Helt ledige		9724	-764	-7
-Kvinner	Delvis ledige		4955	-357	-7
-Kvinner	Arbeidssøkere på tiltak		2025	417	26
-Kvinner	Andre		1616	177	12
-Kvinner	Andel helt ledige med dagpenger. Prosent		40.82798		
-Menn	I alt menn		27972	-648	-2
-Menn	Helt ledige		17543	-1068	-6
-Menn	Delvis ledige		4885	-239	-5
-Menn	Arbeidssøkere på tiltak		2697	343	15
-Menn	Andre		2847	316	12
-Menn	Andel helt ledige med dagpenger. Prosent		49.661713		
+	I alt		47068	-1627	-3
+	Helt ledige		27598	-2211	-7
+	Delvis ledige		10131	-688	-6
+	Arbeidssøkere på tiltak		4776	814	21
+	Andre		4563	458	11
+	Andel helt ledige med dagpenger. Prosent		46.714513		
+Kvinner	I alt kvinner		18465	-647	-3
+Kvinner	Helt ledige		9723	-868	-8
+Kvinner	Delvis ledige		5014	-435	-8
+Kvinner	Arbeidssøkere på tiltak		2066	430	26
+Kvinner	Andre		1662	226	16
+Kvinner	Andel helt ledige med dagpenger. Prosent		41.704555		
+Menn	I alt menn		28603	-980	-3
+Menn	Helt ledige		17875	-1343	-7
+Menn	Delvis ledige		5117	-253	-5
+Menn	Arbeidssøkere på tiltak		2710	384	17
+Menn	Andre		2901	232	9
+Menn	Andel helt ledige med dagpenger. Prosent		49.980427		

@@ -1,33 +1,33 @@
 # Kilde: Nav
 # Tabell: Hovedtall om arbeidsmarkedet
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/hovedtall-om-arbeidsmarkedet
-# Lagt inn: 2026-11-02
+# Lagt inn: 2026-11-30
 # Ark: 2. Helt ledige alder kjønn
-# Hovedtall om arbeidsmarkedet. Oktober 2026
+# Hovedtall om arbeidsmarkedet. November 2026
 # 2. Helt ledige fordelt på alder og kjønn
-# Oktober 2026
+# November 2026
 gruppe	rad		Antall	Prosent av arbeidsstyrken	Endring fra i fjor Antall	Endring fra i fjor Prosent	Prosent av arbeidsstyrken i fjor
-	I alt		59142	2	-2142	-3	2
-	19 år og under		1480	1	-20	-1	1
-	20-24 år		6122	2.6	-2	0	2.6
-	25-29 år		7358	2.4	-465	-6	2.5
-	30-39 år		17571	2.6	-1255	-7	2.8
-	40-49 år		12934	2.1	-477	-4	2.1
-	50-59 år		8799	1.4	-182	-2	1.4
-	60 år og over		4878	1.2	259	6	1.2
-Kvinner	I alt kvinner		23817	1.7	-1776	-7	1.8
-Kvinner	19 år og under		494	0.6	-48	-9	0.7
-Kvinner	20-24 år		1993	1.8	-119	-6	1.9
-Kvinner	25-29 år		3061	2.1	-323	-10	2.3
-Kvinner	30-39 år		7950	2.5	-810	-9	2.7
-Kvinner	40-49 år		5464	1.9	-341	-6	2
-Kvinner	50-59 år		3307	1.1	-197	-6	1.2
-Kvinner	60 år og over		1548	0.9	62	4	0.9
-Menn	I alt menn		35325	2.2	-366	-1	2.2
-Menn	19 år og under		986	1.3	28	3	1.3
-Menn	20-24 år		4129	3.3	117	3	3.2
-Menn	25-29 år		4297	2.7	-142	-3	2.7
-Menn	30-39 år		9621	2.6	-445	-4	2.8
-Menn	40-49 år		7470	2.2	-136	-2	2.3
-Menn	50-59 år		5492	1.7	15	0	1.7
-Menn	60 år og over		3330	1.5	197	6	1.4
+	I alt		59078	2	-2932	-5	2.1
+	19 år og under		1407	0.9	-133	-9	1
+	20-24 år		5897	2.5	-164	-3	2.5
+	25-29 år		7274	2.4	-614	-8	2.6
+	30-39 år		17475	2.5	-1481	-8	2.8
+	40-49 år		13090	2.1	-515	-4	2.2
+	50-59 år		8941	1.4	-278	-3	1.5
+	60 år og over		4994	1.3	253	5	1.2
+Kvinner	I alt kvinner		23314	1.7	-1822	-7	1.8
+Kvinner	19 år og under		492	0.6	-61	-11	0.7
+Kvinner	20-24 år		1849	1.6	-170	-8	1.8
+Kvinner	25-29 år		2945	2	-340	-10	2.2
+Kvinner	30-39 år		7760	2.4	-838	-10	2.7
+Kvinner	40-49 år		5382	1.8	-349	-6	2
+Kvinner	50-59 år		3299	1.1	-174	-5	1.2
+Kvinner	60 år og over		1587	1	110	7	0.9
+Menn	I alt menn		35764	2.2	-1110	-3	2.3
+Menn	19 år og under		915	1.3	-72	-7	1.4
+Menn	20-24 år		4048	3.2	6	0	3.2
+Menn	25-29 år		4329	2.7	-274	-6	2.8
+Menn	30-39 år		9715	2.7	-643	-6	2.8
+Menn	40-49 år		7708	2.3	-166	-2	2.3
+Menn	50-59 år		5642	1.7	-104	-2	1.7
+Menn	60 år og over		3407	1.5	143	4	1.5

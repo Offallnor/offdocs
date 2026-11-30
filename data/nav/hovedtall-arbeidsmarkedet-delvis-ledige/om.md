@@ -1,14 +1,14 @@
 # Hovedtall om arbeidsmarkedet, delvis ledige (HARB050)
 
 Kilde: Nav, https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/hovedtall-om-arbeidsmarkedet
-Lagt inn: 2026-11-02
+Lagt inn: 2026-11-30
 
 ## 0. Om tabellene
 
 - Kilde: NAV
-- Hovedtall om arbeidsmarkedet delvis ledige. Oktober 2026
+- Hovedtall om arbeidsmarkedet delvis ledige. November 2026
 - Om tabellene
-- Oktober 2026
+- November 2026
 - "Om statistikken - Arbeidssøkere", "Om statistikken - Ledige stillinger" og "Om statistikken - Sesongjustering" finner du på nav.no
 - ved å følge lenkene under relatert informasjon på siden "Hovedtall om arbeidsmarkedet".
 - I henhold til Statistikklovens § 7-1 har NAV valgt å erstatte verdier i celler hvor tallene er mindre enn 4 med spesialtegn «*».

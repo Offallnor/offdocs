@@ -1,7 +1,7 @@
 # Kilde: Nav
 # Tabell: Legemeldt sykefravær etter yrke (SYFRA540)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/sykefravar-statistikk/sykefravar
-# Lagt inn: 2026-10-17
+# Lagt inn: 2026-11-30
 # Kvartaler: K1 K2 K3 K4
 # Ark: Sykefraværsprosent
 kvartal	kategori	2014	2015	2016	2017	2018	2019	2020	2021	2022	2023	2024	2025	2026	Endringsprosent
@@ -253,130 +253,130 @@ K2	Yrker innen sosialarbeid og kultur	7.4	6.8	6.5	7	6.5	7.1	7	7.5	7.8	7.7	8.5	8	
 K2	Yrker innen sport og idrett	5.1	4.3	4	4.1	4.1	4	4.9	4.2	4.2	4.6	5.3	5	5.3	6.2
 K2	Yrkesdykkere, skytebaser mv.	5.1	5	4.8	5.3	5	5	5.6	5.4	5.3	5.4	5.6	5	5.3	6.1
 K2	Yrkesfaglærere	4.7	3.3	3.3	4.3	5.1	4.5	4.2	4.3	3.9	4.2	5.6	3.9	4.5	15.9
-K3	I alt	4.4	4.2	4.1	4.2	4.1	4.2	4.4	4.5	4.6	4.8	5.1	4.8		-6.3
-K3	Administrasjonsrådgivere	3.6	3.6	3.7	3.8	3.6	3.8	3.5	3.7	4.3	4.2	4.7	4.3		-9.5
-K3	Administrerende direktører	3.2	3	2.8	2.9	2.9	3	3.2	2.7	3.2	3.6	3.7	3.4		-7.8
-K3	Agenter og meglere	3.8	3.4	3.3	3.3	3.2	3.5	3.3	3.2	3.5	3.6	4	3.6		-9
-K3	Andre helseyrker	5.7	5.5	5.5	5.7	5.5	5.8	6.1	6.2	6.3	6.6	6.8	6.4		-6.4
-K3	Andre hjelpearbeidere	4.3	4.3	3.8	4	3.9	3.6	4.2	3.9	4.8	4.7	4.8	3.9		-19.2
-K3	Andre lærere	4	4	3.7	4	3.9	3.7	4.3	4.4	5.1	4.7	5	5		-0.5
-K3	Andre medisinske yrker	4	3.8	3.8	4	3.9	4.1	4.4	4.3	4.5	4.9	5.3	5.1		-4.9
-K3	Andre salgsyrker	5.5	4.8	4.6	4.5	4.5	4.6	4.6	4.5	4.7	5.1	5.1	5		-2.1
-K3	Andre yrker innen personlig tjenesteyting	4.8	4.4	4.2	4.6	4.4	4.1	4.4	3.5	4	5	4.8	4.8		-1.3
-K3	Arbeidsledere innen bergfag, industri, bygg og anlegg	3.2	3.4	3.5	3.5	3.4	3.4	3.8	3.6	3.7	3.9	4.2	3.7		-11.7
-K3	Arkitekter, designere mv.	2.7	2.6	2.3	2.6	2.6	2.6	2.9	3	3.2	3.5	3.9	3.5		-9.7
-K3	Barnehage- og skoleassistenter mv.	6.5	6.3	5.9	6.2	6.1	6.1	7	7.2	6.8	7	7.5	7		-5.8
-K3	Befal med sersjant grad	0	0.5	0.5	0.9	0.9	0.6	1.4	1.9	2.1	1.9	1.9	1.5		-21.5
-K3	Bibliotekarer, arkivarer mv.	3.8	3.3	3.6	3.5	3.3	3.6	3.7	3.8	4.6	4.3	4.2	4		-6.7
-K3	Bil-, drosje- og varebilførere	7.5	6.6	6.2	5.8	5.9	5.6	7.2	5.3	6.2	6.6	6.9	7.1		3.1
-K3	Billettselgere	4	6	4.8	4.7	3.9	5	3.9	4	3.3	4.1	4.1	4.4		7.1
-K3	Bilvaskere, vinduspussere mv.	6	5.3	4.7	4.4	4.5	4.9	5.1	4.9	5.9	6.7	6.9	6		-12.4
-K3	Biologiske yrker mv.	2.4	1.8	1.8	2.1	1.8	2.6	2.3	2.6	2.6	3.2	2.9	3.4		18.4
-K3	Bioteknikere mv.	3.5	3.4	3.4	3.6	3.1	4	3.8	3.3	3.9	3.5	3.8	3.7		-3.2
-K3	Butikkselgere	4.8	4.2	4.1	4.3	4.2	4.4	4.8	4.8	4.9	5.3	5.4	5		-7
-K3	Bygningsarbeidere	4.5	4.4	4.4	4.4	4.4	4.5	5.1	5.1	5.2	5.9	6.1	5.9		-4
-K3	Bygningstekniske arbeidere	5.2	5	4.8	4.8	4.5	4.6	5.4	5.4	5.4	6	6.6	6.2		-6.3
-K3	Daglige ledere, andre tjenesteytende virksomheter	4.1	3.7	3.3	3.5	3.5	3.7	3.4	3.5	3.7	4.1	4.5	4.2		-6.9
-K3	Databasedesignere, systemadministratorer mv.	2.4	2.2	2.4	2.2	2.1	2.6	2.2	2.5	2.6	2.8	2.8	3		9.4
-K3	Dataregistrere og stenografer	3.4	3.7	3.5	3.1	3.2	3.4	3.2	2.3	3.7	3.2	3.7	3.1		-16.1
-K3	Dekks- og maskinmannskap (skip)	4.9	6.9	6.9	5.8	6.6	6.6	7.1	7.3	6.9	7.6	7.4	7.2		-2.6
-K3	Dyrepleiere	4.9	4.1	5.4	4.2	4.5	4.9	4.8	5.5	5.6	6.2	6.2	6.5		4.8
-K3	Elektrikere mv.	3.7	3.7	3.6	3.6	3.5	3.6	4.1	4.1	4.1	4.1	4.4	4.1		-6.8
-K3	Finansrådgivere	2.5	2.6	2.6	2.6	2.6	2.6	2.4	2.5	2.7	3	3.3	3		-9.4
-K3	Forfattere, journalister mv.	3.4	2.9	3	3.1	3.1	3.2	3.2	3.2	3.6	3.9	4.1	3.5		-15.9
-K3	Forretningstjenesteyrker	2.9	3.1	3	3	2.8	3	3	3.1	3.4	3.7	3.9	3.9		-0.1
-K3	Frisører, kosmetologer mv.	6.7	6.5	6.5	6.3	5.9	6.3	6.6	7.3	6.8	7.1	7.8	7		-10.3
-K3	Fysikere, kjemikere mv.	1.6	1.5	1.7	1.6	1.8	1.8	1.5	2.1	1.9	1.9	2.4	2.1		-13.4
-K3	Grafiske arbeidere	5	4	3.8	3.7	4	3.9	3.5	3.5	3.8	4.3	4.5	4		-13
-K3	Grunnskole- og førskole-/barnehagelærere	4.2	4	3.8	4.1	3.9	4.2	4.6	5.1	4.8	4.8	5.1	4.8		-7.5
-K3	Havbruksarbeidere og fiskere	4.1	3.9	3.5	3.5	3.6	3.6	3.6	4.1	4	4	4.3	3.9		-10.7
-K3	Hjelpearbeidere i bergverk, bygg og anlegg	4.2	3.9	3.9	3.7	3.7	3.9	4.3	4.4	4.5	4.9	5.3	4.9		-6.1
-K3	Hjelpearbeidere i industri	4.4	4.4	4.3	4.1	3.8	3.9	4.3	4.2	4.3	4.3	4.3	4		-5.5
-K3	Hjelpearbeidere i jordbruk, skogbruk og fiske	3.6	3.4	2.4	2.6	2.6	3.1	2.9	2.9	2.9	3.5	3.8	4		4.6
-K3	Hjelpearbeidere innen transport og lager	5	4.3	4.5	4	3.8	3.9	4.7	5	4.9	5	5.7	5.4		-5
-K3	Husdyr-, egg- og melkeprodusenter	3.6	2.5	3	3.3	3.1	3	3.2	3.6	3.2	3.1	3.7	3.9		4.9
-K3	Ingeniører	2.6	2.5	2.6	2.7	2.6	2.6	2.7	2.8	2.9	2.9	3.2	3		-5.9
-K3	Juridiske yrker	1.9	2.1	2	2.3	2.2	2.4	2.3	2.5	2.6	2.8	3.3	2.9		-11.1
-K3	Kjøkkenassistenter	5.1	4.6	4.3	4.2	4.1	4.3	4.2	4	4.5	5	5.6	5.1		-8.7
-K3	Kokker	5.6	5.2	5.1	5	4.8	5.1	5.4	5	5.3	5.7	5.9	5.8		-1.8
-K3	Kontormedarbeidere	4.7	4.5	4.4	4.5	4.4	4.5	4.6	4.6	4.8	5.2	5.5	5.2		-4.9
-K3	Korn-, grønnsaks-, frukt- og bærprodusenter, gartnere	4.1	3.2	3.2	3.4	3.7	3.7	3.1	3.6	3.9	4.2	4.6	4.4		-4.6
-K3	Kundebehandlere, penger og pengespill	5.2	4.9	5.1	4.5	4.8	4.6	4.5	5.1	5.6	5.7	5.9	6.1		2.3
-K3	Lager- og transportmedarbeidere	4.8	4.7	4.4	4.4	4.4	4.4	4.8	4.8	5.1	5.3	5.6	5.3		-4.5
-K3	Lastebil-, buss- og trikkeførere	6.4	6	5.7	5.6	5.4	5.5	6.2	6.2	6.3	6.9	7.2	6.8		-4.4
-K3	Ledere av administrative enheter	2.5	2.5	2.5	2.5	2.5	2.5	2.4	2.6	2.9	2.9	3.1	2.8		-8.8
-K3	Ledere av IKT-enheter	2.4	1.8	2.1	1.9	1.7	2.1	2	1.7	2	2.1	2.5	2.3		-9.8
-K3	Ledere av produksjon, utvinning, bygg og anlegg, transport	2.7	2.6	2.6	2.8	2.6	2.7	2.7	2.7	2.9	3.1	3.2	3.1		-3.1
-K3	Ledere av salgs-, PR- og forskningsenheter	2.2	2	2.3	2.2	2.2	2.3	2.1	2.1	2.4	2.7	2.8	2.5		-12.4
-K3	Ledere av utdanning, helse- og sosialtjenester	3.2	3	3.1	3.2	3	3.3	3.1	3.3	3.6	3.5	3.7	3.6		-4.3
-K3	Ledere i gartnerier, akvakultur mv.	2.9	3.3	3	2.5	3.6	3	2.9	2.6	2.9	3.9	3	3.1		3.6
-K3	Ledere i hotell og restaurant	5.2	4	3.8	4.1	3.9	4.2	4.2	3.9	4.2	5.1	5.4	5.4		-0.3
-K3	Leger	2.5	2.3	2.4	2.6	2.6	2.6	2.7	3	3.3	3.4	3.6	3.2		-11.1
-K3	Lektorer mv (videregående skole)	3	3	2.8	3.1	2.8	3	3.1	3.3	3.2	3.3	3.4	3.1		-9.9
-K3	Lokomotiv og T-baneførere mv.	4.1	5.1	4.5	4.2	4.5	4.9	5.2	4.9	4.7	4.8	5.7	4.7		-19.1
-K3	Malere, overflatebehandlere, feiere mv.	5.4	4.8	5.1	4.7	5	5.1	5.5	5.7	5.6	6.6	6.7	6.8		1.6
-K3	Matematikere, statistikere mv.	1.8	2.3	1.8	2.6	2.8	2.8	1.9	2.1	2.6	2.7	2.9	2.3		-19.2
-K3	Mekanikere og reparatører	4.3	4.1	4	3.9	3.9	3.9	4.3	4.3	4.4	4.6	4.9	4.7		-4.4
-K3	Menige	1.5	2.1	1.3	1.6	1.7	1.6	1.4	1.5	1.6	1.4	1.5	1.3		-14.9
-K3	Montører	5.2	4.7	4.7	4.6	4.5	4.3	5.4	4.9	5.1	4.8	5.6	5		-10.5
-K3	Møbelsnekkere	4	5	4.5	4.3	5	4.2	4.8	4.3	5.8	5.6	5.8	5.3		-8.4
-K3	Offiserer fra fenrik og høyere grad	1.5	1.7	1.4	1.6	1.6	1.6	1.7	1.7	1.9	1.8	2	1.4		-27.8
-K3	Operatører av andre stasjonære maskiner	5.8	4.8	4.4	4.4	4.2	4.8	4.9	4.9	4.7	4.9	5.6	5.2		-8
-K3	Operatører av mobile maskiner mv.	4.3	4.3	3.9	4	3.9	3.9	4.4	4.1	4.4	4.5	4.6	4.3		-5.1
-K3	Operatører innen bearbeiding og produksjon av tekstiler, pels, skinn og lær	6.1	5.8	5.9	5.5	5.6	5.6	6	6	5.5	6.4	6.1	5.2		-15.4
-K3	Operatører innen borefag mv.	4	4.3	4.6	4.5	4.2	3.9	4.6	5.2	4.8	5.1	5.1	5.2		0.4
-K3	Operatører innen gummi, plast og papirproduksjon	5.8	5.2	5.5	5.2	5.7	4.7	5.4	5.9	5.5	6.5	6.4	5.7		-10.4
-K3	Operatører innen næringsmiddelproduksjon	5.6	4.9	4.8	4.9	4.7	4.9	5.2	5.5	5.7	5.7	6	5.7		-5.7
-K3	Operatører innen produksjon av kjemiske produkter	4.5	4.3	3.9	4.1	3.9	3.9	4.4	4.7	4.6	4.8	5	4.8		-3.9
-K3	Operatører innen treforedling og trelast	5.1	4.2	4.4	4.5	4.6	4.5	5.1	5.2	5.5	6	6	5.3		-12
-K3	Operatører metallproduksjon	5.2	4.9	5	5	4.5	4.8	4.5	4.9	4.9	5.2	5.5	4.8		-11.9
-K3	Operatører og brukerstøtte, IKT	2.5	2.6	2.7	2.6	2.5	2.4	2.2	2.3	2.7	2.9	3.1	3.1		-0.9
-K3	Persontransportpersonell	7.9	7.4	6.2	7.1	6.5	6.8	6.3	6.3	6.7	6.8	7.9	7.5		-5.8
-K3	Plante- og husdyrprodusenter (kombinasjonsbruk)	2.7	3	2.9	3.1	2.8	3.1	3.2	3.3	3.1	2.7	3.6	3		-15
-K3	Pleiemedarbeidere	6.8	6.9	6.7	6.8	6.5	6.8	7.3	7.5	7.4	7.6	8.1	7.8		-4
-K3	Politikere og toppledere i offentlig administrasjon	2.4	2.3	2.3	2.1	2.4	2	2.4	2.1	2.7	2.9	3.1	2.5		-18.4
-K3	Postbud, arkiv- og personalkontor-medarbeidere	5.1	5.1	4.8	4.5	4.7	4.6	4.7	4.4	5	4.9	5.6	4.7		-16.6
-K3	Presisjonsarbeidere og kunsthåndverkere	3.6	3.8	3.9	4	3.3	4.1	4.8	5.2	5.3	5.1	5.5	5.2		-6.8
-K3	Profesjonelle kunstnere	2.9	3	3.1	2.9	2.8	2.7	2.6	2.6	3	3.4	3.6	3.3		-7.7
-K3	Programvare- og applikasjonsutviklere/analytikere	2.1	2	2.1	2	2	2	1.8	2	2.3	2.4	2.7	2.5		-9
-K3	Prosesskontrollører	3.4	3.3	3.2	3.3	3.4	3.3	3.5	3.5	3.2	3.4	4	3.2		-19.1
-K3	Radiografer, proteseteknikere, reseptarer mv.	4.9	4.2	4.2	4.3	4.2	4.1	4.2	4.8	4.8	4.9	5.5	5.3		-4
-K3	Regnskaps- og lønnsmedarbeidere mv.	3.5	3.7	3.5	3.6	3.5	3.7	3.5	3.5	3.8	3.6	4.4	4.2		-4.6
-K3	Reisebyrå-, resepsjons- og andre opplysningsmedarbeidere	4.8	4.2	4.1	3.9	3.9	3.9	4.2	3.9	4.4	5.2	5.5	5.3		-4.3
-K3	Reklamedistributører mv.	6.4	5.4	5.1	3.9	6.4	5.5	3.2	3.7	6.4	6.8	6.3	4.2		-32.5
-K3	Renholdere	7.2	6.8	6.5	6.6	6.1	6.2	6.6	6.8	6.9	7.3	7.7	7.2		-7.1
-K3	Renholdsledere og vaktmestre	4.8	4.7	4.7	4.7	4.5	4.2	4.7	4.9	4.9	5	5.4	5		-8.3
-K3	Renovasjons- og gjenvinningsarbeidere	6	5.4	5.4	5.6	5.3	5.6	5.7	5.8	6.5	6.4	6.4	6.4		0.4
-K3	Rådgivere innen salg, markedsføring mv.	3	2.6	2.8	2.7	2.9	2.8	2.5	2.8	3	3.5	3.9	3.5		-9.5
-K3	Samfunnsvitenskapelige, humanistiske og religiøse yrker	4.7	4.9	4.9	5.3	5.4	5.4	5.2	5.6	6	6.2	7	6.4		-9
-K3	Sekretærer og arbeidsledere for kontorpersonell	4.2	3.7	3.7	3.8	3.6	3.7	4	3.7	4	4.2	4.7	4.2		-11.5
-K3	Serviceelektronikere og tele- og IKT-installatører mv.	4	4.1	3.9	4	3.9	3.9	3.8	4.5	4	4.3	4.7	4.1		-12.7
-K3	Servitører og bartendere	4.5	3.7	3.5	3.6	3.4	3.7	3.7	3.3	3.7	4.3	4.5	4.3		-5.1
-K3	Sikkerhetsarbeidere	4.9	4.7	4.5	4.7	4.5	4.7	4.8	5.3	5.6	5.8	6.1	5.4		-10.9
-K3	Sivilingeniører elektroteknologi	1.5	1.5	1.7	1.6	1.5	1.6	1.7	1.8	2	2.2	2.2	2.2		0
-K3	Sivilingeniører (unntatt elektroteknologi)	2	2.1	2.1	2.2	2.2	2.1	2.2	2.4	2.5	2.6	2.8	2.7		-5.6
-K3	Skipoffiserer, flygere, flygeledere mv.	3.5	4.5	4.3	4.2	4.1	4.1	4.1	4.7	5	4.8	4.7	4.8		2.1
-K3	Skogbrukere	4	3.3	4	3.8	4.6	2.9	3.5	3.3	4.1	3.3	3.6	3.4		-5.8
-K3	Skreddere, møbeltapetserere mv.	5.8	4.6	5.3	5.5	4.1	4.6	4.7	4.4	6.1	6	5.1	4.8		-6.2
-K3	Slaktere, fiskehandlere, konditorer mv.	5.7	4.8	4.7	4.6	4.9	4.8	5.3	5.3	5	5.5	6.1	5.9		-3.8
-K3	Smeder, verktøymakere mv.	3.6	3.7	3.5	3.5	3.4	3.5	4.1	4	3.6	4.3	4.2	3.8		-9.5
-K3	Støpere, sveisere, platearbeidere mv.	4.9	4.9	5	4.8	4.4	4.4	5.3	5.3	5.2	5.1	5.3	5.5		4.5
-K3	Sykepleiere og spesialsykepleiere	6.4	6.3	6.2	6.4	6.3	6.5	6.8	7.3	7.1	7.3	7.8	7.3		-6.3
-K3	Teknikere innen kringkasting og telekom	3.6	3.7	3.6	3.8	3.9	2.9	3.6	4.3	4.3	3.7	4.5	4.8		5.5
-K3	Torg og markedsselgere	3.9	2.8	4	2.9	2.5	4	2.7	2.9	3.7	3.9	2.6	2.9		13.3
-K3	Ukjent	4	4.6	4.7	3.8	4.8	4.2	4.1	4.2			4.9	7		41.8
-K3	Universitets- og høyskolelektorer/-lærere	2.2	2.4	2.2	2.4	2.3	2.4	2.5	2.7	2.8	3.1	3.2	2.9		-10.9
+K3	I alt	4.4	4.2	4.1	4.2	4.1	4.2	4.4	4.5	4.6	4.8	5.1	4.8	4.9	1.9
+K3	Administrasjonsrådgivere	3.6	3.6	3.7	3.8	3.6	3.8	3.5	3.7	4.3	4.2	4.7	4.3	4.4	4.1
+K3	Administrerende direktører	3.2	3	2.8	2.9	2.9	3	3.2	2.7	3.2	3.6	3.7	3.4	3.4	-0.4
+K3	Agenter og meglere	3.8	3.4	3.3	3.3	3.2	3.5	3.3	3.2	3.5	3.6	4	3.6	3.8	4.2
+K3	Andre helseyrker	5.7	5.5	5.5	5.7	5.5	5.8	6.1	6.2	6.3	6.6	6.8	6.4	6.7	4.4
+K3	Andre hjelpearbeidere	4.3	4.3	3.8	4	3.9	3.6	4.2	3.9	4.8	4.7	4.8	3.9	4.2	6.4
+K3	Andre lærere	4	4	3.7	4	3.9	3.7	4.3	4.4	5.1	4.7	5	5	4.8	-3.1
+K3	Andre medisinske yrker	4	3.8	3.8	4	3.9	4.1	4.4	4.3	4.5	4.9	5.3	5.1	5	-2.1
+K3	Andre salgsyrker	5.5	4.8	4.6	4.5	4.5	4.6	4.6	4.5	4.7	5.1	5.1	5	4.8	-4.2
+K3	Andre yrker innen personlig tjenesteyting	4.8	4.4	4.2	4.6	4.4	4.1	4.4	3.5	4	5	4.8	4.8	5.3	11.5
+K3	Arbeidsledere innen bergfag, industri, bygg og anlegg	3.2	3.4	3.5	3.5	3.4	3.4	3.8	3.6	3.7	3.9	4.2	3.7	4	7.6
+K3	Arkitekter, designere mv.	2.7	2.6	2.3	2.6	2.6	2.6	2.9	3	3.2	3.5	3.9	3.5	3.8	6.4
+K3	Barnehage- og skoleassistenter mv.	6.5	6.3	5.9	6.2	6.1	6.1	7	7.2	6.8	7	7.5	7	6.9	-1.4
+K3	Befal med sersjant grad	0	0.5	0.5	0.9	0.9	0.6	1.4	1.9	2.1	1.9	1.9	1.5	2	31
+K3	Bibliotekarer, arkivarer mv.	3.8	3.3	3.6	3.5	3.3	3.6	3.7	3.8	4.6	4.3	4.2	4	4.2	7
+K3	Bil-, drosje- og varebilførere	7.5	6.6	6.2	5.8	5.9	5.6	7.2	5.3	6.2	6.6	6.9	7.1	7.1	0.5
+K3	Billettselgere	4	6	4.8	4.7	3.9	5	3.9	4	3.3	4.1	4.1	4.4	4.2	-6.2
+K3	Bilvaskere, vinduspussere mv.	6	5.3	4.7	4.4	4.5	4.9	5.1	4.9	5.9	6.7	6.9	6	5.8	-4.1
+K3	Biologiske yrker mv.	2.4	1.8	1.8	2.1	1.8	2.6	2.3	2.6	2.6	3.2	2.9	3.4	3.5	2
+K3	Bioteknikere mv.	3.5	3.4	3.4	3.6	3.1	4	3.8	3.3	3.9	3.5	3.8	3.7	4	8.5
+K3	Butikkselgere	4.8	4.2	4.1	4.3	4.2	4.4	4.8	4.8	4.9	5.3	5.4	5	5	0
+K3	Bygningsarbeidere	4.5	4.4	4.4	4.4	4.4	4.5	5.1	5.1	5.2	5.9	6.1	5.9	5.8	-2.3
+K3	Bygningstekniske arbeidere	5.2	5	4.8	4.8	4.5	4.6	5.4	5.4	5.4	6	6.6	6.2	5.8	-5.7
+K3	Daglige ledere, andre tjenesteytende virksomheter	4.1	3.7	3.3	3.5	3.5	3.7	3.4	3.5	3.7	4.1	4.5	4.2	4.3	2.3
+K3	Databasedesignere, systemadministratorer mv.	2.4	2.2	2.4	2.2	2.1	2.6	2.2	2.5	2.6	2.8	2.8	3	3.2	6.2
+K3	Dataregistrere og stenografer	3.4	3.7	3.5	3.1	3.2	3.4	3.2	2.3	3.7	3.2	3.7	3.1	3	-5
+K3	Dekks- og maskinmannskap (skip)	4.9	6.9	6.9	5.8	6.6	6.6	7.1	7.3	6.9	7.6	7.4	7.2	7.1	-2.2
+K3	Dyrepleiere	4.9	4.1	5.4	4.2	4.5	4.9	4.8	5.5	5.6	6.2	6.2	6.5	6.7	3.4
+K3	Elektrikere mv.	3.7	3.7	3.6	3.6	3.5	3.6	4.1	4.1	4.1	4.1	4.4	4.1	4.2	3.1
+K3	Finansrådgivere	2.5	2.6	2.6	2.6	2.6	2.6	2.4	2.5	2.7	3	3.3	3	3.2	8.4
+K3	Forfattere, journalister mv.	3.4	2.9	3	3.1	3.1	3.2	3.2	3.2	3.6	3.9	4.1	3.5	3.6	5.1
+K3	Forretningstjenesteyrker	2.9	3.1	3	3	2.8	3	3	3.1	3.4	3.7	3.9	3.9	3.8	-2.2
+K3	Frisører, kosmetologer mv.	6.7	6.5	6.5	6.3	5.9	6.3	6.6	7.3	6.8	7.1	7.8	7	6.8	-1.8
+K3	Fysikere, kjemikere mv.	1.6	1.5	1.7	1.6	1.8	1.8	1.5	2.1	1.9	1.9	2.4	2.1	2.4	15.4
+K3	Grafiske arbeidere	5	4	3.8	3.7	4	3.9	3.5	3.5	3.8	4.3	4.5	4	4.1	3.3
+K3	Grunnskole- og førskole-/barnehagelærere	4.2	4	3.8	4.1	3.9	4.2	4.6	5.1	4.8	4.8	5.1	4.8	5.1	6.8
+K3	Havbruksarbeidere og fiskere	4.1	3.9	3.5	3.5	3.6	3.6	3.6	4.1	4	4	4.3	3.9	4.2	9.8
+K3	Hjelpearbeidere i bergverk, bygg og anlegg	4.2	3.9	3.9	3.7	3.7	3.9	4.3	4.4	4.5	4.9	5.3	4.9	4.9	-2
+K3	Hjelpearbeidere i industri	4.4	4.4	4.3	4.1	3.8	3.9	4.3	4.2	4.3	4.3	4.3	4	4.2	5.5
+K3	Hjelpearbeidere i jordbruk, skogbruk og fiske	3.6	3.4	2.4	2.6	2.6	3.1	2.9	2.9	2.9	3.5	3.8	4	3.4	-14.1
+K3	Hjelpearbeidere innen transport og lager	5	4.3	4.5	4	3.8	3.9	4.7	5	4.9	5	5.7	5.4	5.2	-3.1
+K3	Husdyr-, egg- og melkeprodusenter	3.6	2.5	3	3.3	3.1	3	3.2	3.6	3.2	3.1	3.7	3.9	3.7	-5.6
+K3	Ingeniører	2.6	2.5	2.6	2.7	2.6	2.6	2.7	2.8	2.9	2.9	3.2	3	3.2	5.5
+K3	Juridiske yrker	1.9	2.1	2	2.3	2.2	2.4	2.3	2.5	2.6	2.8	3.3	2.9	3.2	10.5
+K3	Kjøkkenassistenter	5.1	4.6	4.3	4.2	4.1	4.3	4.2	4	4.5	5	5.6	5.1	5	-2.1
+K3	Kokker	5.6	5.2	5.1	5	4.8	5.1	5.4	5	5.3	5.7	5.9	5.8	5.8	-1.2
+K3	Kontormedarbeidere	4.7	4.5	4.4	4.5	4.4	4.5	4.6	4.6	4.8	5.2	5.5	5.2	5.4	4
+K3	Korn-, grønnsaks-, frukt- og bærprodusenter, gartnere	4.1	3.2	3.2	3.4	3.7	3.7	3.1	3.6	3.9	4.2	4.6	4.4	4.6	4.6
+K3	Kundebehandlere, penger og pengespill	5.2	4.9	5.1	4.5	4.8	4.6	4.5	5.1	5.6	5.7	5.9	6.1	6.1	-0.4
+K3	Lager- og transportmedarbeidere	4.8	4.7	4.4	4.4	4.4	4.4	4.8	4.8	5.1	5.3	5.6	5.3	5.3	-0.5
+K3	Lastebil-, buss- og trikkeførere	6.4	6	5.7	5.6	5.4	5.5	6.2	6.2	6.3	6.9	7.2	6.8	6.8	-0.6
+K3	Ledere av administrative enheter	2.5	2.5	2.5	2.5	2.5	2.5	2.4	2.6	2.9	2.9	3.1	2.8	3	5.5
+K3	Ledere av IKT-enheter	2.4	1.8	2.1	1.9	1.7	2.1	2	1.7	2	2.1	2.5	2.3	2.3	1.9
+K3	Ledere av produksjon, utvinning, bygg og anlegg, transport	2.7	2.6	2.6	2.8	2.6	2.7	2.7	2.7	2.9	3.1	3.2	3.1	3.2	2.9
+K3	Ledere av salgs-, PR- og forskningsenheter	2.2	2	2.3	2.2	2.2	2.3	2.1	2.1	2.4	2.7	2.8	2.5	2.6	7
+K3	Ledere av utdanning, helse- og sosialtjenester	3.2	3	3.1	3.2	3	3.3	3.1	3.3	3.6	3.5	3.7	3.6	3.6	0.9
+K3	Ledere i gartnerier, akvakultur mv.	2.9	3.3	3	2.5	3.6	3	2.9	2.6	2.9	3.9	3	3.1	3.6	14.6
+K3	Ledere i hotell og restaurant	5.2	4	3.8	4.1	3.9	4.2	4.2	3.9	4.2	5.1	5.4	5.4	5.4	0.3
+K3	Leger	2.5	2.3	2.4	2.6	2.6	2.6	2.7	3	3.3	3.4	3.6	3.2	3.4	7.2
+K3	Lektorer mv (videregående skole)	3	3	2.8	3.1	2.8	3	3.1	3.3	3.2	3.3	3.4	3.1	3.5	13.2
+K3	Lokomotiv og T-baneførere mv.	4.1	5.1	4.5	4.2	4.5	4.9	5.2	4.9	4.7	4.8	5.7	4.7	4.9	5.5
+K3	Malere, overflatebehandlere, feiere mv.	5.4	4.8	5.1	4.7	5	5.1	5.5	5.7	5.6	6.6	6.7	6.8	6.3	-7.1
+K3	Matematikere, statistikere mv.	1.8	2.3	1.8	2.6	2.8	2.8	1.9	2.1	2.6	2.7	2.9	2.3	2.5	7.8
+K3	Mekanikere og reparatører	4.3	4.1	4	3.9	3.9	3.9	4.3	4.3	4.4	4.6	4.9	4.7	4.8	2.5
+K3	Menige	1.5	2.1	1.3	1.6	1.7	1.6	1.4	1.5	1.6	1.4	1.5	1.3	1.7	34.1
+K3	Montører	5.2	4.7	4.7	4.6	4.5	4.3	5.4	4.9	5.1	4.8	5.6	5	4.8	-4.1
+K3	Møbelsnekkere	4	5	4.5	4.3	5	4.2	4.8	4.3	5.8	5.6	5.8	5.3	5.4	3
+K3	Offiserer fra fenrik og høyere grad	1.5	1.7	1.4	1.6	1.6	1.6	1.7	1.7	1.9	1.8	2	1.4	1.7	21.7
+K3	Operatører av andre stasjonære maskiner	5.8	4.8	4.4	4.4	4.2	4.8	4.9	4.9	4.7	4.9	5.6	5.2	5.1	-0.9
+K3	Operatører av mobile maskiner mv.	4.3	4.3	3.9	4	3.9	3.9	4.4	4.1	4.4	4.5	4.6	4.3	4.5	3.1
+K3	Operatører innen bearbeiding og produksjon av tekstiler, pels, skinn og lær	6.1	5.8	5.9	5.5	5.6	5.6	6	6	5.5	6.4	6.1	5.2	5.7	9.4
+K3	Operatører innen borefag mv.	4	4.3	4.6	4.5	4.2	3.9	4.6	5.2	4.8	5.1	5.1	5.2	5	-2.9
+K3	Operatører innen gummi, plast og papirproduksjon	5.8	5.2	5.5	5.2	5.7	4.7	5.4	5.9	5.5	6.5	6.4	5.7	5.8	0.8
+K3	Operatører innen næringsmiddelproduksjon	5.6	4.9	4.8	4.9	4.7	4.9	5.2	5.5	5.7	5.7	6	5.7	5.7	0.5
+K3	Operatører innen produksjon av kjemiske produkter	4.5	4.3	3.9	4.1	3.9	3.9	4.4	4.7	4.6	4.8	5	4.8	4.7	-2.7
+K3	Operatører innen treforedling og trelast	5.1	4.2	4.4	4.5	4.6	4.5	5.1	5.2	5.5	6	6	5.3	5.6	6.1
+K3	Operatører metallproduksjon	5.2	4.9	5	5	4.5	4.8	4.5	4.9	4.9	5.2	5.5	4.8	5.4	11.1
+K3	Operatører og brukerstøtte, IKT	2.5	2.6	2.7	2.6	2.5	2.4	2.2	2.3	2.7	2.9	3.1	3.1	3	-2.7
+K3	Persontransportpersonell	7.9	7.4	6.2	7.1	6.5	6.8	6.3	6.3	6.7	6.8	7.9	7.5	7.6	1.9
+K3	Plante- og husdyrprodusenter (kombinasjonsbruk)	2.7	3	2.9	3.1	2.8	3.1	3.2	3.3	3.1	2.7	3.6	3	2.8	-9.1
+K3	Pleiemedarbeidere	6.8	6.9	6.7	6.8	6.5	6.8	7.3	7.5	7.4	7.6	8.1	7.8	7.8	-0.2
+K3	Politikere og toppledere i offentlig administrasjon	2.4	2.3	2.3	2.1	2.4	2	2.4	2.1	2.7	2.9	3.1	2.5	2.8	12.4
+K3	Postbud, arkiv- og personalkontor-medarbeidere	5.1	5.1	4.8	4.5	4.7	4.6	4.7	4.4	5	4.9	5.6	4.7	5.3	14.5
+K3	Presisjonsarbeidere og kunsthåndverkere	3.6	3.8	3.9	4	3.3	4.1	4.8	5.2	5.3	5.1	5.5	5.2	5.1	-1.1
+K3	Profesjonelle kunstnere	2.9	3	3.1	2.9	2.8	2.7	2.6	2.6	3	3.4	3.6	3.3	3.5	6.2
+K3	Programvare- og applikasjonsutviklere/analytikere	2.1	2	2.1	2	2	2	1.8	2	2.3	2.4	2.7	2.5	2.6	6.6
+K3	Prosesskontrollører	3.4	3.3	3.2	3.3	3.4	3.3	3.5	3.5	3.2	3.4	4	3.2	3.7	14.4
+K3	Radiografer, proteseteknikere, reseptarer mv.	4.9	4.2	4.2	4.3	4.2	4.1	4.2	4.8	4.8	4.9	5.5	5.3	5.4	2.7
+K3	Regnskaps- og lønnsmedarbeidere mv.	3.5	3.7	3.5	3.6	3.5	3.7	3.5	3.5	3.8	3.6	4.4	4.2	4.3	1.9
+K3	Reisebyrå-, resepsjons- og andre opplysningsmedarbeidere	4.8	4.2	4.1	3.9	3.9	3.9	4.2	3.9	4.4	5.2	5.5	5.3	5.3	0.3
+K3	Reklamedistributører mv.	6.4	5.4	5.1	3.9	6.4	5.5	3.2	3.7	6.4	6.8	6.3	4.2	5.4	26.6
+K3	Renholdere	7.2	6.8	6.5	6.6	6.1	6.2	6.6	6.8	6.9	7.3	7.7	7.2	7.2	-0.1
+K3	Renholdsledere og vaktmestre	4.8	4.7	4.7	4.7	4.5	4.2	4.7	4.9	4.9	5	5.4	5	4.7	-5.6
+K3	Renovasjons- og gjenvinningsarbeidere	6	5.4	5.4	5.6	5.3	5.6	5.7	5.8	6.5	6.4	6.4	6.4	6.2	-3.8
+K3	Rådgivere innen salg, markedsføring mv.	3	2.6	2.8	2.7	2.9	2.8	2.5	2.8	3	3.5	3.9	3.5	3.7	5.7
+K3	Samfunnsvitenskapelige, humanistiske og religiøse yrker	4.7	4.9	4.9	5.3	5.4	5.4	5.2	5.6	6	6.2	7	6.4	6.5	1.8
+K3	Sekretærer og arbeidsledere for kontorpersonell	4.2	3.7	3.7	3.8	3.6	3.7	4	3.7	4	4.2	4.7	4.2	4.4	6.1
+K3	Serviceelektronikere og tele- og IKT-installatører mv.	4	4.1	3.9	4	3.9	3.9	3.8	4.5	4	4.3	4.7	4.1	4.6	12.6
+K3	Servitører og bartendere	4.5	3.7	3.5	3.6	3.4	3.7	3.7	3.3	3.7	4.3	4.5	4.3	4.3	-0.3
+K3	Sikkerhetsarbeidere	4.9	4.7	4.5	4.7	4.5	4.7	4.8	5.3	5.6	5.8	6.1	5.4	5.3	-1.7
+K3	Sivilingeniører elektroteknologi	1.5	1.5	1.7	1.6	1.5	1.6	1.7	1.8	2	2.2	2.2	2.2	2.3	7.1
+K3	Sivilingeniører (unntatt elektroteknologi)	2	2.1	2.1	2.2	2.2	2.1	2.2	2.4	2.5	2.6	2.8	2.7	2.8	6.1
+K3	Skipoffiserer, flygere, flygeledere mv.	3.5	4.5	4.3	4.2	4.1	4.1	4.1	4.7	5	4.8	4.7	4.8	4.8	0.2
+K3	Skogbrukere	4	3.3	4	3.8	4.6	2.9	3.5	3.3	4.1	3.3	3.6	3.4	3.9	14.9
+K3	Skreddere, møbeltapetserere mv.	5.8	4.6	5.3	5.5	4.1	4.6	4.7	4.4	6.1	6	5.1	4.8	4.9	3.8
+K3	Slaktere, fiskehandlere, konditorer mv.	5.7	4.8	4.7	4.6	4.9	4.8	5.3	5.3	5	5.5	6.1	5.9	6	2.6
+K3	Smeder, verktøymakere mv.	3.6	3.7	3.5	3.5	3.4	3.5	4.1	4	3.6	4.3	4.2	3.8	4.2	9.7
+K3	Støpere, sveisere, platearbeidere mv.	4.9	4.9	5	4.8	4.4	4.4	5.3	5.3	5.2	5.1	5.3	5.5	5.6	1.7
+K3	Sykepleiere og spesialsykepleiere	6.4	6.3	6.2	6.4	6.3	6.5	6.8	7.3	7.1	7.3	7.8	7.3	7.5	3.1
+K3	Teknikere innen kringkasting og telekom	3.6	3.7	3.6	3.8	3.9	2.9	3.6	4.3	4.3	3.7	4.5	4.8	4	-15.2
+K3	Torg og markedsselgere	3.9	2.8	4	2.9	2.5	4	2.7	2.9	3.7	3.9	2.6	2.9	3.8	28.5
+K3	Ukjent	4	4.6	4.7	3.8	4.8	4.2	4.1	4.2			4.9	7	8.1	15.5
+K3	Universitets- og høyskolelektorer/-lærere	2.2	2.4	2.2	2.4	2.3	2.4	2.5	2.7	2.8	3.1	3.2	2.9	2.9	1.6
 K3	Uoppgitt / yrker som ikke kan identifiseres	3.8								4	4.5				
-K3	Varehandelssjefer	4.9	4.1	4	4.4	4.3	4.3	4.7	4.5	4.7	5.2	5.4	5.3		-2.5
-K3	Veterinærer	2.9	2.4	3.1	2.9	3	2.6	3.2	3.2	4.3	4.2	4.7	4.7		-0.4
-K3	Yrker innen alternativ medisin	8.2	6.2	7	5.5	4.7	5.9	4.6	5.2	5.1	4.3	5.2	4.7		-8.6
-K3	Yrker innen estetiske fag	5.3	4.7	4.4	4.5	4.5	4.4	4.6	4	4.3	4.7	5.1	4.8		-6.5
-K3	Yrker innen finanstjenester	3.3	3.3	3.2	3.5	3.2	3.3	3.1	3.3	3.5	3.5	4	3.8		-4.9
-K3	Yrker innen offentlig forvaltning	3.7	4.5	4.3	4.5	4.5	4.6	4.3	4.5	4.9	5.2	5.5	4.9		-10.4
-K3	Yrker innen sosialarbeid og kultur	6.6	5.7	5.5	6.3	5.7	6.2	6	6.5	6.6	6.6	7.4	6.8		-7.6
-K3	Yrker innen sport og idrett	4.3	4.2	3.8	4	3.9	3.8	4.2	3.8	4	4.1	4.7	4.5		-3.3
-K3	Yrkesdykkere, skytebaser mv.	5.1	5	4.6	5.1	4.7	5	5	5.4	4.9	5.2	4.9	4.6		-6.1
-K3	Yrkesfaglærere	3.7	3.1	2.3	2.7	3.2	3.2	3.8	3.3	2.7	3.1	4.5	2.2		-50.7
+K3	Varehandelssjefer	4.9	4.1	4	4.4	4.3	4.3	4.7	4.5	4.7	5.2	5.4	5.3	5.3	0.8
+K3	Veterinærer	2.9	2.4	3.1	2.9	3	2.6	3.2	3.2	4.3	4.2	4.7	4.7	4.6	-1
+K3	Yrker innen alternativ medisin	8.2	6.2	7	5.5	4.7	5.9	4.6	5.2	5.1	4.3	5.2	4.7	5.8	22.9
+K3	Yrker innen estetiske fag	5.3	4.7	4.4	4.5	4.5	4.4	4.6	4	4.3	4.7	5.1	4.8	5	3.8
+K3	Yrker innen finanstjenester	3.3	3.3	3.2	3.5	3.2	3.3	3.1	3.3	3.5	3.5	4	3.8	4	5.8
+K3	Yrker innen offentlig forvaltning	3.7	4.5	4.3	4.5	4.5	4.6	4.3	4.5	4.9	5.2	5.5	4.9	5	0.6
+K3	Yrker innen sosialarbeid og kultur	6.6	5.7	5.5	6.3	5.7	6.2	6	6.5	6.6	6.6	7.4	6.8	7.3	6.4
+K3	Yrker innen sport og idrett	4.3	4.2	3.8	4	3.9	3.8	4.2	3.8	4	4.1	4.7	4.5	4.5	-1.1
+K3	Yrkesdykkere, skytebaser mv.	5.1	5	4.6	5.1	4.7	5	5	5.4	4.9	5.2	4.9	4.6	5	7.8
+K3	Yrkesfaglærere	3.7	3.1	2.3	2.7	3.2	3.2	3.8	3.3	2.7	3.1	4.5	2.2	2.9	31.6
 K4	I alt	5.2	4.9	5	5.1	5	5.1	5.4	5.7	5.7	6	5.8	5.8		-1.1
 K4	Administrasjonsrådgivere	4.2	4.3	4.5	4.7	4.6	4.7	4.3	4.7	5.2	5.3	5.2	5.1		-2.1
 K4	Administrerende direktører	3.5	3.3	3.2	3.3	3.5	3.4	3.5	3.3	3.8	4.2	4.1	3.8		-5.9

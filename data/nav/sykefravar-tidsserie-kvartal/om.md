@@ -1,7 +1,7 @@
-# Legemeldt sykefravær per kvartal, tidsserie 2002–2026
+# Legemeldt sykefravær per kvartal, tidsserie fra 2002 (SYFRA2002)
 
 Kilde: Nav, https://www.nav.no/no/nav-og-samfunn/statistikk/sykefravar-statistikk/sykefravar
-Oppdatert: 04.09.2026. Neste publisering: 26.11.2026.
+Lagt inn: 2026-11-30
 
 ## Om statistikken
 

@@ -1,25 +1,25 @@
 # Kilde: Nav
 # Tabell: Hovedtall om arbeidsmarkedet
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/hovedtall-om-arbeidsmarkedet
-# Lagt inn: 2026-11-02
+# Lagt inn: 2026-11-30
 # Ark: 15. Tilgang stillinger yrke
-# Hovedtall om arbeidsmarkedet. Oktober 2026
+# Hovedtall om arbeidsmarkedet. November 2026
 # 15. Tilgang av registrerte ledige stillinger fordelt på yrke
-# Oktober 2026
+# November 2026
 rad		Antall	Endring fra i fjor per virkedag Prosent
-I alt		34224	10
-Ledere		1129	13
-Ingeniør- og ikt-fag		3162	21
-Undervisning		1591	-4
-Akademiske yrker		1164	21
-Helse, pleie og omsorg		8450	13
-Barne- og ungdomsarbeid		2116	14
-Meglere og konsulenter		1148	25
-Kontorarbeid		1983	13
-Butikk- og salgsarbeid		3574	1
-Jordbruk, skogbruk og fiske		144	1
-Bygg og anlegg		2080	5
-Industriarbeid		2074	4
-Reiseliv og transport		2551	1
-Serviceyrker og annet arbeid		3053	9
-Ingen yrkesbakgrunn eller uoppgitt		5	-78
+I alt		31972	-5
+Ledere		1040	-2
+Ingeniør- og ikt-fag		2749	3
+Undervisning		1861	2
+Akademiske yrker		1069	-5
+Helse, pleie og omsorg		8547	2
+Barne- og ungdomsarbeid		2290	4
+Meglere og konsulenter		1017	3
+Kontorarbeid		1537	-15
+Butikk- og salgsarbeid		2850	-6
+Jordbruk, skogbruk og fiske		143	-25
+Bygg og anlegg		2312	-13
+Industriarbeid		1980	-12
+Reiseliv og transport		2119	-15
+Serviceyrker og annet arbeid		2440	-16
+Ingen yrkesbakgrunn eller uoppgitt		18	100
