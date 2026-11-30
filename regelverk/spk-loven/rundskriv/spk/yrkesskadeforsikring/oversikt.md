@@ -3,12 +3,12 @@ rundskriv: "Yrkesskadeforsikring for deg som jobber i staten"
 utgiver: "Statens pensjonskasse"
 lov: "Lov om Statens pensjonskasse"
 kilde: "https://www.spk.no/yrkesskadeforsikring/"
-lagt_inn: "2026-11-12"
+lagt_inn: "2026-11-30"
 ---
 
 # Yrkesskadeforsikring for deg som jobber i staten
 
-Tekst fra Statens pensjonskasse, hentet fra [spk.no](https://www.spk.no/yrkesskadeforsikring/) 2026-11-12. Den er veiledning og tolkning, ikke lov- eller forskriftstekst.
+Tekst fra Statens pensjonskasse, hentet fra [spk.no](https://www.spk.no/yrkesskadeforsikring/) 2026-11-30. Den er veiledning og tolkning, ikke lov- eller forskriftstekst.
 
 SYK ELLER SKADET
 
@@ -50,9 +50,9 @@ Du må søke om ytelsene du kan ha krav på fra Nav før du kan kreve erstatning
 
 ## Meld skade
 
-Skademeldingen sendes i posten til Statens pensjonskasse, postboks 10 Skøyen, 0212 Oslo, eller ved å logge inn på spk.no og velge "skriv til oss".
+Skademeldingen sendes i posten til Statens pensjonskasse, postboks 10 Skøyen, 0212 Oslo, eller ved å [logge inn på Min side](https://www.spk.no/min-side/medlem/) og velge "skriv til oss".
 
-Når vi har mottatt og registrert saken din, kan du [logge inn på Min side](https://www.spk.no/min-side/medlem/) og følge status. Her finner du også kontaktinformasjon til din saksbehandler.
+Når vi har mottatt og registrert saken din, kan du følge status i saken på Min side. Her finner du også kontaktinformasjon til din saksbehandler.
 
 ## Hva gjør vi når du har meldt skade?
 

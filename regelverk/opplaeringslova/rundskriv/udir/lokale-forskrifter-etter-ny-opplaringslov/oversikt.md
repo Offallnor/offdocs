@@ -3,12 +3,12 @@ rundskriv: "Lokale forskrifter"
 utgiver: "Utdanningsdirektoratet"
 lov: "Opplæringslova"
 kilde: "https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/lokale-forskrifter-etter-ny-opplaringslov/"
-lagt_inn: "2026-11-12"
+lagt_inn: "2026-11-30"
 ---
 
 # Lokale forskrifter
 
-Tekst fra Utdanningsdirektoratet, hentet fra [udir.no](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/lokale-forskrifter-etter-ny-opplaringslov/) 2026-11-12. Den er veiledning og tolkning, ikke lov- eller forskriftstekst.
+Tekst fra Utdanningsdirektoratet, hentet fra [udir.no](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/lokale-forskrifter-etter-ny-opplaringslov/) 2026-11-30. Den er veiledning og tolkning, ikke lov- eller forskriftstekst.
 
 Opplæringsloven krever at alle lokale forskrifter kunngjøres. Øverst på siden finner du maler som kan brukes for å utforme forskrifter.
 
@@ -30,8 +30,8 @@ Last ned mal:
 - [skolerute nynorsk (word)](https://www.udir.no/contentassets/8db9397226754c9bbc6a7c0a849fd534/mal_skolerute_nn.docx)
 - [skolerute bokmål (word)](https://www.udir.no/contentassets/8db9397226754c9bbc6a7c0a849fd534/mal_skolerute_bm.docx)
 
-- [hovudmål ved kvar enkelt skole nynorsk (word)](https://www.udir.no/contentassets/8db9397226754c9bbc6a7c0a849fd534/mal_forskrift_hovudmaal_nn.docx)
-- [hovedmål ved den enkelte skole bokmål (word)](https://www.udir.no/contentassets/8db9397226754c9bbc6a7c0a849fd534/mal_forskrift_hovedmaal_bm.docx)
+- [hovudmål ved kvar enkelt grunnskole nynorsk (word)](https://www.udir.no/contentassets/8db9397226754c9bbc6a7c0a849fd534/mal_forskrift_hovudmaal_nn_2026.docx)
+- [hovedmål ved den enkelte grunnskole bokmål (word)](https://www.udir.no/contentassets/8db9397226754c9bbc6a7c0a849fd534/mal_forskrift_hovedmaal_bm_2026.docx)
 
 ## Veiledning for bruk av malene
 

@@ -3,14 +3,14 @@ rundskriv: "Gjeld og betaling"
 utgiver: "Lånekassen"
 lov: "Utdanningsstøtteloven"
 kilde: "https://lanekassen.no/nb-NO/gjeld-og-betaling/sletting-av-gjeld-i-utvalgte-kommuner/"
-lagt_inn: "2026-11-23"
+lagt_inn: "2026-11-30"
 ---
 
 # Gjeld og betaling: Sletting av gjeld i utvalgte kommuner
 
-## Nå kan du søke om å få slettet studielån
+## I disse kommunene kan du få slettet studielån
 
-Bor du i en kommune i sentralitetsklasse 5 eller 6, kan du nå søke om å få slettet studielån. Du må ha vært yrkesaktiv i 12 måneder før du søker.
+Bor du i en kommune i sentralitetsklasse 5 eller 6, kan du søke om å få slettet studielån. Du må ha vært yrkesaktiv i 12 måneder før du søker.
 
 Se liste over kommuner
 

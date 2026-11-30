@@ -3,7 +3,7 @@ rundskriv: "Yrkesskadeforsikring for deg som jobber i staten"
 utgiver: "Statens pensjonskasse"
 lov: "Lov om Statens pensjonskasse"
 kilde: "https://www.spk.no/yrkesskadeforsikring/advokatutgifter/"
-lagt_inn: "2026-11-12"
+lagt_inn: "2026-11-30"
 ---
 
 # Yrkesskadeforsikring for deg som jobber i staten: Advokatutgifter i personskadesaker

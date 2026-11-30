@@ -3,7 +3,7 @@ rundskriv: "Gjeld og betaling"
 utgiver: "Lånekassen"
 lov: "Utdanningsstøtteloven"
 kilde: "https://lanekassen.no/nb-NO/gjeld-og-betaling/ufor/"
-lagt_inn: "2026-11-23"
+lagt_inn: "2026-11-30"
 ---
 
 # Gjeld og betaling: Når du er ufør
@@ -28,7 +28,7 @@ Dersom du går over til å motta alderspensjon i stedet for uføretrygd, kan du 
 
 ## Vent med å søke til du har fått innvilget uføretrygd
 
-Du må ha fått innvilget uføretrygd hos Nav før du søker om sletting av gjeld hos Lånekassen. I mellomtiden kan du benytte andre ordninger for betalingslettelser. Du kan søke om sletting av renter hvis du har AAP, er syk eller er i en annen situasjon som gir rett til sletting. Du kan også søke om betalingsutsettelse.
+Du må ha fått innvilget uføretrygd hos Nav før du søker om sletting av gjeld hos Lånekassen. Datoen vedtaket gjelder fra, må også være passert før du sender søknaden. I mellomtiden kan du benytte andre ordninger for betalingslettelser. Du kan søke om sletting av renter hvis du har AAP, er syk eller er i en annen situasjon som gir rett til sletting. Du kan også søke om betalingsutsettelse.
 
 Søknaden om sletting av gjeld blir behandlet etter de vilkårene som gjelder i det året Lånekassen får søknaden. Dette gjelder også når vedtaket om uføretrygd er fra før søknadsåret.
 

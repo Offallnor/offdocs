@@ -3,7 +3,7 @@ rundskriv: "Gjeld og betaling"
 utgiver: "Lånekassen"
 lov: "Utdanningsstøtteloven"
 kilde: "https://lanekassen.no/nb-NO/gjeld-og-betaling/betalingsutsettelse/"
-lagt_inn: "2026-11-23"
+lagt_inn: "2026-11-30"
 ---
 
 # Gjeld og betaling: Betalingsutsettelse

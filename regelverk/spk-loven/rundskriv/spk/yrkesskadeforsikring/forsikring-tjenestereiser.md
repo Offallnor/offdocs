@@ -3,7 +3,7 @@ rundskriv: "Yrkesskadeforsikring for deg som jobber i staten"
 utgiver: "Statens pensjonskasse"
 lov: "Lov om Statens pensjonskasse"
 kilde: "https://www.spk.no/yrkesskadeforsikring/forsikring-tjenestereiser/"
-lagt_inn: "2026-11-12"
+lagt_inn: "2026-11-30"
 ---
 
 # Yrkesskadeforsikring for deg som jobber i staten: Forsikring på tjenestereise i staten
