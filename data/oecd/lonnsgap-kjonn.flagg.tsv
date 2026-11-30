@@ -1,6 +1,6 @@
 # Kilde: OECD, tabell OECD.ELS.SAE,DSD_EARNINGS@GENDER_WAGE_GAP
 # Tabell: Lønnsgap mellom kvinner og menn, heltidsansatte
-# Tall endret: 2026-10-18 (datoen den ukentlige hentingen sist fant endrede tall hos OECD)
+# Tall endret: 2026-11-30 (datoen den ukentlige hentingen sist fant endrede tall hos OECD)
 # OECD-tittel: Gender wage gap
 # Spørring: https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_EARNINGS@GENDER_WAGE_GAP/NOR+SWE+DNK+FIN+ISL+DEU+NLD+GBR+USA+OECD......?startPeriod=2005&format=csvfilewithlabels
 # MEASURE (lik for alle rader): GWP=Gender wage gap
