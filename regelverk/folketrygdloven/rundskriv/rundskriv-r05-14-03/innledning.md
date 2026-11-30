@@ -2,7 +2,7 @@
 rundskriv: "Rundskriv til ftrl § 5-14: medisinsk forbruksmateriell"
 lov: "Folketrygdloven"
 kilde: "original/folketrygdloven-rundskriv-r05-14-03.html"
-lagt_inn: "2026-11-04"
+lagt_inn: "2026-11-30"
 ---
 
 # Rundskriv til ftrl § 5-14: medisinsk forbruksmateriell
@@ -13,13 +13,13 @@ Myndighet: Helsedirektoratet
 Dato: 1997-05-01  
 Doknr/publisert: R05-14-03  
 Sammendrag: Rundskriv til ftrl § 5-14 : Medisinsk forbruksmateriell Henvisninger: Folketrygdloven (1997) §5-14 \| Blåreseptforskriften (2007)  
-Sist endret: 2026-07-09  
+Sist endret: 2026-11-25  
 
  
 
 Omarbeidet i sin helhet av Helsedirektoratet 1. juli 2022.
 
-Siste endring 9. juli 2026.
+Siste endring 25. november 2026.
 
 R05-14 er delt opp i R05-14-01, R05-14-02 og R05-14-03 fra og med 01.07.2022. For historiske versjoner etter dette tidspunktet, se rundskrivknapp over.
 

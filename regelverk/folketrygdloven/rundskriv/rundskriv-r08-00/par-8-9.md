@@ -2,7 +2,7 @@
 rundskriv: "Rundskriv til ftrl kap 8 – Sykepenger"
 lov: "Folketrygdloven"
 kilde: "original/folketrygdloven-rundskriv-r08-00.html"
-lagt_inn: "2026-11-16"
+lagt_inn: "2026-11-30"
 paragraf: "§ 8-9"
 gjelder: "lov"
 ---
@@ -264,11 +264,9 @@ Trygderetten har i kjennelse, med ankenummer 13/00912 \[TRR-2013-912\], uttalt f
 
 ##### Utenlandsopphold uten godkjent søknad
 
-\[Endret 12/14, 4/18, 12/22, 3/23\]
+\[Endret 12/14, 4/18, 12/22, 3/23, 11/26\]
 
-Den sykmeldte skal i utgangspunktet sende søknad til NAV før utenlandsreisen *utenfor EØS-området*.
-
-Dersom den sykmeldte har mottatt avslag på søknaden og likevel velger å reise, skal sykepengene stanses.
+*D*ersom den sykmeldte har mottatt avslag på søknaden *om å beholde sykepenger utenfor EØS* og likevel velger å reise, skal sykepengene stanse*s og videre rett til sykepenger må vurderes etter [folketrygdloven § 8-15](https://lovdata.no/nav/lov/1997-02-28-19/%C2%A78-15).*.
 
 Dersom den sykmeldte reiser uten å ha sendt søknad til NAV før avreisen, men søker i ettertid, gjelder følgende:
 
@@ -277,17 +275,7 @@ Dersom den sykmeldte reiser uten å ha sendt søknad til NAV før avreisen, men 
 - Dersom det ikke skulle foregått noen form for oppfølging i perioden er det ikke brudd på medvirkningsplikten, og sykepengene vil ikke kunne stanses med hjemmel i [§ 8-8](https://lovdata.no/nav/lov/1997-02-28-19/%C2%A78-8).
 - Det må undersøkes om det kan være brudd på øvrige vilkår i [§ 8-9](https://lovdata.no/nav/lov/1997-02-28-19/%C2%A78-9), for eksempel om den sykmeldte har oppholdt seg i utlandet i for lang tid, om utenlandsoppholdet forverrer helsetilstanden og/eller forlenger arbeidsuførheten eller om det er tvil om bruker er arbeidsufør (jf. [§ 8-4](https://lovdata.no/nav/lov/1997-02-28-19/%C2%A78-4)).
 
-Dersom den sykmeldte reiser uten å ha sendt søknad til NAV før reisen *utenfor EØS-området* (men oppgir utenlandsopphold på søknaden om sykepenger), og unnlater å sende søknad i ettertid, gjelder følgende:
-
-- Det kan ikke innvilges sykepenger, jf. [§ 8-9](https://lovdata.no/nav/lov/1997-02-28-19/%C2%A78-9).
-
-Dersom den sykmeldte reiser til utlandet *utenfor EØS-området* uten å ha rett til sykepenger, eller velger å oppholde seg i utlandet utover det tidsrommet som det er gitt dispensasjon for og fremdeles er syk ved hjemkomsten, må retten til sykepenger vurderes på nytt ut fra det tidspunktet vedkommende oppsøkte lege i Norge etter hjemkomsten. Dette anses som et nytt sykmeldingstidspunkt.
-
-Ved opphold i utlandet i inntil 14 dager uten rett til sykepenger anses ikke arbeidsforholdet som avbrutt, jf. [§ 8-15](https://lovdata.no/nav/lov/1997-02-28-19/%C2%A78-15) andre ledd.
-
-Hvis arbeidsforholdet er opphørt eller anses som avbrutt etter [§ 8-15](https://lovdata.no/nav/lov/1997-02-28-19/%C2%A78-15) andre ledd må retten til sykepenger vurderes etter [§ 8-47](https://lovdata.no/nav/lov/1997-02-28-19/%C2%A78-47). Har det gått mer enn en måned siden brukeren sist mottok sykepenger fra NAV må kravet om sykepenger avslås, jf. [§ 8-47](https://lovdata.no/nav/lov/1997-02-28-19/%C2%A78-47).
-
-For selvstendig næringsdrivende skal ethvert opphold i utlandet uten godkjent søknad vurderes etter [§ 8-47](https://lovdata.no/nav/lov/1997-02-28-19/%C2%A78-47).
+Dersom den sykmeldte reiser uten å ha sendt søknad til NAV før reisen utenfor EØS-området (men oppgir utenlandsopphold på søknaden om sykepenger), og unnlater å sende søknad i ettertid, *må det vurderes om sykepengene skal stanses for den tilbakelagte perioden og hvilke konsekvenser det har for videre rett til sykepenger etter [folketrygdloven § 8-15](https://lovdata.no/nav/lov/1997-02-28-19/%C2%A78-15).*
 
 ##### Forholdet til § 8-5, sykepenger ved friskmelding til arbeidsformidling
 

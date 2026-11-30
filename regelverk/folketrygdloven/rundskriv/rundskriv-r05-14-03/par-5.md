@@ -2,7 +2,7 @@
 rundskriv: "Rundskriv til ftrl § 5-14: medisinsk forbruksmateriell"
 lov: "Folketrygdloven"
 kilde: "original/folketrygdloven-rundskriv-r05-14-03.html"
-lagt_inn: "2026-11-04"
+lagt_inn: "2026-11-30"
 paragraf: "§ 5"
 gjelder: "forskrift"
 ---
@@ -49,11 +49,11 @@ Det gis stønad til dekning av utgifter til skyllevæsker til urologisk bruk. De
 
 #### § 5 første ledd bokstav c – måling av glukose og ketoner
 
-\[Endret 12/22, 1/26, 7/26\]
+\[Endret 12/22, 1/26, 7/26, 11/26\]
 
 Det gis stønad til teststrimler til måling av glukose i blodet. På resepten skal legen oppgi antall teststrimler per døgn tilpasset den enkeltes behov. Det gis ikke stønad til stikkapparat eller apparat til avlesning av blodsukkertest.
 
-Det gis stønad til teststrimler til måling av glukose og ketoner i urin. Det gis stønad til teststrimler til måling av ketoner i blod bare til pasienter med diabetes type 1 som får stønad til legemidler i gruppen SLGT2-hemmere (ATC-kode A10BK) etter blåreseptforskriften*, og til pasienter med glykogenlagringssykdommer som påvirker lever.*
+Det gis stønad til teststrimler til måling av glukose og ketoner i urin. Det gis stønad til teststrimler til måling av ketoner i blod bare til pasienter med diabete*s s*om får stønad til legemidler i gruppen SLGT2-hemmere (ATC-kode A10BK) etter blåreseptforskriften, og til pasienter med glykogenlagringssykdommer som påvirker lever.
 
 #### § 5 første ledd bokstav d – stomi
 

@@ -2,7 +2,7 @@
 rundskriv: "Rundskriv til ftrl § 5-14: medisinsk forbruksmateriell"
 lov: "Folketrygdloven"
 kilde: "original/folketrygdloven-rundskriv-r05-14-03.html"
-lagt_inn: "2026-11-04"
+lagt_inn: "2026-11-30"
 paragraf: "§ 12"
 gjelder: "forskrift"
 ---

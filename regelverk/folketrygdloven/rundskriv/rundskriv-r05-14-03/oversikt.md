@@ -1,6 +1,6 @@
 # Rundskriv til ftrl § 5-14: medisinsk forbruksmateriell
 
-Rundskriv til Folketrygdloven. Lagt inn 2026-11-04 fra `original/folketrygdloven-rundskriv-r05-14-03.html`. Dette er ikke lov- eller forskriftstekst.
+Rundskriv til Folketrygdloven. Lagt inn 2026-11-30 fra `original/folketrygdloven-rundskriv-r05-14-03.html`. Dette er ikke lov- eller forskriftstekst.
 
 ## Innhold
 
