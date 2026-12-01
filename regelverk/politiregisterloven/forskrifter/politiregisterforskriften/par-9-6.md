@@ -31,4 +31,4 @@ Vilkåret om å hindre at virksomhet blir utøvd på uforsvarlig måte vil særl
 
 **Endringshistorikk:**
 
-- Endret ved forskrift 15 nov 2024 nr. 2786 .
+- Endret ved forskrift 15 nov 2024 nr. 2786 . Endres ved forskrift 27 nov 2026 nr. 2508 (i kraft 1 jan 2027).

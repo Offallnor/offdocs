@@ -24,3 +24,9 @@ Vilkåret om å hindre at virksomhet blir utøvd på uforsvarlig måte vil særl
 **4. ledd**
 
 Med private menes alle som ikke faller innunder begrepet «offentlige organer», herunder personer, private organisasjoner og private selskaper.
+
+---
+
+**Endringshistorikk:**
+
+- Endres ved forskrift 27 nov 2026 nr. 2508 (i kraft 1 jan 2027).
