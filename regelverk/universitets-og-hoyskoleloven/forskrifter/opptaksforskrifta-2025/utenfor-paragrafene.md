@@ -567,12 +567,12 @@ Tabell D: Spesielle opptakskrav for opptak til økonomiske og administrative fag
 
 | Studium | Institusjon | Spesielle opptakskrav |
 |---|---|---|
-| Integrert masterstudium i økonomisk-administrative fag | Alle | Matematikk R1 eller matematikk (S1 + S2) eller statistikk og matematikk for økonomi. Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar). |
-| Integrert masterstudium i økonomi og leiing | Alle | Matematikk R1 eller matematikk (S1 + S2) eller statistikk og matematikk for økonomi. Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar). |
-| Integrert masterstudium i samfunnsøkonomi | Alle | Matematikk R1 eller matematikk (S1 + S2) eller statistikk og matematikk for økonomi. Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar). |
-| Bachelor of Data Science for Business | BI | Matematikk R1 eller matematikk (S1 + S2) eller statistikk og matematikk for økonomi. Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar). |
-| Bachelorstudium i økonomi, leiing og IT | Noregs miljø- og biovitskaplege universitet | Matematikk R1 eller matematikk (S1 + S2) eller statistikk og matematikk for økonomi. Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar). |
-| Bachelorstudium i samfunnsøkonomi | Alle | Matematikk R1 eller matematikk (S1 + S2) eller statistikk og matematikk for økonomi. Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar). |
+| Integrert masterstudium i økonomisk-administrative fag | Alle | Matematikk R1 eller matematikk (S1 + S2. Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar). |
+| Integrert masterstudium i økonomi og leiing | Alle | Matematikk R1 eller matematikk (S1 + S2). Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar). |
+| Integrert masterstudium i samfunnsøkonomi | Alle | Matematikk R1 eller matematikk (S1 + S2). Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar). |
+| Bachelor of Data Science for Business | BI | Matematikk R1 eller matematikk (S1 + S2). Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar). |
+| Bachelorstudium i økonomi, leiing og IT | Noregs miljø- og biovitskaplege universitet | Matematikk R1 eller matematikk (S1 + S2). Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar). |
+| Bachelorstudium i samfunnsøkonomi | Alle | Matematikk R1 eller matematikk (S1 + S2. Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar). |
 
 
 Tabell E: Spesielle opptakskrav for opptak til lærarutdanningar
