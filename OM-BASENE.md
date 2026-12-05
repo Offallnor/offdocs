@@ -41,7 +41,7 @@ Har brukeren skrivetilgang til basen på GitHub, kan noen dokumenter legges inn 
 ## Hva som ligger i den åpne basen
 
 <!-- AUTO-START: genereres av verktoy/om_basene.py, ikke rediger for hånd -->
-Oversikten ble sist laget 2026-12-04.
+Oversikten ble sist laget 2026-12-05.
 
 ### Regelverk
 
@@ -84,10 +84,10 @@ Budsjettdokumentene lastes opp for hånd. Stortingets vedtak hentes hver uke.
 
 ### Stortinget
 
-Fra sesjon 2013-2014 til 2026-2027, oppdatert 2026-12-04:
+Fra sesjon 2013-2014 til 2026-2027, oppdatert 2026-12-05:
 
-- **4 113 anmodningsvedtak**
-- **40 677 spørsmål** (skriftlige spørsmål, spørretime og interpellasjoner)
+- **4 116 anmodningsvedtak**
+- **40 686 spørsmål** (skriftlige spørsmål, spørretime og interpellasjoner)
 - **2 861 representantforslag** med utfall
 
 ### Politiske grunnlagsdokumenter
