@@ -44,7 +44,7 @@
  "dataStore": "no.ssb.fdb",
  "globalTemporalCoverage": {
   "start": -1096,
-  "stop": 20778
+  "stop": 20794
  },
  "id": "BEFOLKNING_GRUNNKRETS@no.ssb.fdb",
  "identifierVariables": [
@@ -193546,5 +193546,5 @@
  ],
  "temporality": "STATUS",
  "updatedAt": 1794925895,
- "version": "60.0.0.0"
+ "version": "61.0.0.0"
 }

@@ -10,7 +10,7 @@
      "description": "Startdato/måletidspunktet for hendelsen",
      "validPeriod": {
       "start": 7335,
-      "stop": 20726
+      "stop": 20757
      },
      "valueDomain": {
       "description": "Dato oppgitt i dager siden 1970-01-01",
@@ -30,7 +30,7 @@
      "description": "Stoppdato/måletidspunktet for hendelsen",
      "validPeriod": {
       "start": 7335,
-      "stop": 20726
+      "stop": 20757
      },
      "valueDomain": {
       "description": "Dato oppgitt i dager siden 1970-01-01",
@@ -44,7 +44,7 @@
  "dataStore": "no.ssb.fdb",
  "globalTemporalCoverage": {
   "start": -1096,
-  "stop": 20778
+  "stop": 20794
  },
  "id": "ARBEIDSSOKER_ALDER@no.ssb.fdb",
  "identifierVariables": [
@@ -64,7 +64,7 @@
      "description": "Identifikator for person i microdata",
      "validPeriod": {
       "start": 7335,
-      "stop": 20726
+      "stop": 20757
      },
      "valueDomain": {
       "description": "Pseudonymisert personnummer",
@@ -86,7 +86,7 @@
     "description": "Variabelen viser personens alder per 16. i statistikkmåneden. \n \n Variabelen er utledet av SSB",
     "validPeriod": {
      "start": 7335,
-     "stop": 20726
+     "stop": 20757
     },
     "valueDomain": {
      "description": "Alder.",
@@ -106,7 +106,7 @@
  ],
  "temporalCoverage": {
   "start": 7335,
-  "stop": 20726
+  "stop": 20757
  },
  "temporalStatusDates": [
   7335,
@@ -549,9 +549,10 @@
   20634,
   20665,
   20696,
-  20726
+  20726,
+  20757
  ],
  "temporality": "STATUS",
- "updatedAt": 1793790331,
- "version": "60.0.0.0"
+ "updatedAt": 1796636404,
+ "version": "61.0.0.0"
 }

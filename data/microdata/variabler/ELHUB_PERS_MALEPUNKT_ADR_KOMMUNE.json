@@ -10,7 +10,7 @@
      "description": "Startdato/måletidspunktet for hendelsen",
      "validPeriod": {
       "start": 18262,
-      "stop": 20697
+      "stop": 20727
      },
      "valueDomain": {
       "description": "Dato oppgitt i dager siden 1970-01-01",
@@ -30,7 +30,7 @@
      "description": "Stoppdato/måletidspunktet for hendelsen",
      "validPeriod": {
       "start": 18262,
-      "stop": 20697
+      "stop": 20727
      },
      "valueDomain": {
       "description": "Dato oppgitt i dager siden 1970-01-01",
@@ -44,7 +44,7 @@
  "dataStore": "no.ssb.fdb",
  "globalTemporalCoverage": {
   "start": -1096,
-  "stop": 20778
+  "stop": 20794
  },
  "id": "ELHUB_PERS_MALEPUNKT_ADR_KOMMUNE@no.ssb.fdb",
  "identifierVariables": [
@@ -64,7 +64,7 @@
      "description": "Identifikator for målepunkt i microdata",
      "validPeriod": {
       "start": 18262,
-      "stop": 20697
+      "stop": 20727
      },
      "valueDomain": {
       "description": "Pseudonymisert kombinasjon av personnummer og målepunktsid nummer",
@@ -2289,7 +2289,7 @@
  ],
  "temporalCoverage": {
   "start": 18262,
-  "stop": 20697
+  "stop": 20727
  },
  "temporalStatusDates": [
   18262,
@@ -2372,9 +2372,10 @@
   20605,
   20635,
   20666,
-  20697
+  20697,
+  20727
  ],
  "temporality": "STATUS",
- "updatedAt": 1793790331,
- "version": "60.0.0.0"
+ "updatedAt": 1796636404,
+ "version": "61.0.0.0"
 }

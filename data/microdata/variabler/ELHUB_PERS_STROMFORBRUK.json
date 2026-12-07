@@ -10,7 +10,7 @@
      "description": "Startdato/måletidspunktet for hendelsen",
      "validPeriod": {
       "start": 18262,
-      "stop": 20726
+      "stop": 20757
      },
      "valueDomain": {
       "description": "Dato oppgitt i dager siden 1970-01-01",
@@ -30,7 +30,7 @@
      "description": "Stoppdato/måletidspunktet for hendelsen",
      "validPeriod": {
       "start": 18262,
-      "stop": 20726
+      "stop": 20757
      },
      "valueDomain": {
       "description": "Dato oppgitt i dager siden 1970-01-01",
@@ -44,7 +44,7 @@
  "dataStore": "no.ssb.fdb",
  "globalTemporalCoverage": {
   "start": -1096,
-  "stop": 20778
+  "stop": 20794
  },
  "id": "ELHUB_PERS_STROMFORBRUK@no.ssb.fdb",
  "identifierVariables": [
@@ -64,7 +64,7 @@
      "description": "Identifikator for målepunkt i microdata",
      "validPeriod": {
       "start": 18262,
-      "stop": 20726
+      "stop": 20757
      },
      "valueDomain": {
       "description": "Pseudonymisert kombinasjon av personnummer og målepunktsid nummer",
@@ -86,7 +86,7 @@
     "description": "Variabelen viser forbruk i kWh registrert på målepunktet. Verdien er akummulert per måned.",
     "validPeriod": {
      "start": 18262,
-     "stop": 20726
+     "stop": 20757
     },
     "valueDomain": {
      "description": "Kilowattime.",
@@ -105,9 +105,9 @@
  ],
  "temporalCoverage": {
   "start": 18262,
-  "stop": 20726
+  "stop": 20757
  },
  "temporality": "ACCUMULATED",
- "updatedAt": 1793790331,
- "version": "60.0.0.0"
+ "updatedAt": 1796636404,
+ "version": "61.0.0.0"
 }

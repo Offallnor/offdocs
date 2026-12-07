@@ -10,7 +10,7 @@
      "description": "Startdato/måletidspunktet for hendelsen",
      "validPeriod": {
       "start": 16436,
-      "stop": 20696
+      "stop": 20726
      },
      "valueDomain": {
       "description": "Dato oppgitt i dager siden 1970-01-01",
@@ -30,7 +30,7 @@
      "description": "Stoppdato/måletidspunktet for hendelsen",
      "validPeriod": {
       "start": 16436,
-      "stop": 20696
+      "stop": 20726
      },
      "valueDomain": {
       "description": "Dato oppgitt i dager siden 1970-01-01",
@@ -44,7 +44,7 @@
  "dataStore": "no.ssb.fdb",
  "globalTemporalCoverage": {
   "start": -1096,
-  "stop": 20778
+  "stop": 20794
  },
  "id": "ARBLONN_LONN_GODTGJORELSE@no.ssb.fdb",
  "identifierVariables": [
@@ -64,7 +64,7 @@
      "description": "Identifikator for jobb i microdata",
      "validPeriod": {
       "start": 16436,
-      "stop": 20696
+      "stop": 20726
      },
      "valueDomain": {
       "description": "Pseudonymisert kombinasjon av personnummer og organisasjonsnummer",
@@ -86,7 +86,7 @@
     "description": "Variabelen viser innrapportert utgiftsgodtgjørelse (SKD) som omfatter godtgjørelser til dekning av utgifter mottakeren har under utføring av arbeid, oppdrag eller verv. F.eks. utgiftsgodtgjørelser til overnatting, kost og bil. Variabelen har kun gjennomgått noen automatiske kontroller og korreksjoner. \n \n Alle lønnsbegrepene er før skatt, altså bruttolønn. \n \n A-ordningen er en samordnet digital innsamling av opplysninger om arbeidsforhold, inntekt og skattetrekk til Skatteetaten, NAV og SSB. Ordningen innebærer at SSB får opplysninger om lønn og ansatte direkte fra a-meldingen, som er den elektroniske meldingen som inneholder alle opplysningene som samles inn. Data foreligger per måned og alle måneder inneholder en fullstendig situasjonsbeskrivelse om arbeid og lønn samlet. SSB innhenter data fra A-ordningen for å fremstille statistikk om sysselsetting, lønn, ledighet og arbeidsmarkedstiltak. \n \n Mer informasjon om A-ordningen og bruk av data i statistikk og for forskning og analyse: \n- [Om a-ordningen hos Skatteetaten](https://www.skatteetaten.no/bedrift-og-organisasjon/arbeidsgiver/a-meldingen/om-a-ordningen/om-a-ordningen/) \n - [Variabelområdet a-ordningen hos SSB](https://www.ssb.no/data-til-forskning/utlan-av-data-til-forskere/variabellister/a-ordningen) \n - [Registerbasert lønns- og sysselsettingsstatistikk basert på a-ordningen hos SSB](https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/registerbasert-lonns-og-sysselsettingsstatistikk-basert-pa-a-ordningen)",
     "validPeriod": {
      "start": 16436,
-     "stop": 20696
+     "stop": 20726
     },
     "valueDomain": {
      "description": "Beløp.",
@@ -108,9 +108,9 @@
  ],
  "temporalCoverage": {
   "start": 16436,
-  "stop": 20696
+  "stop": 20726
  },
  "temporality": "ACCUMULATED",
- "updatedAt": 1793790331,
- "version": "60.0.0.0"
+ "updatedAt": 1796636404,
+ "version": "61.0.0.0"
 }

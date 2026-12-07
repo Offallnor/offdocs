@@ -10,7 +10,7 @@
      "description": "Startdato/måletidspunktet for hendelsen",
      "validPeriod": {
       "start": 16482,
-      "stop": 20681
+      "stop": 20712
      },
      "valueDomain": {
       "description": "Dato oppgitt i dager siden 1970-01-01",
@@ -30,7 +30,7 @@
      "description": "Stoppdato/måletidspunktet for hendelsen",
      "validPeriod": {
       "start": 16482,
-      "stop": 20681
+      "stop": 20712
      },
      "valueDomain": {
       "description": "Dato oppgitt i dager siden 1970-01-01",
@@ -44,7 +44,7 @@
  "dataStore": "no.ssb.fdb",
  "globalTemporalCoverage": {
   "start": -1096,
-  "stop": 20778
+  "stop": 20794
  },
  "id": "ARBLONN_ARB_H3LDELTID@no.ssb.fdb",
  "identifierVariables": [
@@ -64,7 +64,7 @@
      "description": "Identifikator for jobb i microdata",
      "validPeriod": {
       "start": 16482,
-      "stop": 20681
+      "stop": 20712
      },
      "valueDomain": {
       "description": "Pseudonymisert kombinasjon av personnummer og organisasjonsnummer",
@@ -116,7 +116,7 @@
  ],
  "temporalCoverage": {
   "start": 16482,
-  "stop": 20681
+  "stop": 20712
  },
  "temporalStatusDates": [
   16482,
@@ -257,9 +257,10 @@
   20589,
   20620,
   20650,
-  20681
+  20681,
+  20712
  ],
  "temporality": "STATUS",
- "updatedAt": 1793790331,
- "version": "60.0.0.0"
+ "updatedAt": 1796636404,
+ "version": "61.0.0.0"
 }

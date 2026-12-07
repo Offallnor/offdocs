@@ -44,7 +44,7 @@
  "dataStore": "no.ssb.fdb",
  "globalTemporalCoverage": {
   "start": -1096,
-  "stop": 20778
+  "stop": 20794
  },
  "id": "BEFOLKNING_FOEDEKOMMNR@no.ssb.fdb",
  "identifierVariables": [
@@ -5291,5 +5291,5 @@
  },
  "temporality": "FIXED",
  "updatedAt": 1679659160,
- "version": "60.0.0.0"
+ "version": "61.0.0.0"
 }

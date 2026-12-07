@@ -10,7 +10,7 @@
      "description": "Startdato/måletidspunktet for hendelsen",
      "validPeriod": {
       "start": -25567,
-      "stop": 20756
+      "stop": 20787
      },
      "valueDomain": {
       "description": "Dato oppgitt i dager siden 1970-01-01",
@@ -30,7 +30,7 @@
      "description": "Stoppdato/måletidspunktet for hendelsen",
      "validPeriod": {
       "start": -25567,
-      "stop": 20756
+      "stop": 20787
      },
      "valueDomain": {
       "description": "Dato oppgitt i dager siden 1970-01-01",
@@ -44,7 +44,7 @@
  "dataStore": "no.ssb.fdb",
  "globalTemporalCoverage": {
   "start": -1096,
-  "stop": 20778
+  "stop": 20794
  },
  "id": "ARBEIDSFORHOLD_PERSON@no.ssb.fdb",
  "identifierVariables": [
@@ -64,7 +64,7 @@
      "description": "Identifikator for jobb i microdata",
      "validPeriod": {
       "start": -25567,
-      "stop": 20756
+      "stop": 20787
      },
      "valueDomain": {
       "description": "Pseudonymisert kombinasjon av personnummer og organisasjonsnummer",
@@ -92,7 +92,7 @@
     "description": "Variabelen er en nøkkel som gir deg muligheten å koble person og arbeidsforhold.\n \n En person kan ha flere arbeidsforhold i en periode, men ikke i samme virksomhet. Dersom en person har flere arbeidsforhold innenfor én virksomhet slås disse sammen.",
     "validPeriod": {
      "start": -25567,
-     "stop": 20756
+     "stop": 20787
     },
     "valueDomain": {
      "description": "Pseudonymisert personnummer",
@@ -115,9 +115,9 @@
  ],
  "temporalCoverage": {
   "start": -25567,
-  "stop": 20756
+  "stop": 20787
  },
  "temporality": "FIXED",
- "updatedAt": 1793790331,
- "version": "60.0.0.0"
+ "updatedAt": 1796636404,
+ "version": "61.0.0.0"
 }
