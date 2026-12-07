@@ -5,7 +5,7 @@ lov: "Utlendingsloven"
 dato: "2024-12-03"
 saksnummer: "2024/3122"
 kilde: "https://www.sivilombudet.no/uttalelser/krav-til-dokumentasjon-for-attest-om-at-ekteskapsvilkarene-er-oppfylt/"
-lagt_inn: "2026-11-05"
+lagt_inn: "2026-12-07"
 ---
 
 # Krav til dokumentasjon for attest om at ekteskapsvilkårene er oppfylt
@@ -14,7 +14,7 @@ Sivilombudets uttalelse 3.12.2024 (sak 2024/3122).
 
 ## Oppsummering
 
-Salen gjelder Statsforvalterens avslag på utstedelse av prøvingsattest, som man må ha for å kunne gifte seg. Prøvingsattesten skal bekrefte at det ikke er noe til hinder for at ekteskapet blir inngått. For å få prøvingsattest må utenlandske statsborgere som ikke er fast bosatt i Norge, blant annet innhente dokumentasjon fra hjemlandet, jf. ekteskapsloven § 7 bokstav h. Spørsmålet i saken var om klageren kunne anses «fast bosatt i Norge» slik at hun ikke var nødt til å innhente dokumentasjon fra hjemlandet.  
+Saken gjelder Statsforvalterens avslag på utstedelse av prøvingsattest, som man må ha for å kunne gifte seg. Prøvingsattesten skal bekrefte at det ikke er noe til hinder for at ekteskapet blir inngått. For å få prøvingsattest må utenlandske statsborgere som ikke er fast bosatt i Norge, blant annet innhente dokumentasjon fra hjemlandet, jf. ekteskapsloven § 7 bokstav h. Spørsmålet i saken var om klageren kunne anses «fast bosatt i Norge» slik at hun ikke var nødt til å innhente dokumentasjon fra hjemlandet.  
 Statsforvalteren mente klageren ikke kunne anses fast bosatt i Norge fordi hun ikke hadde fremlagt varig oppholdsbevis eller oppholdskort. Etter Sivilombudets syn kan det ikke oppstilles et slikt dokumentasjonskrav. Klageren måtte også kunne dokumentere fast bosettelse på andre måter.
 
 ## Sakens bakgrunn

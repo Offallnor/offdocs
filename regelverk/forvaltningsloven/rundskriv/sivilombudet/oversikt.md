@@ -1,12 +1,15 @@
 # Sivilombudets uttalelser om forvaltningsloven
 
-861 uttalelser fra 2010 og senere der loven nevnes med paragraf, nyeste først. Kolonnen «Paragrafer» viser paragrafene i loven som nevnes i uttalelsen. Uttalelser som nevner denne loven oftere enn andre lover i basen, ligger her. Andre lover som nevnes, står i kolonnen «Også». Uttalelsene er ikke bindende, men tillegges stor vekt i forvaltningen.
+863 uttalelser fra 2010 og senere der loven nevnes med paragraf, nyeste først. Kolonnen «Paragrafer» viser paragrafene i loven som nevnes i uttalelsen. Uttalelser som nevner denne loven oftere enn andre lover i basen, ligger her. Andre lover som nevnes, står i kolonnen «Også». Uttalelsene er ikke bindende, men tillegges stor vekt i forvaltningen.
 
 Søk i tabellen etter paragraf eller stikkord i tittelen, og åpne filen før du bruker uttalelsen.
 
 | Dato | Sak | Tittel | Paragrafer | Også | Fil |
 |---|---|---|---|---|---|
+| 2026-11-30 | 2026/4614 | Om omgjøringsadgang etter straffegjennomføringsloven | § 35 |  | `om-omgjoringsadgang-etter-straffegjennomforingsloven.md` |
+| 2026-11-30 | 2026/4244 | Statsforvalterens behandlingstid ved krav om partsinnsyn | § 11a |  | `statsforvalterens-behandlingstid-ved-krav-om-partsinnsyn.md` |
 | 2026-11-16 | 2026/2555 | Innsyn i avdød mors fosterhjemssak – vurderingen av «berettiget interesse» i hemmelighold etter forvaltningsloven § 13 a nr. 3 | § 12, § 13, § 13a, § 33 | Offentleglova, Helsepersonelloven, Barnevernsloven | `innsyn-i-avdod-mors-fosterhjemssak-vurderingen-av-berettiget-interesse-i-hemmelighold-etter-forvaltningsloven-%c2%a7-13-.md` |
+| 2026-11-13 | 2026/1478 | Rett til samisk opplæring – enkeltvedtak | § 2, § 3, § 24, § 25, § 27 | Opplæringslova | `rett-til-samisk-opplaering-enkeltvedtak.md` |
 | 2026-11-10 | 2025/2770 | Oppheving av vedtak om tilknytning til offentlig avløpsledning | § 11a, § 17, § 24, § 25, § 32, § 33, § 34 |  | `oppheving-av-vedtak-om-tilknytning-til-offentlig-avlopsledning.md` |
 | 2026-10-31 | 2025/6285 | Departementets ansvar for tilgangen til digitale offentlige tjenester gjennom ID-porten | § 15a |  | `departementets-ansvar-for-tilgangen-til-digitale-offentlige-tjenester-gjennom-id-porten.md` |
 | 2026-10-30 | 2026/749 | Krav til begrunnelse når klageinstansen tidligere har opphevet underinstansens vedtak i samme sak | § 25, § 33, § 34 |  | `krav-til-begrunnelse-nar-klageinstansen-tidligere-har-opphevet-underinstansens-vedtak-i-samme-sak.md` |
@@ -36,7 +39,6 @@ Søk i tabellen etter paragraf eller stikkord i tittelen, og åpne filen før du
 | 2026-05-19 | 2025/7239 | Statsforvalterens prøving av vedtak om omsorgsstønad | § 34 |  | `statsforvalterens-proving-av-vedtak-om-omsorgsstonad.md` |
 | 2026-05-13 | 2025/6368 | Avslag på krav om dekning av sakskostnader etter ny avgjørelse i innsynssak | § 36 | Offentleglova | `avslag-pa-krav-om-dekning-av-sakskostnader-etter-ny-avgjorelse-i-innsynssak.md` |
 | 2026-05-12 | 2025/8386 | Statsforvalterens klagebehandling av krav om brukerstyrt personlig assistanse (BPA) om natten | § 25, § 33, § 34 |  | `statsforvalterens-klagebehandling-av-krav-om-brukerstyrt-personlig-assistanse-bpa-om-natten.md` |
-| 2026-05-07 | 2025/4687 og 2025/4722 | Tvungen legeundersøkelse – klage og tilsyn | § 16, § 24, § 25, § 34 |  | `tvungen-legeundersokelse-klage-og-tilsyn.md` |
 | 2026-05-05 | 2025/5372 | Statsforvalterens behandling av en klage om tvangsmedisinering | § 1, § 32, § 33, § 34 |  | `statsforvalterens-behandling-av-en-klage-om-tvangsmedisinering.md` |
 | 2026-04-24 | 2025/6933 | Statsforvalterens behandling av henvendelse om forhold ved et sykehjem | § 11, § 34 |  | `statsforvalterens-behandling-av-henvendelse-om-forhold-ved-sykehjemmet-x.md` |
 | 2026-03-26 | 2026/347 | Intern klagebehandling i Trondheim kommune | § 19, § 25, § 28, § 33, § 34 |  | `intern-klagebehandling-i-trondheim-kommune.md` |

@@ -6,7 +6,7 @@ lover: "Forvaltningsloven; Barnevernsloven"
 dato: "2026-11-19"
 saksnummer: "2026/1976"
 kilde: "https://www.sivilombudet.no/uttalelser/innsyn-i-tvangsprotokoller-fra-barnevernsinstitusjoner/"
-lagt_inn: "2026-11-30"
+lagt_inn: "2026-12-07"
 ---
 
 # Innsyn i tvangsprotokoller fra barnevernsinstitusjoner
@@ -19,6 +19,8 @@ Saken gjelder Statens helsetilsyns (Helsetilsynets) avgjørelse om å oppretthol
 Sivilombudet kom til at saken ikke var godt nok opplyst ved Helsetilsynets klagebehandling. Ombudet mente at Helsetilsynet ikke oppfylte prøvings- og utredningsplikten etter offentleglova § 32 tredje ledd andre punktum, jf. forvaltningsloven §§ 34 andre ledd og 33 femte ledd. Helsetilsynet ble bedt om å merke seg ombudets synspunkter ved senere behandling av innsynsklager.  
 Ombudet kom videre til at innsynskravet, sett i lys av Statsforvalterens veiledningsplikt, gjaldt «i rimelig utstrekning» saker av en bestemt art, jf. offentleglova § 28 andre ledd. Helsetilsynet hadde ikke foretatt en tilstrekkelig selvstendig vurdering av om Statsforvalteren hadde oppfylt sin veiledningsplikt etter forvaltningsloven § 11 og prinsippet om god forvaltningsskikk, sett hen til utformingen av innsynskravet og anførslene under klagebehandlingen.  
 Helsetilsynet ble bedt om å behandle innsynssaken på nytt i lys av de føringene som var gitt i uttalelsen.
+
+## Sakens bakgrunn
 
 Forandringsfabrikken stiftelse (heretter klageren) ba 4. juni 2025 om innsyn hos Statsforvalteren i Østfold, Buskerud, Oslo og Akershus i «sladdede/anonymiserte tvangprotokoller fra barneverninstitusjoner fra januar 2025 til mai 2025 knyttet til §10-3, §10-7, §10-8, §10-9 og §10-12 (der hvor tvang eller politibistand har blitt brukt knyttet til tilbakeføring ved rømming)». Klageren viste i innsynskravet til at Helsetilsynets årsrapporter for 2022-2024 viste at tvangsbruken mot barn i barnevernsinstitusjoner hadde økt kraftig og at innsyn i tvangsprotokoller ville kunne gi nødvendig informasjon om hvorfor og i hvilke situasjoner tvang brukes og hvordan dette eventuelt kan unngås.
 

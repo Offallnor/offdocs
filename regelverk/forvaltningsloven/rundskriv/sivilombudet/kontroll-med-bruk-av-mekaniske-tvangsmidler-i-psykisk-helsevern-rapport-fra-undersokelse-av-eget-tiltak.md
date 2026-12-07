@@ -5,7 +5,7 @@ lov: "Forvaltningsloven"
 dato: "2022-11-14"
 saksnummer: "2022/1184"
 kilde: "https://www.sivilombudet.no/uttalelser/kontroll-med-bruk-av-mekaniske-tvangsmidler-i-psykisk-helsevern-rapport-fra-undersokelse-av-eget-tiltak/"
-lagt_inn: "2026-11-05"
+lagt_inn: "2026-12-07"
 ---
 
 # Kontroll med bruk av mekaniske tvangsmidler i psykisk helsevern – rapport fra undersøkelse av eget tiltak
@@ -18,23 +18,9 @@ En undersøkelse av kontrollkommisjonenes praksis.
 Sivilombudet har av eget tiltak undersøkt statens bruk av mekaniske tvangsmidler innen psykisk helsevern. Formålet med undersøkelsen har vært å bidra til å øke rettssikkerheten for pasienter som utsettes for tvang i psykisk helsevern.  
 I arbeidet med rapporten har Sivilombudet innhentet alle vedtak om bruk av mekaniske tvangsmidler, inkludert tilhørende saksdokumenter, i saker kontrollkommisjonene hadde til behandling i 2021. Vår undersøkelse har avdekket at mange av kontrollkommisjonenes vedtak i saker om klager på bruk av mekaniske tvangsmidler, er mangelfulle. Dette er mangler som gir risiko for at krenkelser av pasientenes rettigheter ikke fanges opp. På denne bakgrunn gir vi i rapporten anbefalinger som retter seg til kontrollkommisjonene, Helse- og omsorgsdepartementet og Helsedirektoratet.
 
-## Innhold
-
-Forord
-
-Sammendrag
-
-Rettslige utgangspunkter
-
-Våre undersøkelser
-
-Funn og anbefalinger
-
-Avsluttende merknader
-
 ## Last ned rapporten som pdf
 
-[Kontroll med bruk av mekaniske tvangsmidler i psykisk helsevern. En undersøkelse av kontrollkommisjonenes praksis (pdf)](u0022https://www.sivilombudet.no/wp-content/uploads/2022/11/Rapport-Kontroll-med-bruk-av-mekaniske-tvangsmidler-i-psykisk-helsevern-1.pdf)
+[Kontroll med bruk av mekaniske tvangsmidler i psykisk helsevern. En undersøkelse av kontrollkommisjonenes praksis (pdf)](https://www.sivilombudet.no/wp-content/uploads/2022/11/Rapport-Kontroll-med-bruk-av-mekaniske-tvangsmidler-i-psykisk-helsevern.pdf)
 
 ## 1. Forord
 

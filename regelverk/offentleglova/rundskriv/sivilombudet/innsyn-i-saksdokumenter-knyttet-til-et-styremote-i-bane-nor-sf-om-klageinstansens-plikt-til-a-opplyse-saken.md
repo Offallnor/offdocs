@@ -6,7 +6,7 @@ lover: "Forvaltningsloven"
 dato: "2026-10-30"
 saksnummer: "2026/3789"
 kilde: "https://www.sivilombudet.no/uttalelser/innsyn-i-saksdokumenter-knyttet-til-et-styremote-i-bane-nor-sf-om-klageinstansens-plikt-til-a-opplyse-saken/"
-lagt_inn: "2026-11-23"
+lagt_inn: "2026-12-07"
 ---
 
 # Innsyn i saksdokumenter knyttet til et styremøte i Bane NOR SF – om klageinstansens plikt til å opplyse saken
@@ -20,6 +20,8 @@ Departementet hadde ikke de aktuelle saksdokumentene tilgjengelig ved klagebehan
 Sivilombudet kom til at saken ikke var tilstrekkelig opplyst ved Samferdselsdepartementets klagebehandling, jf. forvaltningsloven § 33 femte ledd. Departementet må som klageinstans ha tilgang til, og foreta en konkret og selvstendig vurdering av, dokumentene som innsynskravet gjelder.  
 Videre kom ombudet til at saksbehandlingstiden i departementet ikke var i tråd med offentleglova § 32 tredje ledd første punktum.  
 Samferdselsdepartementet ble bedt om å vurdere saken på nytt.
+
+Se oppdatering fra forvaltningen
 
 ## Sakens bakgrunn
 
@@ -84,3 +86,9 @@ Sivilombudet er kommet til at saken ikke var tilstrekkelig opplyst ved Samferdse
 Videre har ombudet kommet til at saksbehandlingstiden i departementet ikke var i tråd med offentleglova § 32 tredje ledd første punktum.
 
 Ombudet ber Samferdselsdepartementet om å behandle saken på nytt i tråd med det som fremgår ovenfor, og om å bli orientert om utfallet av den nye behandlingen innen **27. november 2026**.
+
+## Forvaltningens oppfølging
+
+Samferdselsdepartementet informerte i brev 23. november 2026 at de aktuelle dokumentene var blitt oversendt fra Bane NOR SF og gjennomgått av departementet. Departementet foretok en fornyet og samlet helhetsvurdering av saken, og konkludert med at avslaget på innsynskravet opprettholdes. Departementet sluttet seg til de konkrete vurderingene Bane NOR SF hadde foretatt opp mot offentleglova § 14 og merinnsynsvurderingen etter § 11.
+
+Ombudet tok Samferdselsdepartementets fornyede behandling til etterretning og avsluttet behandlingen av saken.

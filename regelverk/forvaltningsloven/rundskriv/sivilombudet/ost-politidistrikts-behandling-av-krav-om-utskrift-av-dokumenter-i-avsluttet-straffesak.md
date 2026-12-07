@@ -5,7 +5,7 @@ lov: "Forvaltningsloven"
 dato: "2026-09-07"
 saksnummer: "2026/2210"
 kilde: "https://www.sivilombudet.no/uttalelser/ost-politidistrikts-behandling-av-krav-om-utskrift-av-dokumenter-i-avsluttet-straffesak/"
-lagt_inn: "2026-11-05"
+lagt_inn: "2026-12-07"
 ---
 
 # Øst politidistrikts behandling av krav om utskrift av dokumenter i avsluttet straffesak
@@ -17,6 +17,8 @@ Sivilombudets uttalelse 7.9.2026 (sak 2026/2210).
 Saken gjaldt Øst politidistrikts behandling av et krav om utskrift av dokumenter i en avsluttet straffesak etter straffeprosessloven § 28. Klageren fremsatte innsynskravet i april 2025, men mottok først dokumentene i juni 2026 etter gjentatte purringer og flere henvendelser fra ombudet.  
 Ombudet kom til at politidistriktets behandlingstid på om lag 14 måneder for klagerens innsynskrav var klart i strid med kravene til god påtaleskikk. Videre hadde politidistriktet ikke gitt foreløpige svar i tråd med kravene til god påtaleskikk eller fulgt opp ombudets gjentatte henvendelser innen fastsatte frister.  
 Ombudet merket seg at politidistriktet selv hadde erkjent svikt i saksbehandlingen og opplyst at rutinene skal gjennomgås og skjerpes. Ombudet ba politidistriktet orientere om hvilke konkrete tiltak som er gjennomført for å sikre at krav om utskrift av straffesaksdokumenter behandles innen rimelig tid, og at ombudets henvendelser blir fulgt opp.
+
+Se oppdatering fra forvaltningen
 
 ## Sakens bakgrunn
 
@@ -101,3 +103,7 @@ Ettersom klageren i denne saken nå har fått utskrift av dokumentene i henhold 
 Sivilombudet er kommet til at Øst politidistrikts behandlingstid på om lag 14 måneder for klagerens krav om utskrift av dokumenter i en avsluttet straffesak er klart i strid med kravene til god påtaleskikk. Videre har politidistriktet ikke gitt foreløpige svar i tråd med kravene til god påtaleskikk. Politidistriktet har heller ikke fulgt opp ombudets gjentatte henvendelser innen fastsatte frister, noe ombudet ser alvorlig på.
 
 Ombudet merker seg at politidistriktet selv har erkjent svikt i saksbehandlingen og opplyst at rutinene skal gjennomgås og skjerpes. Ombudet ber politidistriktet om å innen **1. desember 2026** orientere om hvilke konkrete tiltak som er gjennomført for å sikre at krav om utskrift av straffesaksdokumenter behandles innen rimelig tid, og at ombudets henvendelser følges opp og blir besvart innen de frister som er satt.
+
+## Forvaltningens oppfølging
+
+I sin redegjørelse for oppfølgingen av uttalelsen opplyste Øst politidistrikt at de hadde innført en endring i deres rutiner som innebar at nærmeste leder skal melde fra til systemansvarlig når ansatte slutter eller går ut i permisjon. Politidistriktet ville også kontrollere at alle som har sluttet eller er i permisjon har fått slettet sine systemtilganger og at henvendelser blir fulgt opp. Videre opplyste politidistriktet at behandlingen av krav etter straffeprosessloven § 28 skulle settes opp som et eget tema på deres fagparole, og at de ansatte ville påminnes om rutinene for behandling av slike krav.
