@@ -3,14 +3,14 @@ rundskriv: "Gjeld og betaling"
 utgiver: "Lånekassen"
 lov: "Utdanningsstøtteloven"
 kilde: "https://lanekassen.no/nb-NO/gjeld-og-betaling/studere-igjen/"
-lagt_inn: "2026-11-30"
+lagt_inn: "2026-12-07"
 ---
 
 # Gjeld og betaling: Studere igjen
 
 ## Inntektsgrenser for omgjøring av lån til stipend
 
-Får du lån til utdanning fra oss, må du ha inntekt og formue under fastsatte grenser for å få gjort om deler av lånet til stipend etter du har bestått utdanningen din. Er du gift eller har samboer med felles barn, er det den felles formuen deres vi vurderer.
+Får du lån til utdanning fra oss, må du ha inntekt og formue under fastsatte grenser for å få gjort om deler av lånet til stipend etter at du har bestått utdanningen din. Er du gift eller har samboer med felles barn, er det den felles formuen deres vi vurderer.
 
 De samme grensene gjelder hvis du studerer på deltid, men da blir reduksjonen i stipend mindre hvis du tjener over grensen.
 

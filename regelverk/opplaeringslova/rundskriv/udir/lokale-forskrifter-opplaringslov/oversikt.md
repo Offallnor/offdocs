@@ -2,13 +2,13 @@
 rundskriv: "Lokale forskrifter"
 utgiver: "Utdanningsdirektoratet"
 lov: "Opplæringslova"
-kilde: "https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/lokale-forskrifter-etter-ny-opplaringslov/"
-lagt_inn: "2026-11-30"
+kilde: "https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/lokale-forskrifter-opplaringslov/"
+lagt_inn: "2026-12-07"
 ---
 
 # Lokale forskrifter
 
-Tekst fra Utdanningsdirektoratet, hentet fra [udir.no](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/lokale-forskrifter-etter-ny-opplaringslov/) 2026-11-30. Den er veiledning og tolkning, ikke lov- eller forskriftstekst.
+Tekst fra Utdanningsdirektoratet, hentet fra [udir.no](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/lokale-forskrifter-opplaringslov/) 2026-12-07. Den er veiledning og tolkning, ikke lov- eller forskriftstekst.
 
 Opplæringsloven krever at alle lokale forskrifter kunngjøres. Øverst på siden finner du maler som kan brukes for å utforme forskrifter.
 
@@ -99,12 +99,10 @@ I opplæringsloven er det flere bestemmelser som angir når det *skal* fastsette
 | Permisjon fra skolen | Kommunen | Opplæringsloven § 2-2 (4) |
 | Skolefritidsordning (SFO) | Kommunen | Opplæringsloven § 4-5 (5) |
 | Skoleregler | Kommunen og fylkeskommunen | Opplæringsloven § 10-7 |
-| Skolerute | Kommunen og fylkeskommunen | Opplæringsloven § 14-1 (2) |
-| Hovedmål ved den enkelte skole* | Kommunen og fylkeskommunen | Opplæringsloven § 15-2 |
+| [Skolerute](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/skoleruta-skal-fastsettes-forskrift/) | Kommunen og fylkeskommunen | Opplæringsloven § 14-1 (2) |
+| Hovedmål ved den enkelte skole | Kommunen og fylkeskommunen | Opplæringsloven § 15-2 |
 | Inntak | Fylkeskommunen | Opplæringsforskriften § 4-5 |
 | Formidling | Fylkeskommunen | Opplæringsforskriften § 7-2 |
-
-** Det er tatt inn en overgangsregel i opplæringsforskriften § 23-9, som viser til at fylkeskommunene ikke er pålagt å gi forskrift om hvilket skriftspråk som skal være hovedmål på hver skole før 1. august 2026.*
 
 ## På hvilke områder kan kommunene og fylkeskommunene fastsette forskrift?
 

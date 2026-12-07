@@ -3,12 +3,12 @@ rundskriv: "Artikler og tema"
 utgiver: "Utdanningsdirektoratet"
 lov: "Opplæringslova"
 kilde: "https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/artikler-tema/"
-lagt_inn: "2026-11-12"
+lagt_inn: "2026-12-07"
 ---
 
 # Artikler og tema
 
-Tekst fra Utdanningsdirektoratet, hentet fra [udir.no](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/artikler-tema/) 2026-11-12. Den er veiledning og tolkning, ikke lov- eller forskriftstekst.
+Tekst fra Utdanningsdirektoratet, hentet fra [udir.no](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/artikler-tema/) 2026-12-07. Den er veiledning og tolkning, ikke lov- eller forskriftstekst.
 
 Her finner du en alfabetisk liste over støttemateriell på regelverket for skole og opplæring.
 
@@ -33,7 +33,7 @@ Her finner du en alfabetisk liste over støttemateriell på regelverket for skol
 - [Kan skolen periodisere opplæringen?](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/periodisering-opplaringen/)
 - [Kontrakt om opplæring](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/kontrakt-om-opplaring/)
 - [Krav til kompetanse for lærere – ansettelse og undervisning](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/krav-til-kompetanse-for-larere-ansettelse-og-undervisning/)
-- [Lokale forskrifter](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/lokale-forskrifter-etter-ny-opplaringslov/)
+- [Lokale forskrifter](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/lokale-forskrifter-opplaringslov/)
 - [Maler](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/nye-maler-for-opplaringsloven/)
 - [Meldeplikt til barnevernet](https://www.udir.no/regelverk-og-tilsyn/meldeplikt-til-barnevernet/)
 - [Nyankomne og minoritetsspråklige](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/nyankomne/)
@@ -47,6 +47,7 @@ Her finner du en alfabetisk liste over støttemateriell på regelverket for skol
 - [Retten til videregående opplæring](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/retten-til-videregaende-opplaring/)
 - [Samarbeidsorgan for lærebedrifter (opplæringskontor)](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/samarbeidsorgan-for-larebedrifter-opplaringskontor/)
 - [Skoledemokratiet](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/skoledemokratiet/)
+- [Skoleruta skal fastsettes i forskrift](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/skoleruta-skal-fastsettes-forskrift/)
 - [Tilrettelegging](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/tilrettelegging/)
 - [Voksne deltakeres rett til forberedende opplæring i grunnleggende ferdigheter](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/voksne-deltakeres-rett-til-forberedende-opplaring-i-grunnleggende-ferdigheter/)
 - [Webinar: Hva er nytt i opplæringslov og -forskrift når det gjelder voksne deltakere?](https://www.udir.no/digitale-tjenester/webinar/webinar-hva-er-nytt-for-voksne-deltakere/)

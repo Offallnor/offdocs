@@ -3,12 +3,12 @@ rundskriv: "Gjeld og betaling"
 utgiver: "Lånekassen"
 lov: "Utdanningsstøtteloven"
 kilde: "https://lanekassen.no/nb-NO/gjeld-og-betaling/"
-lagt_inn: "2026-11-30"
+lagt_inn: "2026-12-07"
 ---
 
 # Gjeld og betaling
 
-Tekst fra Lånekassen, hentet fra [lanekassen.no](https://lanekassen.no/nb-NO/gjeld-og-betaling/) 2026-11-30. Den er veiledning og tolkning, ikke lov- eller forskriftstekst.
+Tekst fra Lånekassen, hentet fra [lanekassen.no](https://lanekassen.no/nb-NO/gjeld-og-betaling/) 2026-12-07. Den er veiledning og tolkning, ikke lov- eller forskriftstekst.
 
 Dagens rente er
 
@@ -69,15 +69,15 @@ eller andre spesielle årsaker kan gi rett til sletting av renter.
 
 Innfri eller betale raskere
 
-Du kan innfri, betale ekstra eller endre betalingsplanen din. Se hva du må passe på hvis du gjør det.
+Du kan innfri, betale ekstra eller endre nedbetalingsplanen din. Se hva du må passe på hvis du gjør det.
 
 ## Kontonummer og KID
 
-Regningen inneholder all informasjon du trenger for å betale. Hvis du ikke finner regningen skal du bruke dette:
+Regningen inneholder all informasjon du trenger for å betale. Hvis du ikke finner regningen, skal du bruke dette:
 
 - Kontonummer: 7694.05.20300
 - KID-nummer. Det er alltid det samme, og du finner det på Dine sider og tidligere regninger.
-- Terminbeløp. Dette finner du på Dine sider.
+- Terminbeløp. Dette finner du hvis du logger inn på Dine sider.
 
 Gå til Dine sider
 

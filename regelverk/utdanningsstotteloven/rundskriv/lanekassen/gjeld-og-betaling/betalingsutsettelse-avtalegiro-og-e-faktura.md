@@ -3,7 +3,7 @@ rundskriv: "Gjeld og betaling"
 utgiver: "Lånekassen"
 lov: "Utdanningsstøtteloven"
 kilde: "https://lanekassen.no/nb-NO/gjeld-og-betaling/betalingsutsettelse/avtalegiro-og-e-faktura/"
-lagt_inn: "2026-11-30"
+lagt_inn: "2026-12-07"
 ---
 
 # Gjeld og betaling: Avtalegiro og e-faktura
@@ -44,11 +44,11 @@ Gå til Dine sider for å se regningene dine
 
 ## Kontonummer og KID
 
-Regningen inneholder all informasjon du trenger for å betale. Hvis du ikke finner regningen skal du bruke dette:
+Regningen inneholder all informasjon du trenger for å betale. Hvis du ikke finner regningen, skal du bruke dette:
 
 - Kontonummer: 7694.05.20300
 - KID-nummer. Det er alltid det samme, og du finner det på Dine sider og tidligere regninger.
-- Terminbeløp. Dette finner du på Dine sider.
+- Terminbeløp. Dette finner du hvis du logger inn på Dine sider.
 
 Gå til Dine sider
 

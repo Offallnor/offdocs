@@ -31,7 +31,7 @@ Tekst fra Utdanningsdirektoratet. Den er veiledning og tolkning, ikke lov- eller
 | Kan skolen periodisere opplæringen? | 1 | `regelverk/opplaeringslova/rundskriv/udir/periodisering-opplaringen/oversikt.md` |
 | Kontrakt om opplæring | 1 | `regelverk/opplaeringslova/rundskriv/udir/kontrakt-om-opplaring/oversikt.md` |
 | Krav til kompetanse for lærere – ansettelse og undervisning | 1 | `regelverk/opplaeringslova/rundskriv/udir/krav-til-kompetanse-for-larere-ansettelse-og-undervisning/oversikt.md` |
-| Lokale forskrifter | 1 | `regelverk/opplaeringslova/rundskriv/udir/lokale-forskrifter-etter-ny-opplaringslov/oversikt.md` |
+| Lokale forskrifter | 1 | `regelverk/opplaeringslova/rundskriv/udir/lokale-forskrifter-opplaringslov/oversikt.md` |
 | Maler for opplæringsloven | 1 | `regelverk/opplaeringslova/rundskriv/udir/nye-maler-for-opplaringsloven/oversikt.md` |
 | Opplæring for nyankomne ungdom (16–18 år) | 1 | `regelverk/opplaeringslova/rundskriv/udir/opplaring-for-nyankomne-ungdom/oversikt.md` |
 | Opplæring i aktiviteter i dagliglivet (ADL) | 1 | `regelverk/opplaeringslova/rundskriv/udir/opplaring-i-aktiviteter-i-dagliglivet-adl/oversikt.md` |
@@ -61,6 +61,7 @@ Tekst fra Utdanningsdirektoratet. Den er veiledning og tolkning, ikke lov- eller
 | Samarbeid om tjenester til barn, unge og deres familier | 1 | `regelverk/opplaeringslova/rundskriv/udir/veileder-samarbeid-om-tjenester-til-barn-unge-og-deres-familier/oversikt.md` |
 | Samarbeidsorgan for lærebedrifter (opplæringskontor) | 1 | `regelverk/opplaeringslova/rundskriv/udir/samarbeidsorgan-for-larebedrifter-opplaringskontor/oversikt.md` |
 | Skoledemokratiet | 1 | `regelverk/opplaeringslova/rundskriv/udir/skoledemokratiet/oversikt.md` |
+| Skoleruta skal fastsettes i lokal forskrift | 1 | `regelverk/opplaeringslova/rundskriv/udir/skoleruta-skal-fastsettes-forskrift/oversikt.md` |
 | Særskilt språkopplæring | 1 | `regelverk/opplaeringslova/rundskriv/udir/sarskilt-sprakopplaring/oversikt.md` |
 | Tilbud til nyankomne elever i overgangen til videregående opplæring | 1 | `regelverk/opplaeringslova/rundskriv/udir/tilbud-til-nyankomne-elever-i-overgangen-til-videregaende-opplaring/oversikt.md` |
 | Tilrettelegging | 1 | `regelverk/opplaeringslova/rundskriv/udir/tilrettelegging/oversikt.md` |

@@ -3,7 +3,7 @@ rundskriv: "Jeg har utdanning fra utlandet"
 utgiver: "HK-dir"
 lov: "Universitets- og høyskoleloven"
 kilde: "https://hkdir.no/utdanning-fra-utlandet/jeg-har-utdanning-fra-utlandet/sok-godkjenning-av-fag-og-yrkesopplaering/jeg-har-fatt-svar/"
-lagt_inn: "2026-11-23"
+lagt_inn: "2026-12-07"
 ---
 
 # Jeg har utdanning fra utlandet: Jeg har fått svar på søknaden
@@ -14,7 +14,7 @@ Sist oppdatert
 
 :
 
-3. november 2026
+2. desember 2026
 
 ## Har du fått svar på søknad og lurer på hva resultatet betyr?
 

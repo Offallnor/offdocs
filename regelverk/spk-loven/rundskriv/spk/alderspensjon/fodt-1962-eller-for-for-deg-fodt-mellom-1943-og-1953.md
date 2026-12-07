@@ -3,7 +3,7 @@ rundskriv: "Alderspensjon for offentlig ansatte"
 utgiver: "Statens pensjonskasse"
 lov: "Lov om Statens pensjonskasse"
 kilde: "https://www.spk.no/alderspensjon/fodt-1962-eller-for/For-deg-fodt-mellom-1943-og-1953/"
-lagt_inn: "2026-11-23"
+lagt_inn: "2026-12-07"
 ---
 
 # Alderspensjon for offentlig ansatte: Beregning for deg født 1943 - 1953
@@ -35,12 +35,10 @@ Den opptjente pensjonen din skal fordeles på det antall år årskullet ditt for
 
 - Du er født i 1953 og tar ut tjenestepensjon som 67-åring.
 - Pensjonsgrunnlag er 500 000 kroner.
-- Bruttopensjon (66 prosent av pensjonsgrunnlag)* er 330 000 kroner.
+- 66 prosent av pensjonsgrunnlaget = 330 000 kroner.
 - Forholdstall er 1,055 (gjelder for alle som er født i 1953).
 
-Alderspensjon fra Statens pensjonskasse etter levealdersjustering* = 330 000 kroner / 1,055 = 312 796 kroner*
-
-*Før [samordning](https://www.spk.no/Ord-og-uttrykk-om-pensjon/samordning/)SamordningPensjonen frå Statens pensjonskasse og andre offentlege tenestepensjonsordningar blir samordna med ytingar frå folketrygda. Samordningslova regulerer korleis pensjonen frå folketrygda og dei offentlege tenestepensjonsordningane skal fordelast.[Mer om Samordning](https://www.spk.no/Ord-og-uttrykk-om-pensjon/samordning/) med folketrygden.
+Alderspensjon fra Statens pensjonskasse etter levealdersjustering = 330 000 kroner / 1,055 = 312 796 kroner før [samordning](https://www.spk.no/Ord-og-uttrykk-om-pensjon/samordning/)SamordningPensjonen frå Statens pensjonskasse og andre offentlege tenestepensjonsordningar blir samordna med ytingar frå folketrygda. Samordningslova regulerer korleis pensjonen frå folketrygda og dei offentlege tenestepensjonsordningane skal fordelast.[Mer om Samordning](https://www.spk.no/Ord-og-uttrykk-om-pensjon/samordning/) med folketrygden.
 
 ## Individuell garanti
 

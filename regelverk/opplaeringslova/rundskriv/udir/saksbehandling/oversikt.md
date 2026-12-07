@@ -3,12 +3,12 @@ rundskriv: "Dispensasjon og annullering av eksamen"
 utgiver: "Utdanningsdirektoratet"
 lov: "Opplæringslova"
 kilde: "https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/saksbehandling/"
-lagt_inn: "2026-11-12"
+lagt_inn: "2026-12-07"
 ---
 
 # Dispensasjon og annullering av eksamen
 
-Tekst fra Utdanningsdirektoratet, hentet fra [udir.no](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/saksbehandling/) 2026-11-12. Den er veiledning og tolkning, ikke lov- eller forskriftstekst.
+Tekst fra Utdanningsdirektoratet, hentet fra [udir.no](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/saksbehandling/) 2026-12-07. Den er veiledning og tolkning, ikke lov- eller forskriftstekst.
 
 ## Innhold
 

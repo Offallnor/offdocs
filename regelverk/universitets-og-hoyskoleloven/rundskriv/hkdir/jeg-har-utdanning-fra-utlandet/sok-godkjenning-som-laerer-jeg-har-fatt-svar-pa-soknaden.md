@@ -3,7 +3,7 @@ rundskriv: "Jeg har utdanning fra utlandet"
 utgiver: "HK-dir"
 lov: "Universitets- og høyskoleloven"
 kilde: "https://hkdir.no/utdanning-fra-utlandet/jeg-har-utdanning-fra-utlandet/sok-godkjenning-som-laerer/jeg-har-fatt-svar-pa-soknaden/"
-lagt_inn: "2026-11-23"
+lagt_inn: "2026-12-07"
 ---
 
 # Jeg har utdanning fra utlandet: Jeg har fått svar på søknaden
@@ -14,7 +14,7 @@ Sist oppdatert
 
 :
 
-25. oktober 2024
+2. desember 2026
 
 ## Har du fått svar på søknad og lurer på hva resultatet betyr?
 
@@ -24,7 +24,7 @@ Hvis du får svar på søknaden hvor det står at du er kvalifisert til å jobbe
 
 I vedtaket du har fått er det informasjon om hva du kan gjøre for å oppnå full godkjenning som lærer. Hvis du oppfyller kravene til godkjenning på senere tidspunkt, er du velkommen til å søke igjen.
 
-Hvis du har fått svar på søknad hvor du får tilbud om utligningstiltak, betyr det at du ikke oppfyller alle kravene for godkjenning som lærer. Du har rett til å utøve yrket i Norge etter[EUs yrkeskvalifikasjonsdirektiv](https://hkdir.no/utdanning-fra-utlandet/lovregulerte-yrker) og har muligheten til å få godkjenning som lærer ved å bestå en egnethetsprøve eller en prøveperiode.
+Du har dokumentert rett til å utøve yrket i Norge etter [EUs yrkeskvalifikasjonsdirektiv](https://hkdir.no/utdanning-fra-utlandet/lovregulerte-yrker), men du oppfyller ikke alle kravene for godkjenning. Et utligningstiltak gir deg mulighet til å få godkjenning som lærer ved å bestå en egnethetsprøve eller en prøveperiode.
 
 [Les mer om utligningstiltak.](https://hkdir.no/utdanning-fra-utlandet/jeg-har-utdanning-fra-utlandet/sok-godkjenning-som-laerer/utligningstiltak)
 
@@ -44,4 +44,4 @@ Hvis du har fått godkjenning som morsmålslærer eller fått utligningstiltak, 
 
 ## Du kan klage
 
-Du kan klage på vedtaket ditt innen tre uker etter at du har fått svar. Hvis det er noe du lurer på om vedtaket eller om klagereglene, kan du skrive en melding til saksbehandleren din i søkerportalen fram til klagefristen går ut. [Her kan du lese mer om å klage på vedtak.](https://hkdir.no/utdanning-fra-utlandet/klage-pa-vedtak)
+Du kan klage på vedtaket ditt innen tre uker etter at du har fått svar. Hvis det er noe du lurer på om vedtaket eller om klagereglene, kan du skrive en melding til saksbehandleren din i søknadsportalen fram til klagefristen går ut. [Her kan du lese mer om å klage på vedtak.](https://hkdir.no/utdanning-fra-utlandet/klage-pa-vedtak)

@@ -3,14 +3,12 @@ rundskriv: "Dispensasjon og annullering av eksamen"
 utgiver: "Utdanningsdirektoratet"
 lov: "Opplæringslova"
 kilde: "https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/saksbehandling/skolegudstjenester/"
-lagt_inn: "2026-11-12"
+lagt_inn: "2026-12-07"
 ---
 
 # Dispensasjon og annullering av eksamen: Veileder om skolegudstjenester
 
 I forbindelse med høytider som jul og påske, har mange skoler tradisjon for å la elever delta på gudstjeneste i skoletiden. Da kan det oppstå spørsmål om dette er noe alle elever må være med på, om hvilken plass religion og livssyn har i skolen, og hvordan skolene kan sikre gode prosesser for deltakelse på slike arrangementer.
-
-> **Endringer i veilederen**August og november 2025: Veilederen er revidert for å gjøre regelverket tydeligere. Det er ikke gjort realitetsendringer i innholdet.
 
 Skolen har anledning til å la elevene delta på skolegudstjeneste. Det er opp til kommunen og fylkeskommunen å avgjøre om de vil tilby deltakelse eller ikke. Denne veilederen belyser rammene for å tilby gudstjeneste i skoletiden. Veilederen gjelder også for skoler som er godkjent etter privatskoleloven, med unntak av skoler godkjent på religiøst grunnlag.
 
@@ -32,6 +30,8 @@ Fritaket forutsetter en skriftlig melding fra eleven eller foreldrene, men det e
 
 For å sikre at fritaksretten er reell, må skolen sørge for at foreldre og elever får informasjon om at det tilbys deltakelse på skolegudstjeneste, om selve fritaksretten og hvordan den brukes i praksis. Det følger av [opplæringsloven § 10-8](https://www.udir.no/regelverkstolkninger/opplaring/lov-om-grunnskoleopplaringa-og-den-vidaregaande-opplaringa-opplaringslova/fjerde-del--fellesreglar-for-grunnskoleopplaringa-og-den-vidaregaande-opplaringa-for-barn-og-unge/kapittel-10-det-beste-for-eleven-medverknad-skoledemokrati-foreldresamarbeid-skolereglar-og-plikt-til-a-delta/-10-8-informasjon-til-elevane-og-foreldra/).
 
+Les mer om f[ritak fra aktiviteter i opplæringen på grunn av religion eller livssyn](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/fritak-aktiviteter-opplaringen-religion-livssyn/).
+
 Les mer [informasjonsplikten](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/informasjonsplikten/).
 
 ## Alternativt tilbud til skolegudstjeneste
@@ -47,7 +47,7 @@ Eksempler på alternative tilbud er temadag, lesestund, sangstund, lysfest eller
 - Selve skoleavslutningen bør ikke være en skolegudstjeneste. Skolens juleavslutning, med for eksempel juletregang og nissefest, er formidling av kultur og tradisjon i Norge. Skoleavslutninger skal være inkluderende og legges slik at alle elever kan delta.
 - Skolen bør involvere elevene/foreldrene i dialog om deltakelse i og gjennomføring av skolegudstjenester og hva som kan være et alternativt tilbud. Dette kan for eksempel gjøres i skolens brukerorgan. Les mer om elevenes og foreldrenes rett til medvirkning i vår artikkel om [skoledemokratiet](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/skoledemokratiet/).
 - Skolen skal gi informasjon til alle elever/foreldre i god tid hvis skolen ønsker å tilby elevene å delta på skolegudstjeneste. Samtidig skal skolen gi informasjon om det alternative tilbudet til elevene som ikke ønsker å delta på gudstjeneste.
+- [Sak i Stortinget våren 2018, ref. Dokument 8: 63 S (2017–2018) og Innst. 192 S. (2017–2018).](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=70160)
+- [Innst. 442 L (2022-2023)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2022-2023/inns-202223-442l?all=true)
 
-[Sak i Stortinget våren 2018, ref. Dokument 8: 63 S (2017–2018) og Innst. 192 S. (2017–2018).](https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=70160)
-
-[Innst. 442 L (2022-2023) - stortinget.no](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2022-2023/inns-202223-442l?all=true)
+> Endringer i veilederenAugust og november 2025: Veilederen er revidert for å gjøre regelverket tydeligere. Det er ikke gjort realitetsendringer i innholdet.

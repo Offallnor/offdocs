@@ -3,7 +3,7 @@ rundskriv: "Dispensasjon og annullering av eksamen"
 utgiver: "Utdanningsdirektoratet"
 lov: "Opplæringslova"
 kilde: "https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/saksbehandling/fravar/til-elever/"
-lagt_inn: "2026-11-12"
+lagt_inn: "2026-12-07"
 ---
 
 # Dispensasjon og annullering av eksamen: Til elever - spørsmål og svar om fraværsgrensen

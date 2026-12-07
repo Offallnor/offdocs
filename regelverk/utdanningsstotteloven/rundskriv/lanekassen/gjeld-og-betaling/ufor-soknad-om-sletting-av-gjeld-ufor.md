@@ -3,7 +3,7 @@ rundskriv: "Gjeld og betaling"
 utgiver: "Lånekassen"
 lov: "Utdanningsstøtteloven"
 kilde: "https://lanekassen.no/nb-NO/gjeld-og-betaling/ufor/soknad-om-sletting-av-gjeld-ufor/"
-lagt_inn: "2026-11-30"
+lagt_inn: "2026-12-07"
 ---
 
 # Gjeld og betaling: Søknad om sletting av gjeld ufør
