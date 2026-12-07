@@ -41,7 +41,7 @@ Har brukeren skrivetilgang til basen på GitHub, kan noen dokumenter legges inn 
 ## Hva som ligger i den åpne basen
 
 <!-- AUTO-START: genereres av verktoy/om_basene.py, ikke rediger for hånd -->
-Oversikten ble sist laget 2026-12-05.
+Oversikten ble sist laget 2026-12-07.
 
 ### Regelverk
 
@@ -69,7 +69,7 @@ Lov- og forskriftsteksten hentes fra Lovdata hver natt.
 - **2024:** Prop. 1 S for AID, Prop. 1 S for KD, bevilgninger fra Gul bok (tabell), Stortingets vedtak og svar på budsjettspørsmål fra Stortinget.
 - **2025:** Prop. 1 S for AID, Prop. 1 S for KD, bevilgninger fra Gul bok (tabell), Stortingets vedtak og svar på budsjettspørsmål fra Stortinget.
 - **2026:** Prop. 1 S for AID, Prop. 1 S for KD, bevilgninger fra Gul bok (tabell), Stortingets vedtak og svar på budsjettspørsmål fra Stortinget.
-- **2027:** Prop. 1 S for AID, Prop. 1 S for KD, Gul bok, bevilgninger fra Gul bok (tabell), Nasjonalbudsjettet og svar på budsjettspørsmål fra Stortinget.
+- **2027:** Prop. 1 S for AID, Prop. 1 S for KD, Gul bok, bevilgninger fra Gul bok (tabell), Nasjonalbudsjettet, Stortingets vedtak og svar på budsjettspørsmål fra Stortinget.
 - **Satstabeller over flere år:** grunnstønad og hjelpestønad.
 
 Budsjettdokumentene lastes opp for hånd. Stortingets vedtak hentes hver uke.
@@ -84,11 +84,11 @@ Budsjettdokumentene lastes opp for hånd. Stortingets vedtak hentes hver uke.
 
 ### Stortinget
 
-Fra sesjon 2013-2014 til 2026-2027, oppdatert 2026-12-05:
+Fra sesjon 2013-2014 til 2026-2027, oppdatert 2026-12-07:
 
 - **4 116 anmodningsvedtak**
-- **40 686 spørsmål** (skriftlige spørsmål, spørretime og interpellasjoner)
-- **2 861 representantforslag** med utfall
+- **40 718 spørsmål** (skriftlige spørsmål, spørretime og interpellasjoner)
+- **2 862 representantforslag** med utfall
 
 ### Politiske grunnlagsdokumenter
 
