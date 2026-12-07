@@ -6,7 +6,7 @@
 
 | Dato | Avgjørelse | Type | Tittel | Paragrafer | Også | Fil |
 |---|---|---|---|---|---|---|
-| 2026-09-30 | HR-2026-2106-U | ankeutvalget | Delvis opphevelse av lagmannsrettens beslutning om ikke å gi samtykke til ankebehandling av barnevernsak | § 7-2 |  | `HR-2026-2106-U.md` |
+| 2026-09-30 | HR-2026-2106-U | ankeutvalget | Delvis opphevelse av lagmannsrettens beslutning om ikke å gi samtykke til ankebehandling av barnevernssak | § 7-2 |  | `HR-2026-2106-U.md` |
 | 2026-06-24 | HR-2026-1421-A | avdeling | Kommune kan anlegge erstatningssak mot staten ved tvist om bistandsplikt etter barnevernsloven | § 1-1, § 16-3 |  | `HR-2026-1421-A.md` |
 | 2026-03-25 | HR-2026-704-A | avdeling | Oppreisning til far på 100 000 kroner etter omsorgsovertakelse | § 7-2, § 8-3, § 14-8 |  | `HR-2026-704-A.md` |
 | 2025-10-23 | HR-2025-2087-U | ankeutvalget | Opphevelse av lagmannsrettens beslutning om ikke å innvilge partsstatus til barn i barnevernssak, jf. barnevernsloven § 12-3. Manglende kontradiksjon | § 5-7, § 5-8, § 7-2, § 12-3 |  | `HR-2025-2087-U.md` |
