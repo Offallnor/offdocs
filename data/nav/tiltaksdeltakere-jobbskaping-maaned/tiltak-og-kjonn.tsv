@@ -1,20 +1,20 @@
 # Kilde: Nav
 # Tabell: Tiltaksdeltakere på jobbskaping, egenetablering og tilrettelegging, demografi, tidsserie måned (TILT180)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/tiltaksdeltakere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Tiltak og kjønn
 # TILT180 Tiltaksdeltakere på jobbskaping og egenetablering og tilrettelegging. Demografi. Tidsserie måned
-gruppe	rad		Tiltak og kjønn									Rapport oppdatert: 02.11.2026
-gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-Januar 2026 - Oktober 2026	I alt egenetablering	70	90	81	71	69	62	65	68	68	65	61
-Januar 2026 - Oktober 2026	Kvinner	27	37	28	21	22	21	25	28	28	29	28
-Januar 2026 - Oktober 2026	Menn	43	53	53	50	47	41	40	40	40	36	33
-	I alt funksjonsassistanse	324	312	322	323	316	322	327	326	327	326	334
-	Kvinner	155	152	157	158	153	157	159	153	154	152	159
-	Menn	168	160	165	165	163	165	168	173	173	174	175
-	I alt inkluderingstilskudd	63	47	62	55	52	64	70	78	73	65	66
-	Kvinner	20	15	19	16	13	19	22	25	26	21	24
-	Menn	43	32	43	39	39	45	48	53	47	44	42
-	I alt tilskudd til ekspertbistand	528	276	436	540	588	596	643	520	508	538	639
-	Kvinner	396	207	326	414	442	435	465	385	387	409	488
-	Menn	133	69	110	126	146	161	178	135	121	129	151
+gruppe	rad		Tiltak og kjønn									Rapport oppdatert: 02.12.2026
+gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+Januar 2026 - November 2026	I alt egenetablering	69	90	81	71	69	62	65	68	68	65	61	60
+Januar 2026 - November 2026	Kvinner	27	37	28	21	22	21	25	28	28	29	28	27
+Januar 2026 - November 2026	Menn	42	53	53	50	47	41	40	40	40	36	33	33
+	I alt funksjonsassistanse	325	312	322	323	316	322	327	326	327	326	334	335
+	Kvinner	156	152	157	158	153	157	159	153	154	152	159	163
+	Menn	168	160	165	165	163	165	168	173	173	174	175	172
+	I alt inkluderingstilskudd	64	47	62	55	52	64	70	78	73	65	66	75
+	Kvinner	21	15	19	16	13	19	22	25	26	21	24	26
+	Menn	44	32	43	39	39	45	48	53	47	44	42	49
+	I alt tilskudd til ekspertbistand	545	276	436	540	588	596	643	520	508	538	639	708
+	Kvinner	409	207	326	414	442	435	465	385	387	409	488	541
+	Menn	136	69	110	126	146	161	178	135	121	129	151	167

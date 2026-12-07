@@ -1,32 +1,32 @@
 # Kilde: Nav
 # Tabell: Tiltaksdeltakere på jobbskaping, egenetablering og tilrettelegging, demografi, tidsserie måned (TILT180)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/tiltaksdeltakere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Tiltak og utdanning
 # TILT180 Tiltaksdeltakere på jobbskaping og egenetablering og tilrettelegging. Demografi. Tidsserie måned
-gruppe	rad		Tiltak og utdanning									Rapport oppdatert: 02.11.2026
-gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-Januar 2026 - Oktober 2026	I alt egenetablering	70	90	81	71	69	62	65	68	68	65	61
-Januar 2026 - Oktober 2026	Grunnskolenivå	6	8	6	4	6	6	6	7	6	6	6
-Januar 2026 - Oktober 2026	Videregående skolenivå	26	30	29	24	24	24	24	26	29	27	27
-Januar 2026 - Oktober 2026	Universitets- og høgskolenivå, kort inntil 4 år	23	37	30	29	22	17	21	21	19	19	17
-Januar 2026 - Oktober 2026	Universitets- og høgskolenivå, lang over 4 år	12	11	11	10	13	13	12	12	12	11	10
-Januar 2026 - Oktober 2026	Uoppgitt eller ingen fullført utdanning	*	4	5	4	4	*	*	*	*	*	*
-	I alt funksjonsassistanse	324	312	322	323	316	322	327	326	327	326	334
-	Grunnskolenivå	38	38	41	41	37	38	38	38	40	36	34
-	Videregående skolenivå	93	84	86	86	89	95	96	96	97	100	103
-	Universitets- og høgskolenivå, kort inntil 4 år	112	115	115	115	111	111	113	109	108	108	114
-	Universitets- og høgskolenivå, lang over 4 år	79	74	79	79	77	77	79	82	81	81	81
-	Uoppgitt eller ingen fullført utdanning	*	*	*	*	*	*	*	*	*	*	*
-	I alt inkluderingstilskudd	63	47	62	55	52	64	70	78	73	65	66
-	Grunnskolenivå	30	26	36	29	33	35	32	32	28	26	23
-	Videregående skolenivå	18	12	14	13	13	18	18	25	25	22	24
-	Universitets- og høgskolenivå, kort inntil 4 år	6	*	4	6	*	5	8	10	9	9	9
-	Universitets- og høgskolenivå, lang over 4 år	5	5	4	*	*	4	6	7	7	7	8
-	Uoppgitt eller ingen fullført utdanning	*	*	4	6	*	*	6	4	4	*	*
-	I alt tilskudd til ekspertbistand	528	276	436	540	588	596	643	520	508	538	639
-	Grunnskolenivå	60	23	50	64	78	75	79	63	50	48	67
-	Videregående skolenivå	203	100	164	208	216	216	240	197	203	230	254
-	Universitets- og høgskolenivå, kort inntil 4 år	193	108	158	197	221	217	228	186	185	197	236
-	Universitets- og høgskolenivå, lang over 4 år	60	38	51	56	60	73	78	60	54	52	74
-	Uoppgitt eller ingen fullført utdanning	13	7	13	15	13	15	18	14	16	11	8
+gruppe	rad		Tiltak og utdanning									Rapport oppdatert: 02.12.2026
+gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+Januar 2026 - November 2026	I alt egenetablering	69	90	81	71	69	62	65	68	68	65	61	60
+Januar 2026 - November 2026	Grunnskolenivå	6	8	6	4	6	6	6	7	6	6	6	6
+Januar 2026 - November 2026	Videregående skolenivå	26	30	29	24	24	24	24	26	29	27	27	27
+Januar 2026 - November 2026	Universitets- og høgskolenivå, kort inntil 4 år	23	37	30	29	22	17	21	21	19	19	17	17
+Januar 2026 - November 2026	Universitets- og høgskolenivå, lang over 4 år	11	11	11	10	13	13	12	12	12	11	10	9
+Januar 2026 - November 2026	Uoppgitt eller ingen fullført utdanning	*	4	5	4	4	*	*	*	*	*	*	*
+	I alt funksjonsassistanse	325	312	322	323	316	322	327	326	327	326	334	335
+	Grunnskolenivå	38	38	41	41	37	38	38	38	40	36	34	34
+	Videregående skolenivå	94	84	86	86	89	95	96	96	97	100	103	100
+	Universitets- og høgskolenivå, kort inntil 4 år	112	115	115	115	111	111	113	109	108	108	114	115
+	Universitets- og høgskolenivå, lang over 4 år	79	74	79	79	77	77	79	82	81	81	81	84
+	Uoppgitt eller ingen fullført utdanning	*	*	*	*	*	*	*	*	*	*	*	*
+	I alt inkluderingstilskudd	64	47	62	55	52	64	70	78	73	65	66	75
+	Grunnskolenivå	30	26	36	29	33	35	32	32	28	26	23	28
+	Videregående skolenivå	19	12	14	13	13	18	18	25	25	22	24	26
+	Universitets- og høgskolenivå, kort inntil 4 år	7	*	4	6	*	5	8	10	9	9	9	12
+	Universitets- og høgskolenivå, lang over 4 år	5	5	4	*	*	4	6	7	7	7	8	6
+	Uoppgitt eller ingen fullført utdanning	*	*	4	6	*	*	6	4	4	*	*	*
+	I alt tilskudd til ekspertbistand	545	276	436	540	588	596	643	520	508	538	639	708
+	Grunnskolenivå	61	23	50	64	78	75	79	63	50	48	67	75
+	Videregående skolenivå	208	100	164	208	216	216	240	197	203	230	254	264
+	Universitets- og høgskolenivå, kort inntil 4 år	202	108	158	197	221	217	228	186	185	197	236	285
+	Universitets- og høgskolenivå, lang over 4 år	61	38	51	56	60	73	78	60	54	52	74	76
+	Uoppgitt eller ingen fullført utdanning	13	7	13	15	13	15	18	14	16	11	8	8

@@ -1,76 +1,76 @@
 # Kilde: Nav
 # Tabell: Mottakere av dagpenger etter yrke, tidsserie måned (ARBS053)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/stonader-til-arbeidssokere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Yrke grovgruppe arbeidsmarkedss
 # Mottakere av dagpenger. Yrke. Tidsserie, måned
 # Yrke grovgruppe arbeidsmarkedsstatus
-# Januar - oktober 2026
-gruppe	rad	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-Helt ledige	I alt	31468	31859	31043	29829	28517	28134	31675	29180	27272	27267
-Helt ledige	Ledere	1864	1891	1804	1736	1758	1797	2062	1884	1836	1834
-Helt ledige	Ingeniør- og ikt-fag	2578	2583	2575	2582	2596	2708	3065	2841	2689	2748
-Helt ledige	Undervisning	1076	1048	992	981	964	1048	1494	1351	1183	1131
-Helt ledige	Akademiske yrker	818	878	839	817	750	777	926	825	774	779
-Helt ledige	Helse, pleie og omsorg	1831	1814	1742	1725	1679	1718	1926	1810	1715	1718
-Helt ledige	Barne- og ungdomsarbeid	944	894	857	848	852	882	1225	1104	987	947
-Helt ledige	Meglere og konsulenter	1179	1206	1159	1191	1154	1226	1364	1238	1197	1216
-Helt ledige	Kontorarbeid	2626	2603	2591	2512	2444	2416	2619	2460	2382	2379
-Helt ledige	Butikk- og salgsarbeid	2451	2491	2436	2389	2329	2340	2615	2434	2301	2281
-Helt ledige	Jordbruk, skogbruk og fiske	553	585	559	342	264	246	246	227	215	238
-Helt ledige	Bygg og anlegg	4556	4642	4655	4309	3806	3398	3512	3262	3041	2950
-Helt ledige	Industriarbeid	3328	3445	3341	3236	3118	2943	3216	2974	2658	2630
-Helt ledige	Reiseliv og transport	3024	3182	3071	2925	2737	2696	2843	2676	2592	2658
-Helt ledige	Serviceyrker og annet arbeid	3095	3072	2972	2839	2718	2593	2989	2669	2418	2447
-Helt ledige	Ingen yrkesbakgrunn eller uoppgitt	*	*	*	*	*	*	*	*	*	*
-Helt ledige	Ukjent	1544	1524	1449	1396	1347	1345	1572	1424	1283	1309
-Delvis ledige	I alt	9930	11254	11409	11392	11505	11065	7663	8466	9655	9840
-Delvis ledige	Ledere	732	756	813	799	782	774	604	679	749	735
-Delvis ledige	Ingeniør- og ikt-fag	617	676	666	704	748	811	532	666	724	715
-Delvis ledige	Undervisning	535	530	555	576	581	557	265	394	741	693
-Delvis ledige	Akademiske yrker	237	277	276	270	322	315	218	246	268	280
-Delvis ledige	Helse, pleie og omsorg	883	1010	1013	1022	1016	1024	788	793	904	964
-Delvis ledige	Barne- og ungdomsarbeid	633	610	569	564	564	518	243	473	683	634
-Delvis ledige	Meglere og konsulenter	345	354	355	338	342	336	239	295	305	318
-Delvis ledige	Kontorarbeid	717	852	852	888	917	848	621	625	692	719
-Delvis ledige	Butikk- og salgsarbeid	836	984	975	962	992	1003	812	755	823	873
-Delvis ledige	Jordbruk, skogbruk og fiske	148	190	184	152	119	100	76	58	60	80
-Delvis ledige	Bygg og anlegg	714	973	1013	1068	990	800	521	514	526	605
-Delvis ledige	Industriarbeid	985	1139	1159	1160	1139	1122	664	824	864	846
-Delvis ledige	Reiseliv og transport	793	965	1021	1011	1038	957	760	741	765	829
-Delvis ledige	Serviceyrker og annet arbeid	1245	1374	1391	1343	1392	1337	942	985	1033	1037
-Delvis ledige	Ingen yrkesbakgrunn eller uoppgitt	*	*	*	*	*	*	*	*	*	*
-Delvis ledige	Ukjent	510	563	566	534	562	561	376	416	517	512
-Arbeidssøkere på tiltak	I alt	3948	4293	4351	4520	4374	3971	3476	4096	4467	4722
-Arbeidssøkere på tiltak	Ledere	139	165	158	179	164	172	131	173	162	167
-Arbeidssøkere på tiltak	Ingeniør- og ikt-fag	293	323	309	324	324	325	284	349	365	391
-Arbeidssøkere på tiltak	Undervisning	126	132	146	150	142	137	120	165	171	186
-Arbeidssøkere på tiltak	Akademiske yrker	90	94	100	110	106	108	95	105	121	130
-Arbeidssøkere på tiltak	Helse, pleie og omsorg	283	320	331	344	349	292	254	277	311	361
-Arbeidssøkere på tiltak	Barne- og ungdomsarbeid	186	206	215	216	194	175	153	188	212	240
-Arbeidssøkere på tiltak	Meglere og konsulenter	115	116	126	143	144	142	132	162	169	174
-Arbeidssøkere på tiltak	Kontorarbeid	387	397	392	412	370	356	320	375	412	467
-Arbeidssøkere på tiltak	Butikk- og salgsarbeid	407	422	430	450	429	393	331	402	447	471
-Arbeidssøkere på tiltak	Jordbruk, skogbruk og fiske	38	46	40	47	54	38	38	42	49	50
-Arbeidssøkere på tiltak	Bygg og anlegg	359	389	404	397	392	324	299	348	384	375
-Arbeidssøkere på tiltak	Industriarbeid	395	452	457	470	471	421	365	409	458	453
-Arbeidssøkere på tiltak	Reiseliv og transport	424	468	486	500	461	405	368	427	456	486
-Arbeidssøkere på tiltak	Serviceyrker og annet arbeid	478	526	520	531	528	471	404	473	529	530
-Arbeidssøkere på tiltak	Ukjent	228	237	237	247	246	212	182	201	221	241
-Andre	I alt	4369	4565	4607	4695	4588	4594	4446	4357	4449	4463
-Andre	Ledere	83	85	83	83	92	92	92	105	108	101
-Andre	Ingeniør- og ikt-fag	205	219	223	219	221	225	223	217	220	231
-Andre	Undervisning	101	110	104	98	98	97	93	95	100	92
-Andre	Akademiske yrker	66	62	67	72	71	66	62	67	72	68
-Andre	Helse, pleie og omsorg	285	303	287	297	303	321	299	299	311	334
-Andre	Barne- og ungdomsarbeid	189	199	203	199	195	199	194	204	219	214
-Andre	Meglere og konsulenter	76	81	85	88	95	90	84	84	77	69
-Andre	Kontorarbeid	391	400	412	437	419	401	379	378	365	369
-Andre	Butikk- og salgsarbeid	361	390	389	389	386	397	394	370	393	398
-Andre	Jordbruk, skogbruk og fiske	70	72	68	66	53	49	41	43	46	57
-Andre	Bygg og anlegg	771	812	827	791	715	714	660	641	671	658
-Andre	Industriarbeid	599	630	637	662	666	663	658	606	585	579
-Andre	Reiseliv og transport	400	418	435	451	468	484	473	457	496	503
-Andre	Serviceyrker og annet arbeid	506	533	532	572	552	553	549	545	552	564
-Andre	Ingen yrkesbakgrunn eller uoppgitt	*	*	*	*	*	*	*	*	*	*
-Andre	Ukjent	265	250	254	270	254	243	245	246	233	225
+# Januar - november 2026
+gruppe	rad	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+Helt ledige	I alt	31468	31859	31043	29829	28517	28129	31665	29172	27275	27266	27598
+Helt ledige	Ledere	1783	1828	1758	1720	1733	1790	2063	1871	1835	1846	1807
+Helt ledige	Ingeniør- og ikt-fag	2556	2582	2570	2595	2615	2718	3073	2841	2687	2740	2748
+Helt ledige	Undervisning	1074	1048	982	972	957	1045	1488	1347	1183	1130	1045
+Helt ledige	Akademiske yrker	816	873	831	792	747	778	921	824	776	772	791
+Helt ledige	Helse, pleie og omsorg	1849	1825	1747	1716	1686	1716	1922	1806	1709	1723	1706
+Helt ledige	Barne- og ungdomsarbeid	945	887	842	830	843	880	1235	1121	994	947	876
+Helt ledige	Meglere og konsulenter	1153	1170	1144	1186	1166	1220	1358	1234	1189	1211	1226
+Helt ledige	Kontorarbeid	2664	2668	2649	2545	2445	2433	2632	2468	2395	2397	2378
+Helt ledige	Butikk- og salgsarbeid	2464	2488	2433	2387	2309	2348	2626	2435	2315	2279	2356
+Helt ledige	Jordbruk, skogbruk og fiske	556	596	561	341	263	246	247	228	215	239	276
+Helt ledige	Bygg og anlegg	4545	4620	4632	4299	3796	3389	3507	3253	3029	2945	3061
+Helt ledige	Industriarbeid	3371	3499	3368	3251	3156	2933	3212	2979	2644	2618	2746
+Helt ledige	Reiseliv og transport	3022	3153	3063	2897	2720	2679	2812	2655	2570	2645	2719
+Helt ledige	Serviceyrker og annet arbeid	3099	3085	2981	2861	2711	2583	2974	2656	2427	2453	2521
+Helt ledige	Ingen yrkesbakgrunn eller uoppgitt	*	*	*	*	*	*	*	*	*	*	*
+Helt ledige	Ukjent	1570	1536	1481	1436	1369	1370	1594	1453	1306	1319	1340
+Delvis ledige	I alt	9930	11254	11409	11392	11506	11050	7662	8458	9654	9839	10131
+Delvis ledige	Ledere	721	732	783	763	765	768	593	669	741	731	760
+Delvis ledige	Ingeniør- og ikt-fag	609	679	655	698	737	808	536	672	719	706	761
+Delvis ledige	Undervisning	534	533	556	568	573	563	265	395	747	697	721
+Delvis ledige	Akademiske yrker	243	282	273	274	304	304	218	242	265	279	274
+Delvis ledige	Helse, pleie og omsorg	904	1012	1005	1016	1021	1024	789	792	904	961	1000
+Delvis ledige	Barne- og ungdomsarbeid	631	616	572	554	547	518	238	478	692	636	591
+Delvis ledige	Meglere og konsulenter	315	346	343	329	335	331	239	291	299	317	329
+Delvis ledige	Kontorarbeid	730	840	863	916	941	860	624	628	692	718	757
+Delvis ledige	Butikk- og salgsarbeid	848	994	1005	973	1024	995	798	751	811	864	908
+Delvis ledige	Jordbruk, skogbruk og fiske	141	186	184	149	112	99	77	59	64	79	88
+Delvis ledige	Bygg og anlegg	717	969	1018	1058	973	801	518	518	528	606	632
+Delvis ledige	Industriarbeid	999	1153	1176	1168	1159	1121	664	814	879	851	811
+Delvis ledige	Reiseliv og transport	801	952	992	1017	1030	952	762	734	756	823	874
+Delvis ledige	Serviceyrker og annet arbeid	1234	1366	1390	1341	1388	1336	953	989	1031	1046	1142
+Delvis ledige	Ingen yrkesbakgrunn eller uoppgitt	*	*	*	*	*	*	*	*	*	*	*
+Delvis ledige	Ukjent	503	594	594	568	597	569	387	425	525	525	483
+Arbeidssøkere på tiltak	I alt	3948	4293	4351	4520	4374	3970	3475	4096	4467	4722	4776
+Arbeidssøkere på tiltak	Ledere	127	150	145	171	156	166	127	171	158	165	188
+Arbeidssøkere på tiltak	Ingeniør- og ikt-fag	273	306	302	314	317	322	283	350	369	390	429
+Arbeidssøkere på tiltak	Undervisning	111	120	133	141	142	136	118	162	167	183	188
+Arbeidssøkere på tiltak	Akademiske yrker	100	101	110	112	102	112	99	105	120	132	125
+Arbeidssøkere på tiltak	Helse, pleie og omsorg	299	340	337	355	358	292	251	274	305	362	363
+Arbeidssøkere på tiltak	Barne- og ungdomsarbeid	194	204	213	219	201	176	155	194	219	239	237
+Arbeidssøkere på tiltak	Meglere og konsulenter	123	127	130	140	139	143	134	163	173	174	157
+Arbeidssøkere på tiltak	Kontorarbeid	405	415	401	427	387	360	322	377	419	470	474
+Arbeidssøkere på tiltak	Butikk- og salgsarbeid	408	439	452	463	437	399	335	400	442	463	458
+Arbeidssøkere på tiltak	Jordbruk, skogbruk og fiske	41	44	43	47	55	37	36	42	50	50	53
+Arbeidssøkere på tiltak	Bygg og anlegg	359	380	392	387	391	325	296	348	386	377	379
+Arbeidssøkere på tiltak	Industriarbeid	403	457	467	475	469	415	361	404	451	450	443
+Arbeidssøkere på tiltak	Reiseliv og transport	417	469	481	493	452	396	362	421	455	486	498
+Arbeidssøkere på tiltak	Serviceyrker og annet arbeid	453	505	510	529	518	472	407	479	531	536	535
+Arbeidssøkere på tiltak	Ukjent	235	236	235	247	250	219	189	206	222	245	249
+Andre	I alt	4369	4565	4607	4695	4588	4590	4445	4357	4446	4454	4563
+Andre	Ledere	78	79	75	75	87	91	89	100	104	97	108
+Andre	Ingeniør- og ikt-fag	201	209	214	218	214	225	222	213	217	227	224
+Andre	Undervisning	95	105	101	91	91	92	90	92	97	94	91
+Andre	Akademiske yrker	67	61	71	76	75	64	61	66	71	67	68
+Andre	Helse, pleie og omsorg	286	304	294	302	309	322	301	299	316	334	353
+Andre	Barne- og ungdomsarbeid	207	214	214	204	200	201	197	205	219	216	205
+Andre	Meglere og konsulenter	67	76	80	88	91	90	84	84	77	69	79
+Andre	Kontorarbeid	393	402	411	434	421	404	384	382	367	372	386
+Andre	Butikk- og salgsarbeid	373	404	411	400	392	394	393	368	389	399	449
+Andre	Jordbruk, skogbruk og fiske	67	73	71	65	56	52	44	46	45	56	55
+Andre	Bygg og anlegg	770	806	815	787	719	719	663	648	678	664	666
+Andre	Industriarbeid	593	623	640	667	659	663	658	609	586	578	587
+Andre	Reiseliv og transport	407	430	424	453	466	488	480	465	504	501	501
+Andre	Serviceyrker og annet arbeid	509	532	537	573	563	557	551	550	559	562	566
+Andre	Ingen yrkesbakgrunn eller uoppgitt	*	*	*	*	*	*	*	*	*	*	*
+Andre	Ukjent	255	246	248	261	245	228	228	230	216	217	224

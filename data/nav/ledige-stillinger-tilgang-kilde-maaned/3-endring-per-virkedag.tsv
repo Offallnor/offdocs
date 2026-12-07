@@ -1,12 +1,12 @@
 # Kilde: Nav
 # Tabell: Tilgang ledige stillinger etter kilde, tidsserie måned (STIL020)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/ledige-stillinger
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: 3. Endring per virkedag
 # Tilgang ledige stillinger. Kilde. Tidsserie måned
 # Endring per virkedag fra i fjor. Prosent
-# Januar - oktober 2026
-rad	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-I alt	-3	-3	22	-10	33	0	-14	-2	3	10
-Meldt til NAV	-7	0	-2	-2	27	14	35	9	18	13
-Offentlig utlyst	-3	-3	25	-11	33	-2	-18	-3	1	9
+# Januar - november 2026
+rad	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+I alt	-3	-3	22	-10	33	0	-14	-2	3	10	-5
+Meldt til NAV	-7	0	-2	-2	27	14	35	9	18	13	-3
+Offentlig utlyst	-3	-3	25	-11	33	-2	-18	-3	1	9	-5

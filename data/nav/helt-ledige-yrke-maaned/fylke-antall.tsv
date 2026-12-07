@@ -1,277 +1,278 @@
 # Kilde: Nav
 # Tabell: Helt ledige etter yrke, tidsserie måned (HL075)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/helt-ledige
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Fylke. Antall
 # Helt ledige. Yrke. Tidsserie måned
 # Fylke. Antall
-# Januar - oktober 2026
+# Januar - november 2026
 # Oslo - Oslove
-gruppe	rad	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-	I alt Oslo - Oslove	12125	11917	11520	11132	10700	10839	12121	11649	11028	11020
-	Ledere	815	788	776	757	770	747	855	799	760	758
-	Ingeniør- og ikt-fag	1147	1107	1117	1099	1106	1098	1259	1165	1120	1142
-	Undervisning	461	452	427	421	419	472	629	588	461	427
-	Akademiske yrker	490	477	456	454	431	447	534	522	439	453
-	Helse, pleie og omsorg	707	671	672	649	597	606	648	682	661	617
-	Barne- og ungdomsarbeid	408	382	360	366	363	389	492	489	425	392
-	Meglere og konsulenter	609	598	572	606	570	577	641	592	589	565
-	Kontorarbeid	969	958	935	907	848	869	962	959	944	911
-	Butikk- og salgsarbeid	1049	1026	997	969	971	954	1018	1009	1015	963
-	Jordbruk, skogbruk og fiske	59	57	55	36	25	27	32	34	40	54
-	Bygg og anlegg	1078	1086	1029	880	795	766	785	795	753	762
-	Industriarbeid	418	413	403	367	355	359	402	413	426	396
-	Reiseliv og transport	1142	1171	1121	1078	1027	1035	1148	1075	1027	1074
-	Serviceyrker og annet arbeid	1443	1423	1334	1320	1262	1263	1411	1261	1184	1234
-	Ingen yrkesbakgrunn eller uoppgitt	1330	1308	1266	1223	1161	1230	1305	1266	1184	1272
-Rogaland	I alt Rogaland	5815	5628	5534	5403	5127	5096	5436	5425	5110	5172
-Rogaland	Ledere	227	228	221	208	214	224	227	222	215	231
-Rogaland	Ingeniør- og ikt-fag	527	542	556	541	563	590	590	583	594	578
-Rogaland	Undervisning	140	131	126	120	129	142	226	202	160	151
-Rogaland	Akademiske yrker	121	119	124	107	105	111	120	111	107	112
-Rogaland	Helse, pleie og omsorg	314	331	315	323	319	306	334	377	333	321
-Rogaland	Barne- og ungdomsarbeid	191	186	177	177	167	191	263	269	198	180
-Rogaland	Meglere og konsulenter	174	176	176	191	184	189	197	195	185	183
-Rogaland	Kontorarbeid	400	381	386	402	366	346	372	379	365	390
-Rogaland	Butikk- og salgsarbeid	450	419	417	434	397	416	439	453	448	413
-Rogaland	Jordbruk, skogbruk og fiske	120	97	85	72	56	52	47	52	57	72
-Rogaland	Bygg og anlegg	499	497	499	422	382	339	351	346	354	380
-Rogaland	Industriarbeid	677	655	642	608	544	529	589	550	540	534
-Rogaland	Reiseliv og transport	557	516	510	521	478	462	476	448	437	443
-Rogaland	Serviceyrker og annet arbeid	515	492	471	474	426	423	447	438	407	418
-Rogaland	Ingen yrkesbakgrunn eller uoppgitt	903	858	829	803	797	776	758	800	710	766
-Møre og Romsdal	I alt Møre og Romsdal	2753	2629	2633	2504	2337	2324	2649	2518	2240	2220
-Møre og Romsdal	Ledere	74	72	79	75	73	76	82	84	87	97
-Møre og Romsdal	Ingeniør- og ikt-fag	118	113	103	122	108	110	118	121	125	118
-Møre og Romsdal	Undervisning	54	45	47	57	50	60	104	106	63	55
-Møre og Romsdal	Akademiske yrker	28	29	32	33	28	27	29	29	25	32
-Møre og Romsdal	Helse, pleie og omsorg	159	153	147	146	143	148	181	189	147	135
-Møre og Romsdal	Barne- og ungdomsarbeid	107	95	79	79	78	102	153	142	111	101
-Møre og Romsdal	Meglere og konsulenter	52	45	56	45	42	45	49	40	51	41
-Møre og Romsdal	Kontorarbeid	139	133	143	127	114	110	129	140	120	120
-Møre og Romsdal	Butikk- og salgsarbeid	237	224	217	216	207	206	236	246	224	212
-Møre og Romsdal	Jordbruk, skogbruk og fiske	66	58	52	58	47	52	45	49	47	47
-Møre og Romsdal	Bygg og anlegg	318	317	290	232	219	214	247	216	206	202
-Møre og Romsdal	Industriarbeid	467	446	508	478	467	427	521	419	332	317
-Møre og Romsdal	Reiseliv og transport	264	264	270	253	215	204	202	200	198	211
-Møre og Romsdal	Serviceyrker og annet arbeid	277	239	237	236	219	203	211	215	202	206
-Møre og Romsdal	Ingen yrkesbakgrunn eller uoppgitt	393	396	373	347	327	340	342	322	302	326
-Nordland - Nordlánnda	I alt Nordland - Nordlánnda	2213	2072	2086	1930	1865	1835	1979	1939	1833	1823
-Nordland - Nordlánnda	Ledere	69	58	57	58	63	50	54	53	46	49
-Nordland - Nordlánnda	Ingeniør- og ikt-fag	77	67	72	76	72	68	77	81	74	80
-Nordland - Nordlánnda	Undervisning	44	33	33	38	32	40	57	56	48	50
-Nordland - Nordlánnda	Akademiske yrker	31	28	30	28	33	28	27	21	24	20
-Nordland - Nordlánnda	Helse, pleie og omsorg	138	122	130	116	127	117	119	113	111	95
-Nordland - Nordlánnda	Barne- og ungdomsarbeid	87	70	69	71	54	79	121	108	76	69
-Nordland - Nordlánnda	Meglere og konsulenter	34	33	33	30	33	31	36	40	38	42
-Nordland - Nordlánnda	Kontorarbeid	113	94	92	85	90	81	103	106	110	109
-Nordland - Nordlánnda	Butikk- og salgsarbeid	167	161	149	140	135	139	151	147	162	150
-Nordland - Nordlánnda	Jordbruk, skogbruk og fiske	64	54	58	56	49	58	52	57	72	75
-Nordland - Nordlánnda	Bygg og anlegg	230	218	219	210	172	156	176	184	176	181
-Nordland - Nordlánnda	Industriarbeid	400	427	455	342	357	322	345	307	271	278
-Nordland - Nordlánnda	Reiseliv og transport	212	200	206	206	177	155	163	177	189	190
-Nordland - Nordlánnda	Serviceyrker og annet arbeid	222	201	189	179	171	153	167	173	165	166
-Nordland - Nordlánnda	Ingen yrkesbakgrunn eller uoppgitt	325	306	294	295	300	358	331	316	271	269
-Østfold	I alt Østfold	4675	4483	4393	4128	3860	3857	4235	4146	4007	3904
-Østfold	Ledere	176	172	176	171	146	151	156	146	151	157
-Østfold	Ingeniør- og ikt-fag	211	200	204	207	190	190	217	200	197	189
-Østfold	Undervisning	110	108	89	89	92	117	177	160	123	108
-Østfold	Akademiske yrker	53	66	59	60	42	54	53	51	45	44
-Østfold	Helse, pleie og omsorg	340	307	314	311	306	289	333	343	328	311
-Østfold	Barne- og ungdomsarbeid	190	170	169	170	172	172	263	237	181	176
-Østfold	Meglere og konsulenter	86	97	85	91	90	84	90	86	87	91
-Østfold	Kontorarbeid	413	404	406	384	372	379	396	398	403	358
-Østfold	Butikk- og salgsarbeid	465	464	475	433	417	419	446	428	445	421
-Østfold	Jordbruk, skogbruk og fiske	73	72	54	31	36	35	33	41	38	40
-Østfold	Bygg og anlegg	656	602	603	506	435	394	439	415	402	394
-Østfold	Industriarbeid	461	435	420	396	366	358	382	379	358	349
-Østfold	Reiseliv og transport	390	393	384	373	339	348	374	387	377	384
-Østfold	Serviceyrker og annet arbeid	496	436	441	422	376	384	395	378	371	375
-Østfold	Ingen yrkesbakgrunn eller uoppgitt	555	557	514	484	481	483	481	497	501	507
-Akershus	I alt Akershus	10299	9982	9742	9486	8790	8787	9775	9536	9153	9044
-Akershus	Ledere	607	585	590	573	548	581	661	600	595	596
-Akershus	Ingeniør- og ikt-fag	746	675	693	713	710	684	766	732	729	715
-Akershus	Undervisning	232	204	200	223	205	242	355	317	232	217
-Akershus	Akademiske yrker	265	244	233	225	201	196	226	215	218	213
-Akershus	Helse, pleie og omsorg	549	521	520	506	473	500	573	574	561	540
-Akershus	Barne- og ungdomsarbeid	393	377	343	353	364	373	531	467	377	355
-Akershus	Meglere og konsulenter	396	406	392	395	371	365	403	398	378	366
-Akershus	Kontorarbeid	1012	986	1015	954	848	858	946	916	891	874
-Akershus	Butikk- og salgsarbeid	931	859	837	837	799	829	891	846	846	806
-Akershus	Jordbruk, skogbruk og fiske	115	108	94	62	49	44	52	51	55	61
-Akershus	Bygg og anlegg	1462	1471	1392	1266	1111	1019	1032	1031	1006	956
-Akershus	Industriarbeid	623	615	587	557	527	529	571	565	542	537
-Akershus	Reiseliv og transport	959	940	928	901	811	785	842	861	868	853
-Akershus	Serviceyrker og annet arbeid	1029	1011	946	946	885	873	976	979	934	945
-Akershus	Ingen yrkesbakgrunn eller uoppgitt	980	980	972	975	888	909	950	984	921	1010
-Buskerud	I alt Buskerud	3543	3375	3425	3071	2828	2879	3200	3205	3064	2981
-Buskerud	Ledere	144	130	125	113	108	112	125	110	111	108
-Buskerud	Ingeniør- og ikt-fag	216	203	204	187	164	190	217	201	195	185
-Buskerud	Undervisning	74	77	73	64	64	71	111	93	80	64
-Buskerud	Akademiske yrker	59	60	60	52	55	63	64	66	56	54
-Buskerud	Helse, pleie og omsorg	213	205	200	202	198	191	230	246	248	206
-Buskerud	Barne- og ungdomsarbeid	135	125	119	112	114	138	203	187	143	137
-Buskerud	Meglere og konsulenter	81	88	87	87	84	84	97	99	103	91
-Buskerud	Kontorarbeid	270	264	269	253	236	238	253	258	247	243
-Buskerud	Butikk- og salgsarbeid	340	310	330	312	298	300	341	344	334	330
-Buskerud	Jordbruk, skogbruk og fiske	118	109	108	48	35	38	42	42	37	53
-Buskerud	Bygg og anlegg	588	604	616	538	430	390	410	410	395	369
-Buskerud	Industriarbeid	321	286	305	283	258	270	287	297	294	299
-Buskerud	Reiseliv og transport	291	283	290	264	240	228	238	246	250	259
-Buskerud	Serviceyrker og annet arbeid	322	310	319	282	261	252	289	293	282	279
-Buskerud	Ingen yrkesbakgrunn eller uoppgitt	371	321	320	274	283	314	293	313	289	304
-Innlandet	I alt Innlandet	3900	3712	3615	3537	3200	3005	3272	3179	3036	3038
-Innlandet	Ledere	115	104	102	96	104	100	120	116	106	104
-Innlandet	Ingeniør- og ikt-fag	170	161	175	168	155	159	163	159	152	143
-Innlandet	Undervisning	92	81	78	82	76	98	150	137	97	101
-Innlandet	Akademiske yrker	55	62	49	49	45	42	45	48	41	36
-Innlandet	Helse, pleie og omsorg	257	246	239	259	224	221	238	254	263	242
-Innlandet	Barne- og ungdomsarbeid	136	123	104	111	115	136	198	171	143	126
-Innlandet	Meglere og konsulenter	66	59	50	59	54	54	59	57	54	54
-Innlandet	Kontorarbeid	212	203	207	194	186	178	184	180	195	195
-Innlandet	Butikk- og salgsarbeid	341	323	327	359	339	310	319	296	301	313
-Innlandet	Jordbruk, skogbruk og fiske	113	99	85	67	62	61	49	59	53	56
-Innlandet	Bygg og anlegg	666	629	612	538	423	342	355	354	335	341
-Innlandet	Industriarbeid	430	440	418	389	325	287	322	329	322	315
-Innlandet	Reiseliv og transport	329	309	309	315	280	258	288	279	264	281
-Innlandet	Serviceyrker og annet arbeid	375	342	358	348	310	283	315	303	302	306
-Innlandet	Ingen yrkesbakgrunn eller uoppgitt	543	531	502	503	502	476	467	437	408	425
-Vestfold	I alt Vestfold	3404	3305	3166	2955	2727	2749	2962	2913	2752	2790
-Vestfold	Ledere	151	156	156	149	143	154	171	146	143	139
-Vestfold	Ingeniør- og ikt-fag	159	181	183	191	182	185	204	197	182	189
-Vestfold	Undervisning	90	88	75	74	80	102	143	130	99	91
-Vestfold	Akademiske yrker	53	51	51	52	51	46	53	50	47	45
-Vestfold	Helse, pleie og omsorg	209	197	185	181	175	194	197	198	186	167
-Vestfold	Barne- og ungdomsarbeid	155	145	129	126	116	135	187	165	141	132
-Vestfold	Meglere og konsulenter	99	90	83	76	79	75	89	88	74	89
-Vestfold	Kontorarbeid	281	259	257	238	214	213	221	226	213	210
-Vestfold	Butikk- og salgsarbeid	307	296	290	292	273	276	265	264	274	271
-Vestfold	Jordbruk, skogbruk og fiske	69	62	60	30	25	22	20	26	28	41
-Vestfold	Bygg og anlegg	453	454	424	345	298	255	281	252	244	275
-Vestfold	Industriarbeid	334	332	321	302	280	265	290	294	279	260
-Vestfold	Reiseliv og transport	337	314	317	278	260	249	245	255	264	270
-Vestfold	Serviceyrker og annet arbeid	328	310	295	274	251	263	276	274	263	268
-Vestfold	Ingen yrkesbakgrunn eller uoppgitt	379	370	340	347	300	315	320	348	315	343
-Telemark	I alt Telemark	2328	2294	2155	2046	1903	1837	1999	1980	1918	1924
-Telemark	Ledere	80	78	70	73	67	65	71	71	69	74
-Telemark	Ingeniør- og ikt-fag	116	111	105	100	93	92	112	116	113	101
-Telemark	Undervisning	62	52	55	51	53	81	123	89	65	67
-Telemark	Akademiske yrker	26	23	19	25	28	24	31	27	27	21
-Telemark	Helse, pleie og omsorg	163	174	139	137	134	135	144	143	162	144
-Telemark	Barne- og ungdomsarbeid	81	66	63	75	75	86	117	106	85	88
-Telemark	Meglere og konsulenter	37	36	36	39	41	39	41	40	39	46
-Telemark	Kontorarbeid	137	134	130	123	125	125	132	144	123	130
-Telemark	Butikk- og salgsarbeid	235	220	224	218	205	196	187	202	215	213
-Telemark	Jordbruk, skogbruk og fiske	46	44	39	31	33	22	21	20	25	21
-Telemark	Bygg og anlegg	300	296	282	241	223	186	203	205	210	204
-Telemark	Industriarbeid	275	278	246	246	209	208	221	241	221	227
-Telemark	Reiseliv og transport	212	213	206	194	162	140	141	145	149	160
-Telemark	Serviceyrker og annet arbeid	237	240	217	206	184	168	182	177	150	148
-Telemark	Ingen yrkesbakgrunn eller uoppgitt	321	329	324	287	271	270	273	254	265	280
-Agder	I alt Agder	3656	3498	3463	3190	3026	2933	3250	3297	3126	3042
-Agder	Ledere	121	123	124	121	129	123	131	125	120	114
-Agder	Ingeniør- og ikt-fag	191	178	183	199	234	184	195	206	187	178
-Agder	Undervisning	101	107	97	81	93	130	206	187	121	102
-Agder	Akademiske yrker	68	65	61	56	54	55	56	61	60	54
-Agder	Helse, pleie og omsorg	249	230	224	221	218	203	247	238	227	218
-Agder	Barne- og ungdomsarbeid	140	128	135	137	120	147	205	197	151	128
-Agder	Meglere og konsulenter	110	113	112	101	92	103	101	96	92	95
-Agder	Kontorarbeid	213	204	212	178	187	175	196	198	195	181
-Agder	Butikk- og salgsarbeid	390	355	360	337	292	297	295	331	340	327
-Agder	Jordbruk, skogbruk og fiske	65	71	58	34	30	36	36	43	29	25
-Agder	Bygg og anlegg	458	456	472	369	292	266	276	274	275	276
-Agder	Industriarbeid	412	403	381	345	360	312	327	320	322	312
-Agder	Reiseliv og transport	343	310	306	285	254	251	277	294	306	301
-Agder	Serviceyrker og annet arbeid	350	318	315	298	273	259	298	307	302	300
-Agder	Ingen yrkesbakgrunn eller uoppgitt	445	437	423	428	398	392	404	420	399	431
-Vestland	I alt Vestland	6738	6460	6348	5967	5368	5485	6035	5874	5442	5475
-Vestland	Ledere	258	253	234	226	221	229	259	224	231	226
-Vestland	Ingeniør- og ikt-fag	396	402	400	398	382	408	412	407	409	410
-Vestland	Undervisning	244	232	227	225	208	235	353	334	239	224
-Vestland	Akademiske yrker	156	150	148	130	124	130	144	156	141	126
-Vestland	Helse, pleie og omsorg	364	341	359	323	292	301	364	370	361	342
-Vestland	Barne- og ungdomsarbeid	232	205	212	193	181	210	288	289	233	205
-Vestland	Meglere og konsulenter	159	154	165	165	157	176	181	170	159	151
-Vestland	Kontorarbeid	469	444	418	373	347	340	367	355	375	385
-Vestland	Butikk- og salgsarbeid	543	507	501	482	445	485	506	507	485	490
-Vestland	Jordbruk, skogbruk og fiske	92	96	89	73	58	53	55	57	52	60
-Vestland	Bygg og anlegg	652	624	666	579	503	428	454	472	437	444
-Vestland	Industriarbeid	808	790	764	728	661	603	688	676	591	589
-Vestland	Reiseliv og transport	747	730	677	630	547	535	578	548	553	589
-Vestland	Serviceyrker og annet arbeid	706	670	645	606	545	530	580	569	532	557
-Vestland	Ingen yrkesbakgrunn eller uoppgitt	912	862	843	836	697	822	806	740	644	677
-Trøndelag - Trööndelage	I alt Trøndelag - Trööndelage	5392	5311	5194	4938	4479	4461	4969	5040	4768	4858
-Trøndelag - Trööndelage	Ledere	218	211	197	190	187	192	213	210	211	208
-Trøndelag - Trööndelage	Ingeniør- og ikt-fag	341	344	343	338	326	331	392	372	389	394
-Trøndelag - Trööndelage	Undervisning	252	240	220	243	237	278	401	353	272	247
-Trøndelag - Trööndelage	Akademiske yrker	104	106	98	95	82	92	112	115	98	97
-Trøndelag - Trööndelage	Helse, pleie og omsorg	283	277	284	267	262	265	297	319	294	283
-Trøndelag - Trööndelage	Barne- og ungdomsarbeid	159	140	142	144	134	164	242	256	201	189
-Trøndelag - Trööndelage	Meglere og konsulenter	117	117	105	118	112	101	116	117	110	109
-Trøndelag - Trööndelage	Kontorarbeid	308	307	284	260	241	241	259	283	256	259
-Trøndelag - Trööndelage	Butikk- og salgsarbeid	423	429	411	415	391	408	422	480	457	428
-Trøndelag - Trööndelage	Jordbruk, skogbruk og fiske	130	125	127	96	75	68	73	66	66	77
-Trøndelag - Trööndelage	Bygg og anlegg	729	745	773	671	530	452	498	504	467	466
-Trøndelag - Trööndelage	Industriarbeid	665	621	601	526	449	417	447	436	432	466
-Trøndelag - Trööndelage	Reiseliv og transport	493	491	494	462	410	395	434	461	461	492
-Trøndelag - Trööndelage	Serviceyrker og annet arbeid	467	446	429	448	428	413	430	424	431	427
-Trøndelag - Trööndelage	Ingen yrkesbakgrunn eller uoppgitt	703	712	686	665	615	644	633	644	623	716
-Troms - Romsa - Tromssa	I alt Troms - Romsa - Tromssa	1211	1232	1208	1236	1176	1127	1213	1227	1078	1015
-Troms - Romsa - Tromssa	Ledere	31	32	33	32	30	39	46	44	34	31
-Troms - Romsa - Tromssa	Ingeniør- og ikt-fag	59	61	57	61	50	52	53	64	51	47
-Troms - Romsa - Tromssa	Undervisning	57	51	46	47	51	67	68	70	50	41
-Troms - Romsa - Tromssa	Akademiske yrker	30	27	27	23	22	22	19	23	19	19
-Troms - Romsa - Tromssa	Helse, pleie og omsorg	88	88	72	75	68	65	73	79	84	70
-Troms - Romsa - Tromssa	Barne- og ungdomsarbeid	29	41	34	38	31	41	60	71	40	31
-Troms - Romsa - Tromssa	Meglere og konsulenter	18	15	16	16	18	18	26	21	22	15
-Troms - Romsa - Tromssa	Kontorarbeid	69	72	76	67	62	62	69	67	79	68
-Troms - Romsa - Tromssa	Butikk- og salgsarbeid	101	95	83	87	87	79	96	88	100	100
-Troms - Romsa - Tromssa	Jordbruk, skogbruk og fiske	26	27	21	21	24	19	22	20	23	30
-Troms - Romsa - Tromssa	Bygg og anlegg	158	146	157	164	131	121	121	124	101	102
-Troms - Romsa - Tromssa	Industriarbeid	161	198	176	186	189	158	168	172	141	132
-Troms - Romsa - Tromssa	Reiseliv og transport	143	116	156	179	160	155	161	146	129	125
-Troms - Romsa - Tromssa	Serviceyrker og annet arbeid	93	106	107	97	104	86	93	99	81	74
-Troms - Romsa - Tromssa	Ingen yrkesbakgrunn eller uoppgitt	148	157	147	143	149	143	138	139	124	130
-Finnmark - Finnmárku - Finmarkku	I alt Finnmark - Finnmárku - Finmarkku	854	829	863	891	856	858	894	866	818	798
-Finnmark - Finnmárku - Finmarkku	Ledere	23	25	26	23	26	21	24	24	20	20
-Finnmark - Finnmárku - Finmarkku	Ingeniør- og ikt-fag	27	25	23	25	24	22	20	18	20	22
-Finnmark - Finnmárku - Finmarkku	Undervisning	16	13	13	11	12	22	27	22	10	13
-Finnmark - Finnmárku - Finmarkku	Akademiske yrker	11	9	8	11	13	12	13	10	9	6
-Finnmark - Finnmárku - Finmarkku	Helse, pleie og omsorg	52	54	55	52	51	53	61	56	47	47
-Finnmark - Finnmárku - Finmarkku	Barne- og ungdomsarbeid	18	19	23	24	18	27	41	38	27	27
-Finnmark - Finnmárku - Finmarkku	Meglere og konsulenter	11	11	9	11	11	10	8	5	8	10
-Finnmark - Finnmárku - Finmarkku	Kontorarbeid	49	47	52	47	40	47	45	45	41	35
-Finnmark - Finnmárku - Finmarkku	Butikk- og salgsarbeid	59	69	57	56	53	56	53	62	58	60
-Finnmark - Finnmárku - Finmarkku	Jordbruk, skogbruk og fiske	47	54	59	59	39	31	36	40	44	39
-Finnmark - Finnmárku - Finmarkku	Bygg og anlegg	114	109	112	96	81	85	87	81	75	63
-Finnmark - Finnmárku - Finmarkku	Industriarbeid	174	134	162	202	218	235	230	213	202	183
-Finnmark - Finnmárku - Finmarkku	Reiseliv og transport	88	93	100	97	94	71	78	83	91	88
-Finnmark - Finnmárku - Finmarkku	Serviceyrker og annet arbeid	71	75	77	78	75	64	67	74	68	75
-Finnmark - Finnmárku - Finmarkku	Ingen yrkesbakgrunn eller uoppgitt	94	92	87	99	101	102	104	95	98	110
-Svalbard og øvrige områder	I alt Svalbard og øvrige områder	13	9	11	14	20	19	16	18	20	20
-Svalbard og øvrige områder	Ledere	*	*	*	*	*	*	*	*	*	*
-Svalbard og øvrige områder	Ingeniør- og ikt-fag	*	*	*	*	*	*	*	*	*	*
-Svalbard og øvrige områder	Undervisning	*	*	*	*	*	*	*	*	*	*
-Svalbard og øvrige områder	Helse, pleie og omsorg	*	*	*	*	*	*	*	*	*	*
-Svalbard og øvrige områder	Meglere og konsulenter	*	*	*	*	*	*	*	*	*	*
-Svalbard og øvrige områder	Kontorarbeid	*	*	*	*	*	*	*	*	*	*
-Svalbard og øvrige områder	Butikk- og salgsarbeid	*	*	*	*	*	*	*	*	*	*
-Svalbard og øvrige områder	Jordbruk, skogbruk og fiske	*	*	*	*	*	*	*	*	*	*
-Svalbard og øvrige områder	Bygg og anlegg	*	*	*	*	*	*	*	*	5	4
-Svalbard og øvrige områder	Industriarbeid	*	*	*	4	10	4	*	*	*	*
-Svalbard og øvrige områder	Reiseliv og transport	*	*	*	*	*	*	*	*	4	7
-Svalbard og øvrige områder	Serviceyrker og annet arbeid	*	*	*	*	*	*	*	*	*	*
-Svalbard og øvrige områder	Ingen yrkesbakgrunn eller uoppgitt	*	*	*	*	4	*	*	*	*	*
-Ukjent	I alt Ukjent	13	14	15	15	13	13	15	20	20	18
-Ukjent	Ledere	*	*	*	*	*	*	*	*	*	*
-Ukjent	Ingeniør- og ikt-fag	*	*	*	*	*	*	*	*	*	*
-Ukjent	Undervisning	*	*	*	*	*	*	*	*	*	*
-Ukjent	Helse, pleie og omsorg	*	*	*	*	*	*	*	*	*	*
-Ukjent	Meglere og konsulenter	*	*	*	*	*	*	*	*	*	*
-Ukjent	Kontorarbeid	*	*	*	*	*	*	*	*	*	*
-Ukjent	Butikk- og salgsarbeid	*	*	*	*	*	*	*	*	*	*
-Ukjent	Bygg og anlegg	*	*	*	*	*	*	*	*	*	*
-Ukjent	Industriarbeid	*	*	*	*	*	*	*	*	*	*
-Ukjent	Reiseliv og transport	*	*	*	*	*	*	*	*	*	*
-Ukjent	Serviceyrker og annet arbeid	*	4	*	*	*	*	*	*	*	*
-Ukjent	Ingen yrkesbakgrunn eller uoppgitt	7	9	9	11	9	8	11	13	15	13
+gruppe	rad	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+	I alt Oslo - Oslove	12125	11917	11520	11132	10700	10839	12121	11649	11028	11020	10687
+	Ledere	815	788	776	757	770	747	855	799	760	758	725
+	Ingeniør- og ikt-fag	1147	1107	1117	1099	1106	1098	1259	1165	1120	1142	1077
+	Undervisning	461	452	427	421	419	472	629	588	461	427	441
+	Akademiske yrker	490	477	456	454	431	447	534	522	439	453	448
+	Helse, pleie og omsorg	707	671	672	649	597	606	648	682	661	617	618
+	Barne- og ungdomsarbeid	408	382	360	366	363	389	492	489	425	392	348
+	Meglere og konsulenter	609	598	572	606	570	577	641	592	589	565	582
+	Kontorarbeid	969	958	935	907	848	869	962	959	944	911	883
+	Butikk- og salgsarbeid	1049	1026	997	969	971	954	1018	1009	1015	963	949
+	Jordbruk, skogbruk og fiske	59	57	55	36	25	27	32	34	40	54	56
+	Bygg og anlegg	1078	1086	1029	880	795	766	785	795	753	762	787
+	Industriarbeid	418	413	403	367	355	359	402	413	426	396	405
+	Reiseliv og transport	1142	1171	1121	1078	1027	1035	1148	1075	1027	1074	1027
+	Serviceyrker og annet arbeid	1443	1423	1334	1320	1262	1263	1411	1261	1184	1234	1210
+	Ingen yrkesbakgrunn eller uoppgitt	1330	1308	1266	1223	1161	1230	1305	1266	1184	1272	1131
+Rogaland	I alt Rogaland	5815	5628	5534	5403	5127	5096	5436	5425	5110	5172	5105
+Rogaland	Ledere	227	228	221	208	214	224	227	222	215	231	215
+Rogaland	Ingeniør- og ikt-fag	527	542	556	541	563	590	590	583	594	578	588
+Rogaland	Undervisning	140	131	126	120	129	142	226	202	160	151	130
+Rogaland	Akademiske yrker	121	119	124	107	105	111	120	111	107	112	118
+Rogaland	Helse, pleie og omsorg	314	331	315	323	319	306	334	377	333	321	323
+Rogaland	Barne- og ungdomsarbeid	191	186	177	177	167	191	263	269	198	180	171
+Rogaland	Meglere og konsulenter	174	176	176	191	184	189	197	195	185	183	192
+Rogaland	Kontorarbeid	400	381	386	402	366	346	372	379	365	390	359
+Rogaland	Butikk- og salgsarbeid	450	419	417	434	397	416	439	453	448	413	411
+Rogaland	Jordbruk, skogbruk og fiske	120	97	85	72	56	52	47	52	57	72	72
+Rogaland	Bygg og anlegg	499	497	499	422	382	339	351	346	354	380	410
+Rogaland	Industriarbeid	677	655	642	608	544	529	589	550	540	534	555
+Rogaland	Reiseliv og transport	557	516	510	521	478	462	476	448	437	443	443
+Rogaland	Serviceyrker og annet arbeid	515	492	471	474	426	423	447	438	407	418	437
+Rogaland	Ingen yrkesbakgrunn eller uoppgitt	903	858	829	803	797	776	758	800	710	766	681
+Møre og Romsdal	I alt Møre og Romsdal	2753	2629	2633	2504	2337	2324	2649	2518	2240	2220	2302
+Møre og Romsdal	Ledere	74	72	79	75	73	76	82	84	87	97	94
+Møre og Romsdal	Ingeniør- og ikt-fag	118	113	103	122	108	110	118	121	125	118	126
+Møre og Romsdal	Undervisning	54	45	47	57	50	60	104	106	63	55	53
+Møre og Romsdal	Akademiske yrker	28	29	32	33	28	27	29	29	25	32	32
+Møre og Romsdal	Helse, pleie og omsorg	159	153	147	146	143	148	181	189	147	135	139
+Møre og Romsdal	Barne- og ungdomsarbeid	107	95	79	79	78	102	153	142	111	101	97
+Møre og Romsdal	Meglere og konsulenter	52	45	56	45	42	45	49	40	51	41	39
+Møre og Romsdal	Kontorarbeid	139	133	143	127	114	110	129	140	120	120	138
+Møre og Romsdal	Butikk- og salgsarbeid	237	224	217	216	207	206	236	246	224	212	199
+Møre og Romsdal	Jordbruk, skogbruk og fiske	66	58	52	58	47	52	45	49	47	47	60
+Møre og Romsdal	Bygg og anlegg	318	317	290	232	219	214	247	216	206	202	231
+Møre og Romsdal	Industriarbeid	467	446	508	478	467	427	521	419	332	317	338
+Møre og Romsdal	Reiseliv og transport	264	264	270	253	215	204	202	200	198	211	233
+Møre og Romsdal	Serviceyrker og annet arbeid	277	239	237	236	219	203	211	215	202	206	216
+Møre og Romsdal	Ingen yrkesbakgrunn eller uoppgitt	393	396	373	347	327	340	342	322	302	326	307
+Nordland - Nordlánnda	I alt Nordland - Nordlánnda	2213	2072	2086	1930	1865	1835	1979	1939	1833	1823	1894
+Nordland - Nordlánnda	Ledere	69	58	57	58	63	50	54	53	46	49	58
+Nordland - Nordlánnda	Ingeniør- og ikt-fag	77	67	72	76	72	68	77	81	74	80	79
+Nordland - Nordlánnda	Undervisning	44	33	33	38	32	40	57	56	48	50	47
+Nordland - Nordlánnda	Akademiske yrker	31	28	30	28	33	28	27	21	24	20	19
+Nordland - Nordlánnda	Helse, pleie og omsorg	138	122	130	116	127	117	119	113	111	95	90
+Nordland - Nordlánnda	Barne- og ungdomsarbeid	87	70	69	71	54	79	121	108	76	69	70
+Nordland - Nordlánnda	Meglere og konsulenter	34	33	33	30	33	31	36	40	38	42	38
+Nordland - Nordlánnda	Kontorarbeid	113	94	92	85	90	81	103	106	110	109	112
+Nordland - Nordlánnda	Butikk- og salgsarbeid	167	161	149	140	135	139	151	147	162	150	150
+Nordland - Nordlánnda	Jordbruk, skogbruk og fiske	64	54	58	56	49	58	52	57	72	75	82
+Nordland - Nordlánnda	Bygg og anlegg	230	218	219	210	172	156	176	184	176	181	211
+Nordland - Nordlánnda	Industriarbeid	400	427	455	342	357	322	345	307	271	278	286
+Nordland - Nordlánnda	Reiseliv og transport	212	200	206	206	177	155	163	177	189	190	219
+Nordland - Nordlánnda	Serviceyrker og annet arbeid	222	201	189	179	171	153	167	173	165	166	188
+Nordland - Nordlánnda	Ingen yrkesbakgrunn eller uoppgitt	325	306	294	295	300	358	331	316	271	269	245
+Østfold	I alt Østfold	4675	4483	4393	4128	3860	3857	4235	4146	4007	3904	3922
+Østfold	Ledere	176	172	176	171	146	151	156	146	151	157	166
+Østfold	Ingeniør- og ikt-fag	211	200	204	207	190	190	217	200	197	189	191
+Østfold	Undervisning	110	108	89	89	92	117	177	160	123	108	95
+Østfold	Akademiske yrker	53	66	59	60	42	54	53	51	45	44	34
+Østfold	Helse, pleie og omsorg	340	307	314	311	306	289	333	343	328	311	339
+Østfold	Barne- og ungdomsarbeid	190	170	169	170	172	172	263	237	181	176	153
+Østfold	Meglere og konsulenter	86	97	85	91	90	84	90	86	87	91	90
+Østfold	Kontorarbeid	413	404	406	384	372	379	396	398	403	358	365
+Østfold	Butikk- og salgsarbeid	465	464	475	433	417	419	446	428	445	421	431
+Østfold	Jordbruk, skogbruk og fiske	73	72	54	31	36	35	33	41	38	40	42
+Østfold	Bygg og anlegg	656	602	603	506	435	394	439	415	402	394	404
+Østfold	Industriarbeid	461	435	420	396	366	358	382	379	358	349	358
+Østfold	Reiseliv og transport	390	393	384	373	339	348	374	387	377	384	383
+Østfold	Serviceyrker og annet arbeid	496	436	441	422	376	384	395	378	371	375	400
+Østfold	Ingen yrkesbakgrunn eller uoppgitt	555	557	514	484	481	483	481	497	501	507	471
+Akershus	I alt Akershus	10299	9982	9742	9486	8790	8787	9775	9536	9153	9044	9033
+Akershus	Ledere	607	585	590	573	548	581	661	600	595	596	588
+Akershus	Ingeniør- og ikt-fag	746	675	693	713	710	684	766	732	729	715	762
+Akershus	Undervisning	232	204	200	223	205	242	355	317	232	217	219
+Akershus	Akademiske yrker	265	244	233	225	201	196	226	215	218	213	200
+Akershus	Helse, pleie og omsorg	549	521	520	506	473	500	573	574	561	540	543
+Akershus	Barne- og ungdomsarbeid	393	377	343	353	364	373	531	467	377	355	313
+Akershus	Meglere og konsulenter	396	406	392	395	371	365	403	398	378	366	395
+Akershus	Kontorarbeid	1012	986	1015	954	848	858	946	916	891	874	867
+Akershus	Butikk- og salgsarbeid	931	859	837	837	799	829	891	846	846	806	812
+Akershus	Jordbruk, skogbruk og fiske	115	108	94	62	49	44	52	51	55	61	87
+Akershus	Bygg og anlegg	1462	1471	1392	1266	1111	1019	1032	1031	1006	956	1041
+Akershus	Industriarbeid	623	615	587	557	527	529	571	565	542	537	559
+Akershus	Reiseliv og transport	959	940	928	901	811	785	842	861	868	853	837
+Akershus	Serviceyrker og annet arbeid	1029	1011	946	946	885	873	976	979	934	945	916
+Akershus	Ingen yrkesbakgrunn eller uoppgitt	980	980	972	975	888	909	950	984	921	1010	894
+Buskerud	I alt Buskerud	3543	3375	3425	3071	2828	2879	3200	3205	3064	2981	2962
+Buskerud	Ledere	144	130	125	113	108	112	125	110	111	108	108
+Buskerud	Ingeniør- og ikt-fag	216	203	204	187	164	190	217	201	195	185	180
+Buskerud	Undervisning	74	77	73	64	64	71	111	93	80	64	58
+Buskerud	Akademiske yrker	59	60	60	52	55	63	64	66	56	54	56
+Buskerud	Helse, pleie og omsorg	213	205	200	202	198	191	230	246	248	206	209
+Buskerud	Barne- og ungdomsarbeid	135	125	119	112	114	138	203	187	143	137	119
+Buskerud	Meglere og konsulenter	81	88	87	87	84	84	97	99	103	91	86
+Buskerud	Kontorarbeid	270	264	269	253	236	238	253	258	247	243	227
+Buskerud	Butikk- og salgsarbeid	340	310	330	312	298	300	341	344	334	330	335
+Buskerud	Jordbruk, skogbruk og fiske	118	109	108	48	35	38	42	42	37	53	67
+Buskerud	Bygg og anlegg	588	604	616	538	430	390	410	410	395	369	397
+Buskerud	Industriarbeid	321	286	305	283	258	270	287	297	294	299	283
+Buskerud	Reiseliv og transport	291	283	290	264	240	228	238	246	250	259	261
+Buskerud	Serviceyrker og annet arbeid	322	310	319	282	261	252	289	293	282	279	269
+Buskerud	Ingen yrkesbakgrunn eller uoppgitt	371	321	320	274	283	314	293	313	289	304	307
+Innlandet	I alt Innlandet	3900	3712	3615	3537	3200	3005	3272	3179	3036	3038	3152
+Innlandet	Ledere	115	104	102	96	104	100	120	116	106	104	105
+Innlandet	Ingeniør- og ikt-fag	170	161	175	168	155	159	163	159	152	143	149
+Innlandet	Undervisning	92	81	78	82	76	98	150	137	97	101	88
+Innlandet	Akademiske yrker	55	62	49	49	45	42	45	48	41	36	40
+Innlandet	Helse, pleie og omsorg	257	246	239	259	224	221	238	254	263	242	220
+Innlandet	Barne- og ungdomsarbeid	136	123	104	111	115	136	198	171	143	126	115
+Innlandet	Meglere og konsulenter	66	59	50	59	54	54	59	57	54	54	53
+Innlandet	Kontorarbeid	212	203	207	194	186	178	184	180	195	195	195
+Innlandet	Butikk- og salgsarbeid	341	323	327	359	339	310	319	296	301	313	319
+Innlandet	Jordbruk, skogbruk og fiske	113	99	85	67	62	61	49	59	53	56	72
+Innlandet	Bygg og anlegg	666	629	612	538	423	342	355	354	335	341	416
+Innlandet	Industriarbeid	430	440	418	389	325	287	322	329	322	315	385
+Innlandet	Reiseliv og transport	329	309	309	315	280	258	288	279	264	281	302
+Innlandet	Serviceyrker og annet arbeid	375	342	358	348	310	283	315	303	302	306	302
+Innlandet	Ingen yrkesbakgrunn eller uoppgitt	543	531	502	503	502	476	467	437	408	425	391
+Vestfold	I alt Vestfold	3404	3305	3166	2955	2727	2749	2962	2913	2752	2790	2802
+Vestfold	Ledere	151	156	156	149	143	154	171	146	143	139	139
+Vestfold	Ingeniør- og ikt-fag	159	181	183	191	182	185	204	197	182	189	185
+Vestfold	Undervisning	90	88	75	74	80	102	143	130	99	91	84
+Vestfold	Akademiske yrker	53	51	51	52	51	46	53	50	47	45	46
+Vestfold	Helse, pleie og omsorg	209	197	185	181	175	194	197	198	186	167	192
+Vestfold	Barne- og ungdomsarbeid	155	145	129	126	116	135	187	165	141	132	117
+Vestfold	Meglere og konsulenter	99	90	83	76	79	75	89	88	74	89	91
+Vestfold	Kontorarbeid	281	259	257	238	214	213	221	226	213	210	226
+Vestfold	Butikk- og salgsarbeid	307	296	290	292	273	276	265	264	274	271	268
+Vestfold	Jordbruk, skogbruk og fiske	69	62	60	30	25	22	20	26	28	41	42
+Vestfold	Bygg og anlegg	453	454	424	345	298	255	281	252	244	275	306
+Vestfold	Industriarbeid	334	332	321	302	280	265	290	294	279	260	259
+Vestfold	Reiseliv og transport	337	314	317	278	260	249	245	255	264	270	282
+Vestfold	Serviceyrker og annet arbeid	328	310	295	274	251	263	276	274	263	268	277
+Vestfold	Ingen yrkesbakgrunn eller uoppgitt	379	370	340	347	300	315	320	348	315	343	288
+Telemark	I alt Telemark	2328	2294	2155	2046	1903	1837	1999	1980	1918	1924	1885
+Telemark	Ledere	80	78	70	73	67	65	71	71	69	74	70
+Telemark	Ingeniør- og ikt-fag	116	111	105	100	93	92	112	116	113	101	102
+Telemark	Undervisning	62	52	55	51	53	81	123	89	65	67	70
+Telemark	Akademiske yrker	26	23	19	25	28	24	31	27	27	21	25
+Telemark	Helse, pleie og omsorg	163	174	139	137	134	135	144	143	162	144	129
+Telemark	Barne- og ungdomsarbeid	81	66	63	75	75	86	117	106	85	88	76
+Telemark	Meglere og konsulenter	37	36	36	39	41	39	41	40	39	46	42
+Telemark	Kontorarbeid	137	134	130	123	125	125	132	144	123	130	127
+Telemark	Butikk- og salgsarbeid	235	220	224	218	205	196	187	202	215	213	205
+Telemark	Jordbruk, skogbruk og fiske	46	44	39	31	33	22	21	20	25	21	22
+Telemark	Bygg og anlegg	300	296	282	241	223	186	203	205	210	204	213
+Telemark	Industriarbeid	275	278	246	246	209	208	221	241	221	227	218
+Telemark	Reiseliv og transport	212	213	206	194	162	140	141	145	149	160	168
+Telemark	Serviceyrker og annet arbeid	237	240	217	206	184	168	182	177	150	148	143
+Telemark	Ingen yrkesbakgrunn eller uoppgitt	321	329	324	287	271	270	273	254	265	280	275
+Agder	I alt Agder	3656	3498	3463	3190	3026	2933	3250	3297	3126	3042	2963
+Agder	Ledere	121	123	124	121	129	123	131	125	120	114	115
+Agder	Ingeniør- og ikt-fag	191	178	183	199	234	184	195	206	187	178	175
+Agder	Undervisning	101	107	97	81	93	130	206	187	121	102	91
+Agder	Akademiske yrker	68	65	61	56	54	55	56	61	60	54	57
+Agder	Helse, pleie og omsorg	249	230	224	221	218	203	247	238	227	218	207
+Agder	Barne- og ungdomsarbeid	140	128	135	137	120	147	205	197	151	128	118
+Agder	Meglere og konsulenter	110	113	112	101	92	103	101	96	92	95	94
+Agder	Kontorarbeid	213	204	212	178	187	175	196	198	195	181	182
+Agder	Butikk- og salgsarbeid	390	355	360	337	292	297	295	331	340	327	318
+Agder	Jordbruk, skogbruk og fiske	65	71	58	34	30	36	36	43	29	25	33
+Agder	Bygg og anlegg	458	456	472	369	292	266	276	274	275	276	292
+Agder	Industriarbeid	412	403	381	345	360	312	327	320	322	312	334
+Agder	Reiseliv og transport	343	310	306	285	254	251	277	294	306	301	288
+Agder	Serviceyrker og annet arbeid	350	318	315	298	273	259	298	307	302	300	310
+Agder	Ingen yrkesbakgrunn eller uoppgitt	445	437	423	428	398	392	404	420	399	431	349
+Vestland	I alt Vestland	6738	6460	6348	5967	5368	5485	6035	5874	5442	5475	5482
+Vestland	Ledere	258	253	234	226	221	229	259	224	231	226	227
+Vestland	Ingeniør- og ikt-fag	396	402	400	398	382	408	412	407	409	410	419
+Vestland	Undervisning	244	232	227	225	208	235	353	334	239	224	212
+Vestland	Akademiske yrker	156	150	148	130	124	130	144	156	141	126	129
+Vestland	Helse, pleie og omsorg	364	341	359	323	292	301	364	370	361	342	319
+Vestland	Barne- og ungdomsarbeid	232	205	212	193	181	210	288	289	233	205	206
+Vestland	Meglere og konsulenter	159	154	165	165	157	176	181	170	159	151	155
+Vestland	Kontorarbeid	469	444	418	373	347	340	367	355	375	385	375
+Vestland	Butikk- og salgsarbeid	543	507	501	482	445	485	506	507	485	490	466
+Vestland	Jordbruk, skogbruk og fiske	92	96	89	73	58	53	55	57	52	60	67
+Vestland	Bygg og anlegg	652	624	666	579	503	428	454	472	437	444	497
+Vestland	Industriarbeid	808	790	764	728	661	603	688	676	591	589	622
+Vestland	Reiseliv og transport	747	730	677	630	547	535	578	548	553	589	605
+Vestland	Serviceyrker og annet arbeid	706	670	645	606	545	530	580	569	532	557	557
+Vestland	Ingen yrkesbakgrunn eller uoppgitt	912	862	843	836	697	822	806	740	644	677	626
+Trøndelag - Trööndelage	I alt Trøndelag - Trööndelage	5392	5311	5194	4938	4479	4461	4969	5040	4768	4858	5039
+Trøndelag - Trööndelage	Ledere	218	211	197	190	187	192	213	210	211	208	213
+Trøndelag - Trööndelage	Ingeniør- og ikt-fag	341	344	343	338	326	331	392	372	389	394	418
+Trøndelag - Trööndelage	Undervisning	252	240	220	243	237	278	401	353	272	247	252
+Trøndelag - Trööndelage	Akademiske yrker	104	106	98	95	82	92	112	115	98	97	97
+Trøndelag - Trööndelage	Helse, pleie og omsorg	283	277	284	267	262	265	297	319	294	283	292
+Trøndelag - Trööndelage	Barne- og ungdomsarbeid	159	140	142	144	134	164	242	256	201	189	169
+Trøndelag - Trööndelage	Meglere og konsulenter	117	117	105	118	112	101	116	117	110	109	122
+Trøndelag - Trööndelage	Kontorarbeid	308	307	284	260	241	241	259	283	256	259	272
+Trøndelag - Trööndelage	Butikk- og salgsarbeid	423	429	411	415	391	408	422	480	457	428	430
+Trøndelag - Trööndelage	Jordbruk, skogbruk og fiske	130	125	127	96	75	68	73	66	66	77	108
+Trøndelag - Trööndelage	Bygg og anlegg	729	745	773	671	530	452	498	504	467	466	532
+Trøndelag - Trööndelage	Industriarbeid	665	621	601	526	449	417	447	436	432	466	589
+Trøndelag - Trööndelage	Reiseliv og transport	493	491	494	462	410	395	434	461	461	492	485
+Trøndelag - Trööndelage	Serviceyrker og annet arbeid	467	446	429	448	428	413	430	424	431	427	457
+Trøndelag - Trööndelage	Ingen yrkesbakgrunn eller uoppgitt	703	712	686	665	615	644	633	644	623	716	603
+Troms - Romsa - Tromssa	I alt Troms - Romsa - Tromssa	1211	1232	1208	1236	1176	1127	1213	1227	1078	1015	1022
+Troms - Romsa - Tromssa	Ledere	31	32	33	32	30	39	46	44	34	31	26
+Troms - Romsa - Tromssa	Ingeniør- og ikt-fag	59	61	57	61	50	52	53	64	51	47	46
+Troms - Romsa - Tromssa	Undervisning	57	51	46	47	51	67	68	70	50	41	39
+Troms - Romsa - Tromssa	Akademiske yrker	30	27	27	23	22	22	19	23	19	19	25
+Troms - Romsa - Tromssa	Helse, pleie og omsorg	88	88	72	75	68	65	73	79	84	70	76
+Troms - Romsa - Tromssa	Barne- og ungdomsarbeid	29	41	34	38	31	41	60	71	40	31	28
+Troms - Romsa - Tromssa	Meglere og konsulenter	18	15	16	16	18	18	26	21	22	15	16
+Troms - Romsa - Tromssa	Kontorarbeid	69	72	76	67	62	62	69	67	79	68	65
+Troms - Romsa - Tromssa	Butikk- og salgsarbeid	101	95	83	87	87	79	96	88	100	100	90
+Troms - Romsa - Tromssa	Jordbruk, skogbruk og fiske	26	27	21	21	24	19	22	20	23	30	32
+Troms - Romsa - Tromssa	Bygg og anlegg	158	146	157	164	131	121	121	124	101	102	122
+Troms - Romsa - Tromssa	Industriarbeid	161	198	176	186	189	158	168	172	141	132	148
+Troms - Romsa - Tromssa	Reiseliv og transport	143	116	156	179	160	155	161	146	129	125	115
+Troms - Romsa - Tromssa	Serviceyrker og annet arbeid	93	106	107	97	104	86	93	99	81	74	74
+Troms - Romsa - Tromssa	Ingen yrkesbakgrunn eller uoppgitt	148	157	147	143	149	143	138	139	124	130	120
+Finnmark - Finnmárku - Finmarkku	I alt Finnmark - Finnmárku - Finmarkku	854	829	863	891	856	858	894	866	818	798	793
+Finnmark - Finnmárku - Finmarkku	Ledere	23	25	26	23	26	21	24	24	20	20	21
+Finnmark - Finnmárku - Finmarkku	Ingeniør- og ikt-fag	27	25	23	25	24	22	20	18	20	22	25
+Finnmark - Finnmárku - Finmarkku	Undervisning	16	13	13	11	12	22	27	22	10	13	9
+Finnmark - Finnmárku - Finmarkku	Akademiske yrker	11	9	8	11	13	12	13	10	9	6	6
+Finnmark - Finnmárku - Finmarkku	Helse, pleie og omsorg	52	54	55	52	51	53	61	56	47	47	45
+Finnmark - Finnmárku - Finmarkku	Barne- og ungdomsarbeid	18	19	23	24	18	27	41	38	27	27	25
+Finnmark - Finnmárku - Finmarkku	Meglere og konsulenter	11	11	9	11	11	10	8	5	8	10	6
+Finnmark - Finnmárku - Finmarkku	Kontorarbeid	49	47	52	47	40	47	45	45	41	35	41
+Finnmark - Finnmárku - Finmarkku	Butikk- og salgsarbeid	59	69	57	56	53	56	53	62	58	60	56
+Finnmark - Finnmárku - Finmarkku	Jordbruk, skogbruk og fiske	47	54	59	59	39	31	36	40	44	39	50
+Finnmark - Finnmárku - Finmarkku	Bygg og anlegg	114	109	112	96	81	85	87	81	75	63	80
+Finnmark - Finnmárku - Finmarkku	Industriarbeid	174	134	162	202	218	235	230	213	202	183	168
+Finnmark - Finnmárku - Finmarkku	Reiseliv og transport	88	93	100	97	94	71	78	83	91	88	86
+Finnmark - Finnmárku - Finmarkku	Serviceyrker og annet arbeid	71	75	77	78	75	64	67	74	68	75	78
+Finnmark - Finnmárku - Finmarkku	Ingen yrkesbakgrunn eller uoppgitt	94	92	87	99	101	102	104	95	98	110	97
+Svalbard og øvrige områder	I alt Svalbard og øvrige områder	13	9	11	14	20	19	16	18	20	20	17
+Svalbard og øvrige områder	Ledere	*	*	*	*	*	*	*	*	*	*	*
+Svalbard og øvrige områder	Ingeniør- og ikt-fag	*	*	*	*	*	*	*	*	*	*	*
+Svalbard og øvrige områder	Undervisning	*	*	*	*	*	*	*	*	*	*	*
+Svalbard og øvrige områder	Akademiske yrker	*	*	*	*	*	*	*	*	*	*	*
+Svalbard og øvrige områder	Helse, pleie og omsorg	*	*	*	*	*	*	*	*	*	*	*
+Svalbard og øvrige områder	Meglere og konsulenter	*	*	*	*	*	*	*	*	*	*	*
+Svalbard og øvrige områder	Kontorarbeid	*	*	*	*	*	*	*	*	*	*	*
+Svalbard og øvrige områder	Butikk- og salgsarbeid	*	*	*	*	*	*	*	*	*	*	*
+Svalbard og øvrige områder	Jordbruk, skogbruk og fiske	*	*	*	*	*	*	*	*	*	*	*
+Svalbard og øvrige områder	Bygg og anlegg	*	*	*	*	*	*	*	*	5	4	*
+Svalbard og øvrige områder	Industriarbeid	*	*	*	4	10	4	*	*	*	*	*
+Svalbard og øvrige områder	Reiseliv og transport	*	*	*	*	*	*	*	*	4	7	*
+Svalbard og øvrige områder	Serviceyrker og annet arbeid	*	*	*	*	*	*	*	*	*	*	*
+Svalbard og øvrige områder	Ingen yrkesbakgrunn eller uoppgitt	*	*	*	*	4	*	*	*	*	*	*
+Ukjent	I alt Ukjent	13	14	15	15	13	13	15	20	20	18	18
+Ukjent	Ledere	*	*	*	*	*	*	*	*	*	*	*
+Ukjent	Ingeniør- og ikt-fag	*	*	*	*	*	*	*	*	*	*	*
+Ukjent	Undervisning	*	*	*	*	*	*	*	*	*	*	*
+Ukjent	Helse, pleie og omsorg	*	*	*	*	*	*	*	*	*	*	*
+Ukjent	Meglere og konsulenter	*	*	*	*	*	*	*	*	*	*	*
+Ukjent	Kontorarbeid	*	*	*	*	*	*	*	*	*	*	*
+Ukjent	Butikk- og salgsarbeid	*	*	*	*	*	*	*	*	*	*	*
+Ukjent	Bygg og anlegg	*	*	*	*	*	*	*	*	*	*	*
+Ukjent	Industriarbeid	*	*	*	*	*	*	*	*	*	*	*
+Ukjent	Reiseliv og transport	*	*	*	*	*	*	*	*	*	*	*
+Ukjent	Serviceyrker og annet arbeid	*	4	*	*	*	*	*	*	*	*	*
+Ukjent	Ingen yrkesbakgrunn eller uoppgitt	7	9	9	11	9	8	11	13	15	13	12

@@ -1,14 +1,14 @@
 # Kilde: Nav
 # Tabell: Tiltaksdeltakere på arbeidspraksis, demografi, tidsserie måned (TILT120)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/tiltaksdeltakere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Tiltak og kjønn
 # TILT120 Tiltaksdeltakere på arbeidspraksis. Demografi. Tidsserie måned
-gruppe	rad		Tiltak og kjønn									Rapport oppdatert: 02.11.2026
-gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-Januar 2026 - Oktober 2026	I alt arbeidsforberedende trening	7787	7497	7521	7518	7598	7661	8050	8007	8008	7991	8022
-Januar 2026 - Oktober 2026	Kvinner	3930	3837	3826	3820	3850	3858	4023	4002	4014	4017	4055
-Januar 2026 - Oktober 2026	Menn	3857	3660	3695	3698	3748	3803	4027	4005	3994	3974	3967
-	I alt arbeidstrening	6969	6859	7350	7707	8261	8154	6985	5515	5604	6318	6937
-	Kvinner	3963	4036	4279	4469	4675	4602	3890	2959	3135	3584	4001
-	Menn	3006	2823	3071	3238	3586	3552	3095	2556	2469	2734	2936
+gruppe	rad		Tiltak og kjønn									Rapport oppdatert: 02.12.2026
+gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+Januar 2026 - November 2026	I alt arbeidsforberedende trening	7806	7497	7521	7518	7598	7661	8050	8007	8008	7991	8022	7992
+Januar 2026 - November 2026	Kvinner	3941	3837	3826	3820	3850	3858	4023	4002	4014	4017	4055	4048
+Januar 2026 - November 2026	Menn	3865	3660	3695	3698	3748	3803	4027	4005	3994	3974	3967	3944
+	I alt arbeidstrening	7008	6859	7350	7707	8261	8154	6985	5515	5604	6318	6937	7398
+	Kvinner	3993	4036	4279	4469	4675	4602	3890	2959	3135	3584	4001	4290
+	Menn	3015	2823	3071	3238	3586	3552	3095	2556	2469	2734	2936	3108

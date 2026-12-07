@@ -1,26 +1,26 @@
 # Kilde: Nav
 # Tabell: Helt ledige etter varighet og langtidsledige, tidsserie måned (HL080)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/helt-ledige
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Langtidsledige Fylke Prosent
 # Helt ledige. Varighet og langtidsledige. Tidsserie måned
 # Langtidsledige fordelt på fylke. Prosent av helt ledige
-# Januar - oktober 2026
-rad	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-I alt	29	30	30	32	34	32	31	31	31	31
-Oslo - Oslove	32	32	33	34	34	32	30	31	32	31
-Rogaland	28	30	31	33	34	33	32	32	32	31
-Møre og Romsdal	25	25	26	28	30	29	27	28	29	29
-Nordland - Nordlánnda	20	22	22	26	25	24	25	26	26	25
-Østfold	33	34	35	37	39	38	36	36	36	36
-Akershus	35	35	36	37	39	37	35	34	35	34
-Buskerud	30	31	31	33	35	31	30	29	30	29
-Innlandet	24	25	26	28	30	30	29	29	29	28
-Vestfold	24	26	27	30	32	31	30	31	32	30
-Telemark	26	26	27	30	32	32	31	31	30	29
-Agder	23	26	27	30	30	30	29	27	28	28
-Vestland	27	29	30	33	36	34	32	32	31	30
-Trøndelag - Trööndelage	25	26	27	28	31	30	29	29	30	29
-Troms - Romsa - Tromssa	22	22	22	20	22	20	21	20	23	26
-Finnmark - Finnmárku - Finmarkku	25	27	26	27	28	27	26	28	29	29
-Svalbard og øvrige områder	23	33	27	14	5	5	6	11	10	10
+# Januar - november 2026
+rad	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+I alt	29	30	30	32	34	32	31	31	31	31	30
+Oslo - Oslove	32	32	33	34	34	32	30	31	32	31	31
+Rogaland	28	30	31	33	34	33	32	32	32	31	31
+Møre og Romsdal	25	25	26	28	30	29	27	28	29	29	26
+Nordland - Nordlánnda	20	22	22	26	25	24	25	26	26	25	24
+Østfold	33	34	35	37	39	38	36	36	36	36	35
+Akershus	35	35	36	37	39	37	35	34	35	34	34
+Buskerud	30	31	31	33	35	31	30	29	30	29	29
+Innlandet	24	25	26	28	30	30	29	29	29	28	26
+Vestfold	24	26	27	30	32	31	30	31	32	30	28
+Telemark	26	26	27	30	32	32	31	31	30	29	27
+Agder	23	26	27	30	30	30	29	27	28	28	27
+Vestland	27	29	30	33	36	34	32	32	31	30	29
+Trøndelag - Trööndelage	25	26	27	28	31	30	29	29	30	29	27
+Troms - Romsa - Tromssa	22	22	22	20	22	20	21	20	23	26	25
+Finnmark - Finnmárku - Finmarkku	25	27	26	27	28	27	26	28	29	29	30
+Svalbard og øvrige områder	23	33	27	14	5	5	6	11	10	10	18

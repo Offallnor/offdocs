@@ -1,26 +1,26 @@
 # Kilde: Nav
 # Tabell: Tiltaksdeltakere etter hovedgruppe og demografi, tidsserie måned (TILT100)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/tiltaksdeltakere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Arbeidsmarkedsstatus og utdanni
 # TILT100 Tiltaksdeltakere. Hovedgruppe og demografi. Tidsserie måned
-gruppe	rad		Arbeidsmarkedsstatus og utdanning									Rapport oppdatert: 02.11.2026
-gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-Januar 2026 - Oktober 2026	I alt Arbeidssøkere på tiltak	12003	11301	12071	12496	13032	12580	11110	9593	11433	12838	13578
-Januar 2026 - Oktober 2026	Grunnskolenivå	3366	3161	3446	3552	3804	3627	3165	2609	3036	3443	3817
-Januar 2026 - Oktober 2026	Videregående skolenivå	2739	2491	2633	2628	2927	2861	2497	2322	2719	3033	3281
-Januar 2026 - Oktober 2026	Universitets- og høgskolenivå, kort inntil 4 år	2444	2083	2175	2289	2686	2559	2297	2140	2527	2712	2972
-Januar 2026 - Oktober 2026	Universitets- og høgskolenivå, lang over 4 år	1791	1445	1498	1507	1963	1876	1669	1597	1894	2068	2388
-Januar 2026 - Oktober 2026	Uoppgitt eller ingen fullført utdanning	1664	2121	2319	2520	1652	1657	1482	925	1257	1582	1120
-	I alt Nedsatt arbeidsevne, på tiltak	66186	64651	65676	66377	67472	67605	64939	60987	65671	68688	69793
-	Grunnskolenivå	31299	30830	31208	31497	31801	31926	31023	29436	30830	32140	32294
-	Videregående skolenivå	19242	18846	19123	19186	19806	19678	18689	17529	19195	19887	20477
-	Universitets- og høgskolenivå, kort inntil 4 år	10143	9546	9724	9849	10375	10457	9950	9255	10199	10746	11330
-	Universitets- og høgskolenivå, lang over 4 år	3251	2941	2994	3028	3325	3298	3146	3011	3344	3540	3878
-	Uoppgitt eller ingen fullført utdanning	2252	2488	2627	2817	2165	2246	2131	1756	2103	2375	1814
-	I alt Andre på tiltak	4629	3744	4066	4269	4624	4885	4902	4560	4834	5061	5342
-	Grunnskolenivå	1449	1157	1262	1306	1444	1525	1555	1489	1496	1564	1687
-	Videregående skolenivå	1197	934	983	1049	1186	1235	1240	1211	1315	1343	1475
-	Universitets- og høgskolenivå, kort inntil 4 år	905	685	779	816	953	983	942	868	943	970	1111
-	Universitets- og høgskolenivå, lang over 4 år	489	375	383	372	477	509	485	538	552	556	640
-	Uoppgitt eller ingen fullført utdanning	589	593	659	726	564	633	680	454	528	628	429
+gruppe	rad		Arbeidsmarkedsstatus og utdanning									Rapport oppdatert: 02.12.2026
+gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+Januar 2026 - November 2026	I alt Arbeidssøkere på tiltak	12173	11301	12071	12496	13032	12580	11110	9593	11433	12838	13578	13873
+Januar 2026 - November 2026	Grunnskolenivå	3409	3161	3446	3552	3804	3627	3165	2609	3036	3443	3817	3836
+Januar 2026 - November 2026	Videregående skolenivå	2793	2491	2633	2628	2927	2861	2497	2322	2719	3033	3281	3335
+Januar 2026 - November 2026	Universitets- og høgskolenivå, kort inntil 4 år	2502	2083	2175	2289	2686	2559	2297	2140	2527	2712	2972	3077
+Januar 2026 - November 2026	Universitets- og høgskolenivå, lang over 4 år	1849	1445	1498	1507	1963	1876	1669	1597	1894	2068	2388	2434
+Januar 2026 - November 2026	Uoppgitt eller ingen fullført utdanning	1621	2121	2319	2520	1652	1657	1482	925	1257	1582	1120	1191
+	I alt Nedsatt arbeidsevne, på tiltak	66574	64651	65676	66377	67472	67605	64939	60987	65671	68688	69793	70460
+	Grunnskolenivå	31413	30830	31208	31497	31801	31926	31023	29436	30830	32140	32294	32558
+	Videregående skolenivå	19368	18846	19123	19186	19806	19678	18689	17529	19195	19887	20477	20634
+	Universitets- og høgskolenivå, kort inntil 4 år	10261	9546	9724	9849	10375	10457	9950	9255	10199	10746	11330	11440
+	Universitets- og høgskolenivå, lang over 4 år	3312	2941	2994	3028	3325	3298	3146	3011	3344	3540	3878	3927
+	Uoppgitt eller ingen fullført utdanning	2220	2488	2627	2817	2165	2246	2131	1756	2103	2375	1814	1901
+	I alt Andre på tiltak	4701	3744	4066	4269	4624	4885	4902	4560	4834	5061	5342	5421
+	Grunnskolenivå	1477	1157	1262	1306	1444	1525	1555	1489	1496	1564	1687	1761
+	Videregående skolenivå	1220	934	983	1049	1186	1235	1240	1211	1315	1343	1475	1447
+	Universitets- og høgskolenivå, kort inntil 4 år	924	685	779	816	953	983	942	868	943	970	1111	1111
+	Universitets- og høgskolenivå, lang over 4 år	502	375	383	372	477	509	485	538	552	556	640	632
+	Uoppgitt eller ingen fullført utdanning	579	593	659	726	564	633	680	454	528	628	429	470

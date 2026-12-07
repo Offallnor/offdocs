@@ -1,7 +1,7 @@
 # Kilde: Nav
 # Tabell: Søknader om dagpenger, tidsserie måned
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/stonader-til-arbeidssokere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Om statistikken
 # Søknader om dagpenger Måned
 # Merknad: Statistikken viser søknader om dagpenger fordelt på tidspunkt NAV registrerte/journalførte søknaden. Statistikken omfatter førstegangssøknad om dagpenger og søknad om gjenopptak. Til 2015 benyttes tidspunkt for registrert søknad i saksbehandlingssystem, fra 2016 brukes tidspunkt for når søknad er journalført. Det er noe ulikhet i disse to datakildene men tallene er sammenliknbare. Statistikk er fordelt på fylke, kommune og bydel for siste år.
@@ -25,4 +25,4 @@
 # Merknad: 2021 august: Ny
 # Merknad: Mediahenvendelser: Presse@nav.no. Spørsmål om statistikken: nav.statistikk@nav.no eller steinar.folkvord@nav.no
 # Merknad: Kontakt
-rad	Om statistikken	Data til oktober, oppdatert: 02.11.26
+rad	Om statistikken	Data til november, oppdatert: 02.12.26

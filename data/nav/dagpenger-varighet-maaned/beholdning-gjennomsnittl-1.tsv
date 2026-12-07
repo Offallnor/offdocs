@@ -1,25 +1,25 @@
 # Kilde: Nav
 # Tabell: Mottakere av dagpenger etter varighet, tidsserie måned (ARBS058)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/stonader-til-arbeidssokere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Beholdning. Gjennomsnittl(1)
 # Mottakere av dagpenger. Varighet. Tidsserie, måned
-# Rapport oppdatert: 02.11.2026
-rad	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-I alt	39	38	38	39	39	40	41	41	41	40
-03 Oslo - Oslove	41	40	40	41	41	41	42	43	42	42
-11 Rogaland	38	37	37	37	38	39	39	39	39	38
-15 Møre og Romsdal	36	35	35	37	37	37	38	39	37	37
-18 Nordland - Nordlánnda	35	33	33	34	34	36	37	38	37	37
-31 Østfold	41	40	41	41	42	43	43	43	44	43
-32 Akershus	41	41	41	42	42	43	43	43	43	42
-33 Buskerud	39	38	38	40	41	42	43	43	43	42
-34 Innlandet	36	36	36	37	38	39	40	41	40	40
-39 Vestfold	39	39	39	40	41	42	42	42	42	42
-40 Telemark	37	35	36	37	37	39	39	39	40	40
-42 Agder	37	36	36	37	39	40	40	40	39	38
-46 Vestland	38	38	38	39	40	41	42	42	41	40
-50 Trøndelag - Trööndelage	36	35	35	36	37	38	40	40	39	38
-55 Troms - Romsa - Tromssa	35	33	34	35	34	36	38	38	37	37
-56 Finnmark - Finnmárku - Finmarkku	38	37	37	36	37	39	39	40	40	39
-Ukjent	32	31	32	32	33	33	36	38	39	38
+# Rapport oppdatert: 02.12.2026
+rad	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+I alt	39	38	39	39	40	40	41	41	41	40	40
+03 Oslo - Oslove	41	40	41	41	41	41	42	43	42	42	41
+11 Rogaland	38	38	38	37	38	38	39	39	39	38	37
+15 Møre og Romsdal	36	35	36	37	38	37	38	39	37	37	37
+18 Nordland - Nordlánnda	35	33	33	34	34	36	37	38	37	37	36
+31 Østfold	41	40	42	41	42	43	43	43	44	43	43
+32 Akershus	41	41	42	42	42	42	43	43	43	42	42
+33 Buskerud	39	38	39	40	41	42	43	43	42	42	41
+34 Innlandet	36	36	37	37	38	39	40	41	40	40	40
+39 Vestfold	39	39	40	40	41	42	42	42	42	42	41
+40 Telemark	37	36	36	37	38	39	39	39	40	40	39
+42 Agder	37	36	37	37	39	40	40	40	39	38	38
+46 Vestland	38	38	39	39	40	41	42	42	41	40	39
+50 Trøndelag - Trööndelage	36	35	36	36	38	38	40	40	39	38	38
+55 Troms - Romsa - Tromssa	34	34	35	35	34	35	38	38	37	37	36
+56 Finnmark - Finnmárku - Finmarkku	38	37	38	36	38	39	39	39	40	39	37
+Ukjent	32	31	33	32	33	33	36	38	38	38	37

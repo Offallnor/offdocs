@@ -1,16 +1,16 @@
 # Kilde: Nav
 # Tabell: Tiltaksdeltakere på avklaring, demografi, tidsserie måned (TILT150)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/tiltaksdeltakere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Tiltak og alder
 # TILT150 Tiltaksdeltakere på avklaring. Demografi. Tidsserie måned
-gruppe	rad		Tiltak og alder									Rapport oppdatert: 02.11.2026
-gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-Januar 2026 - Oktober 2026	I alt avklaring	3928	3567	3696	3792	4044	4071	3837	3177	4135	4397	4568
-Januar 2026 - Oktober 2026	19 år og under	53	57	54	52	53	60	56	42	51	51	53
-Januar 2026 - Oktober 2026	20-24 år	232	221	241	204	217	226	239	192	228	256	293
-Januar 2026 - Oktober 2026	25-29 år	337	305	324	314	328	340	318	266	362	392	422
-Januar 2026 - Oktober 2026	30-39 år	876	800	818	850	916	908	874	717	883	955	1038
-Januar 2026 - Oktober 2026	40-49 år	952	841	885	918	968	1006	902	768	1069	1096	1071
-Januar 2026 - Oktober 2026	50-59 år	1080	981	1014	1067	1124	1116	1064	875	1126	1181	1247
-Januar 2026 - Oktober 2026	60 år og over	399	362	360	387	438	415	384	317	416	466	444
+gruppe	rad		Tiltak og alder									Rapport oppdatert: 02.12.2026
+gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+Januar 2026 - November 2026	I alt avklaring	3984	3567	3696	3792	4044	4071	3837	3177	4135	4397	4568	4541
+Januar 2026 - November 2026	19 år og under	52	57	54	52	53	60	56	42	51	51	53	48
+Januar 2026 - November 2026	20-24 år	239	221	241	204	217	226	239	192	228	256	293	310
+Januar 2026 - November 2026	25-29 år	349	305	324	314	328	340	318	266	362	392	422	464
+Januar 2026 - November 2026	30-39 år	887	800	818	850	916	908	874	717	883	955	1038	1001
+Januar 2026 - November 2026	40-49 år	963	841	885	918	968	1006	902	768	1069	1096	1071	1066
+Januar 2026 - November 2026	50-59 år	1092	981	1014	1067	1124	1116	1064	875	1126	1181	1247	1212
+Januar 2026 - November 2026	60 år og over	403	362	360	387	438	415	384	317	416	466	444	440

@@ -1,32 +1,32 @@
 # Kilde: Nav
 # Tabell: Tiltaksdeltakere på oppfølging, demografi, tidsserie måned (TILT140)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/tiltaksdeltakere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Tiltak og innvandrer status
 # TILT140 Tiltaksdeltakere på oppfølging. Demografi. Tidsserie måned
-gruppe	rad		Tiltak og innvandrer status									Rapport oppdatert: 02.11.2026
-gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-Januar 2026 - Oktober 2026	I alt arbeid med støtte	6637	6804	6767	6621	6593	6588	6709	6883	6595	6470	6343
-Januar 2026 - Oktober 2026	Ikke innvandrer	5019	5144	5116	5026	5003	4994	5040	5175	4972	4898	4820
-Januar 2026 - Oktober 2026	Innvandrer	1619	1660	1651	1595	1590	1594	1669	1708	1623	1572	1523
-	I alt digital oppfølging/jobbklubb	1126	1095	1134	1189	1268	978	1078	997	1155	1164	1204
-	Ikke innvandrer	583	598	621	613	614	480	525	481	576	636	683
-	Innvandrer	544	497	513	576	654	498	553	516	579	528	521
-	I alt individuell jobbstøtte	3706	3619	3674	3737	3727	3717	3763	3761	3675	3639	3747
-	Ikke innvandrer	3070	2988	3051	3109	3109	3079	3106	3105	3045	3012	3091
-	Innvandrer	636	631	623	628	618	638	657	656	630	627	656
-	I alt individuell karrierestøtte (ips ung)	594	627	616	601	598	596	604	591	577	559	568
-	Ikke innvandrer	517	545	531	524	526	526	525	513	498	488	495
-	Innvandrer	77	82	85	77	72	70	79	78	79	71	73
-	I alt jobbklubb	966	839	1024	1116	1139	918	744	568	893	1191	1230
-	Ikke innvandrer	459	433	491	530	541	460	375	279	389	510	579
-	Innvandrer	508	406	533	586	598	458	369	289	504	681	651
-	I alt mentor	231	202	208	231	232	239	260	215	235	232	257
-	Ikke innvandrer	157	140	144	163	159	170	158	148	158	156	169
-	Innvandrer	75	62	64	68	73	69	102	67	77	76	88
-	I alt oppfølging	8780	8455	8466	8428	8674	8758	8860	8664	8936	9204	9357
-	Ikke innvandrer	5724	5591	5598	5550	5661	5660	5745	5610	5807	5968	6048
-	Innvandrer	3056	2864	2868	2878	3013	3098	3115	3054	3129	3236	3309
-	I alt utvidet oppfølging i opplæring	46	32	37	39	43	42	54	56	55	62	39
-	Ikke innvandrer	40	29	34	35	38	37	47	49	48	55	32
-	Innvandrer	6	*	*	4	5	5	7	7	7	7	7
+gruppe	rad		Tiltak og innvandrer status									Rapport oppdatert: 02.12.2026
+gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+Januar 2026 - November 2026	I alt arbeid med støtte	6612	6804	6767	6621	6593	6588	6709	6883	6595	6470	6343	6356
+Januar 2026 - November 2026	Ikke innvandrer	5000	5144	5116	5026	5003	4994	5040	5175	4972	4898	4820	4813
+Januar 2026 - November 2026	Innvandrer	1612	1660	1651	1595	1590	1594	1669	1708	1623	1572	1523	1543
+	I alt digital oppfølging/jobbklubb	1129	1095	1134	1189	1268	978	1078	997	1155	1164	1204	1161
+	Ikke innvandrer	586	598	621	613	614	480	525	481	576	636	683	623
+	Innvandrer	543	497	513	576	654	498	553	516	579	528	521	538
+	I alt individuell jobbstøtte	3709	3619	3674	3737	3727	3717	3763	3761	3675	3639	3747	3736
+	Ikke innvandrer	3072	2988	3051	3109	3109	3079	3106	3105	3045	3012	3091	3095
+	Innvandrer	637	631	623	628	618	638	657	656	630	627	656	641
+	I alt individuell karrierestøtte (ips ung)	592	627	616	601	598	596	604	591	577	559	568	575
+	Ikke innvandrer	516	545	531	524	526	526	525	513	498	488	495	502
+	Innvandrer	76	82	85	77	72	70	79	78	79	71	73	73
+	I alt jobbklubb	989	839	1024	1116	1139	918	744	568	893	1191	1230	1212
+	Ikke innvandrer	474	433	491	530	541	460	375	279	389	510	579	632
+	Innvandrer	514	406	533	586	598	458	369	289	504	681	651	580
+	I alt mentor	233	202	208	231	232	239	260	215	235	232	257	248
+	Ikke innvandrer	157	140	144	163	159	170	158	148	158	156	169	162
+	Innvandrer	76	62	64	68	73	69	102	67	77	76	88	86
+	I alt oppfølging	8835	8455	8466	8428	8674	8758	8860	8664	8936	9204	9357	9381
+	Ikke innvandrer	5756	5591	5598	5550	5661	5660	5745	5610	5807	5968	6048	6073
+	Innvandrer	3079	2864	2868	2878	3013	3098	3115	3054	3129	3236	3309	3308
+	I alt utvidet oppfølging i opplæring	48	32	37	39	43	42	54	56	55	62	39	65
+	Ikke innvandrer	42	29	34	35	38	37	47	49	48	55	32	57
+	Innvandrer	6	*	*	4	5	5	7	7	7	7	7	8

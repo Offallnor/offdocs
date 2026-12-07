@@ -1,34 +1,41 @@
 # Kilde: Nav
 # Tabell: Tiltaksdeltakere på opplæring, demografi, tidsserie måned (TILT130)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/tiltaksdeltakere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Tiltak og innvandrer status
 # TILT130 Tiltaksdeltakere på opplæring. Demografi. Tidsserie måned
-gruppe	rad		Tiltak og innvandrer status									Rapport oppdatert: 02.11.2026
+gruppe	rad		Tiltak og innvandrer status									Rapport oppdatert: 02.12.2026
+gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+Januar 2026 - November 2026	I alt amo enkeltplass	2844	2709	2960	3105	3275	3317	2024	1444	2499	3155	3351	3447
+Januar 2026 - November 2026	Ikke innvandrer	1170	1122	1234	1262	1310	1288	1029	735	1051	1249	1286	1300
+Januar 2026 - November 2026	Innvandrer	1675	1587	1726	1843	1965	2029	995	709	1448	1906	2065	2147
 gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-Januar 2026 - Oktober 2026	I alt amo enkeltplass	2784	2709	2960	3105	3275	3317	2024	1444	2499	3155	3351
-Januar 2026 - Oktober 2026	Ikke innvandrer	1157	1122	1234	1262	1310	1288	1029	735	1051	1249	1286
-Januar 2026 - Oktober 2026	Innvandrer	1627	1587	1726	1843	1965	2029	995	709	1448	1906	2065
 	I alt amo enkeltplass, forsøk	*	*	*	*	*	*	*	*	*	*	*
 	Ikke innvandrer	*	*	*	*	*	*	*	*	*	*	*
 	Innvandrer	*	*	*	*	*	*	*	*	*	*	*
-	I alt amo kurs	4315	3919	4154	4351	4476	4357	3523	3011	4394	5396	5565
-	Ikke innvandrer	749	614	723	785	778	772	667	572	697	936	944
-	Innvandrer	3566	3305	3431	3566	3698	3585	2856	2439	3697	4460	4621
-	I alt høyere utdanning	4798	5058	5086	5098	5069	5019	4191	3344	4692	5150	5272
-	Ikke innvandrer	4163	4413	4438	4445	4409	4362	3636	2899	4055	4439	4535
-	Innvandrer	635	645	648	653	660	657	555	445	637	711	737
-	I alt høyere utdanning, forsøk	14	19	19	19	19	17	13	8	9	6	6
-	Ikke innvandrer	13	18	18	18	18	16	13	8	9	6	6
-	Innvandrer	*	*	*	*	*	*	*	*	*	*	*
-	I alt opplæringstiltak av lengre varighet, forsøk	53	50	50	67	68	68	52	52	55	37	35
-	Innvandrer	53	50	50	67	68	68	52	52	55	37	35
-	I alt vgs/yrkesfaglig utdanning	671	757	773	747	747	759	403	286	643	800	793
-	Ikke innvandrer	327	376	382	379	371	384	172	105	337	380	387
-	Innvandrer	344	381	391	368	376	375	231	181	306	420	406
-	I alt vgs/yrkesfaglig utdanning enkeltplass	3898	4296	4363	4410	4405	4358	3116	2408	3316	4051	4255
-	Ikke innvandrer	2663	2957	2993	3016	2990	2954	2176	1721	2317	2707	2800
-	Innvandrer	1235	1339	1370	1394	1415	1404	940	687	999	1344	1455
-	I alt vgs/yrkesfaglig utdanning enkeltplass, forsøk	15	27	23	21	20	18	12	8	7	6	5
-	Ikke innvandrer	13	24	21	19	18	17	11	7	6	6	5
-	Innvandrer	*	*	*	*	*	*	*	*	*	*	*
+gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+	I alt amo kurs	4445	3919	4154	4351	4476	4357	3523	3011	4394	5396	5565	5753
+	Ikke innvandrer	772	614	723	785	778	772	667	572	697	936	944	1006
+	Innvandrer	3673	3305	3431	3566	3698	3585	2856	2439	3697	4460	4621	4747
+gruppe	rad	Gjennomsnitt hittil i år	November
+	I alt fagskole (høyere yrkesfaglig utdanning)	*	4
+	Ikke innvandrer	*	*
+	Innvandrer	*	*
+gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+	I alt høyere utdanning	4845	5058	5086	5098	5069	5019	4191	3344	4692	5150	5272	5317
+	Ikke innvandrer	4200	4413	4438	4445	4409	4362	3636	2899	4055	4439	4535	4568
+	Innvandrer	645	645	648	653	660	657	555	445	637	711	737	749
+	I alt høyere utdanning, forsøk	13	19	19	19	19	17	13	8	9	6	6	6
+	Ikke innvandrer	12	18	18	18	18	16	13	8	9	6	6	6
+	Innvandrer	*	*	*	*	*	*	*	*	*	*	*	*
+	I alt opplæringstiltak av lengre varighet, forsøk	52	50	50	67	68	68	52	52	55	37	35	34
+	Innvandrer	52	50	50	67	68	68	52	52	55	37	35	34
+	I alt vgs/yrkesfaglig utdanning	684	757	773	747	747	759	403	286	643	800	793	819
+	Ikke innvandrer	334	376	382	379	371	384	172	105	337	380	387	405
+	Innvandrer	350	381	391	368	376	375	231	181	306	420	406	414
+	I alt vgs/yrkesfaglig utdanning enkeltplass	3935	4296	4363	4410	4405	4358	3116	2408	3316	4051	4255	4312
+	Ikke innvandrer	2678	2957	2993	3016	2990	2954	2176	1721	2317	2707	2800	2829
+	Innvandrer	1257	1339	1370	1394	1415	1404	940	687	999	1344	1455	1483
+	I alt vgs/yrkesfaglig utdanning enkeltplass, forsøk	14	27	23	21	20	18	12	8	7	6	5	4
+	Ikke innvandrer	13	24	21	19	18	17	11	7	6	6	5	4
+	Innvandrer	*	*	*	*	*	*	*	*	*	*	*	*

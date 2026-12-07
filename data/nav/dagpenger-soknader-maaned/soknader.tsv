@@ -1,11 +1,12 @@
 # Kilde: Nav
 # Tabell: Søknader om dagpenger, tidsserie måned
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/stonader-til-arbeidssokere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Søknader
 # Søknader om dagpenger Måned
-rad	Søknader					Data til oktober, oppdatert: 02.11.26
+rad	Søknader					Data til november, oppdatert: 02.12.26
 rad		Ordinære dagpenger	Dagpenger permittering	Dagpenger annet
+202611	14187	11019	3168	*
 202610	13868	10708	3160	*
 202609	13561	11388	2173	*
 202608	13301	11782	1519	*

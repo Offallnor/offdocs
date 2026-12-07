@@ -1,14 +1,14 @@
 # Kilde: Nav
 # Tabell: Tiltaksdeltakere på avklaring, demografi, tidsserie måned (TILT150)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/tiltaksdeltakere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Arbeidsmarkedsstatus og tiltak
 # TILT150 Tiltaksdeltakere på avklaring. Demografi. Tidsserie måned
-gruppe	rad		Arbeidsmarkedsstatus og tiltak									Rapport oppdatert: 02.11.2026
-gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-Januar 2026 - Oktober 2026	I alt Arbeidssøkere på tiltak	313	275	297	285	314	293	322	266	330	360	383
-Januar 2026 - Oktober 2026	Avklaring	313	275	297	285	314	293	322	266	330	360	383
-	I alt Nedsatt arbeidsevne, på tiltak	3301	3010	3103	3210	3391	3445	3185	2649	3462	3716	3837
-	Avklaring	3301	3010	3103	3210	3391	3445	3185	2649	3462	3716	3837
-	I alt Andre på tiltak	315	282	296	297	339	333	330	262	343	321	348
-	Avklaring	315	282	296	297	339	333	330	262	343	321	348
+gruppe	rad		Arbeidsmarkedsstatus og tiltak									Rapport oppdatert: 02.12.2026
+gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+Januar 2026 - November 2026	I alt Arbeidssøkere på tiltak	323	275	297	285	314	293	322	266	330	360	383	423
+Januar 2026 - November 2026	Avklaring	323	275	297	285	314	293	322	266	330	360	383	423
+	I alt Nedsatt arbeidsevne, på tiltak	3345	3010	3103	3210	3391	3445	3185	2649	3462	3716	3837	3783
+	Avklaring	3345	3010	3103	3210	3391	3445	3185	2649	3462	3716	3837	3783
+	I alt Andre på tiltak	317	282	296	297	339	333	330	262	343	321	348	335
+	Avklaring	317	282	296	297	339	333	330	262	343	321	348	335

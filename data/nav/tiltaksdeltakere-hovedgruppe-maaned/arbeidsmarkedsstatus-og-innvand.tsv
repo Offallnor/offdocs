@@ -1,17 +1,17 @@
 # Kilde: Nav
 # Tabell: Tiltaksdeltakere etter hovedgruppe og demografi, tidsserie måned (TILT100)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/tiltaksdeltakere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Arbeidsmarkedsstatus og innvand
 # TILT100 Tiltaksdeltakere. Hovedgruppe og demografi. Tidsserie måned
-gruppe	rad		Arbeidsmarkedsstatus og innvandrer status									Rapport oppdatert: 02.11.2026
-gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-Januar 2026 - Oktober 2026	I alt Arbeidssøkere på tiltak	12003	11301	12071	12496	13032	12580	11110	9593	11433	12838	13578
-Januar 2026 - Oktober 2026	Ikke innvandrer	4882	4530	4859	5009	5223	5052	4729	4133	4673	5133	5480
-Januar 2026 - Oktober 2026	Innvandrer	7121	6771	7212	7487	7809	7528	6381	5460	6760	7705	8098
-	I alt Nedsatt arbeidsevne, på tiltak	66186	64651	65676	66377	67472	67605	64939	60987	65671	68688	69793
-	Ikke innvandrer	51123	50387	51005	51400	52075	52017	50408	47765	50675	52423	53070
-	Innvandrer	15063	14264	14671	14977	15397	15588	14531	13222	14996	16265	16723
-	I alt Andre på tiltak	4629	3744	4066	4269	4624	4885	4902	4560	4834	5061	5342
-	Ikke innvandrer	2406	1947	2160	2288	2419	2537	2643	2380	2502	2535	2648
-	Innvandrer	2223	1797	1906	1981	2205	2348	2259	2180	2332	2526	2694
+gruppe	rad		Arbeidsmarkedsstatus og innvandrer status									Rapport oppdatert: 02.12.2026
+gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+Januar 2026 - November 2026	I alt Arbeidssøkere på tiltak	12173	11301	12071	12496	13032	12580	11110	9593	11433	12838	13578	13873
+Januar 2026 - November 2026	Ikke innvandrer	4949	4530	4859	5009	5223	5052	4729	4133	4673	5133	5480	5619
+Januar 2026 - November 2026	Innvandrer	7224	6771	7212	7487	7809	7528	6381	5460	6760	7705	8098	8254
+	I alt Nedsatt arbeidsevne, på tiltak	66574	64651	65676	66377	67472	67605	64939	60987	65671	68688	69793	70460
+	Ikke innvandrer	51332	50387	51005	51400	52075	52017	50408	47765	50675	52423	53070	53426
+	Innvandrer	15243	14264	14671	14977	15397	15588	14531	13222	14996	16265	16723	17034
+	I alt Andre på tiltak	4701	3744	4066	4269	4624	4885	4902	4560	4834	5061	5342	5421
+	Ikke innvandrer	2431	1947	2160	2288	2419	2537	2643	2380	2502	2535	2648	2678
+	Innvandrer	2270	1797	1906	1981	2205	2348	2259	2180	2332	2526	2694	2743

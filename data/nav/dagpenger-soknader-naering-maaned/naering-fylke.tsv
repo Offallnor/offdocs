@@ -1,8 +1,8 @@
 # Kilde: Nav
 # Tabell: Søknader om dagpenger etter næring, én måned
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/stonader-til-arbeidssokere
-# Lagt inn: 2026-11-09
-# Perioder: 2025-12 2026-01 2026-02 2026-03 2026-04 2026-05 2026-06 2026-07 2026-08 2026-09
+# Lagt inn: 2026-12-07
+# Perioder: 2025-12 2026-01 2026-02 2026-03 2026-04 2026-05 2026-06 2026-07 2026-08 2026-09 2026-11
 # Ark: Næring. Fylke
 # Søknader om dagpenger. Næring. En måned
 maaned	rad		I alt	Jordbruk, skogbruk og fiske	Bergverksdrift og utvinning	Industri	Elektrisitet-, vann og renovasjon	Bygge- og anleggsvirksomhet	Varehandel, reparasjon av motorvogner	Transport og lagring	Overnattings- og serveringsvirksomhet	Informasjon og kommunikasjon	Finansierings- og forsikringsvirksomhet	Omsetning og drift av fast eiendom	Faglig, vitenskapelig og teknisk tjenesteyting	Forretningsmessig tjenesteyting	Off. adm., forsvar, sosialforsikring	Undervisning	Helse- og sosialtjenester	Private tjenester ellers	Ukjent
@@ -176,3 +176,20 @@ maaned	rad		I alt	Jordbruk, skogbruk og fiske	Bergverksdrift og utvinning	Indust
 2026-09	55 Troms - Romsa - Tromssa		302	7	*	50	4	31	34	28	30	*	5	*	10	28	*	10	33	14	7	*
 2026-09	56 Finnmark - Finnmárku - Finmarkku		337	34	*	149	*	22	23	23	17	*	*	6	7	11	*	4	12	16	*	*
 2026-09	Ukjent		582	*	14	77	*	135	20	18	45	*	*	*	9	218	*	*	6	20	12	*
+2026-11	I alt		12970	316	97	1577	72	2040	1382	849	1205	545	39	148	593	1698	140	302	1000	610	334	23
+2026-11	03 Oslo - Oslove		1887	6	*	40	6	190	190	105	204	293	13	32	144	249	21	41	135	148	63	4
+2026-11	11 Rogaland		935	27	27	105	8	82	114	70	75	25	*	8	70	126	8	27	84	44	33	*
+2026-11	15 Møre og Romsdal		677	17	7	188	5	96	66	45	37	13	*	9	23	87	6	11	34	20	12	*
+2026-11	18 Nordland - Nordlánnda		539	19	*	111	4	94	59	33	60	4	*	6	8	42	7	6	37	32	13	*
+2026-11	31 Østfold		615	5	*	35	*	97	80	33	33	18	*	*	29	111	10	18	84	28	24	*
+2026-11	32 Akershus		1525	8	*	52	8	270	195	159	103	81	4	23	89	244	12	31	135	61	41	6
+2026-11	33 Buskerud		576	13	5	36	*	118	81	31	48	22	*	4	33	89	4	6	37	36	10	*
+2026-11	34 Innlandet		864	48	*	106	*	170	96	64	85	5	*	7	26	90	6	22	75	34	25	*
+2026-11	39 Vestfold		577	7	*	44	*	116	72	44	50	8	*	6	37	72	10	7	47	27	15	6
+2026-11	40 Telemark		360	9	*	36	*	55	39	24	39	9	*	*	19	43	11	9	38	10	13	*
+2026-11	42 Agder		577	9	*	60	12	77	55	36	75	17	*	4	16	59	8	28	70	32	14	*
+2026-11	46 Vestland		1189	28	21	200	5	136	118	68	169	22	*	14	41	143	13	35	91	62	20	*
+2026-11	50 Trøndelag - Trööndelage		1243	54	*	202	10	243	125	58	130	20	*	14	35	137	19	46	86	42	18	*
+2026-11	55 Troms - Romsa - Tromssa		302	11	*	46	*	33	43	24	26	*	*	7	5	39	*	13	30	9	8	*
+2026-11	56 Finnmark - Finnmárku - Finmarkku		370	30	4	199	*	23	20	6	23	*	*	6	*	15	*	*	14	11	6	*
+2026-11	Ukjent		734	25	12	117	*	240	29	49	48	*	*	*	15	152	*	*	*	14	19	5

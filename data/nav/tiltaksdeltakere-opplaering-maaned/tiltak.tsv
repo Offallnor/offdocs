@@ -1,18 +1,19 @@
 # Kilde: Nav
 # Tabell: Tiltaksdeltakere på opplæring, demografi, tidsserie måned (TILT130)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/tiltaksdeltakere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Tiltak
 # TILT130 Tiltaksdeltakere på opplæring. Demografi. Tidsserie måned
-gruppe	rad		Tiltak									Rapport oppdatert: 02.11.2026
-gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-Januar 2026 - Oktober 2026	I alt	16548	16836	17430	17820	18080	17914	13335	10562	15616	18602	19283
-Januar 2026 - Oktober 2026	AMO Enkeltplass	2784	2709	2960	3105	3275	3317	2024	1444	2499	3155	3351
-Januar 2026 - Oktober 2026	AMO Enkeltplass, Forsøk	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	AMO Kurs	4315	3919	4154	4351	4476	4357	3523	3011	4394	5396	5565
-Januar 2026 - Oktober 2026	Høyere utdanning	4798	5058	5086	5098	5069	5019	4191	3344	4692	5150	5272
-Januar 2026 - Oktober 2026	Høyere utdanning, Forsøk	14	19	19	19	19	17	13	8	9	6	6
-Januar 2026 - Oktober 2026	Opplæringstiltak av lengre varighet, Forsøk	53	50	50	67	68	68	52	52	55	37	35
-Januar 2026 - Oktober 2026	Vgs/yrkesfaglig utdanning	671	757	773	747	747	759	403	286	643	800	793
-Januar 2026 - Oktober 2026	Vgs/yrkesfaglig utdanning enkeltplass	3898	4296	4363	4410	4405	4358	3116	2408	3316	4051	4255
-Januar 2026 - Oktober 2026	Vgs/yrkesfaglig utdanning enkeltplass, Forsøk	15	27	23	21	20	18	12	8	7	6	5
+gruppe	rad		Tiltak									Rapport oppdatert: 02.12.2026
+gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+Januar 2026 - November 2026	I alt	16834	16836	17430	17820	18080	17914	13335	10562	15616	18602	19283	19696
+Januar 2026 - November 2026	AMO Enkeltplass	2844	2709	2960	3105	3275	3317	2024	1444	2499	3155	3351	3447
+Januar 2026 - November 2026	AMO Enkeltplass, Forsøk	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	AMO Kurs	4445	3919	4154	4351	4476	4357	3523	3011	4394	5396	5565	5753
+Januar 2026 - November 2026	Fagskole (høyere yrkesfaglig utdanning)	*	*	*	*	*	*	*	*	*	*	*	4
+Januar 2026 - November 2026	Høyere utdanning	4845	5058	5086	5098	5069	5019	4191	3344	4692	5150	5272	5317
+Januar 2026 - November 2026	Høyere utdanning, Forsøk	13	19	19	19	19	17	13	8	9	6	6	6
+Januar 2026 - November 2026	Opplæringstiltak av lengre varighet, Forsøk	52	50	50	67	68	68	52	52	55	37	35	34
+Januar 2026 - November 2026	Vgs/yrkesfaglig utdanning	684	757	773	747	747	759	403	286	643	800	793	819
+Januar 2026 - November 2026	Vgs/yrkesfaglig utdanning enkeltplass	3935	4296	4363	4410	4405	4358	3116	2408	3316	4051	4255	4312
+Januar 2026 - November 2026	Vgs/yrkesfaglig utdanning enkeltplass, Forsøk	14	27	23	21	20	18	12	8	7	6	5	4

@@ -1,92 +1,92 @@
 # Kilde: Nav
 # Tabell: Tilgang ledige stillinger etter yrke, tidsserie måned (STIL040)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/ledige-stillinger
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: 1. Antall
 # Tilgang ledige stillinger. Yrke. Tidsserie måned
 # Antall
-# Januar - oktober 2026
+# Januar - november 2026
 # Ledere
-gruppe	rad	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-	I alt ledere	1666	1137	1485	1400	1496	1198	935	893	1404	1129
-	Politikere og toppledere	317	287	311	286	310	243	173	193	316	231
-	Administrative og merkantile ledere	1349	850	1174	1114	1186	955	762	700	1088	898
-Ingeniør- og ikt-fag	I alt ingeniør- og ikt-fag	3894	2877	3544	3235	3262	2707	2227	1746	3525	3162
-Ingeniør- og ikt-fag	Andre naturvitenskapelige yrker	151	132	170	138	105	103	85	62	115	111
-Ingeniør- og ikt-fag	Ikt-yrker	1342	1022	1268	1344	1286	1000	812	657	1365	1171
-Ingeniør- og ikt-fag	Sivilingeniører og sivilarkitekter	862	636	810	651	676	561	536	390	813	893
-Ingeniør- og ikt-fag	Ingeniører og teknikere	1539	1087	1296	1102	1195	1043	794	637	1232	987
-Undervisning	I alt undervisning	2820	2799	3763	4187	3563	3154	900	1556	2370	1591
-Undervisning	Førskolelærere	1109	761	1309	1612	1352	1222	352	547	1041	717
-Undervisning	Grunnskolelærere	820	970	1002	1004	811	661	141	305	451	240
-Undervisning	Lærere i videregående skole	174	281	649	642	544	352	54	151	241	120
-Undervisning	Lærere på universitet og høyskoler og spesialister	414	483	467	545	389	496	205	216	347	312
-Undervisning	Annet undervisningspersonale	204	145	160	188	301	284	90	174	138	98
-Undervisning	Ledere innen undervisning og barnevern	99	159	176	196	166	139	58	163	152	104
-Akademiske yrker	I alt akademiske yrker	1649	1411	1617	1611	1500	1205	927	959	1422	1164
-Akademiske yrker	Saksbehandlere i offentlig sektor	421	415	332	452	336	313	239	237	380	293
-Akademiske yrker	Journalister og informasjonsmedarbeidere	246	184	220	219	196	130	107	141	206	190
-Akademiske yrker	Samfunnsvitenskapelige yrker	55	35	44	70	85	52	35	28	96	45
-Akademiske yrker	Juridiske yrker	271	245	287	316	318	156	108	171	254	164
-Akademiske yrker	Akademiske yrker i privat sektor	362	255	339	295	342	271	280	230	254	278
-Akademiske yrker	Andre akademiske yrker	294	277	395	259	223	283	158	152	232	194
-Helse, pleie og omsorg	I alt helse, pleie og omsorg	17568	12745	12251	11558	9677	9977	5178	7098	10019	8450
-Helse, pleie og omsorg	Medisinske yrker (leger, tannleger, veterinærer, farmasøyter)	1145	677	767	958	678	823	354	439	712	679
-Helse, pleie og omsorg	Sykepleiere og jordmødre	5554	4046	3707	3637	3278	3056	1447	1954	3080	3042
-Helse, pleie og omsorg	Sosionomer og barnevernspedagoger	1588	1697	1628	1372	1303	1299	790	937	1238	1017
-Helse, pleie og omsorg	Omsorgs- og pleiearbeidere	8065	5521	5333	4659	3673	3999	2157	3294	4207	2972
-Helse, pleie og omsorg	Annet helsepersonell	1091	705	704	818	656	684	346	404	669	620
-Helse, pleie og omsorg	Mellomledere innen helse- pleie og omsorg	125	99	112	114	89	116	84	70	113	120
-Barne- og ungdomsarbeid	I alt barne- og ungdomsarbeid	3625	2684	2919	3641	3742	2673	1287	2140	2800	2116
-Barne- og ungdomsarbeid	Skoleassistenter	183	192	254	293	386	258	94	154	205	160
-Barne- og ungdomsarbeid	Barnehage- og skolefritidsassistenter	3442	2492	2665	3348	3356	2415	1193	1986	2595	1956
-Meglere og konsulenter	I alt meglere og konsulenter	1496	1129	1432	1387	1510	1231	849	986	1377	1148
-Meglere og konsulenter	Salgskonsulenter og liknende	664	618	687	613	617	521	355	491	598	524
-Meglere og konsulenter	Meglere	139	121	135	117	212	141	82	72	143	145
-Meglere og konsulenter	Økonomer og revisorer	693	390	610	657	681	569	412	423	636	479
-Kontorarbeid	I alt kontorarbeid	2656	2842	3107	2781	2860	2329	1369	1606	2552	1983
-Kontorarbeid	Lavere saksbehandlere innen offentlig administrasjon	9	17	10	20	15	10	5	6	13	5
-Kontorarbeid	Sekretærer	97	57	68	59	71	76	18	30	69	59
-Kontorarbeid	Økonomi- og kontormedarbeidere	567	454	507	516	535	472	262	244	535	343
-Kontorarbeid	Lager- og transportmedarbeidere	1008	1229	1380	1211	1304	983	600	739	1043	892
-Kontorarbeid	Resepsjonister og sentralbordoperatører	853	998	997	824	781	660	386	438	732	539
-Kontorarbeid	Andre funksjonærer	122	87	145	151	154	128	98	149	160	145
-Butikk- og salgsarbeid	I alt butikk- og salgsarbeid	5465	5591	5878	6486	6498	5534	3408	4060	5069	3574
-Butikk- og salgsarbeid	Butikkarbeid	3555	3699	3767	4078	3800	3471	2194	2733	3229	2372
-Butikk- og salgsarbeid	Annet salgsarbeid	1910	1892	2111	2408	2698	2063	1214	1327	1840	1202
-Jordbruk, skogbruk og fiske	I alt jordbruk, skogbruk og fiske	683	688	657	506	393	332	152	115	168	144
-Jordbruk, skogbruk og fiske	Jordbruk, skogbruk og fiske	683	688	657	506	393	332	152	115	168	144
-Bygg og anlegg	I alt bygg og anlegg	3464	3310	3745	3606	3541	3778	1716	2268	3229	2080
-Bygg og anlegg	Rørleggere	243	252	345	237	177	192	104	121	165	227
-Bygg og anlegg	Snekkere og tømrere	655	486	447	624	619	740	333	556	665	387
-Bygg og anlegg	Elektrikere	775	681	666	742	660	614	349	305	460	265
-Bygg og anlegg	Andre bygningsarbeidere	1154	1139	1404	1174	1267	1455	626	848	1299	770
-Bygg og anlegg	Anleggsarbeidere	454	508	616	597	619	553	216	331	437	325
-Bygg og anlegg	Hjelpearbeidere innen bygg og anlegg	108	200	201	153	124	158	56	62	143	69
-Bygg og anlegg	Mellomledere innen bygg og anlegg	75	44	66	79	75	66	32	45	60	37
-Industriarbeid	I alt industriarbeid	3846	3243	3781	2991	3190	2897	1540	1820	3090	2074
-Industriarbeid	Mekanikere	992	918	1151	715	833	710	395	604	918	588
-Industriarbeid	Prosess- og maskinoperatører	777	568	573	416	479	422	226	226	376	249
-Industriarbeid	Næringsmiddelarbeid	539	620	742	619	696	642	312	380	493	387
-Industriarbeid	Automatikere og elektriske montører	703	461	424	505	466	392	251	183	531	293
-Industriarbeid	Andre håndverkere	210	189	234	160	162	214	107	102	147	104
-Industriarbeid	Hjelpearbeid innen industrien	199	101	205	238	212	165	88	78	196	135
-Industriarbeid	Støpere, sveisere, platearbeidere	358	335	388	298	286	287	103	213	363	245
-Industriarbeid	Mellomledere innen industriarbeid	68	51	64	40	56	65	58	34	66	73
-Reiseliv og transport	I alt reiseliv og transport	3718	4196	4531	3979	3654	3693	2251	2490	3655	2551
-Reiseliv og transport	Maritime yrker	290	423	390	172	192	213	98	101	163	129
-Reiseliv og transport	Førere av transportmidler	1086	1181	1431	1475	1359	1305	686	738	1215	709
-Reiseliv og transport	Reiseledere, guider og reisebyråmedarbeidere	413	456	261	141	135	167	139	232	135	121
-Reiseliv og transport	Konduktører og kabinpersonale	72	2	13	27	6	137	64	6	13	7
-Reiseliv og transport	Kokker	599	619	666	708	593	593	341	421	581	516
-Reiseliv og transport	Hovmestere, servitører og hjelpepersonell	1070	1371	1593	1262	1176	1122	827	891	1366	930
-Reiseliv og transport	Mellomledere innen reiseliv og transport	188	144	177	194	193	156	96	101	182	139
-Serviceyrker og annet arbeid	I alt serviceyrker og annet arbeid	4325	5089	5623	4816	4078	3906	2622	2840	3846	3053
-Serviceyrker og annet arbeid	Yrker innen politi, brannvesen, toll og forsvar	739	612	343	398	227	217	214	186	349	219
-Serviceyrker og annet arbeid	Velvære	184	155	176	222	191	179	137	149	278	128
-Serviceyrker og annet arbeid	Rengjøring	1170	1449	1544	1276	943	1200	479	712	1114	760
-Serviceyrker og annet arbeid	Vakthold og vaktmestere	1025	1162	1988	1448	1406	1167	943	801	951	896
-Serviceyrker og annet arbeid	Annet arbeid	980	1490	1320	1190	1053	945	708	815	902	751
-Serviceyrker og annet arbeid	Yrker innen kunst, sport og kultur	227	221	252	282	258	198	141	177	252	299
-Ingen yrkesbakgrunn eller uoppgitt	I alt ingen yrkesbakgrunn eller uoppgitt	18	17	15	6	42	21	9	10	12	5
-Ingen yrkesbakgrunn eller uoppgitt	Ingen yrkesbakgrunn eller uoppgitt	18	17	15	6	42	21	9	10	12	5
+gruppe	rad	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+	I alt ledere	1666	1137	1485	1400	1496	1198	935	893	1404	1129	1040
+	Politikere og toppledere	317	287	311	286	310	243	173	193	316	231	232
+	Administrative og merkantile ledere	1349	850	1174	1114	1186	955	762	700	1088	898	808
+Ingeniør- og ikt-fag	I alt ingeniør- og ikt-fag	3894	2877	3544	3235	3262	2707	2227	1746	3525	3162	2749
+Ingeniør- og ikt-fag	Andre naturvitenskapelige yrker	151	132	170	138	105	103	85	62	115	111	106
+Ingeniør- og ikt-fag	Ikt-yrker	1342	1022	1268	1344	1286	1000	812	657	1365	1171	1005
+Ingeniør- og ikt-fag	Sivilingeniører og sivilarkitekter	862	636	810	651	676	561	536	390	813	893	553
+Ingeniør- og ikt-fag	Ingeniører og teknikere	1539	1087	1296	1102	1195	1043	794	637	1232	987	1085
+Undervisning	I alt undervisning	2820	2799	3763	4187	3563	3154	900	1556	2370	1591	1861
+Undervisning	Førskolelærere	1109	761	1309	1612	1352	1222	352	547	1041	717	814
+Undervisning	Grunnskolelærere	820	970	1002	1004	811	661	141	305	451	240	339
+Undervisning	Lærere i videregående skole	174	281	649	642	544	352	54	151	241	120	148
+Undervisning	Lærere på universitet og høyskoler og spesialister	414	483	467	545	389	496	205	216	347	312	337
+Undervisning	Annet undervisningspersonale	204	145	160	188	301	284	90	174	138	98	104
+Undervisning	Ledere innen undervisning og barnevern	99	159	176	196	166	139	58	163	152	104	119
+Akademiske yrker	I alt akademiske yrker	1649	1411	1617	1611	1500	1205	927	959	1422	1164	1069
+Akademiske yrker	Saksbehandlere i offentlig sektor	421	415	332	452	336	313	239	237	380	293	320
+Akademiske yrker	Journalister og informasjonsmedarbeidere	246	184	220	219	196	130	107	141	206	190	181
+Akademiske yrker	Samfunnsvitenskapelige yrker	55	35	44	70	85	52	35	28	96	45	32
+Akademiske yrker	Juridiske yrker	271	245	287	316	318	156	108	171	254	164	186
+Akademiske yrker	Akademiske yrker i privat sektor	362	255	339	295	342	271	280	230	254	278	160
+Akademiske yrker	Andre akademiske yrker	294	277	395	259	223	283	158	152	232	194	190
+Helse, pleie og omsorg	I alt helse, pleie og omsorg	17568	12745	12251	11558	9677	9977	5178	7098	10019	8450	8547
+Helse, pleie og omsorg	Medisinske yrker (leger, tannleger, veterinærer, farmasøyter)	1145	677	767	958	678	823	354	439	712	679	1001
+Helse, pleie og omsorg	Sykepleiere og jordmødre	5554	4046	3707	3637	3278	3056	1447	1954	3080	3042	2758
+Helse, pleie og omsorg	Sosionomer og barnevernspedagoger	1588	1697	1628	1372	1303	1299	790	937	1238	1017	988
+Helse, pleie og omsorg	Omsorgs- og pleiearbeidere	8065	5521	5333	4659	3673	3999	2157	3294	4207	2972	3026
+Helse, pleie og omsorg	Annet helsepersonell	1091	705	704	818	656	684	346	404	669	620	655
+Helse, pleie og omsorg	Mellomledere innen helse- pleie og omsorg	125	99	112	114	89	116	84	70	113	120	119
+Barne- og ungdomsarbeid	I alt barne- og ungdomsarbeid	3625	2684	2919	3641	3742	2673	1287	2140	2800	2116	2290
+Barne- og ungdomsarbeid	Skoleassistenter	183	192	254	293	386	258	94	154	205	160	152
+Barne- og ungdomsarbeid	Barnehage- og skolefritidsassistenter	3442	2492	2665	3348	3356	2415	1193	1986	2595	1956	2138
+Meglere og konsulenter	I alt meglere og konsulenter	1496	1129	1432	1387	1510	1231	849	986	1377	1148	1017
+Meglere og konsulenter	Salgskonsulenter og liknende	664	618	687	613	617	521	355	491	598	524	476
+Meglere og konsulenter	Meglere	139	121	135	117	212	141	82	72	143	145	155
+Meglere og konsulenter	Økonomer og revisorer	693	390	610	657	681	569	412	423	636	479	386
+Kontorarbeid	I alt kontorarbeid	2656	2842	3107	2781	2860	2329	1369	1606	2552	1983	1537
+Kontorarbeid	Lavere saksbehandlere innen offentlig administrasjon	9	17	10	20	15	10	5	6	13	5	5
+Kontorarbeid	Sekretærer	97	57	68	59	71	76	18	30	69	59	39
+Kontorarbeid	Økonomi- og kontormedarbeidere	567	454	507	516	535	472	262	244	535	343	320
+Kontorarbeid	Lager- og transportmedarbeidere	1008	1229	1380	1211	1304	983	600	739	1043	892	687
+Kontorarbeid	Resepsjonister og sentralbordoperatører	853	998	997	824	781	660	386	438	732	539	416
+Kontorarbeid	Andre funksjonærer	122	87	145	151	154	128	98	149	160	145	70
+Butikk- og salgsarbeid	I alt butikk- og salgsarbeid	5465	5591	5878	6486	6498	5534	3408	4060	5069	3574	2850
+Butikk- og salgsarbeid	Butikkarbeid	3555	3699	3767	4078	3800	3471	2194	2733	3229	2372	1722
+Butikk- og salgsarbeid	Annet salgsarbeid	1910	1892	2111	2408	2698	2063	1214	1327	1840	1202	1128
+Jordbruk, skogbruk og fiske	I alt jordbruk, skogbruk og fiske	683	688	657	506	393	332	152	115	168	144	143
+Jordbruk, skogbruk og fiske	Jordbruk, skogbruk og fiske	683	688	657	506	393	332	152	115	168	144	143
+Bygg og anlegg	I alt bygg og anlegg	3464	3310	3745	3606	3541	3778	1716	2268	3229	2080	2312
+Bygg og anlegg	Rørleggere	243	252	345	237	177	192	104	121	165	227	226
+Bygg og anlegg	Snekkere og tømrere	655	486	447	624	619	740	333	556	665	387	419
+Bygg og anlegg	Elektrikere	775	681	666	742	660	614	349	305	460	265	401
+Bygg og anlegg	Andre bygningsarbeidere	1154	1139	1404	1174	1267	1455	626	848	1299	770	825
+Bygg og anlegg	Anleggsarbeidere	454	508	616	597	619	553	216	331	437	325	312
+Bygg og anlegg	Hjelpearbeidere innen bygg og anlegg	108	200	201	153	124	158	56	62	143	69	77
+Bygg og anlegg	Mellomledere innen bygg og anlegg	75	44	66	79	75	66	32	45	60	37	52
+Industriarbeid	I alt industriarbeid	3846	3243	3781	2991	3190	2897	1540	1820	3090	2074	1980
+Industriarbeid	Mekanikere	992	918	1151	715	833	710	395	604	918	588	397
+Industriarbeid	Prosess- og maskinoperatører	777	568	573	416	479	422	226	226	376	249	244
+Industriarbeid	Næringsmiddelarbeid	539	620	742	619	696	642	312	380	493	387	268
+Industriarbeid	Automatikere og elektriske montører	703	461	424	505	466	392	251	183	531	293	330
+Industriarbeid	Andre håndverkere	210	189	234	160	162	214	107	102	147	104	224
+Industriarbeid	Hjelpearbeid innen industrien	199	101	205	238	212	165	88	78	196	135	139
+Industriarbeid	Støpere, sveisere, platearbeidere	358	335	388	298	286	287	103	213	363	245	316
+Industriarbeid	Mellomledere innen industriarbeid	68	51	64	40	56	65	58	34	66	73	62
+Reiseliv og transport	I alt reiseliv og transport	3718	4196	4531	3979	3654	3693	2251	2490	3655	2551	2119
+Reiseliv og transport	Maritime yrker	290	423	390	172	192	213	98	101	163	129	135
+Reiseliv og transport	Førere av transportmidler	1086	1181	1431	1475	1359	1305	686	738	1215	709	651
+Reiseliv og transport	Reiseledere, guider og reisebyråmedarbeidere	413	456	261	141	135	167	139	232	135	121	260
+Reiseliv og transport	Konduktører og kabinpersonale	72	2	13	27	6	137	64	6	13	7	0
+Reiseliv og transport	Kokker	599	619	666	708	593	593	341	421	581	516	380
+Reiseliv og transport	Hovmestere, servitører og hjelpepersonell	1070	1371	1593	1262	1176	1122	827	891	1366	930	598
+Reiseliv og transport	Mellomledere innen reiseliv og transport	188	144	177	194	193	156	96	101	182	139	95
+Serviceyrker og annet arbeid	I alt serviceyrker og annet arbeid	4325	5089	5623	4816	4078	3906	2622	2840	3846	3053	2440
+Serviceyrker og annet arbeid	Yrker innen politi, brannvesen, toll og forsvar	739	612	343	398	227	217	214	186	349	219	196
+Serviceyrker og annet arbeid	Velvære	184	155	176	222	191	179	137	149	278	128	122
+Serviceyrker og annet arbeid	Rengjøring	1170	1449	1544	1276	943	1200	479	712	1114	760	778
+Serviceyrker og annet arbeid	Vakthold og vaktmestere	1025	1162	1988	1448	1406	1167	943	801	951	896	593
+Serviceyrker og annet arbeid	Annet arbeid	980	1490	1320	1190	1053	945	708	815	902	751	566
+Serviceyrker og annet arbeid	Yrker innen kunst, sport og kultur	227	221	252	282	258	198	141	177	252	299	185
+Ingen yrkesbakgrunn eller uoppgitt	I alt ingen yrkesbakgrunn eller uoppgitt	18	17	15	6	42	21	9	10	12	5	18
+Ingen yrkesbakgrunn eller uoppgitt	Ingen yrkesbakgrunn eller uoppgitt	18	17	15	6	42	21	9	10	12	5	18

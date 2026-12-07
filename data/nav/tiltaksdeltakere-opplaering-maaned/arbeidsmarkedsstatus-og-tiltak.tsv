@@ -1,34 +1,35 @@
 # Kilde: Nav
 # Tabell: Tiltaksdeltakere på opplæring, demografi, tidsserie måned (TILT130)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/tiltaksdeltakere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Arbeidsmarkedsstatus og tiltak
 # TILT130 Tiltaksdeltakere på opplæring. Demografi. Tidsserie måned
-gruppe	rad		Arbeidsmarkedsstatus og tiltak									Rapport oppdatert: 02.11.2026
-gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-Januar 2026 - Oktober 2026	I alt Arbeidssøkere på tiltak	3454	3332	3554	3725	3787	3736	2647	2081	3261	4135	4285
-Januar 2026 - Oktober 2026	AMO Enkeltplass	717	722	756	783	824	838	473	333	672	854	914
-Januar 2026 - Oktober 2026	AMO Kurs	2185	1973	2154	2303	2327	2246	1795	1527	2134	2663	2730
-Januar 2026 - Oktober 2026	Høyere utdanning	20	11	10	14	27	42	61	12	7	10	8
-Januar 2026 - Oktober 2026	Opplæringstiltak av lengre varighet, Forsøk	10	11	12	12	13	13	11	8	8	6	5
-Januar 2026 - Oktober 2026	Vgs/yrkesfaglig utdanning	216	250	251	249	235	242	106	63	213	278	269
-Januar 2026 - Oktober 2026	Vgs/yrkesfaglig utdanning enkeltplass	305	363	369	362	359	354	200	137	227	324	359
-Januar 2026 - Oktober 2026	Vgs/yrkesfaglig utdanning enkeltplass, Forsøk	*	*	*	*	*	*	*	*	*	*	*
-	I alt Nedsatt arbeidsevne, på tiltak	12315	12814	13167	13338	13453	13308	10092	7981	11596	13498	13907
-	AMO Enkeltplass	1868	1828	2016	2122	2217	2238	1410	993	1646	2059	2146
-	AMO Enkeltplass, Forsøk	*	*	*	*	*	*	*	*	*	*	*
-	AMO Kurs	1791	1671	1732	1744	1826	1773	1466	1247	1871	2262	2319
-	Høyere utdanning	4764	5033	5065	5069	5020	4949	4105	3326	4680	5134	5259
-	Høyere utdanning, Forsøk	14	19	19	19	19	17	13	8	9	6	6
-	Opplæringstiltak av lengre varighet, Forsøk	24	19	19	34	33	33	24	24	27	15	14
-	Vgs/yrkesfaglig utdanning	400	454	464	446	450	455	259	196	376	449	446
-	Vgs/yrkesfaglig utdanning enkeltplass	3442	3768	3832	3884	3870	3826	2804	2179	2979	3566	3711
-	Vgs/yrkesfaglig utdanning enkeltplass, Forsøk	13	21	18	18	17	16	10	7	7	6	5
-	I alt Andre på tiltak	778	690	709	757	840	870	596	500	759	969	1091
-	AMO Enkeltplass	200	159	188	200	234	241	141	118	181	242	291
-	AMO Kurs	338	275	268	304	323	338	262	237	389	471	516
-	Høyere utdanning	14	14	11	15	22	28	25	6	5	6	5
-	Opplæringstiltak av lengre varighet, Forsøk	19	20	19	21	22	22	17	20	20	16	16
-	Vgs/yrkesfaglig utdanning	56	53	58	52	62	62	38	27	54	73	78
-	Vgs/yrkesfaglig utdanning enkeltplass	151	165	162	164	176	178	112	92	110	161	185
-	Vgs/yrkesfaglig utdanning enkeltplass, Forsøk	*	4	*	*	*	*	*	*	*	*	*
+gruppe	rad		Arbeidsmarkedsstatus og tiltak									Rapport oppdatert: 02.12.2026
+gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+Januar 2026 - November 2026	I alt Arbeidssøkere på tiltak	3543	3332	3554	3725	3787	3736	2647	2081	3261	4135	4285	4432
+Januar 2026 - November 2026	AMO Enkeltplass	737	722	756	783	824	838	473	333	672	854	914	938
+Januar 2026 - November 2026	AMO Kurs	2246	1973	2154	2303	2327	2246	1795	1527	2134	2663	2730	2855
+Januar 2026 - November 2026	Høyere utdanning	19	11	10	14	27	42	61	12	7	10	8	10
+Januar 2026 - November 2026	Opplæringstiltak av lengre varighet, Forsøk	9	11	12	12	13	13	11	8	8	6	5	5
+Januar 2026 - November 2026	Vgs/yrkesfaglig utdanning	221	250	251	249	235	242	106	63	213	278	269	274
+Januar 2026 - November 2026	Vgs/yrkesfaglig utdanning enkeltplass	309	363	369	362	359	354	200	137	227	324	359	350
+Januar 2026 - November 2026	Vgs/yrkesfaglig utdanning enkeltplass, Forsøk	*	*	*	*	*	*	*	*	*	*	*	*
+	I alt Nedsatt arbeidsevne, på tiltak	12481	12814	13167	13338	13453	13308	10092	7981	11596	13498	13907	14135
+	AMO Enkeltplass	1898	1828	2016	2122	2217	2238	1410	993	1646	2059	2146	2202
+	AMO Enkeltplass, Forsøk	*	*	*	*	*	*	*	*	*	*	*	*
+	AMO Kurs	1845	1671	1732	1744	1826	1773	1466	1247	1871	2262	2319	2389
+	Fagskole (høyere yrkesfaglig utdanning)	*	*	*	*	*	*	*	*	*	*	*	4
+	Høyere utdanning	4813	5033	5065	5069	5020	4949	4105	3326	4680	5134	5259	5301
+	Høyere utdanning, Forsøk	13	19	19	19	19	17	13	8	9	6	6	6
+	Opplæringstiltak av lengre varighet, Forsøk	23	19	19	34	33	33	24	24	27	15	14	13
+	Vgs/yrkesfaglig utdanning	405	454	464	446	450	455	259	196	376	449	446	459
+	Vgs/yrkesfaglig utdanning enkeltplass	3471	3768	3832	3884	3870	3826	2804	2179	2979	3566	3711	3757
+	Vgs/yrkesfaglig utdanning enkeltplass, Forsøk	12	21	18	18	17	16	10	7	7	6	5	4
+	I alt Andre på tiltak	810	690	709	757	840	870	596	500	759	969	1091	1129
+	AMO Enkeltplass	209	159	188	200	234	241	141	118	181	242	291	307
+	AMO Kurs	354	275	268	304	323	338	262	237	389	471	516	509
+	Høyere utdanning	13	14	11	15	22	28	25	6	5	6	5	6
+	Opplæringstiltak av lengre varighet, Forsøk	19	20	19	21	22	22	17	20	20	16	16	16
+	Vgs/yrkesfaglig utdanning	58	53	58	52	62	62	38	27	54	73	78	86
+	Vgs/yrkesfaglig utdanning enkeltplass	155	165	162	164	176	178	112	92	110	161	185	205
+	Vgs/yrkesfaglig utdanning enkeltplass, Forsøk	*	4	*	*	*	*	*	*	*	*	*	*

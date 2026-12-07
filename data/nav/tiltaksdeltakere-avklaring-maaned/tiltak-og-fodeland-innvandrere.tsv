@@ -1,14 +1,14 @@
 # Kilde: Nav
 # Tabell: Tiltaksdeltakere på avklaring, demografi, tidsserie måned (TILT150)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/tiltaksdeltakere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Tiltak og fødeland innvandrere
 # TILT150 Tiltaksdeltakere på avklaring. Demografi. Tidsserie måned
-gruppe	rad		Tiltak og fødeland innvandrere									Rapport oppdatert: 02.11.2026
-gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-Januar 2026 - Oktober 2026	I alt avklaring	3928	3567	3696	3792	4044	4071	3837	3177	4135	4397	4568
-Januar 2026 - Oktober 2026	Afrika	221	178	190	176	215	254	230	198	239	251	274
-Januar 2026 - Oktober 2026	Asia	558	483	515	504	540	572	556	515	656	613	629
-Januar 2026 - Oktober 2026	Europa	3035	2816	2901	3009	3167	3130	2938	2362	3099	3396	3528
-Januar 2026 - Oktober 2026	Nord-Amerika, SørAmerika og Oceania	109	86	89	97	116	112	102	96	136	126	130
-Januar 2026 - Oktober 2026	Ukjent	6	4	*	6	6	*	11	6	5	11	7
+gruppe	rad		Tiltak og fødeland innvandrere									Rapport oppdatert: 02.12.2026
+gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+Januar 2026 - November 2026	I alt avklaring	3984	3567	3696	3792	4044	4071	3837	3177	4135	4397	4568	4541
+Januar 2026 - November 2026	Afrika	226	178	190	176	215	254	230	198	239	251	274	285
+Januar 2026 - November 2026	Asia	567	483	515	504	540	572	556	515	656	613	629	659
+Januar 2026 - November 2026	Europa	3073	2816	2901	3009	3167	3130	2938	2362	3099	3396	3528	3462
+Januar 2026 - November 2026	Nord-Amerika, SørAmerika og Oceania	111	86	89	97	116	112	102	96	136	126	130	131
+Januar 2026 - November 2026	Ukjent	6	4	*	6	6	*	11	6	5	11	7	4

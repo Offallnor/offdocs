@@ -1,44 +1,44 @@
 # Kilde: Nav
 # Tabell: Tiltaksdeltakere på arbeidspraksis, demografi, tidsserie måned (TILT120)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/tiltaksdeltakere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Tiltak og fylke
 # TILT120 Tiltaksdeltakere på arbeidspraksis. Demografi. Tidsserie måned
-gruppe	rad		Tiltak og fylke									Rapport oppdatert: 02.11.2026
-gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-Januar 2026 - Oktober 2026	I alt arbeidsforberedende trening	7787	7497	7521	7518	7598	7661	8050	8007	8008	7991	8022
-Januar 2026 - Oktober 2026	03 Oslo - Oslove	993	967	941	934	928	918	1040	1092	1070	1020	1024
-Januar 2026 - Oktober 2026	11 Rogaland	547	512	523	532	548	552	563	554	553	569	567
-Januar 2026 - Oktober 2026	15 Møre og Romsdal	213	197	196	194	197	195	227	228	235	231	232
-Januar 2026 - Oktober 2026	18 Nordland - Nordlánnda	397	393	392	396	383	398	402	408	402	401	397
-Januar 2026 - Oktober 2026	31 Østfold	575	545	552	555	580	575	601	584	586	584	584
-Januar 2026 - Oktober 2026	32 Akershus	835	743	757	759	788	810	869	888	904	910	917
-Januar 2026 - Oktober 2026	33 Buskerud	296	282	289	280	276	283	306	304	312	316	316
-Januar 2026 - Oktober 2026	34 Innlandet	639	637	630	614	621	631	675	650	654	646	634
-Januar 2026 - Oktober 2026	39 Vestfold	503	510	507	504	487	489	510	502	499	509	511
-Januar 2026 - Oktober 2026	40 Telemark	368	367	374	360	364	368	364	364	369	370	378
-Januar 2026 - Oktober 2026	42 Agder	487	494	486	484	494	475	491	483	485	488	489
-Januar 2026 - Oktober 2026	46 Vestland	782	743	751	771	770	801	809	774	786	807	808
-Januar 2026 - Oktober 2026	50 Trøndelag - Trööndelage	733	716	719	717	728	726	756	748	731	741	744
-Januar 2026 - Oktober 2026	55 Troms - Romsa - Tromssa	287	270	273	286	298	311	308	295	282	269	280
-Januar 2026 - Oktober 2026	56 Finnmark - Finnmárku - Finmarkku	127	118	129	129	132	125	124	126	133	123	132
-Januar 2026 - Oktober 2026	97 Svalbard og øvrige områder	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	Ukjent	4	*	*	*	*	*	4	6	6	6	8
-	I alt arbeidstrening	6969	6859	7350	7707	8261	8154	6985	5515	5604	6318	6937
-	03 Oslo - Oslove	645	614	665	682	702	709	709	530	560	626	657
-	11 Rogaland	850	798	859	920	1038	996	805	679	696	800	907
-	15 Møre og Romsdal	415	405	429	472	471	484	445	319	324	384	413
-	18 Nordland - Nordlánnda	291	319	346	335	381	343	289	218	214	219	248
-	31 Østfold	359	322	355	364	410	424	373	328	304	334	372
-	32 Akershus	811	749	832	886	938	918	850	704	682	742	806
-	33 Buskerud	311	283	310	333	361	383	311	256	254	290	330
-	34 Innlandet	574	601	626	655	696	675	533	420	457	508	565
-	39 Vestfold	272	259	289	310	311	307	290	232	222	238	261
-	40 Telemark	192	208	204	222	210	199	187	155	152	177	201
-	42 Agder	486	510	546	567	616	613	443	307	348	443	465
-	46 Vestland	696	723	749	769	830	832	686	520	536	627	692
-	50 Trøndelag - Trööndelage	890	896	937	986	1066	1062	879	703	717	791	863
-	55 Troms - Romsa - Tromssa	105	97	125	123	139	126	114	94	80	73	74
-	56 Finnmark - Finnmárku - Finmarkku	68	71	73	77	82	75	65	49	57	59	74
-	97 Svalbard og øvrige områder	*	*	*	*	*	*	*	*	*	*	*
-	Ukjent	6	4	5	6	10	8	6	*	*	7	9
+gruppe	rad		Tiltak og fylke									Rapport oppdatert: 02.12.2026
+gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+Januar 2026 - November 2026	I alt arbeidsforberedende trening	7806	7497	7521	7518	7598	7661	8050	8007	8008	7991	8022	7992
+Januar 2026 - November 2026	03 Oslo - Oslove	993	967	941	934	928	918	1040	1092	1070	1020	1024	992
+Januar 2026 - November 2026	11 Rogaland	549	512	523	532	548	552	563	554	553	569	567	566
+Januar 2026 - November 2026	15 Møre og Romsdal	214	197	196	194	197	195	227	228	235	231	232	224
+Januar 2026 - November 2026	18 Nordland - Nordlánnda	396	393	392	396	383	398	402	408	402	401	397	387
+Januar 2026 - November 2026	31 Østfold	575	545	552	555	580	575	601	584	586	584	584	575
+Januar 2026 - November 2026	32 Akershus	842	743	757	759	788	810	869	888	904	910	917	921
+Januar 2026 - November 2026	33 Buskerud	299	282	289	280	276	283	306	304	312	316	316	324
+Januar 2026 - November 2026	34 Innlandet	638	637	630	614	621	631	675	650	654	646	634	629
+Januar 2026 - November 2026	39 Vestfold	504	510	507	504	487	489	510	502	499	509	511	512
+Januar 2026 - November 2026	40 Telemark	369	367	374	360	364	368	364	364	369	370	378	379
+Januar 2026 - November 2026	42 Agder	487	494	486	484	494	475	491	483	485	488	489	488
+Januar 2026 - November 2026	46 Vestland	783	743	751	771	770	801	809	774	786	807	808	792
+Januar 2026 - November 2026	50 Trøndelag - Trööndelage	734	716	719	717	728	726	756	748	731	741	744	752
+Januar 2026 - November 2026	55 Troms - Romsa - Tromssa	288	270	273	286	298	311	308	295	282	269	280	300
+Januar 2026 - November 2026	56 Finnmark - Finnmárku - Finmarkku	128	118	129	129	132	125	124	126	133	123	132	141
+Januar 2026 - November 2026	97 Svalbard og øvrige områder	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	Ukjent	5	*	*	*	*	*	4	6	6	6	8	9
+	I alt arbeidstrening	7008	6859	7350	7707	8261	8154	6985	5515	5604	6318	6937	7398
+	03 Oslo - Oslove	650	614	665	682	702	709	709	530	560	626	657	693
+	11 Rogaland	860	798	859	920	1038	996	805	679	696	800	907	965
+	15 Møre og Romsdal	417	405	429	472	471	484	445	319	324	384	413	443
+	18 Nordland - Nordlánnda	290	319	346	335	381	343	289	218	214	219	248	275
+	31 Østfold	364	322	355	364	410	424	373	328	304	334	372	413
+	32 Akershus	814	749	832	886	938	918	850	704	682	742	806	847
+	33 Buskerud	316	283	310	333	361	383	311	256	254	290	330	368
+	34 Innlandet	577	601	626	655	696	675	533	420	457	508	565	614
+	39 Vestfold	270	259	289	310	311	307	290	232	222	238	261	252
+	40 Telemark	192	208	204	222	210	199	187	155	152	177	201	202
+	42 Agder	488	510	546	567	616	613	443	307	348	443	465	505
+	46 Vestland	699	723	749	769	830	832	686	520	536	627	692	729
+	50 Trøndelag - Trööndelage	893	896	937	986	1066	1062	879	703	717	791	863	922
+	55 Troms - Romsa - Tromssa	102	97	125	123	139	126	114	94	80	73	74	81
+	56 Finnmark - Finnmárku - Finmarkku	69	71	73	77	82	75	65	49	57	59	74	81
+	97 Svalbard og øvrige områder	*	*	*	*	*	*	*	*	*	*	*	*
+	Ukjent	6	4	5	6	10	8	6	*	*	7	9	8

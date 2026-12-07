@@ -1,18 +1,18 @@
 # Kilde: Nav
 # Tabell: Helt ledige etter varighet og langtidsledige, tidsserie måned (HL080)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/helt-ledige
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Innvandrerstatus Antall
 # Helt ledige. Varighet og langtidsledige. Tidsserie måned
 # Varighet som helt ledig og innvandrerstatus. Antall
-# Januar - oktober 2026
-gruppe	rad	202601	202602	202603	202604	202605	202606	202607	202608	202609	202610
-gruppe	rad	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-I alt	I alt korttidsledige	49232	46980	45522	42370	38621	39291	44319	43393	40781	41054
-I alt	Ikke innvandrer	26112	24696	24114	22185	20116	20773	24237	23988	22330	22248
-I alt	Innvandrer	23120	22284	21408	20185	18505	18518	20082	19405	18451	18806
-gruppe	rad	202601	202602	202603	202604	202605	202606	202607	202608	202609	202610
-gruppe	rad	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-I alt	I alt langtidsledige	19700	19770	19849	20073	19654	18813	19701	19439	18632	18088
-I alt	Ikke innvandrer	9109	9156	9182	9318	9158	8844	9408	9295	8989	8790
-I alt	Innvandrer	10591	10614	10667	10755	10496	9969	10293	10144	9643	9298
+# Januar - november 2026
+gruppe	rad	202601	202602	202603	202604	202605	202606	202607	202608	202609	202610	202611
+gruppe	rad	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+I alt	I alt korttidsledige	49232	46980	45522	42370	38621	39291	44319	43393	40781	41054	41518
+I alt	Ikke innvandrer	26112	24696	24114	22185	20116	20773	24237	23988	22330	22248	22544
+I alt	Innvandrer	23120	22284	21408	20185	18505	18518	20082	19405	18451	18806	18974
+gruppe	rad	202601	202602	202603	202604	202605	202606	202607	202608	202609	202610	202611
+gruppe	rad	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+I alt	I alt langtidsledige	19700	19770	19849	20073	19654	18813	19701	19439	18632	18088	17560
+I alt	Ikke innvandrer	9109	9156	9182	9318	9158	8844	9408	9295	8989	8790	8545
+I alt	Innvandrer	10591	10614	10667	10755	10496	9969	10293	10144	9643	9298	9015

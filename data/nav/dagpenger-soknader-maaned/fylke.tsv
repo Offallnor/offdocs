@@ -1,59 +1,59 @@
 # Kilde: Nav
 # Tabell: Søknader om dagpenger, tidsserie måned
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/stonader-til-arbeidssokere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Fylke
 # Søknader om dagpenger Måned
-gruppe	rad	Fylke. Antall søknader										Data til oktober, oppdatert: 02.11.26
-gruppe	rad		202601	202602	202603	202604	202605	202606	202607	202608	202609	202610
-Dagpenger	I alt		16085	12456	12603	10801	10177	11813	11120	13301	13561	13868
-Dagpenger	03 Oslo - Oslove		2190	1608	1862	1601	1615	1990	1814	2022	2146	2094
-Dagpenger	11 Rogaland		1138	867	893	745	846	921	912	984	1064	992
-Dagpenger	15 Møre og Romsdal		701	578	483	481	406	501	563	579	561	492
-Dagpenger	18 Nordland - Nordlánnda		599	559	619	406	432	432	388	473	451	522
-Dagpenger	31 Østfold		891	649	668	530	527	670	636	767	810	706
-Dagpenger	32 Akershus		1926	1491	1622	1355	1325	1565	1439	1701	1703	1677
-Dagpenger	33 Buskerud		793	509	575	483	417	557	523	692	662	646
-Dagpenger	34 Innlandet		883	643	659	632	515	558	498	760	653	780
-Dagpenger	39 Vestfold		774	538	494	472	380	531	478	653	605	593
-Dagpenger	40 Telemark		500	338	320	244	228	290	287	401	441	375
-Dagpenger	42 Agder		798	565	662	480	595	537	599	763	672	627
-Dagpenger	46 Vestland		1541	1232	1055	863	789	1086	1096	1262	1316	1270
-Dagpenger	50 Trøndelag - Trööndelage		1376	1028	1077	853	721	858	933	1172	1089	1227
-Dagpenger	55 Troms - Romsa - Tromssa		364	354	369	375	270	280	251	302	313	296
-Dagpenger	56 Finnmark - Finnmárku - Finmarkku		966	794	643	790	768	714	290	374	495	969
-Dagpenger	Ukjent		645	703	602	491	343	323	413	396	580	602
-Dagpenger permittering	I alt		3892	3543	2871	2529	2328	2220	1370	1519	2173	3160
-Dagpenger permittering	03 Oslo - Oslove		295	217	217	178	209	196	128	167	220	266
-Dagpenger permittering	11 Rogaland		196	174	157	156	227	206	152	103	135	195
-Dagpenger permittering	15 Møre og Romsdal		159	214	108	155	112	113	103	106	69	111
-Dagpenger permittering	18 Nordland - Nordlánnda		174	248	261	101	174	125	61	51	70	125
-Dagpenger permittering	31 Østfold		146	125	136	71	61	74	42	64	118	102
-Dagpenger permittering	32 Akershus		341	274	284	190	178	157	106	144	180	216
-Dagpenger permittering	33 Buskerud		205	98	116	70	36	44	44	54	104	115
-Dagpenger permittering	34 Innlandet		203	156	102	97	57	80	36	50	73	130
-Dagpenger permittering	39 Vestfold		170	116	67	64	40	59	30	55	74	107
-Dagpenger permittering	40 Telemark		102	77	35	40	23	30	14	31	66	55
-Dagpenger permittering	42 Agder		180	129	82	70	78	52	42	68	77	86
-Dagpenger permittering	46 Vestland		338	334	220	186	134	205	193	119	196	251
-Dagpenger permittering	50 Trøndelag - Trööndelage		353	269	306	199	122	99	82	113	135	285
-Dagpenger permittering	55 Troms - Romsa - Tromssa		84	150	104	129	78	62	19	34	53	62
-Dagpenger permittering	56 Finnmark - Finnmárku - Finmarkku		652	565	388	604	647	567	177	214	334	808
-Dagpenger permittering	Ukjent		294	397	288	219	152	151	141	146	269	246
-Ordinære dagpenger	I alt		12193	8913	9732	8272	7849	9593	9750	11782	11388	10708
-Ordinære dagpenger	03 Oslo - Oslove		1895	1391	1645	1423	1406	1794	1686	1855	1926	1828
-Ordinære dagpenger	11 Rogaland		942	693	736	589	619	715	760	881	929	797
-Ordinære dagpenger	15 Møre og Romsdal		542	364	375	326	294	388	460	473	492	381
-Ordinære dagpenger	18 Nordland - Nordlánnda		425	311	358	305	258	307	327	422	381	397
-Ordinære dagpenger	31 Østfold		745	524	532	459	466	596	594	703	692	604
-Ordinære dagpenger	32 Akershus		1585	1217	1338	1165	1147	1408	1333	1557	1523	1461
-Ordinære dagpenger	33 Buskerud		588	411	459	413	381	513	479	638	558	531
-Ordinære dagpenger	34 Innlandet		680	487	557	535	458	478	462	710	580	650
-Ordinære dagpenger	39 Vestfold		604	422	427	408	340	472	448	598	531	486
-Ordinære dagpenger	40 Telemark		398	261	285	204	205	260	273	370	375	320
-Ordinære dagpenger	42 Agder		618	436	580	410	517	485	557	695	595	541
-Ordinære dagpenger	46 Vestland		1203	898	835	677	655	881	903	1143	1120	1019
-Ordinære dagpenger	50 Trøndelag - Trööndelage		1023	759	771	654	599	759	851	1059	954	942
-Ordinære dagpenger	55 Troms - Romsa - Tromssa		280	204	265	246	192	218	232	268	260	234
-Ordinære dagpenger	56 Finnmark - Finnmárku - Finmarkku		314	229	255	186	121	147	113	160	161	161
-Ordinære dagpenger	Ukjent		351	306	314	272	191	172	272	250	311	356
+gruppe	rad	Fylke. Antall søknader										Data til november, oppdatert: 02.12.26
+gruppe	rad		202601	202602	202603	202604	202605	202606	202607	202608	202609	202610	202611
+Dagpenger	I alt		16085	12456	12603	10801	10177	11813	11120	13301	13561	13868	14187
+Dagpenger	03 Oslo - Oslove		2190	1608	1862	1601	1615	1990	1814	2022	2146	2094	1961
+Dagpenger	11 Rogaland		1138	867	893	745	846	921	912	984	1064	992	975
+Dagpenger	15 Møre og Romsdal		701	578	483	481	406	501	563	579	561	492	661
+Dagpenger	18 Nordland - Nordlánnda		599	559	619	406	432	432	388	473	451	522	489
+Dagpenger	31 Østfold		891	649	668	530	527	670	636	767	810	706	788
+Dagpenger	32 Akershus		1926	1491	1622	1355	1325	1565	1439	1701	1703	1677	1738
+Dagpenger	33 Buskerud		793	509	575	483	417	557	523	692	662	646	632
+Dagpenger	34 Innlandet		883	643	659	632	515	558	498	760	653	780	850
+Dagpenger	39 Vestfold		774	538	494	472	380	531	478	653	605	593	622
+Dagpenger	40 Telemark		500	338	320	244	228	290	287	401	441	375	382
+Dagpenger	42 Agder		798	565	662	480	595	537	599	763	672	627	623
+Dagpenger	46 Vestland		1541	1232	1055	863	789	1086	1096	1262	1316	1270	1259
+Dagpenger	50 Trøndelag - Trööndelage		1376	1028	1077	853	721	858	933	1172	1089	1227	1374
+Dagpenger	55 Troms - Romsa - Tromssa		364	354	369	375	270	280	251	302	313	296	300
+Dagpenger	56 Finnmark - Finnmárku - Finmarkku		966	794	643	790	768	714	290	374	495	969	830
+Dagpenger	Ukjent		645	703	602	491	343	323	413	396	580	602	703
+Dagpenger permittering	I alt		3892	3543	2871	2529	2328	2220	1370	1519	2173	3160	3168
+Dagpenger permittering	03 Oslo - Oslove		295	217	217	178	209	196	128	167	220	266	233
+Dagpenger permittering	11 Rogaland		196	174	157	156	227	206	152	103	135	195	141
+Dagpenger permittering	15 Møre og Romsdal		159	214	108	155	112	113	103	106	69	111	215
+Dagpenger permittering	18 Nordland - Nordlánnda		174	248	261	101	174	125	61	51	70	125	127
+Dagpenger permittering	31 Østfold		146	125	136	71	61	74	42	64	118	102	87
+Dagpenger permittering	32 Akershus		341	274	284	190	178	157	106	144	180	216	270
+Dagpenger permittering	33 Buskerud		205	98	116	70	36	44	44	54	104	115	134
+Dagpenger permittering	34 Innlandet		203	156	102	97	57	80	36	50	73	130	168
+Dagpenger permittering	39 Vestfold		170	116	67	64	40	59	30	55	74	107	125
+Dagpenger permittering	40 Telemark		102	77	35	40	23	30	14	31	66	55	75
+Dagpenger permittering	42 Agder		180	129	82	70	78	52	42	68	77	86	73
+Dagpenger permittering	46 Vestland		338	334	220	186	134	205	193	119	196	251	255
+Dagpenger permittering	50 Trøndelag - Trööndelage		353	269	306	199	122	99	82	113	135	285	279
+Dagpenger permittering	55 Troms - Romsa - Tromssa		84	150	104	129	78	62	19	34	53	62	68
+Dagpenger permittering	56 Finnmark - Finnmárku - Finmarkku		652	565	388	604	647	567	177	214	334	808	640
+Dagpenger permittering	Ukjent		294	397	288	219	152	151	141	146	269	246	278
+Ordinære dagpenger	I alt		12193	8913	9732	8272	7849	9593	9750	11782	11388	10708	11019
+Ordinære dagpenger	03 Oslo - Oslove		1895	1391	1645	1423	1406	1794	1686	1855	1926	1828	1728
+Ordinære dagpenger	11 Rogaland		942	693	736	589	619	715	760	881	929	797	834
+Ordinære dagpenger	15 Møre og Romsdal		542	364	375	326	294	388	460	473	492	381	446
+Ordinære dagpenger	18 Nordland - Nordlánnda		425	311	358	305	258	307	327	422	381	397	362
+Ordinære dagpenger	31 Østfold		745	524	532	459	466	596	594	703	692	604	701
+Ordinære dagpenger	32 Akershus		1585	1217	1338	1165	1147	1408	1333	1557	1523	1461	1468
+Ordinære dagpenger	33 Buskerud		588	411	459	413	381	513	479	638	558	531	498
+Ordinære dagpenger	34 Innlandet		680	487	557	535	458	478	462	710	580	650	682
+Ordinære dagpenger	39 Vestfold		604	422	427	408	340	472	448	598	531	486	497
+Ordinære dagpenger	40 Telemark		398	261	285	204	205	260	273	370	375	320	307
+Ordinære dagpenger	42 Agder		618	436	580	410	517	485	557	695	595	541	550
+Ordinære dagpenger	46 Vestland		1203	898	835	677	655	881	903	1143	1120	1019	1004
+Ordinære dagpenger	50 Trøndelag - Trööndelage		1023	759	771	654	599	759	851	1059	954	942	1095
+Ordinære dagpenger	55 Troms - Romsa - Tromssa		280	204	265	246	192	218	232	268	260	234	232
+Ordinære dagpenger	56 Finnmark - Finnmárku - Finmarkku		314	229	255	186	121	147	113	160	161	161	190
+Ordinære dagpenger	Ukjent		351	306	314	272	191	172	272	250	311	356	425

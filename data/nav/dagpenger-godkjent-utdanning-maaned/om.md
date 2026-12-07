@@ -1,14 +1,14 @@
 # Dagpengemottakere med godkjent utdanning, måned (A365)
 
 Kilde: Nav, https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/stonader-til-arbeidssokere
-Lagt inn: 2026-11-09
+Lagt inn: 2026-12-07
 
 ## Maksimal varighet
 
 - Kilde: NAV
 - Dagpengemottakere med godkjent utdanning. Måned
 - Maksimal varighet
-- 202610
+- 202611
 - Slutttidspunkt utdanning i opplæringsplan, ny ordning
 - Sluttidspunkt dagpenger
 - Antall godkjent utdanning

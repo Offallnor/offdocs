@@ -1,55 +1,62 @@
 # Kilde: Nav
 # Tabell: Tiltaksdeltakere på opplæring, demografi, tidsserie måned (TILT130)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/tiltaksdeltakere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Tiltak og utdanning
 # TILT130 Tiltaksdeltakere på opplæring. Demografi. Tidsserie måned
-gruppe	rad		Tiltak og utdanning									Rapport oppdatert: 02.11.2026
+gruppe	rad		Tiltak og utdanning									Rapport oppdatert: 02.12.2026
+gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+Januar 2026 - November 2026	I alt amo enkeltplass	2844	2709	2960	3105	3275	3317	2024	1444	2499	3155	3351	3447
+Januar 2026 - November 2026	Grunnskolenivå	1105	1053	1159	1199	1293	1312	851	581	958	1156	1271	1325
+Januar 2026 - November 2026	Videregående skolenivå	661	576	643	666	760	730	540	387	604	734	812	819
+Januar 2026 - November 2026	Universitets- og høgskolenivå, kort inntil 4 år	374	303	342	362	421	423	249	208	340	442	510	513
+Januar 2026 - November 2026	Universitets- og høgskolenivå, lang over 4 år	258	204	221	219	304	311	154	136	230	300	372	385
+Januar 2026 - November 2026	Uoppgitt eller ingen fullført utdanning	446	573	595	659	497	541	230	132	367	523	386	405
 gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-Januar 2026 - Oktober 2026	I alt amo enkeltplass	2784	2709	2960	3105	3275	3317	2024	1444	2499	3155	3351
-Januar 2026 - Oktober 2026	Grunnskolenivå	1083	1053	1159	1199	1293	1312	851	581	958	1156	1271
-Januar 2026 - Oktober 2026	Videregående skolenivå	645	576	643	666	760	730	540	387	604	734	812
-Januar 2026 - Oktober 2026	Universitets- og høgskolenivå, kort inntil 4 år	360	303	342	362	421	423	249	208	340	442	510
-Januar 2026 - Oktober 2026	Universitets- og høgskolenivå, lang over 4 år	245	204	221	219	304	311	154	136	230	300	372
-Januar 2026 - Oktober 2026	Uoppgitt eller ingen fullført utdanning	450	573	595	659	497	541	230	132	367	523	386
 	I alt amo enkeltplass, forsøk	*	*	*	*	*	*	*	*	*	*	*
 	Grunnskolenivå	*	*	*	*	*	*	*	*	*	*	*
 	Universitets- og høgskolenivå, kort inntil 4 år	*	*	*	*	*	*	*	*	*	*	*
-	I alt amo kurs	4315	3919	4154	4351	4476	4357	3523	3011	4394	5396	5565
-	Grunnskolenivå	1224	1044	1126	1124	1281	1248	1003	849	1254	1592	1715
-	Videregående skolenivå	780	663	710	733	818	797	600	560	809	991	1123
-	Universitets- og høgskolenivå, kort inntil 4 år	676	529	577	597	735	709	558	537	727	834	953
-	Universitets- og høgskolenivå, lang over 4 år	686	535	524	558	711	687	587	565	743	891	1055
-	Uoppgitt eller ingen fullført utdanning	949	1148	1217	1339	931	916	775	500	861	1088	719
-	I alt høyere utdanning	4798	5058	5086	5098	5069	5019	4191	3344	4692	5150	5272
-	Grunnskolenivå	770	866	864	866	741	740	637	513	790	899	785
-	Videregående skolenivå	2537	2694	2698	2691	2663	2628	2236	1833	2499	2701	2730
-	Universitets- og høgskolenivå, kort inntil 4 år	1294	1294	1318	1331	1462	1453	1152	874	1204	1329	1519
-	Universitets- og høgskolenivå, lang over 4 år	181	188	188	192	188	182	152	113	183	203	221
-	Uoppgitt eller ingen fullført utdanning	16	16	18	18	15	16	14	11	16	18	17
-	I alt høyere utdanning, forsøk	14	19	19	19	19	17	13	8	9	6	6
-	Videregående skolenivå	9	13	13	13	12	12	9	5	6	4	4
-	Universitets- og høgskolenivå, kort inntil 4 år	*	5	5	5	6	4	*	*	*	*	*
-	Universitets- og høgskolenivå, lang over 4 år	*	*	*	*	*	*	*	*	*	*	*
-	I alt opplæringstiltak av lengre varighet, forsøk	53	50	50	67	68	68	52	52	55	37	35
-	Grunnskolenivå	30	26	27	37	40	40	30	29	33	22	20
-	Videregående skolenivå	11	11	11	14	14	14	9	10	10	6	6
-	Universitets- og høgskolenivå, kort inntil 4 år	7	5	5	8	9	9	8	8	8	6	6
-	Universitets- og høgskolenivå, lang over 4 år	*	*	*	*	*	*	*	*	*	*	*
-	Uoppgitt eller ingen fullført utdanning	4	7	6	7	*	*	*	*	*	*	*
-	I alt vgs/yrkesfaglig utdanning	671	757	773	747	747	759	403	286	643	800	793
-	Grunnskolenivå	330	376	378	368	369	367	223	159	301	374	380
-	Videregående skolenivå	182	192	200	191	196	208	90	60	204	236	243
-	Universitets- og høgskolenivå, kort inntil 4 år	89	105	109	107	112	113	52	40	73	87	88
-	Universitets- og høgskolenivå, lang over 4 år	30	26	27	25	33	33	18	13	32	43	45
-	Uoppgitt eller ingen fullført utdanning	41	58	59	56	37	38	20	14	33	60	37
-	I alt vgs/yrkesfaglig utdanning enkeltplass	3898	4296	4363	4410	4405	4358	3116	2408	3316	4051	4255
-	Grunnskolenivå	2173	2396	2428	2475	2471	2451	1752	1361	1815	2224	2356
-	Videregående skolenivå	1209	1339	1354	1347	1380	1354	969	749	1059	1232	1305
-	Universitets- og høgskolenivå, kort inntil 4 år	324	337	339	344	349	348	264	201	292	377	390
-	Universitets- og høgskolenivå, lang over 4 år	89	90	96	94	98	99	61	53	78	104	113
-	Uoppgitt eller ingen fullført utdanning	103	134	146	150	107	106	70	44	72	114	91
-	I alt vgs/yrkesfaglig utdanning enkeltplass, forsøk	15	27	23	21	20	18	12	8	7	6	5
-	Grunnskolenivå	5	7	5	5	5	5	5	5	5	5	*
-	Videregående skolenivå	7	15	13	12	12	11	5	*	*	*	*
-	Universitets- og høgskolenivå, kort inntil 4 år	*	5	5	4	*	*	*	*	*	*	*
+gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+	I alt amo kurs	4445	3919	4154	4351	4476	4357	3523	3011	4394	5396	5565	5753
+	Grunnskolenivå	1270	1044	1126	1124	1281	1248	1003	849	1254	1592	1715	1736
+	Videregående skolenivå	812	663	710	733	818	797	600	560	809	991	1123	1133
+	Universitets- og høgskolenivå, kort inntil 4 år	708	529	577	597	735	709	558	537	727	834	953	1030
+	Universitets- og høgskolenivå, lang over 4 år	722	535	524	558	711	687	587	565	743	891	1055	1082
+	Uoppgitt eller ingen fullført utdanning	933	1148	1217	1339	931	916	775	500	861	1088	719	772
+gruppe	rad	Gjennomsnitt hittil i år	November
+	I alt fagskole (høyere yrkesfaglig utdanning)	*	4
+	Grunnskolenivå	*	*
+	Videregående skolenivå	*	*
+gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+	I alt høyere utdanning	4845	5058	5086	5098	5069	5019	4191	3344	4692	5150	5272	5317
+	Grunnskolenivå	772	866	864	866	741	740	637	513	790	899	785	796
+	Videregående skolenivå	2557	2694	2698	2691	2663	2628	2236	1833	2499	2701	2730	2749
+	Universitets- og høgskolenivå, kort inntil 4 år	1315	1294	1318	1331	1462	1453	1152	874	1204	1329	1519	1531
+	Universitets- og høgskolenivå, lang over 4 år	185	188	188	192	188	182	152	113	183	203	221	224
+	Uoppgitt eller ingen fullført utdanning	16	16	18	18	15	16	14	11	16	18	17	17
+	I alt høyere utdanning, forsøk	13	19	19	19	19	17	13	8	9	6	6	6
+	Videregående skolenivå	9	13	13	13	12	12	9	5	6	4	4	4
+	Universitets- og høgskolenivå, kort inntil 4 år	*	5	5	5	6	4	*	*	*	*	*	*
+	Universitets- og høgskolenivå, lang over 4 år	*	*	*	*	*	*	*	*	*	*	*	*
+	I alt opplæringstiltak av lengre varighet, forsøk	52	50	50	67	68	68	52	52	55	37	35	34
+	Grunnskolenivå	29	26	27	37	40	40	30	29	33	22	20	19
+	Videregående skolenivå	10	11	11	14	14	14	9	10	10	6	6	6
+	Universitets- og høgskolenivå, kort inntil 4 år	7	5	5	8	9	9	8	8	8	6	6	6
+	Universitets- og høgskolenivå, lang over 4 år	*	*	*	*	*	*	*	*	*	*	*	*
+	Uoppgitt eller ingen fullført utdanning	*	7	6	7	*	*	*	*	*	*	*	*
+	I alt vgs/yrkesfaglig utdanning	684	757	773	747	747	759	403	286	643	800	793	819
+	Grunnskolenivå	336	376	378	368	369	367	223	159	301	374	380	399
+	Videregående skolenivå	188	192	200	191	196	208	90	60	204	236	243	243
+	Universitets- og høgskolenivå, kort inntil 4 år	89	105	109	107	112	113	52	40	73	87	88	91
+	Universitets- og høgskolenivå, lang over 4 år	31	26	27	25	33	33	18	13	32	43	45	46
+	Uoppgitt eller ingen fullført utdanning	41	58	59	56	37	38	20	14	33	60	37	40
+	I alt vgs/yrkesfaglig utdanning enkeltplass	3935	4296	4363	4410	4405	4358	3116	2408	3316	4051	4255	4312
+	Grunnskolenivå	2193	2396	2428	2475	2471	2451	1752	1361	1815	2224	2356	2393
+	Videregående skolenivå	1218	1339	1354	1347	1380	1354	969	749	1059	1232	1305	1313
+	Universitets- og høgskolenivå, kort inntil 4 år	330	337	339	344	349	348	264	201	292	377	390	393
+	Universitets- og høgskolenivå, lang over 4 år	91	90	96	94	98	99	61	53	78	104	113	117
+	Uoppgitt eller ingen fullført utdanning	103	134	146	150	107	106	70	44	72	114	91	96
+	I alt vgs/yrkesfaglig utdanning enkeltplass, forsøk	14	27	23	21	20	18	12	8	7	6	5	4
+	Grunnskolenivå	5	7	5	5	5	5	5	5	5	5	*	*
+	Videregående skolenivå	7	15	13	12	12	11	5	*	*	*	*	*
+	Universitets- og høgskolenivå, kort inntil 4 år	*	5	5	4	*	*	*	*	*	*	*	*

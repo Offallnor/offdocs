@@ -1,20 +1,26 @@
 # Kilde: Nav
 # Tabell: Tiltaksdeltakere på tilrettelagt arbeid, demografi, tidsserie måned (TILT170)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/tiltaksdeltakere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Tiltak og fødeland innvandrere
 # TILT170 Tiltaksdeltakere på tilrettelagt arbeid. Demografi. Tidsserie måned
-gruppe	rad		Tiltak og fødeland innvandrere									Rapport oppdatert: 02.11.2026
-gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-Januar 2026 - Oktober 2026	I alt varig tilrettelagt arbeid i ordinær virksomhet	4351	4257	4288	4275	4310	4312	4368	4370	4399	4482	4447
-Januar 2026 - Oktober 2026	Afrika	73	72	73	74	74	73	71	71	70	75	74
-Januar 2026 - Oktober 2026	Asia	196	190	194	192	190	189	195	195	198	208	205
-Januar 2026 - Oktober 2026	Europa	3922	3836	3861	3852	3887	3892	3937	3939	3972	4036	4008
-Januar 2026 - Oktober 2026	Nord-Amerika, SørAmerika og Oceania	160	159	160	157	158	157	164	165	159	163	160
-Januar 2026 - Oktober 2026	Ukjent	*	*	*	*	*	*	*	*	*	*	*
-	I alt varig tilrettelagt arbeid i skjermet virksomhet	10058	10002	10012	10029	10039	10078	10093	10042	10080	10088	10115
-	Afrika	240	231	232	238	237	241	243	240	243	249	250
-	Asia	623	605	605	614	615	624	629	626	630	640	639
-	Europa	8868	8846	8850	8853	8864	8887	8894	8849	8876	8868	8892
-	Nord-Amerika, SørAmerika og Oceania	327	320	325	324	323	326	327	327	331	331	333
-	Ukjent	*	*	*	*	*	*	*	*	*	*	*
+gruppe	rad		Tiltak og fødeland innvandrere									Rapport oppdatert: 02.12.2026
+gruppe	rad	Gjennomsnitt hittil i år	November
+Januar 2026 - November 2026	I alt tilrettelagt arbeid i ordinær virksomhet	*	22
+Januar 2026 - November 2026	Afrika	*	*
+Januar 2026 - November 2026	Asia	*	*
+Januar 2026 - November 2026	Europa	*	16
+Januar 2026 - November 2026	Nord-Amerika, SørAmerika og Oceania	*	*
+gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+	I alt varig tilrettelagt arbeid i ordinær virksomhet	4356	4257	4288	4275	4310	4312	4368	4370	4399	4482	4447	4412
+	Afrika	73	72	73	74	74	73	71	71	70	75	74	72
+	Asia	196	190	194	192	190	189	195	195	198	208	205	203
+	Europa	3927	3836	3861	3852	3887	3892	3937	3939	3972	4036	4008	3978
+	Nord-Amerika, SørAmerika og Oceania	160	159	160	157	158	157	164	165	159	163	160	159
+	Ukjent	*	*	*	*	*	*	*	*	*	*	*	*
+	I alt varig tilrettelagt arbeid i skjermet virksomhet	10063	10002	10012	10029	10039	10078	10093	10042	10080	10088	10115	10120
+	Afrika	242	231	232	238	237	241	243	240	243	249	250	255
+	Asia	624	605	605	614	615	624	629	626	630	640	639	637
+	Europa	8870	8846	8850	8853	8864	8887	8894	8849	8876	8868	8892	8891
+	Nord-Amerika, SørAmerika og Oceania	328	320	325	324	323	326	327	327	331	331	333	336
+	Ukjent	*	*	*	*	*	*	*	*	*	*	*	*

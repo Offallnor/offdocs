@@ -1,11 +1,11 @@
 # Kilde: Nav
 # Tabell: Tiltaksdeltakere på avklaring, demografi, tidsserie måned (TILT150)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/tiltaksdeltakere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Tiltak og innvandrer status
 # TILT150 Tiltaksdeltakere på avklaring. Demografi. Tidsserie måned
-gruppe	rad		Tiltak og innvandrer status									Rapport oppdatert: 02.11.2026
-gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-Januar 2026 - Oktober 2026	I alt avklaring	3928	3567	3696	3792	4044	4071	3837	3177	4135	4397	4568
-Januar 2026 - Oktober 2026	Ikke innvandrer	2672	2441	2527	2638	2836	2797	2586	2048	2748	2999	3095
-Januar 2026 - Oktober 2026	Innvandrer	1257	1126	1169	1154	1208	1274	1251	1129	1387	1398	1473
+gruppe	rad		Tiltak og innvandrer status									Rapport oppdatert: 02.12.2026
+gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+Januar 2026 - November 2026	I alt avklaring	3984	3567	3696	3792	4044	4071	3837	3177	4135	4397	4568	4541
+Januar 2026 - November 2026	Ikke innvandrer	2702	2441	2527	2638	2836	2797	2586	2048	2748	2999	3095	3003
+Januar 2026 - November 2026	Innvandrer	1282	1126	1169	1154	1208	1274	1251	1129	1387	1398	1473	1538

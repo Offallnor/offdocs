@@ -1,77 +1,77 @@
 # Kilde: Nav
 # Tabell: Mottakere av dagpenger etter fylke og kommune, tidsserie måned (ARBS052)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/stonader-til-arbeidssokere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Fylke arbeidsmarkedsstatus
 # Mottakere av dagpenger. Fylke og kommune. Tidsserie, måned
 # Fylke arbeidsmarkedsstatus
-# Januar - oktober 2026
-gruppe	rad	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-Helt ledige	I alt	31468	31859	31043	29829	28517	28134	31675	29180	27272	27267
-Helt ledige	03 Oslo - Oslove	5909	5997	5678	5476	5377	5428	6243	5726	5282	5367
-Helt ledige	11 Rogaland	2390	2388	2363	2336	2252	2232	2496	2306	2144	2136
-Helt ledige	15 Møre og Romsdal	1170	1188	1198	1140	1095	1076	1251	1107	979	958
-Helt ledige	18 Nordland - Nordlánnda	807	784	804	787	731	700	761	723	666	664
-Helt ledige	31 Østfold	2199	2152	2121	2031	1933	1906	2119	1965	1878	1842
-Helt ledige	32 Akershus	5070	5112	4935	4819	4670	4668	5261	4846	4652	4585
-Helt ledige	33 Buskerud	1675	1677	1722	1554	1432	1418	1595	1474	1422	1381
-Helt ledige	34 Innlandet	1644	1654	1566	1531	1413	1369	1549	1415	1296	1290
-Helt ledige	39 Vestfold	1492	1547	1512	1379	1323	1338	1438	1314	1262	1268
-Helt ledige	40 Telemark	898	938	879	878	813	771	877	809	766	775
-Helt ledige	42 Agder	1485	1535	1493	1405	1281	1257	1433	1310	1244	1241
-Helt ledige	46 Vestland	2872	2888	2810	2723	2559	2486	2811	2549	2311	2372
-Helt ledige	50 Trøndelag - Trööndelage	2273	2352	2330	2191	2096	2006	2304	2163	2066	2126
-Helt ledige	55 Troms - Romsa - Tromssa	446	468	445	461	496	475	537	495	416	402
-Helt ledige	56 Finnmark - Finnmárku - Finmarkku	335	323	358	372	347	358	382	365	321	308
-Helt ledige	Ukjent	803	856	829	746	699	646	618	613	567	552
-Delvis ledige	I alt	9930	11254	11409	11392	11505	11065	7663	8466	9655	9840
-Delvis ledige	03 Oslo - Oslove	1577	1704	1796	1831	1894	1844	1187	1450	1688	1727
-Delvis ledige	11 Rogaland	683	789	776	748	807	790	590	658	760	782
-Delvis ledige	15 Møre og Romsdal	401	488	467	437	471	469	296	360	454	409
-Delvis ledige	18 Nordland - Nordlánnda	289	377	397	374	414	378	254	252	247	256
-Delvis ledige	31 Østfold	672	751	736	730	738	719	534	587	639	649
-Delvis ledige	32 Akershus	1391	1534	1605	1560	1558	1475	1055	1192	1318	1325
-Delvis ledige	33 Buskerud	535	600	610	624	621	546	365	402	444	475
-Delvis ledige	34 Innlandet	618	695	718	696	715	698	485	492	544	548
-Delvis ledige	39 Vestfold	511	588	584	586	602	563	397	448	513	511
-Delvis ledige	40 Telemark	348	393	394	386	405	384	280	304	352	325
-Delvis ledige	42 Agder	519	639	628	651	629	616	471	456	528	559
-Delvis ledige	46 Vestland	999	1074	1100	1119	1071	1012	684	748	886	904
-Delvis ledige	50 Trøndelag - Trööndelage	883	1067	1040	1074	1012	939	671	708	829	849
-Delvis ledige	55 Troms - Romsa - Tromssa	179	185	209	199	210	259	148	163	192	210
-Delvis ledige	56 Finnmark - Finnmárku - Finmarkku	146	167	157	157	158	170	124	108	115	126
-Delvis ledige	Ukjent	179	203	192	220	200	203	122	138	146	185
-Arbeidssøkere på tiltak	I alt	3948	4293	4351	4520	4374	3971	3476	4096	4467	4722
-Arbeidssøkere på tiltak	03 Oslo - Oslove	723	714	752	780	688	709	587	684	794	801
-Arbeidssøkere på tiltak	11 Rogaland	265	270	308	310	294	277	261	281	316	333
-Arbeidssøkere på tiltak	15 Møre og Romsdal	127	131	131	137	138	146	129	166	184	177
-Arbeidssøkere på tiltak	18 Nordland - Nordlánnda	122	146	131	144	126	100	88	85	101	119
-Arbeidssøkere på tiltak	31 Østfold	233	298	280	319	302	268	235	304	291	301
-Arbeidssøkere på tiltak	32 Akershus	529	609	590	653	657	610	531	693	714	791
-Arbeidssøkere på tiltak	33 Buskerud	261	283	266	263	291	267	246	286	287	308
-Arbeidssøkere på tiltak	34 Innlandet	224	237	245	234	261	223	177	205	242	260
-Arbeidssøkere på tiltak	39 Vestfold	268	305	306	305	294	248	237	266	285	297
-Arbeidssøkere på tiltak	40 Telemark	166	175	189	174	163	145	121	123	132	159
-Arbeidssøkere på tiltak	42 Agder	330	338	324	330	311	284	271	276	281	302
-Arbeidssøkere på tiltak	46 Vestland	261	329	352	369	370	292	244	353	417	441
-Arbeidssøkere på tiltak	50 Trøndelag - Trööndelage	277	289	301	317	291	252	218	234	267	269
-Arbeidssøkere på tiltak	55 Troms - Romsa - Tromssa	110	112	119	125	136	103	86	85	98	108
-Arbeidssøkere på tiltak	56 Finnmark - Finnmárku - Finmarkku	32	34	25	28	27	22	19	21	28	33
-Arbeidssøkere på tiltak	Ukjent	20	23	32	32	25	25	26	34	30	23
-Andre	I alt	4369	4565	4607	4695	4588	4594	4446	4357	4449	4463
-Andre	03 Oslo - Oslove	600	597	587	609	613	610	581	580	588	586
-Andre	11 Rogaland	202	215	215	239	230	227	218	220	215	240
-Andre	15 Møre og Romsdal	164	177	176	167	164	165	163	163	173	177
-Andre	18 Nordland - Nordlánnda	81	88	93	98	101	100	106	104	106	110
-Andre	31 Østfold	305	313	305	309	318	302	300	295	322	320
-Andre	32 Akershus	686	735	739	746	744	734	742	743	770	755
-Andre	33 Buskerud	262	274	267	282	273	278	267	253	256	256
-Andre	34 Innlandet	215	216	211	224	218	226	218	194	211	210
-Andre	39 Vestfold	241	246	257	253	236	240	233	223	227	238
-Andre	40 Telemark	101	103	108	97	94	90	82	91	84	88
-Andre	42 Agder	172	171	175	190	198	204	182	189	205	199
-Andre	46 Vestland	269	295	288	289	279	280	273	270	274	278
-Andre	50 Trøndelag - Trööndelage	376	405	427	437	432	439	421	403	415	425
-Andre	55 Troms - Romsa - Tromssa	64	69	71	63	66	73	68	66	69	69
-Andre	56 Finnmark - Finnmárku - Finmarkku	24	29	32	33	36	28	27	30	32	35
-Andre	Ukjent	607	632	656	659	586	598	565	533	502	477
+# Januar - november 2026
+gruppe	rad	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+Helt ledige	I alt	31468	31859	31043	29829	28517	28129	31665	29172	27275	27266	27598
+Helt ledige	03 Oslo - Oslove	5909	5997	5678	5476	5377	5428	6240	5723	5283	5367	5344
+Helt ledige	11 Rogaland	2390	2388	2363	2336	2252	2232	2496	2305	2144	2136	2219
+Helt ledige	15 Møre og Romsdal	1170	1188	1198	1140	1095	1075	1251	1106	979	958	986
+Helt ledige	18 Nordland - Nordlánnda	807	784	804	787	731	700	761	723	666	664	703
+Helt ledige	31 Østfold	2199	2152	2121	2031	1933	1906	2119	1965	1878	1842	1876
+Helt ledige	32 Akershus	5070	5112	4935	4819	4670	4668	5260	4844	4653	4585	4576
+Helt ledige	33 Buskerud	1675	1677	1722	1554	1432	1418	1594	1474	1422	1381	1407
+Helt ledige	34 Innlandet	1644	1654	1566	1531	1413	1369	1549	1415	1296	1290	1326
+Helt ledige	39 Vestfold	1492	1547	1512	1379	1323	1337	1436	1313	1263	1267	1262
+Helt ledige	40 Telemark	898	938	879	878	813	771	877	809	766	775	758
+Helt ledige	42 Agder	1485	1535	1493	1405	1281	1256	1432	1310	1244	1241	1235
+Helt ledige	46 Vestland	2872	2888	2810	2723	2559	2486	2810	2549	2311	2372	2460
+Helt ledige	50 Trøndelag - Trööndelage	2273	2352	2330	2191	2096	2005	2304	2163	2066	2126	2136
+Helt ledige	55 Troms - Romsa - Tromssa	446	468	445	461	496	474	536	495	416	402	415
+Helt ledige	56 Finnmark - Finnmárku - Finmarkku	335	323	358	372	347	358	382	365	321	308	318
+Helt ledige	Ukjent	803	856	829	746	699	646	618	613	567	552	577
+Delvis ledige	I alt	9930	11254	11409	11392	11506	11050	7662	8458	9654	9839	10131
+Delvis ledige	03 Oslo - Oslove	1577	1704	1796	1831	1894	1841	1187	1448	1688	1726	1816
+Delvis ledige	11 Rogaland	683	789	776	748	807	789	590	657	760	781	819
+Delvis ledige	15 Møre og Romsdal	401	488	467	437	471	468	296	360	454	409	386
+Delvis ledige	18 Nordland - Nordlánnda	289	377	397	374	414	378	254	252	247	257	274
+Delvis ledige	31 Østfold	672	751	736	730	738	718	534	586	639	649	653
+Delvis ledige	32 Akershus	1391	1534	1605	1560	1559	1473	1054	1190	1318	1324	1362
+Delvis ledige	33 Buskerud	535	600	610	624	621	545	365	401	445	475	491
+Delvis ledige	34 Innlandet	618	695	718	696	715	697	485	492	544	548	573
+Delvis ledige	39 Vestfold	511	588	584	586	602	562	397	447	513	511	538
+Delvis ledige	40 Telemark	348	393	394	386	405	382	280	304	352	325	372
+Delvis ledige	42 Agder	519	639	628	651	629	615	471	456	527	559	574
+Delvis ledige	46 Vestland	999	1074	1100	1119	1071	1011	684	748	886	904	921
+Delvis ledige	50 Trøndelag - Trööndelage	883	1067	1040	1074	1012	939	671	708	828	850	855
+Delvis ledige	55 Troms - Romsa - Tromssa	179	185	209	199	210	259	148	163	192	210	211
+Delvis ledige	56 Finnmark - Finnmárku - Finmarkku	146	167	157	157	158	170	124	108	115	126	133
+Delvis ledige	Ukjent	179	203	192	220	200	203	122	138	146	185	153
+Arbeidssøkere på tiltak	I alt	3948	4293	4351	4520	4374	3970	3475	4096	4467	4722	4776
+Arbeidssøkere på tiltak	03 Oslo - Oslove	723	714	752	780	688	709	587	684	794	801	874
+Arbeidssøkere på tiltak	11 Rogaland	265	270	308	310	294	276	260	281	316	333	326
+Arbeidssøkere på tiltak	15 Møre og Romsdal	127	131	131	137	138	146	129	166	184	177	180
+Arbeidssøkere på tiltak	18 Nordland - Nordlánnda	122	146	131	144	126	100	88	85	101	119	118
+Arbeidssøkere på tiltak	31 Østfold	233	298	280	319	302	268	235	304	291	301	269
+Arbeidssøkere på tiltak	32 Akershus	529	609	590	653	657	610	531	693	714	791	789
+Arbeidssøkere på tiltak	33 Buskerud	261	283	266	263	291	267	246	286	287	308	305
+Arbeidssøkere på tiltak	34 Innlandet	224	237	245	234	261	223	177	205	242	260	250
+Arbeidssøkere på tiltak	39 Vestfold	268	305	306	305	294	248	237	266	285	297	314
+Arbeidssøkere på tiltak	40 Telemark	166	175	189	174	163	145	121	123	132	159	158
+Arbeidssøkere på tiltak	42 Agder	330	338	324	330	311	284	271	276	281	302	312
+Arbeidssøkere på tiltak	46 Vestland	261	329	352	369	370	292	244	353	417	441	438
+Arbeidssøkere på tiltak	50 Trøndelag - Trööndelage	277	289	301	317	291	252	218	234	267	269	283
+Arbeidssøkere på tiltak	55 Troms - Romsa - Tromssa	110	112	119	125	136	103	86	85	98	108	105
+Arbeidssøkere på tiltak	56 Finnmark - Finnmárku - Finmarkku	32	34	25	28	27	22	19	21	28	33	33
+Arbeidssøkere på tiltak	Ukjent	20	23	32	32	25	25	26	34	30	23	22
+Andre	I alt	4369	4565	4607	4695	4588	4590	4445	4357	4446	4454	4563
+Andre	03 Oslo - Oslove	600	597	587	609	613	610	581	580	586	583	598
+Andre	11 Rogaland	202	215	215	239	230	227	218	220	215	238	235
+Andre	15 Møre og Romsdal	164	177	176	167	164	165	163	163	173	177	188
+Andre	18 Nordland - Nordlánnda	81	88	93	98	101	100	106	104	106	110	108
+Andre	31 Østfold	305	313	305	309	318	301	300	295	322	320	333
+Andre	32 Akershus	686	735	739	746	744	734	741	743	770	755	780
+Andre	33 Buskerud	262	274	267	282	273	278	267	253	256	256	260
+Andre	34 Innlandet	215	216	211	224	218	226	218	194	211	210	212
+Andre	39 Vestfold	241	246	257	253	236	238	233	223	226	236	237
+Andre	40 Telemark	101	103	108	97	94	90	82	91	84	88	94
+Andre	42 Agder	172	171	175	190	198	204	182	189	205	197	190
+Andre	46 Vestland	269	295	288	289	279	280	273	270	274	278	285
+Andre	50 Trøndelag - Trööndelage	376	405	427	437	432	438	421	403	415	425	452
+Andre	55 Troms - Romsa - Tromssa	64	69	71	63	66	73	68	66	69	69	73
+Andre	56 Finnmark - Finnmárku - Finmarkku	24	29	32	33	36	28	27	30	32	35	33
+Andre	Ukjent	607	632	656	659	586	598	565	533	502	477	485

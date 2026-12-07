@@ -1,25 +1,25 @@
 # Kilde: Nav
 # Tabell: Helt ledige etter yrke, tidsserie måned (HL075)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/helt-ledige
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Yrkesgruppe. Andel
 # Helt ledige. Yrke. Tidsserie måned
 # Yrkesgruppe. Andel
-# Januar - oktober 2026
-rad	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-I alt	2.3	2.2	2.2	2.1	1.9	1.9	2.1	2.1	2	2
-Ledere	2.9	2.8	2.7	2.6	2.6	2.6	2.9	2.7	2.7	2.7
-Ingeniør- og ikt-fag	1.5	1.5	1.5	1.5	1.4	1.4	1.6	1.5	1.5	1.5
-Undervisning	1	0.9	0.9	0.9	0.9	1	1.5	1.4	1	0.9
-Akademiske yrker	0.9	0.9	0.9	0.8	0.8	0.8	0.9	0.9	0.8	0.8
-Helse, pleie og omsorg	0.9	0.9	0.9	0.9	0.8	0.8	0.9	1	0.9	0.9
-Barne- og ungdomsarbeid	2.2	2.1	2	2	1.9	2.2	3	2.9	2.3	2.1
-Meglere og konsulenter	1.5	1.5	1.4	1.5	1.4	1.4	1.6	1.5	1.5	1.4
-Kontorarbeid	2.6	2.5	2.5	2.3	2.2	2.2	2.3	2.4	2.3	2.3
-Butikk- og salgsarbeid	2.1	2	2	2	1.9	1.9	2	2	2	1.9
-Jordbruk, skogbruk og fiske	*	*	*	*	*	*	*	*	*	*
-Bygg og anlegg	3.6	3.5	3.5	3	2.6	2.3	2.5	2.4	2.3	2.3
-Industriarbeid	2.7	2.6	2.6	2.4	2.3	2.1	2.4	2.3	2.1	2.1
-Reiseliv og transport	3.4	3.3	3.2	3.1	2.8	2.7	2.9	2.9	2.9	3
-Serviceyrker og annet arbeid	3	2.8	2.7	2.6	2.5	2.4	2.6	2.5	2.4	2.5
-Ingen yrkesbakgrunn eller uoppgitt	*	*	*	*	*	*	*	*	*	*
+# Januar - november 2026
+rad	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+I alt	2.3	2.2	2.2	2.1	1.9	1.9	2.1	2.1	2	2	2
+Ledere	2.9	2.8	2.7	2.6	2.6	2.6	2.9	2.7	2.7	2.7	2.6
+Ingeniør- og ikt-fag	1.5	1.5	1.5	1.5	1.4	1.4	1.6	1.5	1.5	1.5	1.5
+Undervisning	1	0.9	0.9	0.9	0.9	1	1.5	1.4	1	0.9	0.9
+Akademiske yrker	0.9	0.9	0.9	0.8	0.8	0.8	0.9	0.9	0.8	0.8	0.8
+Helse, pleie og omsorg	0.9	0.9	0.9	0.9	0.8	0.8	0.9	1	0.9	0.9	0.9
+Barne- og ungdomsarbeid	2.2	2.1	2	2	1.9	2.2	3	2.9	2.3	2.1	1.9
+Meglere og konsulenter	1.5	1.5	1.4	1.5	1.4	1.4	1.6	1.5	1.5	1.4	1.5
+Kontorarbeid	2.6	2.5	2.5	2.3	2.2	2.2	2.3	2.4	2.3	2.3	2.2
+Butikk- og salgsarbeid	2.1	2	2	2	1.9	1.9	2	2	2	1.9	1.9
+Jordbruk, skogbruk og fiske	*	*	*	*	*	*	*	*	*	*	*
+Bygg og anlegg	3.6	3.5	3.5	3	2.6	2.3	2.5	2.4	2.3	2.3	2.5
+Industriarbeid	2.7	2.6	2.6	2.4	2.3	2.1	2.4	2.3	2.1	2.1	2.2
+Reiseliv og transport	3.4	3.3	3.2	3.1	2.8	2.7	2.9	2.9	2.9	3	3
+Serviceyrker og annet arbeid	3	2.8	2.7	2.6	2.5	2.4	2.6	2.5	2.4	2.5	2.5
+Ingen yrkesbakgrunn eller uoppgitt	*	*	*	*	*	*	*	*	*	*	*

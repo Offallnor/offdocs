@@ -1,20 +1,20 @@
 # Kilde: Nav
 # Tabell: Tiltaksdeltakere på jobbskaping, egenetablering og tilrettelegging, demografi, tidsserie måned (TILT180)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/tiltaksdeltakere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Arbeidsmarkedsstatus og tiltak
 # TILT180 Tiltaksdeltakere på jobbskaping og egenetablering og tilrettelegging. Demografi. Tidsserie måned
-gruppe	rad		Arbeidsmarkedsstatus og tiltak									Rapport oppdatert: 02.11.2026
-gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-Januar 2026 - Oktober 2026	I alt Arbeidssøkere på tiltak	64	81	77	67	65	56	60	62	61	59	55
-Januar 2026 - Oktober 2026	Egenetablering	64	81	77	67	65	56	60	62	61	59	55
-	I alt Nedsatt arbeidsevne, på tiltak	306	224	269	296	305	303	326	328	321	321	369
-	Egenetablering	*	6	*	*	*	*	*	*	*	4	5
-	Funksjonsassistanse	117	116	117	118	113	114	116	118	119	118	125
-	Inkluderingstilskudd	40	28	39	35	31	39	43	47	45	43	46
-	Tilskudd til ekspertbistand	146	74	111	141	159	148	165	160	154	156	193
-	I alt Andre på tiltak	615	420	555	626	655	685	719	602	594	614	676
-	Egenetablering	*	*	*	*	*	4	*	*	4	*	*
-	Funksjonsassistanse	206	196	205	205	203	208	211	208	208	208	209
-	Inkluderingstilskudd	24	19	23	20	21	25	27	31	28	22	20
-	Tilskudd til ekspertbistand	382	202	325	399	429	448	478	360	354	382	446
+gruppe	rad		Arbeidsmarkedsstatus og tiltak									Rapport oppdatert: 02.12.2026
+gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+Januar 2026 - November 2026	I alt Arbeidssøkere på tiltak	63	81	77	67	65	56	60	62	61	59	55	53
+Januar 2026 - November 2026	Egenetablering	63	81	77	67	65	56	60	62	61	59	55	53
+	I alt Nedsatt arbeidsevne, på tiltak	313	224	269	296	305	303	326	328	321	321	369	385
+	Egenetablering	*	6	*	*	*	*	*	*	*	4	5	5
+	Funksjonsassistanse	118	116	117	118	113	114	116	118	119	118	125	125
+	Inkluderingstilskudd	40	28	39	35	31	39	43	47	45	43	46	46
+	Tilskudd til ekspertbistand	152	74	111	141	159	148	165	160	154	156	193	209
+	I alt Andre på tiltak	626	420	555	626	655	685	719	602	594	614	676	740
+	Egenetablering	*	*	*	*	*	4	*	*	4	*	*	*
+	Funksjonsassistanse	206	196	205	205	203	208	211	208	208	208	209	210
+	Inkluderingstilskudd	24	19	23	20	21	25	27	31	28	22	20	29
+	Tilskudd til ekspertbistand	393	202	325	399	429	448	478	360	354	382	446	499

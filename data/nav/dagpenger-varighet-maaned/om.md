@@ -1,13 +1,13 @@
 # Mottakere av dagpenger etter varighet, tidsserie måned (ARBS058)
 
 Kilde: Nav, https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/stonader-til-arbeidssokere
-Lagt inn: 2026-11-09
+Lagt inn: 2026-12-07
 
 ## Om statistikken
 
 - Kilde: NAV
 - Mottakere av dagpenger. Varighet. Tidsserie, måned
-- Rapport oppdatert: 02.11.2026
+- Rapport oppdatert: 02.12.2026
 - Innhold i rapporten
 - Varighet i denne rapporten viser forbruk av dagpenge perioden. Alle varigheter er påbegynte uker/måneder.
 - For beskrivelse av andre fordelingsvariabler se "om statistikken arbeidssøkere" på nav.no
@@ -19,5 +19,5 @@ Lagt inn: 2026-11-09
 
 - Kilde: NAV
 - Mottakere av dagpenger. Varighet. Tidsserie, måned
-- Rapport oppdatert: 02.11.2026
+- Rapport oppdatert: 02.12.2026
 

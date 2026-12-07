@@ -1,11 +1,11 @@
 # Kilde: Nav
 # Tabell: Mottakere av dagpenger etter varighet, tidsserie måned (ARBS058)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/stonader-til-arbeidssokere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Beholdning. Gjennomsnittlig ant
 # Mottakere av dagpenger. Varighet. Tidsserie, måned
-# Rapport oppdatert: 02.11.2026
-rad	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-I alt	39	38	38	39	39	40	41	41	41	40
-Kvinner	38	38	38	39	39	40	41	41	40	39
-Menn	39	38	38	39	39	40	41	42	42	41
+# Rapport oppdatert: 02.12.2026
+rad	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+I alt	39	38	39	39	40	40	41	41	41	40	40
+Kvinner	38	38	39	39	40	40	41	41	40	39	39
+Menn	39	38	39	39	40	40	41	42	41	41	40

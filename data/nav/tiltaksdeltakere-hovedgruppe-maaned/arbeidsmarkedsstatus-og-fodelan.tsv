@@ -1,26 +1,26 @@
 # Kilde: Nav
 # Tabell: Tiltaksdeltakere etter hovedgruppe og demografi, tidsserie måned (TILT100)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/tiltaksdeltakere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Arbeidsmarkedsstatus og fødelan
 # TILT100 Tiltaksdeltakere. Hovedgruppe og demografi. Tidsserie måned
-gruppe	rad		Arbeidsmarkedsstatus og fødeland innvandrere									Rapport oppdatert: 02.11.2026
-gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-Januar 2026 - Oktober 2026	I alt Arbeidssøkere på tiltak	12003	11301	12071	12496	13032	12580	11110	9593	11433	12838	13578
-Januar 2026 - Oktober 2026	Afrika	1091	984	1052	1109	1211	1160	1005	880	1044	1153	1308
-Januar 2026 - Oktober 2026	Asia	2314	2160	2272	2325	2470	2357	2105	1874	2267	2579	2727
-Januar 2026 - Oktober 2026	Europa	8134	7758	8326	8590	8837	8583	7564	6460	7632	8585	9000
-Januar 2026 - Oktober 2026	Nord-Amerika, SørAmerika og Oceania	429	371	394	422	480	451	398	359	447	466	500
-Januar 2026 - Oktober 2026	Ukjent	37	28	27	50	34	29	38	20	43	55	43
-	I alt Nedsatt arbeidsevne, på tiltak	66186	64651	65676	66377	67472	67605	64939	60987	65671	68688	69793
-	Afrika	3689	3531	3636	3684	3836	3874	3552	3231	3580	3916	4051
-	Asia	6982	6722	6889	6918	7138	7212	6815	6248	6929	7370	7574
-	Europa	53251	52208	52911	53485	54188	54206	52330	49391	52897	55069	55826
-	Nord-Amerika, SørAmerika og Oceania	2218	2156	2202	2247	2266	2270	2192	2074	2213	2271	2288
-	Ukjent	46	34	38	43	44	43	50	43	52	62	54
-	I alt Andre på tiltak	4629	3744	4066	4269	4624	4885	4902	4560	4834	5061	5342
-	Afrika	389	299	325	361	379	429	385	367	402	466	480
-	Asia	680	547	600	622	661	696	686	676	716	758	842
-	Europa	3407	2788	3023	3145	3434	3608	3651	3361	3551	3657	3850
-	Nord-Amerika, SørAmerika og Oceania	138	104	111	128	141	139	151	145	152	158	154
-	Ukjent	14	6	7	13	9	13	29	11	13	22	16
+gruppe	rad		Arbeidsmarkedsstatus og fødeland innvandrere									Rapport oppdatert: 02.12.2026
+gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+Januar 2026 - November 2026	I alt Arbeidssøkere på tiltak	12173	11301	12071	12496	13032	12580	11110	9593	11433	12838	13578	13873
+Januar 2026 - November 2026	Afrika	1111	984	1052	1109	1211	1160	1005	880	1044	1153	1308	1317
+Januar 2026 - November 2026	Asia	2352	2160	2272	2325	2470	2357	2105	1874	2267	2579	2727	2735
+Januar 2026 - November 2026	Europa	8236	7758	8326	8590	8837	8583	7564	6460	7632	8585	9000	9264
+Januar 2026 - November 2026	Nord-Amerika, SørAmerika og Oceania	435	371	394	422	480	451	398	359	447	466	500	502
+Januar 2026 - November 2026	Ukjent	38	28	27	50	34	29	38	20	43	55	43	55
+	I alt Nedsatt arbeidsevne, på tiltak	66574	64651	65676	66377	67472	67605	64939	60987	65671	68688	69793	70460
+	Afrika	3729	3531	3636	3684	3836	3874	3552	3231	3580	3916	4051	4131
+	Asia	7044	6722	6889	6918	7138	7212	6815	6248	6929	7370	7574	7674
+	Europa	53524	52208	52911	53485	54188	54206	52330	49391	52897	55069	55826	56256
+	Nord-Amerika, SørAmerika og Oceania	2230	2156	2202	2247	2266	2270	2192	2074	2213	2271	2288	2347
+	Ukjent	47	34	38	43	44	43	50	43	52	62	54	52
+	I alt Andre på tiltak	4701	3744	4066	4269	4624	4885	4902	4560	4834	5061	5342	5421
+	Afrika	399	299	325	361	379	429	385	367	402	466	480	499
+	Asia	698	547	600	622	661	696	686	676	716	758	842	873
+	Europa	3449	2788	3023	3145	3434	3608	3651	3361	3551	3657	3850	3874
+	Nord-Amerika, SørAmerika og Oceania	139	104	111	128	141	139	151	145	152	158	154	150
+	Ukjent	15	6	7	13	9	13	29	11	13	22	16	25

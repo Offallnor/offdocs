@@ -1,8 +1,8 @@
 # Kilde: Nav
 # Tabell: Søknader om dagpenger etter næring, én måned
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/stonader-til-arbeidssokere
-# Lagt inn: 2026-11-09
-# Perioder: 2025-12 2026-01 2026-02 2026-03 2026-04 2026-05 2026-06 2026-07 2026-08 2026-09
+# Lagt inn: 2026-12-07
+# Perioder: 2025-12 2026-01 2026-02 2026-03 2026-04 2026-05 2026-06 2026-07 2026-08 2026-09 2026-11
 # Ark: Næring. Kommune
 # Søknader om dagpenger. Næring. En måned
 maaned	gruppe	rad		I alt	Jordbruk, skogbruk og fiske	Bergverksdrift og utvinning	Industri	Elektrisitet-, vann og renovasjon	Bygge- og anleggsvirksomhet	Varehandel, reparasjon av motorvogner	Transport og lagring	Overnattings- og serveringsvirksomhet	Informasjon og kommunikasjon	Finansierings- og forsikringsvirksomhet	Omsetning og drift av fast eiendom	Faglig, vitenskapelig og teknisk tjenesteyting	Forretningsmessig tjenesteyting	Off. adm., forsvar, sosialforsikring	Undervisning	Helse- og sosialtjenester	Private tjenester ellers	Ukjent
@@ -258,3 +258,28 @@ maaned	gruppe	rad		I alt	Jordbruk, skogbruk og fiske	Bergverksdrift og utvinning
 2026-09	Inntil 25 kommuner med flest søknader	5501 Tromsø		116	*	*	4	*	11	16	7	16	*	*	*	7	17	*	4	15	8	*	*
 2026-09	Inntil 25 kommuner med flest søknader	5632 Båtsfjord		106	15	*	76	*	*	4	*	*	*	*	*	*	*	*	*	*	*	*	*
 2026-09	Inntil 25 kommuner med flest søknader	Ukjent		582	*	14	77	*	135	20	18	45	*	*	*	9	218	*	*	6	20	12	*
+2026-11	Inntil 25 kommuner med flest søknader	0301 Oslo - Oslove		1887	6	*	40	6	190	190	105	204	293	13	32	144	249	21	41	135	148	63	4
+2026-11	Inntil 25 kommuner med flest søknader	1103 Stavanger		308	8	10	10	*	17	33	35	30	14	*	*	28	39	*	15	31	26	8	*
+2026-11	Inntil 25 kommuner med flest søknader	1108 Sandnes		161	5	4	15	*	7	18	11	16	4	*	*	17	23	*	5	19	4	8	*
+2026-11	Inntil 25 kommuner med flest søknader	1508 Ålesund		169	*	*	60	*	19	13	12	8	5	*	*	*	24	*	6	6	4	*	*
+2026-11	Inntil 25 kommuner med flest søknader	1804 Bodø		81	5	*	4	*	11	10	*	10	*	*	*	*	12	*	*	*	10	4	*
+2026-11	Inntil 25 kommuner med flest søknader	3103 Moss		105	*	*	*	*	13	14	7	*	7	*	*	8	13	*	5	17	6	5	*
+2026-11	Inntil 25 kommuner med flest søknader	3105 Sarpsborg		141	*	*	8	*	34	14	7	10	*	*	*	7	18	*	4	27	*	4	*
+2026-11	Inntil 25 kommuner med flest søknader	3107 Fredrikstad		188	*	*	10	*	26	26	6	15	5	*	*	9	31	*	5	28	15	6	*
+2026-11	Inntil 25 kommuner med flest søknader	3201 Bærum		215	*	*	6	*	41	24	17	11	12	*	8	22	26	4	*	22	9	6	*
+2026-11	Inntil 25 kommuner med flest søknader	3203 Asker		168	4	*	4	*	24	24	6	7	16	*	*	17	21	*	5	20	7	5	*
+2026-11	Inntil 25 kommuner med flest søknader	3205 Lillestrøm		248	*	*	9	*	47	37	26	14	12	*	*	10	42	*	*	17	16	4	*
+2026-11	Inntil 25 kommuner med flest søknader	3207 Nordre Follo		113	*	*	*	*	24	14	7	5	7	*	*	11	18	*	*	11	4	*	*
+2026-11	Inntil 25 kommuner med flest søknader	3209 Ullensaker		156	*	*	4	*	24	16	24	15	*	*	*	4	43	*	*	13	7	*	*
+2026-11	Inntil 25 kommuner med flest søknader	3222 Lørenskog		102	*	*	7	*	13	13	9	5	5	*	*	5	21	*	*	14	*	4	*
+2026-11	Inntil 25 kommuner med flest søknader	3301 Drammen		268	*	*	13	*	45	43	20	24	6	*	*	16	51	*	*	21	12	6	*
+2026-11	Inntil 25 kommuner med flest søknader	3905 Tønsberg		149	*	*	6	*	28	11	12	14	5	*	*	13	23	4	*	10	11	5	*
+2026-11	Inntil 25 kommuner med flest søknader	3907 Sandefjord		148	*	*	17	*	24	25	8	12	*	*	*	5	19	*	*	16	7	*	*
+2026-11	Inntil 25 kommuner med flest søknader	3909 Larvik		105	4	*	15	*	23	15	9	12	*	*	*	5	6	*	*	6	*	*	*
+2026-11	Inntil 25 kommuner med flest søknader	4003 Skien		131	*	*	6	*	15	16	10	17	*	*	*	*	15	9	*	23	4	7	*
+2026-11	Inntil 25 kommuner med flest søknader	4204 Kristiansand		209	*	*	18	4	11	28	11	23	10	*	*	9	25	*	16	24	13	8	*
+2026-11	Inntil 25 kommuner med flest søknader	4601 Bergen		480	*	9	19	4	49	50	31	64	17	*	9	21	84	7	26	43	30	12	*
+2026-11	Inntil 25 kommuner med flest søknader	5001 Trondheim - Tråante		566	8	*	46	*	117	60	29	73	14	*	9	20	75	7	32	35	28	8	*
+2026-11	Inntil 25 kommuner med flest søknader	5501 Tromsø		107	*	*	4	*	12	17	9	14	*	*	*	*	16	*	9	8	4	5	*
+2026-11	Inntil 25 kommuner med flest søknader	5632 Båtsfjord		167	15	*	130	*	*	4	*	*	*	*	*	*	*	*	*	4	*	*	*
+2026-11	Inntil 25 kommuner med flest søknader	Ukjent		734	25	12	117	*	240	29	49	48	*	*	*	15	152	*	*	*	14	19	5

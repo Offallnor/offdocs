@@ -1,8 +1,8 @@
 # Kilde: Nav
 # Tabell: Søknader om dagpenger etter næring, én måned
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/stonader-til-arbeidssokere
-# Lagt inn: 2026-11-09
-# Perioder: 2025-12 2026-01 2026-02 2026-03 2026-04 2026-05 2026-06 2026-07 2026-08 2026-09
+# Lagt inn: 2026-12-07
+# Perioder: 2025-12 2026-01 2026-02 2026-03 2026-04 2026-05 2026-06 2026-07 2026-08 2026-09 2026-11
 # Ark: Forklaring tall
 # Søknader om dagpenger. Næring. En måned
 maaned	rad		I alt	Søknad om ordinære dagpenger	Søknad om dagpenger ved permittering
@@ -76,3 +76,10 @@ maaned	rad		I alt	Søknad om ordinære dagpenger	Søknad om dagpenger ved permit
 2026-09	Antall arbeidsforhold (jobber). Disse tallene er fordelt på næring.		12251	10105	2155
 2026-09	Antall jobber (arbeidsforhold) i alt		3345908		
 2026-09	Gjennomsnitt antall arbeidsforhold per person		1.147497		
+2026-11	Antall søknader om dagpenger kalendermåned november		14187	11019	3168
+2026-11	Antall personer som har søkt om dagpenger		12935	10293	2665
+2026-11	- herav antall personer i Aa-register		10362	7814	2570
+2026-11	- herav antall personer ikke i Aa-register		2573	2479	95
+2026-11	Antall arbeidsforhold (jobber). Disse tallene er fordelt på næring.		12970	9946	3044
+2026-11	Antall jobber (arbeidsforhold) i alt		3346503		
+2026-11	Gjennomsnitt antall arbeidsforhold per person		1.184436		

@@ -1,34 +1,41 @@
 # Kilde: Nav
 # Tabell: Tiltaksdeltakere på opplæring, demografi, tidsserie måned (TILT130)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/tiltaksdeltakere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Tiltak og kjønn
 # TILT130 Tiltaksdeltakere på opplæring. Demografi. Tidsserie måned
-gruppe	rad		Tiltak og kjønn									Rapport oppdatert: 02.11.2026
+gruppe	rad		Tiltak og kjønn									Rapport oppdatert: 02.12.2026
+gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+Januar 2026 - November 2026	I alt amo enkeltplass	2844	2709	2960	3105	3275	3317	2024	1444	2499	3155	3351	3447
+Januar 2026 - November 2026	Kvinner	1608	1578	1696	1770	1874	1919	1018	712	1353	1808	1952	2011
+Januar 2026 - November 2026	Menn	1236	1131	1264	1335	1401	1398	1006	732	1146	1347	1399	1436
 gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-Januar 2026 - Oktober 2026	I alt amo enkeltplass	2784	2709	2960	3105	3275	3317	2024	1444	2499	3155	3351
-Januar 2026 - Oktober 2026	Kvinner	1568	1578	1696	1770	1874	1919	1018	712	1353	1808	1952
-Januar 2026 - Oktober 2026	Menn	1216	1131	1264	1335	1401	1398	1006	732	1146	1347	1399
 	I alt amo enkeltplass, forsøk	*	*	*	*	*	*	*	*	*	*	*
 	Kvinner	*	*	*	*	*	*	*	*	*	*	*
-	I alt amo kurs	4315	3919	4154	4351	4476	4357	3523	3011	4394	5396	5565
-	Kvinner	2458	2289	2403	2521	2587	2486	1944	1667	2477	3041	3163
-	Menn	1857	1630	1751	1830	1889	1871	1579	1344	1917	2355	2402
-	I alt høyere utdanning	4798	5058	5086	5098	5069	5019	4191	3344	4692	5150	5272
-	Kvinner	3135	3302	3324	3333	3315	3290	2741	2188	3075	3352	3432
-	Menn	1663	1756	1762	1765	1754	1729	1450	1156	1617	1798	1840
-	I alt høyere utdanning, forsøk	14	19	19	19	19	17	13	8	9	6	6
-	Kvinner	7	10	10	10	10	9	6	4	5	*	*
-	Menn	7	9	9	9	9	8	7	4	4	*	*
-	I alt opplæringstiltak av lengre varighet, forsøk	53	50	50	67	68	68	52	52	55	37	35
-	Kvinner	43	39	38	54	55	55	43	43	46	30	29
-	Menn	10	11	12	13	13	13	9	9	9	7	6
-	I alt vgs/yrkesfaglig utdanning	671	757	773	747	747	759	403	286	643	800	793
-	Kvinner	295	333	339	322	329	318	206	160	244	351	346
-	Menn	376	424	434	425	418	441	197	126	399	449	447
-	I alt vgs/yrkesfaglig utdanning enkeltplass	3898	4296	4363	4410	4405	4358	3116	2408	3316	4051	4255
-	Kvinner	2284	2528	2581	2594	2593	2574	1808	1360	1911	2366	2520
-	Menn	1614	1768	1782	1816	1812	1784	1308	1048	1405	1685	1735
-	I alt vgs/yrkesfaglig utdanning enkeltplass, forsøk	15	27	23	21	20	18	12	8	7	6	5
-	Kvinner	5	10	10	8	7	5	4	*	*	*	*
-	Menn	9	17	13	13	13	13	8	5	4	4	4
+gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+	I alt amo kurs	4445	3919	4154	4351	4476	4357	3523	3011	4394	5396	5565	5753
+	Kvinner	2533	2289	2403	2521	2587	2486	1944	1667	2477	3041	3163	3290
+	Menn	1912	1630	1751	1830	1889	1871	1579	1344	1917	2355	2402	2463
+gruppe	rad	Gjennomsnitt hittil i år	November
+	I alt fagskole (høyere yrkesfaglig utdanning)	*	4
+	Kvinner	*	*
+	Menn	*	*
+gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+	I alt høyere utdanning	4845	5058	5086	5098	5069	5019	4191	3344	4692	5150	5272	5317
+	Kvinner	3165	3302	3324	3333	3315	3290	2741	2188	3075	3352	3432	3468
+	Menn	1680	1756	1762	1765	1754	1729	1450	1156	1617	1798	1840	1849
+	I alt høyere utdanning, forsøk	13	19	19	19	19	17	13	8	9	6	6	6
+	Kvinner	7	10	10	10	10	9	6	4	5	*	*	*
+	Menn	6	9	9	9	9	8	7	4	4	*	*	*
+	I alt opplæringstiltak av lengre varighet, forsøk	52	50	50	67	68	68	52	52	55	37	35	34
+	Kvinner	42	39	38	54	55	55	43	43	46	30	29	28
+	Menn	10	11	12	13	13	13	9	9	9	7	6	6
+	I alt vgs/yrkesfaglig utdanning	684	757	773	747	747	759	403	286	643	800	793	819
+	Kvinner	301	333	339	322	329	318	206	160	244	351	346	363
+	Menn	383	424	434	425	418	441	197	126	399	449	447	456
+	I alt vgs/yrkesfaglig utdanning enkeltplass	3935	4296	4363	4410	4405	4358	3116	2408	3316	4051	4255	4312
+	Kvinner	2309	2528	2581	2594	2593	2574	1808	1360	1911	2366	2520	2560
+	Menn	1627	1768	1782	1816	1812	1784	1308	1048	1405	1685	1735	1752
+	I alt vgs/yrkesfaglig utdanning enkeltplass, forsøk	14	27	23	21	20	18	12	8	7	6	5	4
+	Kvinner	5	10	10	8	7	5	4	*	*	*	*	*
+	Menn	9	17	13	13	13	13	8	5	4	4	4	*

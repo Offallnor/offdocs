@@ -1,724 +1,724 @@
 # Kilde: Nav
 # Tabell: Tiltaksdeltakere på arbeidspraksis, demografi, tidsserie måned (TILT120)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/tiltaksdeltakere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Tiltak og kommune
 # TILT120 Tiltaksdeltakere på arbeidspraksis. Demografi. Tidsserie måned
-gruppe	rad		Tiltak og kommune									Rapport oppdatert: 02.11.2026
-gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-Januar 2026 - Oktober 2026	I alt arbeidsforberedende trening	7787	7497	7521	7518	7598	7661	8050	8007	8008	7991	8022
-Januar 2026 - Oktober 2026	0301 Oslo - Oslove	993	967	941	934	928	918	1040	1092	1070	1020	1024
-Januar 2026 - Oktober 2026	1101 Eigersund	14	14	14	14	11	11	12	14	15	15	15
-Januar 2026 - Oktober 2026	1103 Stavanger	180	170	171	173	181	181	180	183	185	190	184
-Januar 2026 - Oktober 2026	1106 Haugesund	62	63	62	60	63	62	67	61	60	58	60
-Januar 2026 - Oktober 2026	1108 Sandnes	127	104	113	121	128	132	137	136	133	134	136
-Januar 2026 - Oktober 2026	1111 Sokndal	*	4	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	1112 Lund	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	1114 Bjerkreim	*	*	*	4	4	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	1119 Hå	13	13	12	10	11	12	12	12	16	16	17
-Januar 2026 - Oktober 2026	1120 Klepp	16	16	20	18	15	15	16	16	14	14	14
-Januar 2026 - Oktober 2026	1121 Time	10	9	8	8	9	9	11	11	10	11	10
-Januar 2026 - Oktober 2026	1122 Gjesdal	14	14	15	14	16	16	16	14	13	13	13
-Januar 2026 - Oktober 2026	1124 Sola	17	18	16	19	21	19	15	14	16	16	17
-Januar 2026 - Oktober 2026	1127 Randaberg	5	*	*	*	5	5	6	7	7	6	6
-Januar 2026 - Oktober 2026	1130 Strand	14	14	15	15	14	14	15	14	13	12	13
-Januar 2026 - Oktober 2026	1133 Hjelmeland	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	1134 Suldal	5	5	5	5	5	7	5	5	5	5	6
-Januar 2026 - Oktober 2026	1135 Sauda	7	8	8	8	6	6	6	6	6	9	7
-Januar 2026 - Oktober 2026	1144 Kvitsøy	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	1145 Bokn	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	1146 Tysvær	6	*	4	4	4	4	5	5	6	10	13
-Januar 2026 - Oktober 2026	1149 Karmøy	48	47	46	47	46	49	51	49	47	51	47
-Januar 2026 - Oktober 2026	1160 Vindafjord	*	*	*	*	4	*	*	*	*	*	4
-Januar 2026 - Oktober 2026	1505 Kristiansund	34	40	36	35	33	32	35	32	33	31	36
-Januar 2026 - Oktober 2026	1506 Molde	27	26	26	24	25	27	28	28	28	28	27
-Januar 2026 - Oktober 2026	1508 Ålesund	48	38	43	43	43	49	51	51	54	52	54
-Januar 2026 - Oktober 2026	1511 Vanylven	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	1514 Sande	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	1515 Herøy (Møre og Romsdal)	5	6	6	6	6	5	5	5	4	*	*
-Januar 2026 - Oktober 2026	1516 Ulstein	4	7	6	4	4	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	1517 Hareid	*	*	*	*	*	*	*	*	*	4	*
-Januar 2026 - Oktober 2026	1520 Ørsta	9	7	8	7	7	7	10	10	10	10	9
-Januar 2026 - Oktober 2026	1525 Stranda	7	4	5	5	4	5	9	8	7	10	10
-Januar 2026 - Oktober 2026	1528 Sykkylven	8	7	6	6	7	5	11	11	11	9	8
-Januar 2026 - Oktober 2026	1531 Sula	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	1532 Giske	6	*	*	5	6	6	8	8	7	6	6
-Januar 2026 - Oktober 2026	1535 Vestnes	7	6	6	6	6	5	6	8	9	9	10
-Januar 2026 - Oktober 2026	1539 Rauma	*	*	*	*	*	*	*	*	*	*	4
-Januar 2026 - Oktober 2026	1547 Aukra	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	1554 Averøy	*	*	*	*	4	4	*	*	*	*	*
-Januar 2026 - Oktober 2026	1557 Gjemnes	*	*	*	*	*	*	*	*	*	4	4
-Januar 2026 - Oktober 2026	1560 Tingvoll	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	1563 Sunndal	5	*	*	*	5	5	4	4	5	7	7
-Januar 2026 - Oktober 2026	1566 Surnadal	7	7	8	6	4	4	6	6	9	8	7
-Januar 2026 - Oktober 2026	1573 Smøla	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	1576 Aure	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	1577 Volda	11	7	7	9	9	10	13	13	14	12	11
-Januar 2026 - Oktober 2026	1578 Fjord	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	1579 Hustadvika	18	18	15	17	17	12	19	20	20	21	18
-Januar 2026 - Oktober 2026	1580 Haram	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	1804 Bodø	102	96	92	94	93	95	107	118	111	107	103
-Januar 2026 - Oktober 2026	1806 Narvik	37	40	39	39	34	34	34	36	36	38	37
-Januar 2026 - Oktober 2026	1811 Bindal	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	1812 Sømna	5	4	4	5	5	5	5	5	6	6	7
-Januar 2026 - Oktober 2026	1813 Brønnøy	13	14	16	13	11	12	15	14	14	13	10
-Januar 2026 - Oktober 2026	1815 Vega	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	1816 Vevelstad	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	1818 Herøy (Nordland)	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	1820 Alstahaug	9	5	6	8	11	13	10	9	9	9	9
-Januar 2026 - Oktober 2026	1822 Leirfjord	4	4	4	5	5	5	4	4	4	4	4
-Januar 2026 - Oktober 2026	1824 Vefsn	20	18	19	20	20	22	20	20	19	21	20
-Januar 2026 - Oktober 2026	1825 Grane	4	4	4	4	4	*	*	*	4	5	4
-Januar 2026 - Oktober 2026	1826 Aarborte - Hattfjelldal	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	1827 Dønna	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	1828 Nesna	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	1832 Hemnes	8	7	7	7	8	8	8	9	8	9	9
-Januar 2026 - Oktober 2026	1833 Rana - Raane	35	39	35	30	31	37	39	35	33	34	37
-Januar 2026 - Oktober 2026	1834 Lurøy	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	1835 Træna	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	1836 Rødøy	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	1837 Meløy	5	4	5	6	4	5	5	*	*	5	6
-Januar 2026 - Oktober 2026	1838 Gildeskål	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	1839 Beiarn	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	1840 Saltdal	6	5	5	5	6	7	6	7	7	7	7
-Januar 2026 - Oktober 2026	1841 Fauske - Fuossko	20	20	20	20	20	20	21	20	22	21	18
-Januar 2026 - Oktober 2026	1845 Sørfold - Fuolldá	*	*	*	*	*	*	4	4	4	*	*
-Januar 2026 - Oktober 2026	1848 Steigen	5	5	5	6	4	5	4	4	4	5	5
-Januar 2026 - Oktober 2026	1851 Lødingen	9	6	8	8	7	10	10	10	12	11	11
-Januar 2026 - Oktober 2026	1853 Evenes - Evenášši	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	1856 Røst	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	1857 Værøy	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	1859 Flakstad	*	*	*	*	*	*	*	*	*	4	6
-Januar 2026 - Oktober 2026	1860 Vestvågøy	32	31	32	32	33	33	31	31	31	31	32
-Januar 2026 - Oktober 2026	1865 Vågan	10	11	11	12	11	10	9	9	8	8	7
-Januar 2026 - Oktober 2026	1866 Hadsel	16	16	17	17	16	16	16	16	17	16	16
-Januar 2026 - Oktober 2026	1867 Bø	6	5	7	6	5	5	6	6	5	6	6
-Januar 2026 - Oktober 2026	1868 Øksnes	5	7	8	8	7	6	4	*	*	4	4
-Januar 2026 - Oktober 2026	1870 Sortland - Suortá	19	23	19	20	19	20	17	18	18	15	17
-Januar 2026 - Oktober 2026	1871 Andøy	11	12	12	12	11	10	11	11	11	11	10
-Januar 2026 - Oktober 2026	1874 Moskenes	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	1875 Hábmer - Hamarøy	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	3101 Halden	47	43	43	38	39	42	44	43	58	61	63
-Januar 2026 - Oktober 2026	3103 Moss	90	76	81	84	84	92	99	97	95	98	89
-Januar 2026 - Oktober 2026	3105 Sarpsborg	135	132	139	142	149	133	133	130	130	129	129
-Januar 2026 - Oktober 2026	3107 Fredrikstad	138	128	128	134	141	142	148	143	137	135	143
-Januar 2026 - Oktober 2026	3110 Hvaler	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	3112 Råde	14	11	11	14	15	14	16	14	15	12	13
-Januar 2026 - Oktober 2026	3114 Våler (Østfold)	11	18	14	12	11	11	9	9	9	10	10
-Januar 2026 - Oktober 2026	3116 Skiptvet	12	14	14	13	12	12	13	13	12	11	10
-Januar 2026 - Oktober 2026	3118 Indre Østfold	106	100	100	97	103	104	115	112	108	110	107
-Januar 2026 - Oktober 2026	3120 Rakkestad	14	12	12	11	16	17	15	14	15	13	13
-Januar 2026 - Oktober 2026	3122 Marker	5	7	6	5	5	5	6	6	4	4	5
-Januar 2026 - Oktober 2026	3124 Aremark	*	*	*	4	4	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	3201 Bærum	111	101	105	105	109	108	119	116	115	113	119
-Januar 2026 - Oktober 2026	3203 Asker	83	81	80	79	76	85	84	85	87	86	85
-Januar 2026 - Oktober 2026	3205 Lillestrøm	149	121	128	129	150	154	155	156	162	169	169
-Januar 2026 - Oktober 2026	3207 Nordre Follo	57	51	51	50	49	48	58	62	62	68	70
-Januar 2026 - Oktober 2026	3209 Ullensaker	63	50	56	56	58	65	68	74	68	68	64
-Januar 2026 - Oktober 2026	3212 Nesodden	19	18	18	19	18	20	19	18	20	18	20
-Januar 2026 - Oktober 2026	3214 Frogn	11	12	9	10	11	14	13	10	11	11	11
-Januar 2026 - Oktober 2026	3216 Vestby	28	23	25	27	29	30	28	25	31	31	31
-Januar 2026 - Oktober 2026	3218 Ås	40	30	31	32	34	31	47	45	47	49	53
-Januar 2026 - Oktober 2026	3220 Enebakk	10	11	11	11	12	11	9	9	10	11	8
-Januar 2026 - Oktober 2026	3222 Lørenskog	58	56	55	55	53	47	59	63	63	64	62
-Januar 2026 - Oktober 2026	3224 Rælingen	16	13	9	9	13	13	15	17	21	22	23
-Januar 2026 - Oktober 2026	3226 Aurskog-Høland	42	40	39	37	39	37	42	45	45	46	48
-Januar 2026 - Oktober 2026	3228 Nes	37	38	39	38	35	36	33	39	37	38	37
-Januar 2026 - Oktober 2026	3230 Gjerdrum	4	*	*	*	*	4	7	7	7	6	5
-Januar 2026 - Oktober 2026	3232 Nittedal	23	24	24	23	25	20	19	20	23	24	25
-Januar 2026 - Oktober 2026	3234 Lunner	8	8	7	8	7	8	8	8	9	8	11
-Januar 2026 - Oktober 2026	3236 Jevnaker	7	9	8	6	5	6	6	8	9	6	5
-Januar 2026 - Oktober 2026	3238 Nannestad	11	6	7	8	8	12	11	13	12	14	15
-Januar 2026 - Oktober 2026	3240 Eidsvoll	55	46	50	52	52	57	64	64	60	53	52
-Januar 2026 - Oktober 2026	3242 Hurdal	4	*	*	*	*	4	5	4	5	5	4
-Januar 2026 - Oktober 2026	3301 Drammen	131	123	123	123	119	124	134	137	142	142	142
-Januar 2026 - Oktober 2026	3303 Kongsberg	42	40	40	40	39	40	44	40	43	45	46
-Januar 2026 - Oktober 2026	3305 Ringerike	38	41	42	36	38	35	38	37	35	39	38
-Januar 2026 - Oktober 2026	3310 Hole	4	4	4	4	4	4	4	4	5	5	*
-Januar 2026 - Oktober 2026	3312 Lier	19	16	16	16	15	20	21	21	21	21	21
-Januar 2026 - Oktober 2026	3314 Øvre Eiker	16	14	16	17	16	17	16	16	17	17	17
-Januar 2026 - Oktober 2026	3316 Modum	20	20	22	20	20	19	21	20	18	18	19
-Januar 2026 - Oktober 2026	3318 Krødsherad	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	3320 Flå	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	3322 Nesbyen	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	3324 Gol	6	4	5	5	5	4	7	8	8	8	9
-Januar 2026 - Oktober 2026	3326 Hemsedal	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	3328 Ål	*	5	4	4	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	3330 Hol	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	3332 Sigdal	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	3334 Flesberg	5	*	*	*	*	*	5	6	7	8	8
-Januar 2026 - Oktober 2026	3336 Rollag	*	5	5	4	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	3338 Nore og Uvdal	6	5	5	4	6	6	6	6	7	6	5
-Januar 2026 - Oktober 2026	3401 Kongsvinger	51	58	54	47	46	43	55	55	62	49	43
-Januar 2026 - Oktober 2026	3403 Hamar	45	42	41	44	46	45	50	49	51	46	39
-Januar 2026 - Oktober 2026	3405 Lillehammer	39	38	41	40	37	37	40	37	39	38	40
-Januar 2026 - Oktober 2026	3407 Gjøvik	47	40	41	37	42	46	53	49	54	57	53
-Januar 2026 - Oktober 2026	3411 Ringsaker	76	75	78	80	80	78	77	74	73	71	73
-Januar 2026 - Oktober 2026	3412 Løten	11	13	11	9	8	9	10	11	12	16	15
-Januar 2026 - Oktober 2026	3413 Stange	31	35	32	35	33	31	26	27	28	29	37
-Januar 2026 - Oktober 2026	3414 Nord-Odal	11	11	10	8	11	10	13	14	13	11	11
-Januar 2026 - Oktober 2026	3415 Sør-Odal	11	17	14	12	11	10	10	10	9	9	8
-Januar 2026 - Oktober 2026	3416 Eidskog	14	15	15	13	14	14	13	12	12	13	14
-Januar 2026 - Oktober 2026	3417 Grue	9	10	10	10	8	10	14	9	8	5	7
-Januar 2026 - Oktober 2026	3418 Åsnes	15	19	17	18	16	15	13	12	11	12	12
-Januar 2026 - Oktober 2026	3419 Våler (Innlandet)	4	*	*	*	4	5	5	5	5	4	4
-Januar 2026 - Oktober 2026	3420 Elverum	43	42	39	40	38	39	47	47	50	46	42
-Januar 2026 - Oktober 2026	3421 Trysil	14	13	12	10	13	15	16	15	14	17	16
-Januar 2026 - Oktober 2026	3422 Åmot	8	9	7	7	6	6	8	8	8	10	10
-Januar 2026 - Oktober 2026	3423 Stor-Elvdal	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	3424 Rendalen	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	3425 Engerdal	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	3426 Tolga	*	*	*	*	*	*	4	*	*	*	*
-Januar 2026 - Oktober 2026	3427 Tynset	6	7	8	6	7	7	6	4	4	4	4
-Januar 2026 - Oktober 2026	3428 Alvdal	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	3429 Folldal	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	3430 Os	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	3431 Dovre	*	*	*	*	*	*	*	4	4	4	*
-Januar 2026 - Oktober 2026	3432 Lesja	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	3433 Skjåk	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	3434 Lom	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	3435 Vågå	5	7	7	7	6	6	4	4	*	*	5
-Januar 2026 - Oktober 2026	3436 Nord-Fron	*	*	*	*	*	*	4	4	4	4	5
-Januar 2026 - Oktober 2026	3437 Sel	9	8	9	9	10	10	8	8	9	9	8
-Januar 2026 - Oktober 2026	3438 Sør-Fron	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	3439 Ringebu	11	9	10	12	12	12	12	9	10	10	12
-Januar 2026 - Oktober 2026	3440 Øyer	6	5	7	7	6	7	6	6	4	5	7
-Januar 2026 - Oktober 2026	3441 Gausdal	8	8	7	7	7	7	8	8	9	8	8
-Januar 2026 - Oktober 2026	3442 Østre Toten	31	24	21	25	27	29	37	36	34	36	36
-Januar 2026 - Oktober 2026	3443 Vestre Toten	26	25	29	24	25	23	28	29	26	24	22
-Januar 2026 - Oktober 2026	3446 Gran	33	28	32	31	33	34	36	33	35	36	34
-Januar 2026 - Oktober 2026	3447 Søndre Land	17	18	19	16	16	17	17	18	15	16	15
-Januar 2026 - Oktober 2026	3448 Nordre Land	27	28	26	28	26	32	30	26	23	25	23
-Januar 2026 - Oktober 2026	3449 Sør-Aurdal	4	*	*	4	4	4	4	5	5	5	4
-Januar 2026 - Oktober 2026	3450 Etnedal	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	3451 Nord-Aurdal	6	8	5	6	6	6	4	5	5	6	6
-Januar 2026 - Oktober 2026	3452 Vestre Slidre	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	3453 Øystre Slidre	*	*	*	*	*	*	*	4	4	5	4
-Januar 2026 - Oktober 2026	3454 Vang	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	3901 Horten	50	47	47	48	50	47	48	51	52	54	54
-Januar 2026 - Oktober 2026	3903 Holmestrand	55	54	55	54	54	55	55	56	55	54	55
-Januar 2026 - Oktober 2026	3905 Tønsberg	113	117	112	109	101	114	115	117	113	120	112
-Januar 2026 - Oktober 2026	3907 Sandefjord	138	139	142	143	137	132	145	139	135	135	133
-Januar 2026 - Oktober 2026	3909 Larvik	115	121	120	117	111	110	115	107	110	114	124
-Januar 2026 - Oktober 2026	3911 Færder	32	32	31	33	34	31	32	32	34	32	33
-Januar 2026 - Oktober 2026	4001 Porsgrunn	92	89	92	90	85	89	92	92	97	95	103
-Januar 2026 - Oktober 2026	4003 Skien	130	127	132	119	124	130	128	126	128	141	142
-Januar 2026 - Oktober 2026	4005 Notodden	27	26	28	29	29	27	26	25	26	27	28
-Januar 2026 - Oktober 2026	4010 Siljan	6	5	5	4	5	8	8	8	8	6	4
-Januar 2026 - Oktober 2026	4012 Bamble	39	40	41	45	46	39	37	38	34	31	34
-Januar 2026 - Oktober 2026	4014 Kragerø	16	16	18	17	18	18	16	16	16	16	13
-Januar 2026 - Oktober 2026	4016 Drangedal	5	5	4	5	5	5	5	4	5	5	5
-Januar 2026 - Oktober 2026	4018 Nome	6	6	5	6	6	7	7	7	6	6	5
-Januar 2026 - Oktober 2026	4020 Midt-Telemark	12	13	14	12	12	12	11	11	12	10	12
-Januar 2026 - Oktober 2026	4022 Seljord	7	8	8	7	7	6	8	8	7	7	7
-Januar 2026 - Oktober 2026	4024 Hjartdal	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	4026 Tinn	7	7	5	6	7	7	7	7	7	7	6
-Januar 2026 - Oktober 2026	4028 Kviteseid	4	*	*	*	4	4	4	7	7	4	4
-Januar 2026 - Oktober 2026	4030 Nissedal	*	5	4	5	4	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	4032 Fyresdal	5	6	5	4	4	4	5	5	6	6	6
-Januar 2026 - Oktober 2026	4034 Tokke	*	*	*	*	*	4	*	*	*	4	4
-Januar 2026 - Oktober 2026	4036 Vinje	4	5	5	5	5	4	*	*	*	*	*
-Januar 2026 - Oktober 2026	4201 Risør	10	11	11	10	11	11	10	10	9	10	10
-Januar 2026 - Oktober 2026	4202 Grimstad	39	42	38	40	38	35	39	40	41	40	39
-Januar 2026 - Oktober 2026	4203 Arendal	80	76	81	75	81	82	84	82	82	81	79
-Januar 2026 - Oktober 2026	4204 Kristiansand	170	165	161	163	171	158	174	175	177	175	176
-Januar 2026 - Oktober 2026	4205 Lindesnes	27	35	31	30	26	23	26	22	21	25	27
-Januar 2026 - Oktober 2026	4206 Farsund	15	16	14	15	14	13	15	14	17	14	16
-Januar 2026 - Oktober 2026	4207 Flekkefjord	12	11	11	13	12	13	12	11	12	14	14
-Januar 2026 - Oktober 2026	4211 Gjerstad	5	5	7	7	8	4	4	4	4	4	4
-Januar 2026 - Oktober 2026	4212 Vegårshei	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	4213 Tvedestrand	10	9	9	9	9	11	11	11	10	11	9
-Januar 2026 - Oktober 2026	4214 Froland	11	12	11	11	11	11	12	12	11	10	12
-Januar 2026 - Oktober 2026	4215 Lillesand	15	16	16	15	15	17	15	15	15	14	14
-Januar 2026 - Oktober 2026	4216 Birkenes	10	11	10	10	11	11	9	9	10	11	10
-Januar 2026 - Oktober 2026	4217 Åmli	*	4	4	4	4	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	4218 Iveland	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	4219 Evje og Hornnes	7	7	8	9	9	8	6	6	6	7	6
-Januar 2026 - Oktober 2026	4220 Bygland	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	4221 Valle	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	4222 Bykle	*	*	*	*	*	*	*	*	*	*	4
-Januar 2026 - Oktober 2026	4223 Vennesla	32	37	36	35	33	33	30	28	25	29	30
-Januar 2026 - Oktober 2026	4224 Åseral	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	4225 Lyngdal	17	14	16	19	19	19	16	15	17	15	15
-Januar 2026 - Oktober 2026	4226 Hægebostad	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	4227 Kvinesdal	12	15	13	10	13	11	12	13	11	12	11
-Januar 2026 - Oktober 2026	4228 Sirdal	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	4601 Bergen	356	343	348	349	356	360	359	340	357	368	375
-Januar 2026 - Oktober 2026	4602 Kinn	36	31	31	37	41	39	37	34	34	36	35
-Januar 2026 - Oktober 2026	4611 Etne	4	5	5	5	*	*	4	*	*	*	4
-Januar 2026 - Oktober 2026	4612 Sveio	6	8	9	7	6	6	5	4	5	6	6
-Januar 2026 - Oktober 2026	4613 Bømlo	10	10	9	9	10	11	10	10	9	8	9
-Januar 2026 - Oktober 2026	4614 Stord	23	25	22	24	22	24	26	23	22	20	23
-Januar 2026 - Oktober 2026	4615 Fitjar	*	*	*	*	4	*	*	*	5	5	4
-Januar 2026 - Oktober 2026	4616 Tysnes	4	4	4	5	*	5	4	4	4	4	4
-Januar 2026 - Oktober 2026	4617 Kvinnherad	12	12	12	10	11	13	12	12	13	13	13
-Januar 2026 - Oktober 2026	4618 Ullensvang	13	13	14	14	12	11	13	15	13	15	14
-Januar 2026 - Oktober 2026	4619 Eidfjord	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	4620 Ulvik	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	4621 Voss	18	20	17	16	16	16	19	19	20	18	19
-Januar 2026 - Oktober 2026	4622 Kvam	15	12	14	17	13	19	16	16	15	14	15
-Januar 2026 - Oktober 2026	4623 Samnanger	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	4624 Bjørnafjorden	17	18	19	18	17	16	15	15	15	18	15
-Januar 2026 - Oktober 2026	4625 Austevoll	8	5	5	7	8	9	10	10	10	8	10
-Januar 2026 - Oktober 2026	4626 Øygarden	58	56	56	55	52	60	61	60	59	58	59
-Januar 2026 - Oktober 2026	4627 Askøy	57	41	43	50	55	63	68	65	64	63	58
-Januar 2026 - Oktober 2026	4628 Vaksdal	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	4629 Modalen	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	4630 Osterøy	9	5	7	9	9	9	11	12	10	10	10
-Januar 2026 - Oktober 2026	4631 Alver	31	29	32	32	27	33	32	32	31	31	28
-Januar 2026 - Oktober 2026	4632 Austrheim	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	4633 Fedje	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	4634 Masfjorden	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	4635 Gulen	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	4636 Solund	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	4637 Hyllestad	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	4638 Høyanger	*	*	*	*	*	*	*	*	5	5	*
-Januar 2026 - Oktober 2026	4639 Vik	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	4640 Sogndal	15	12	12	14	14	15	15	15	17	17	16
-Januar 2026 - Oktober 2026	4641 Aurland	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	4642 Lærdal	4	*	5	5	*	4	4	*	*	4	4
-Januar 2026 - Oktober 2026	4643 Årdal	8	7	7	7	7	8	9	9	8	8	8
-Januar 2026 - Oktober 2026	4644 Luster	*	4	4	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	4645 Askvoll	*	*	*	*	4	*	4	4	*	5	6
-Januar 2026 - Oktober 2026	4646 Fjaler	4	5	5	6	5	5	4	*	*	*	*
-Januar 2026 - Oktober 2026	4647 Sunnfjord	19	22	22	21	21	18	19	16	17	16	17
-Januar 2026 - Oktober 2026	4648 Bremanger	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	4649 Stad	8	7	7	7	9	10	8	8	7	7	7
-Januar 2026 - Oktober 2026	4650 Gloppen	15	14	15	15	14	13	14	14	16	20	18
-Januar 2026 - Oktober 2026	4651 Stryn	16	17	16	15	15	14	16	16	14	16	16
-Januar 2026 - Oktober 2026	5001 Trondheim - Tråante	325	304	308	311	319	322	331	333	333	338	352
-Januar 2026 - Oktober 2026	5006 Steinkjer - Stïentje	50	45	46	49	51	51	57	53	46	49	50
-Januar 2026 - Oktober 2026	5007 Namsos - Nåavmesjenjaelmie	32	36	36	38	33	31	30	28	28	31	25
-Januar 2026 - Oktober 2026	5014 Frøya	7	8	4	5	5	5	8	7	8	8	7
-Januar 2026 - Oktober 2026	5021 Oppdal	10	10	11	12	12	12	10	9	7	8	6
-Januar 2026 - Oktober 2026	5022 Rennebu	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	5025 Røros - Rossen	7	6	6	7	8	8	8	7	7	6	6
-Januar 2026 - Oktober 2026	5026 Holtålen	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	5027 Midtre Gauldal	11	8	10	11	12	10	12	12	10	9	11
-Januar 2026 - Oktober 2026	5028 Melhus	18	18	17	15	17	20	19	19	20	19	18
-Januar 2026 - Oktober 2026	5029 Skaun	12	12	10	9	12	12	12	13	12	13	12
-Januar 2026 - Oktober 2026	5031 Malvik	17	17	18	17	16	18	19	18	16	16	15
-Januar 2026 - Oktober 2026	5032 Selbu	6	6	6	4	5	6	7	7	7	8	7
-Januar 2026 - Oktober 2026	5033 Tydal	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	5034 Meråker	4	*	5	5	5	4	*	*	4	*	*
-Januar 2026 - Oktober 2026	5035 Stjørdal	37	31	32	32	37	36	36	39	38	41	43
-Januar 2026 - Oktober 2026	5036 Frosta	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	5037 Levanger - Levangke	33	32	33	35	34	33	34	33	33	32	34
-Januar 2026 - Oktober 2026	5038 Verdal	30	33	32	31	30	29	30	30	27	27	27
-Januar 2026 - Oktober 2026	5041 Snåase - Snåsa	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	5042 Lierne	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	5043 Raarvihke - Røyrvik	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	5044 Namsskogan	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	5045 Grong	7	8	8	7	7	6	8	8	7	7	5
-Januar 2026 - Oktober 2026	5046 Høylandet	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	5047 Overhalla	12	8	9	8	9	10	15	14	13	15	15
-Januar 2026 - Oktober 2026	5049 Flatanger	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	5052 Leka	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	5053 Inderøy	8	11	9	10	10	8	7	7	8	6	6
-Januar 2026 - Oktober 2026	5054 Indre Fosen	13	13	13	13	13	14	16	15	13	12	12
-Januar 2026 - Oktober 2026	5055 Heim	9	8	7	7	7	8	10	10	10	10	9
-Januar 2026 - Oktober 2026	5056 Hitra	8	9	10	9	9	7	7	7	7	8	7
-Januar 2026 - Oktober 2026	5057 Ørland	9	13	11	9	8	7	7	7	7	9	7
-Januar 2026 - Oktober 2026	5058 Åfjord	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	5059 Orkland	34	36	38	37	35	32	34	34	32	30	30
-Januar 2026 - Oktober 2026	5060 Nærøysund	24	26	27	24	23	26	24	23	23	21	22
-Januar 2026 - Oktober 2026	5061 Rindal	4	4	*	4	*	*	*	*	4	4	4
-Januar 2026 - Oktober 2026	5501 Tromsø	92	74	82	95	98	104	104	101	94	84	79
-Januar 2026 - Oktober 2026	5503 Harstad - Hárstták	52	52	53	54	52	55	52	49	53	46	52
-Januar 2026 - Oktober 2026	5510 Kvæfjord	5	7	7	6	6	5	5	4	4	4	6
-Januar 2026 - Oktober 2026	5512 Dielddanuorri - Tjeldsund	12	11	10	12	11	13	13	14	12	10	10
-Januar 2026 - Oktober 2026	5514 Ibestad	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	5516 Gratangen - Rivtták	5	5	5	4	4	4	5	5	4	4	6
-Januar 2026 - Oktober 2026	5518 Loabák - Lavangen	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	5520 Bardu	11	12	12	11	11	10	10	10	9	12	13
-Januar 2026 - Oktober 2026	5522 Salangen	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	5524 Målselv	12	13	14	12	13	12	14	11	12	12	10
-Januar 2026 - Oktober 2026	5526 Sørreisa	8	8	8	8	7	9	9	7	5	7	9
-Januar 2026 - Oktober 2026	5528 Dyrøy	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	5530 Senja	31	27	25	27	32	35	36	35	35	33	29
-Januar 2026 - Oktober 2026	5532 Balsfjord	10	11	9	10	13	13	10	10	11	7	8
-Januar 2026 - Oktober 2026	5534 Karlsøy	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	5536 Lyngen - Ivgu - Yykeä	6	7	5	4	7	6	7	7	4	5	6
-Januar 2026 - Oktober 2026	5538 Storfjord - Omasvuotna - Omasvuono	*	*	*	*	*	*	*	*	*	*	4
-Januar 2026 - Oktober 2026	5540 Gáivuotna - Kåfjord - Kaivuono	*	4	4	4	4	*	*	*	*	*	4
-Januar 2026 - Oktober 2026	5542 Skjervøy	9	10	8	7	8	10	10	8	8	9	10
-Januar 2026 - Oktober 2026	5544 Nordreisa - Ráisa - Raisi	19	18	20	20	20	22	17	17	17	19	19
-Januar 2026 - Oktober 2026	5546 Kvænangen	4	5	5	5	5	5	4	4	*	*	4
-Januar 2026 - Oktober 2026	5601 Alta	46	43	47	47	50	45	45	47	51	44	45
-Januar 2026 - Oktober 2026	5603 Hammerfest - Hámmerfeasta	11	15	11	13	13	10	8	9	11	10	13
-Januar 2026 - Oktober 2026	5605 Sør-Varanger	18	17	20	17	19	20	19	17	20	16	19
-Januar 2026 - Oktober 2026	5607 Vadsø	7	8	7	6	7	6	6	8	8	7	7
-Januar 2026 - Oktober 2026	5610 Kárášjohka - Karasjok	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	5612 Guovdageaidnu - Kautokeino	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	5614 Loppa	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	5616 Hasvik	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	5618 Måsøy	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	5620 Nordkapp	6	*	7	7	7	8	8	7	4	5	4
-Januar 2026 - Oktober 2026	5622 Porsanger - Porsángu - Porsanki	5	*	4	4	4	4	5	5	4	8	9
-Januar 2026 - Oktober 2026	5624 Lebesby	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	5626 Gamvik	4	*	*	*	*	*	4	4	*	5	6
-Januar 2026 - Oktober 2026	5628 Deatnu - Tana	7	8	8	8	7	7	7	7	9	5	5
-Januar 2026 - Oktober 2026	5630 Berlevåg	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	5632 Båtsfjord	8	9	9	8	8	8	8	8	6	9	9
-Januar 2026 - Oktober 2026	5634 Vardø	8	8	7	9	8	7	7	7	7	7	8
-Januar 2026 - Oktober 2026	5636 Unjárga - Nesseby	*	*	*	*	*	*	*	*	4	*	*
-Januar 2026 - Oktober 2026	2100 Svalbard	*	*	*	*	*	*	*	*	*	*	*
-Januar 2026 - Oktober 2026	Ukjent	4	*	*	*	*	*	4	6	6	6	8
-	I alt arbeidstrening	6969	6859	7350	7707	8261	8154	6985	5515	5604	6318	6937
-	0301 Oslo - Oslove	645	614	665	682	702	709	709	530	560	626	657
-	1101 Eigersund	13	9	9	12	14	12	11	12	11	18	17
-	1103 Stavanger	280	275	289	323	363	335	269	216	214	240	274
-	1106 Haugesund	76	76	79	96	92	82	66	56	61	73	76
-	1108 Sandnes	146	117	129	139	162	160	156	149	136	146	165
-	1111 Sokndal	5	4	8	8	10	7	*	*	*	*	*
-	1112 Lund	7	6	7	10	10	9	6	*	7	7	7
-	1114 Bjerkreim	4	5	6	7	8	8	*	*	*	*	4
-	1119 Hå	34	27	32	33	36	43	33	33	33	36	35
-	1120 Klepp	30	30	29	31	37	39	28	20	24	30	35
-	1121 Time	29	29	25	29	42	46	25	17	19	24	33
-	1122 Gjesdal	18	17	18	14	13	19	18	18	20	23	23
-	1124 Sola	40	44	45	39	39	43	37	33	38	37	47
-	1127 Randaberg	47	48	53	48	60	60	45	41	35	37	45
-	1130 Strand	27	32	30	31	32	27	20	13	21	30	37
-	1133 Hjelmeland	*	*	*	*	*	*	*	*	*	4	4
-	1134 Suldal	7	9	12	10	8	5	*	*	*	8	12
-	1135 Sauda	6	9	10	11	9	9	*	*	*	5	5
-	1144 Kvitsøy	*	*	*	*	*	*	*	*	*	*	*
-	1145 Bokn	*	*	*	*	*	*	*	*	*	*	*
-	1146 Tysvær	15	18	20	20	24	18	11	6	10	11	15
-	1149 Karmøy	51	38	51	51	66	62	54	42	39	48	54
-	1160 Vindafjord	10	*	5	6	8	8	12	12	17	15	15
-	1505 Kristiansund	38	50	49	39	47	43	36	22	23	37	37
-	1506 Molde	52	51	44	55	61	70	61	39	36	49	51
-	1508 Ålesund	80	73	71	77	82	88	93	74	76	79	85
-	1511 Vanylven	4	*	4	4	5	6	6	*	*	*	6
-	1514 Sande	*	*	*	*	*	*	*	*	*	*	*
-	1515 Herøy (Møre og Romsdal)	17	20	19	22	19	20	14	15	13	12	14
-	1516 Ulstein	10	13	10	8	5	5	9	8	12	16	17
-	1517 Hareid	7	7	9	11	10	12	8	4	4	4	5
-	1520 Ørsta	12	15	17	14	12	12	9	8	9	13	15
-	1525 Stranda	4	8	5	4	5	6	4	*	*	4	5
-	1528 Sykkylven	24	24	20	27	23	31	30	24	21	18	18
-	1531 Sula	22	15	19	26	30	28	26	19	19	23	19
-	1532 Giske	17	12	15	18	21	18	19	16	18	17	16
-	1535 Vestnes	16	12	19	19	20	19	18	11	11	12	15
-	1539 Rauma	5	4	5	7	7	7	6	*	*	5	6
-	1547 Aukra	11	11	13	12	12	13	12	8	8	9	8
-	1554 Averøy	13	8	15	22	24	19	9	8	7	10	12
-	1557 Gjemnes	7	*	5	8	9	9	10	9	9	6	4
-	1560 Tingvoll	*	*	*	*	*	*	*	*	*	*	4
-	1563 Sunndal	8	9	12	12	8	8	7	5	4	6	10
-	1566 Surnadal	7	12	10	10	11	11	6	*	*	*	*
-	1573 Smøla	5	5	6	5	*	4	*	*	5	8	8
-	1576 Aure	12	9	15	17	14	15	14	7	7	14	12
-	1577 Volda	12	13	19	20	16	9	11	8	6	8	11
-	1578 Fjord	*	*	*	*	*	*	*	*	*	*	*
-	1579 Hustadvika	14	15	14	15	13	15	15	9	12	13	16
-	1580 Haram	10	6	8	12	8	11	14	10	10	10	12
-	1804 Bodø	46	48	51	44	66	54	49	34	36	33	44
-	1806 Narvik	26	25	27	26	39	34	26	17	19	23	21
-	1811 Bindal	*	5	5	4	4	4	*	*	*	*	*
-	1812 Sømna	4	6	5	6	6	5	*	*	*	*	*
-	1813 Brønnøy	28	30	36	37	33	32	23	21	20	22	25
-	1815 Vega	4	7	6	7	6	7	*	*	*	*	*
-	1816 Vevelstad	*	4	5	5	4	*	*	*	*	*	*
-	1818 Herøy (Nordland)	*	*	*	*	*	*	*	*	*	*	*
-	1820 Alstahaug	9	10	12	13	15	11	7	6	4	7	9
-	1822 Leirfjord	*	*	*	*	*	*	*	*	*	*	*
-	1824 Vefsn	25	26	29	31	31	24	28	21	18	19	19
-	1825 Grane	*	*	*	*	*	*	*	*	*	*	*
-	1826 Aarborte - Hattfjelldal	*	*	*	*	*	*	*	*	*	*	*
-	1827 Dønna	7	6	7	7	9	8	6	5	5	9	8
-	1828 Nesna	*	*	*	*	4	4	*	*	*	*	*
-	1832 Hemnes	8	6	11	13	15	12	6	5	*	*	4
-	1833 Rana - Raane	34	31	34	25	33	38	43	33	33	34	39
-	1834 Lurøy	*	*	*	*	*	*	*	*	*	*	*
-	1835 Træna	*	*	*	*	*	*	*	*	*	*	*
-	1836 Rødøy	*	*	*	*	*	*	*	*	*	*	*
-	1837 Meløy	9	9	12	14	11	7	5	5	5	9	8
-	1838 Gildeskål	*	4	5	5	*	*	*	*	*	*	*
-	1839 Beiarn	*	*	*	*	*	*	*	*	*	*	*
-	1840 Saltdal	9	12	11	7	11	9	9	7	8	7	10
-	1841 Fauske - Fuossko	6	6	7	7	7	9	7	6	7	*	5
-	1845 Sørfold - Fuolldá	4	6	5	5	6	5	4	4	*	*	*
-	1848 Steigen	4	5	4	4	5	6	4	*	*	*	4
-	1851 Lødingen	*	*	*	*	*	*	*	*	*	*	*
-	1853 Evenes - Evenášši	*	*	*	*	*	*	*	*	*	*	*
-	1856 Røst	*	*	*	*	*	*	*	*	*	*	*
-	1857 Værøy	*	*	*	*	*	*	*	*	*	*	*
-	1859 Flakstad	*	*	*	*	*	*	*	*	*	*	*
-	1860 Vestvågøy	4	*	4	4	6	6	5	*	4	*	*
-	1865 Vågan	6	8	7	6	6	5	5	4	5	6	4
-	1866 Hadsel	5	6	5	6	7	5	4	*	*	*	*
-	1867 Bø	5	8	8	9	8	6	4	4	*	*	*
-	1868 Øksnes	6	5	8	10	7	7	5	4	4	4	4
-	1870 Sortland - Suortá	10	14	14	12	10	9	11	7	7	5	8
-	1871 Andøy	9	8	9	8	8	9	8	7	9	8	11
-	1874 Moskenes	*	*	*	*	*	*	*	*	*	*	*
-	1875 Hábmer - Hamarøy	*	*	*	*	5	5	*	*	*	*	*
-	3101 Halden	48	39	43	56	55	59	46	44	50	44	45
-	3103 Moss	44	43	42	41	46	47	43	43	38	46	46
-	3105 Sarpsborg	60	55	67	68	68	62	62	55	49	50	65
-	3107 Fredrikstad	113	93	105	103	130	147	129	101	94	108	118
-	3110 Hvaler	*	*	4	4	*	*	*	*	*	*	*
-	3112 Råde	6	8	7	9	8	8	5	4	4	4	6
-	3114 Våler (Østfold)	5	*	7	5	10	10	6	5	*	*	4
-	3116 Skiptvet	4	4	4	*	*	*	6	7	6	*	4
-	3118 Indre Østfold	62	62	60	62	73	73	67	55	46	59	63
-	3120 Rakkestad	10	10	10	9	11	9	7	9	8	11	12
-	3122 Marker	4	*	*	*	*	4	*	*	5	5	6
-	3124 Aremark	*	*	*	*	*	*	*	*	*	*	*
-	3201 Bærum	109	114	119	114	127	124	114	88	94	99	96
-	3203 Asker	151	146	156	166	165	157	153	139	127	145	152
-	3205 Lillestrøm	112	111	120	132	142	136	115	93	84	89	100
-	3207 Nordre Follo	96	76	86	101	108	108	96	92	89	95	104
-	3209 Ullensaker	39	27	30	30	43	46	47	38	39	41	48
-	3212 Nesodden	30	22	31	36	37	40	34	30	25	21	24
-	3214 Frogn	20	27	30	27	24	22	17	13	10	14	16
-	3216 Vestby	31	38	40	43	41	31	28	24	17	22	23
-	3218 Ås	23	27	32	30	32	31	21	16	14	11	15
-	3220 Enebakk	9	7	8	7	8	10	11	13	12	7	8
-	3222 Lørenskog	45	44	47	43	45	46	43	43	42	41	53
-	3224 Rælingen	25	16	25	30	25	25	31	24	21	25	26
-	3226 Aurskog-Høland	23	12	23	27	26	28	27	21	18	24	25
-	3228 Nes	24	27	25	27	30	30	33	16	13	18	19
-	3230 Gjerdrum	5	*	*	*	4	7	8	6	7	5	7
-	3232 Nittedal	24	17	21	23	30	25	26	12	23	31	32
-	3234 Lunner	7	9	7	9	9	7	6	4	5	9	9
-	3236 Jevnaker	7	5	6	7	7	8	6	4	6	7	9
-	3238 Nannestad	8	5	*	6	6	6	10	8	11	13	13
-	3240 Eidsvoll	18	15	15	19	21	23	17	13	19	18	20
-	3242 Hurdal	6	*	5	6	8	8	7	7	6	7	7
-	3301 Drammen	105	105	104	109	129	128	98	74	82	98	119
-	3303 Kongsberg	32	25	32	31	36	43	36	29	29	30	33
-	3305 Ringerike	57	59	61	68	69	69	55	49	46	46	46
-	3310 Hole	7	5	7	8	7	7	6	6	6	8	7
-	3312 Lier	28	20	22	29	34	38	31	23	24	29	25
-	3314 Øvre Eiker	32	27	35	38	31	40	35	31	24	28	33
-	3316 Modum	29	24	30	30	30	28	29	24	24	31	41
-	3318 Krødsherad	*	*	*	*	*	*	*	*	*	*	*
-	3320 Flå	*	*	*	*	*	*	*	*	*	*	*
-	3322 Nesbyen	*	*	*	*	*	*	*	*	*	*	*
-	3324 Gol	4	7	5	4	4	5	*	*	*	*	*
-	3326 Hemsedal	*	*	*	*	*	*	*	*	*	*	*
-	3328 Ål	5	*	5	7	9	6	*	*	*	5	6
-	3330 Hol	*	*	*	*	*	5	4	*	*	*	*
-	3332 Sigdal	*	*	*	*	*	*	*	*	*	*	*
-	3334 Flesberg	4	*	*	*	4	6	4	5	4	*	*
-	3336 Rollag	*	*	*	*	*	*	*	*	*	*	*
-	3338 Nore og Uvdal	*	*	*	*	*	*	*	*	*	*	*
-	3401 Kongsvinger	33	33	38	41	40	40	37	28	28	25	23
-	3403 Hamar	53	53	56	59	66	62	50	38	36	45	60
-	3405 Lillehammer	27	29	34	39	38	31	20	17	13	22	28
-	3407 Gjøvik	42	46	42	39	44	46	44	37	34	45	38
-	3411 Ringsaker	71	96	76	85	89	93	50	40	48	47	87
-	3412 Løten	22	17	20	20	25	28	26	19	23	20	22
-	3413 Stange	30	39	35	30	29	33	24	16	23	35	34
-	3414 Nord-Odal	11	13	11	14	14	11	10	8	9	9	9
-	3415 Sør-Odal	20	20	23	23	22	18	18	20	19	20	19
-	3416 Eidskog	22	18	26	26	24	21	22	21	24	19	19
-	3417 Grue	9	6	7	7	9	9	12	11	13	10	9
-	3418 Åsnes	11	6	10	12	13	12	13	8	11	14	14
-	3419 Våler (Innlandet)	7	7	9	7	10	6	6	5	7	7	6
-	3420 Elverum	27	27	31	31	31	30	19	15	22	35	32
-	3421 Trysil	10	11	10	13	16	15	13	5	5	6	8
-	3422 Åmot	9	8	5	9	11	14	10	6	9	9	9
-	3423 Stor-Elvdal	*	*	*	4	5	4	4	*	*	*	*
-	3424 Rendalen	*	*	*	4	5	6	*	*	*	*	*
-	3425 Engerdal	*	*	*	*	4	*	*	*	*	*	*
-	3426 Tolga	*	*	*	*	*	*	*	*	*	*	*
-	3427 Tynset	13	14	17	18	21	17	10	*	6	10	11
-	3428 Alvdal	*	*	*	4	5	5	*	*	*	*	4
-	3429 Folldal	*	5	5	5	5	*	*	*	*	*	*
-	3430 Os	*	*	*	*	*	*	*	*	*	*	*
-	3431 Dovre	4	*	6	6	4	4	4	5	*	4	*
-	3432 Lesja	*	*	*	*	4	5	*	*	*	*	4
-	3433 Skjåk	*	*	*	*	*	*	4	4	4	*	*
-	3434 Lom	5	4	5	4	4	4	5	4	7	7	7
-	3435 Vågå	4	*	5	6	6	7	4	*	*	*	*
-	3436 Nord-Fron	7	10	8	8	7	7	6	7	5	4	4
-	3437 Sel	5	4	4	5	8	8	4	8	4	4	4
-	3438 Sør-Fron	*	4	*	*	*	*	*	*	*	*	*
-	3439 Ringebu	7	9	7	6	7	7	6	6	7	5	5
-	3440 Øyer	8	8	10	10	8	7	9	8	6	5	7
-	3441 Gausdal	7	11	12	10	8	8	6	*	4	6	5
-	3442 Østre Toten	17	19	19	18	21	22	19	12	10	15	16
-	3443 Vestre Toten	11	9	15	11	10	12	11	9	10	11	11
-	3446 Gran	12	10	13	11	12	13	13	8	11	13	11
-	3447 Søndre Land	6	6	8	10	10	6	*	*	*	*	5
-	3448 Nordre Land	11	10	11	13	14	14	11	9	12	8	9
-	3449 Sør-Aurdal	6	5	8	7	7	8	*	*	6	6	7
-	3450 Etnedal	*	*	*	*	*	*	*	*	*	*	*
-	3451 Nord-Aurdal	16	12	11	15	20	19	19	15	13	16	17
-	3452 Vestre Slidre	*	*	*	4	*	*	*	*	*	*	*
-	3453 Øystre Slidre	5	4	*	5	6	7	4	4	4	4	4
-	3454 Vang	*	4	*	*	*	*	*	*	*	*	*
-	3901 Horten	26	28	26	28	25	28	28	24	23	25	27
-	3903 Holmestrand	45	51	56	54	62	54	43	34	29	32	32
-	3905 Tønsberg	55	42	47	56	62	65	55	50	46	60	65
-	3907 Sandefjord	57	48	57	59	59	57	67	55	51	51	61
-	3909 Larvik	43	43	51	61	43	46	50	31	34	35	36
-	3911 Færder	47	47	52	52	60	57	47	38	39	35	40
-	4001 Porsgrunn	46	48	49	56	53	52	42	39	39	43	40
-	4003 Skien	50	55	49	55	48	46	55	40	42	49	59
-	4005 Notodden	18	21	17	21	17	18	19	16	15	17	16
-	4010 Siljan	*	*	*	*	*	*	*	*	*	*	*
-	4012 Bamble	12	11	11	14	16	13	11	5	6	13	20
-	4014 Kragerø	9	13	15	11	15	6	6	*	*	8	11
-	4016 Drangedal	5	5	*	*	5	4	7	6	6	4	7
-	4018 Nome	9	9	10	10	8	9	8	7	10	10	12
-	4020 Midt-Telemark	18	21	17	20	17	21	18	17	15	15	15
-	4022 Seljord	6	*	8	7	9	7	5	*	4	6	6
-	4024 Hjartdal	*	*	*	*	5	5	*	*	*	*	*
-	4026 Tinn	4	*	5	4	*	4	*	4	*	*	6
-	4028 Kviteseid	*	*	*	*	*	*	*	*	*	*	*
-	4030 Nissedal	*	*	*	*	*	*	*	*	*	*	*
-	4032 Fyresdal	*	*	*	*	*	*	*	*	*	*	*
-	4034 Tokke	*	*	4	*	4	*	*	*	*	*	*
-	4036 Vinje	5	7	5	7	6	7	*	6	*	4	5
-	4201 Risør	11	8	9	15	15	16	10	9	8	10	8
-	4202 Grimstad	41	53	55	54	57	55	27	20	22	32	32
-	4203 Arendal	71	72	85	88	102	98	60	35	42	60	70
-	4204 Kristiansand	151	153	165	164	178	177	151	111	125	136	146
-	4205 Lindesnes	54	56	64	65	69	68	50	35	41	47	45
-	4206 Farsund	18	15	17	23	27	24	17	14	12	14	19
-	4207 Flekkefjord	17	17	18	22	23	25	14	8	9	18	15
-	4211 Gjerstad	*	*	*	*	*	*	*	*	*	*	*
-	4212 Vegårshei	*	*	*	*	4	4	*	*	*	*	*
-	4213 Tvedestrand	4	*	*	*	5	7	4	*	*	7	5
-	4214 Froland	6	7	8	9	10	9	*	*	*	*	*
-	4215 Lillesand	17	23	20	18	17	20	18	7	13	19	19
-	4216 Birkenes	8	9	12	12	8	8	5	4	4	9	12
-	4217 Åmli	*	*	*	*	*	*	*	*	*	*	*
-	4218 Iveland	4	6	7	7	6	5	4	*	*	*	*
-	4219 Evje og Hornnes	8	8	8	10	12	12	8	7	7	7	5
-	4220 Bygland	*	*	*	*	*	*	*	*	*	*	*
-	4221 Valle	*	*	*	*	*	*	*	*	*	*	*
-	4222 Bykle	6	7	7	8	7	7	6	4	4	4	*
-	4223 Vennesla	32	34	28	30	31	32	33	22	32	36	38
-	4224 Åseral	*	*	*	*	*	*	*	*	*	*	*
-	4225 Lyngdal	16	17	18	15	15	21	13	12	9	20	17
-	4226 Hægebostad	*	*	*	*	*	*	*	*	*	*	*
-	4227 Kvinesdal	10	9	10	12	15	11	8	6	7	9	17
-	4228 Sirdal	*	*	*	*	4	4	4	*	*	*	*
-	4601 Bergen	327	343	354	358	377	380	339	256	252	286	327
-	4602 Kinn	21	19	25	23	29	29	21	16	13	19	14
-	4611 Etne	6	8	9	7	7	5	4	*	6	7	5
-	4612 Sveio	7	9	9	12	13	9	4	*	*	6	7
-	4613 Bømlo	24	20	25	25	27	29	24	17	24	24	27
-	4614 Stord	31	34	30	34	37	38	25	17	23	30	37
-	4615 Fitjar	*	*	*	*	*	*	*	*	*	*	*
-	4616 Tysnes	*	*	*	*	*	*	*	*	*	*	*
-	4617 Kvinnherad	13	12	14	13	10	16	14	13	9	13	14
-	4618 Ullensvang	12	9	10	13	12	12	13	10	11	16	17
-	4619 Eidfjord	*	*	*	*	*	*	*	*	*	*	*
-	4620 Ulvik	*	*	*	*	*	*	*	*	*	*	*
-	4621 Voss	21	28	29	31	36	29	17	6	9	14	13
-	4622 Kvam	13	17	17	17	17	18	12	6	7	7	9
-	4623 Samnanger	7	5	6	7	6	7	6	6	8	12	7
-	4624 Bjørnafjorden	34	40	36	38	36	33	34	32	31	26	31
-	4625 Austevoll	*	*	*	*	*	*	*	4	4	4	6
-	4626 Øygarden	21	19	21	26	22	26	21	17	20	21	19
-	4627 Askøy	25	30	29	25	31	35	31	20	21	16	16
-	4628 Vaksdal	6	5	*	8	7	7	5	*	4	8	8
-	4629 Modalen	*	*	*	*	*	*	*	*	*	*	*
-	4630 Osterøy	4	5	5	4	*	*	*	4	5	5	7
-	4631 Alver	35	39	41	38	45	45	33	24	23	29	31
-	4632 Austrheim	*	*	*	*	*	*	*	*	*	*	*
-	4633 Fedje	*	*	*	*	*	*	*	*	*	*	*
-	4634 Masfjorden	*	*	*	*	*	*	*	*	*	*	*
-	4635 Gulen	*	4	4	*	*	*	*	*	*	*	*
-	4636 Solund	*	*	*	*	*	*	*	*	*	*	*
-	4637 Hyllestad	*	*	*	*	*	*	*	*	*	*	*
-	4638 Høyanger	11	6	8	10	17	15	8	9	10	12	14
-	4639 Vik	*	*	*	*	*	*	*	*	*	*	*
-	4640 Sogndal	12	11	10	9	14	16	10	11	11	14	10
-	4641 Aurland	*	*	*	*	*	*	*	*	*	*	*
-	4642 Lærdal	*	*	*	*	*	*	*	*	*	*	*
-	4643 Årdal	10	6	8	9	11	8	11	10	10	12	14
-	4644 Luster	5	5	*	4	5	5	*	4	*	5	9
-	4645 Askvoll	5	5	5	5	8	6	*	*	*	4	5
-	4646 Fjaler	*	5	5	*	4	5	*	*	*	*	*
-	4647 Sunnfjord	9	10	10	10	8	11	9	5	6	8	11
-	4648 Bremanger	*	*	*	*	*	*	*	*	*	*	*
-	4649 Stad	6	5	6	7	9	9	7	6	4	4	4
-	4650 Gloppen	5	*	*	5	8	8	6	5	5	*	*
-	4651 Stryn	6	8	6	8	11	7	*	*	*	4	6
-	5001 Trondheim - Tråante	411	408	431	464	495	504	395	322	329	364	402
-	5006 Steinkjer - Stïentje	43	43	36	43	50	56	45	38	36	39	44
-	5007 Namsos - Nåavmesjenjaelmie	18	16	21	20	23	20	17	15	13	14	17
-	5014 Frøya	11	13	13	16	14	10	7	9	8	8	13
-	5021 Oppdal	8	8	9	10	10	9	8	6	5	7	8
-	5022 Rennebu	7	9	9	9	11	10	6	5	4	5	*
-	5025 Røros - Rossen	9	8	7	8	8	9	9	8	8	11	9
-	5026 Holtålen	5	8	7	5	4	4	5	4	*	5	6
-	5027 Midtre Gauldal	17	25	22	20	17	18	18	18	15	11	9
-	5028 Melhus	43	37	41	48	51	50	46	41	36	38	41
-	5029 Skaun	19	18	15	20	25	23	20	17	16	16	21
-	5031 Malvik	26	30	29	27	24	28	29	18	23	27	25
-	5032 Selbu	6	6	7	6	8	5	9	5	4	4	*
-	5033 Tydal	*	*	*	*	*	*	*	*	*	*	*
-	5034 Meråker	6	5	6	6	6	7	6	5	5	5	6
-	5035 Stjørdal	51	57	54	56	62	58	56	39	35	44	51
-	5036 Frosta	4	*	*	*	*	*	*	4	4	4	8
-	5037 Levanger - Levangke	38	36	36	37	50	53	42	28	30	34	30
-	5038 Verdal	35	42	43	47	42	30	25	22	24	35	44
-	5041 Snåase - Snåsa	4	5	5	5	4	5	4	*	4	*	5
-	5042 Lierne	*	*	*	*	*	*	*	*	*	*	*
-	5043 Raarvihke - Røyrvik	*	*	*	*	*	*	*	*	*	*	*
-	5044 Namsskogan	*	*	*	*	*	*	*	*	*	*	*
-	5045 Grong	*	*	*	*	*	*	*	*	*	*	*
-	5046 Høylandet	5	7	10	6	6	6	*	*	4	*	*
-	5047 Overhalla	4	*	6	7	5	5	4	4	*	*	*
-	5049 Flatanger	*	*	*	*	*	*	*	*	*	*	*
-	5052 Leka	*	*	*	*	*	*	*	*	*	*	*
-	5053 Inderøy	9	8	6	5	10	13	9	7	9	9	12
-	5054 Indre Fosen	12	7	11	12	12	14	14	9	12	12	14
-	5055 Heim	16	14	20	20	16	18	18	12	13	12	15
-	5056 Hitra	10	9	11	12	14	11	10	10	8	8	9
-	5057 Ørland	17	14	18	15	19	20	18	15	19	18	17
-	5058 Åfjord	4	5	6	6	5	4	*	*	*	*	*
-	5059 Orkland	30	28	30	31	44	44	27	15	24	30	23
-	5060 Nærøysund	16	15	16	17	20	17	16	12	14	17	15
-	5061 Rindal	*	*	*	*	*	*	5	5	5	*	*
-	5501 Tromsø	26	19	27	24	33	37	31	24	20	23	25
-	5503 Harstad - Hárstták	20	15	22	21	27	25	20	18	14	16	17
-	5510 Kvæfjord	*	4	*	*	*	*	*	4	*	*	*
-	5512 Dielddanuorri - Tjeldsund	4	5	4	4	4	4	6	5	4	*	*
-	5514 Ibestad	*	*	5	5	6	5	*	*	*	*	*
-	5516 Gratangen - Rivtták	*	*	*	*	*	*	*	*	*	*	*
-	5518 Loabák - Lavangen	*	*	*	*	*	*	*	*	*	*	*
-	5520 Bardu	5	5	6	6	7	6	*	*	*	4	6
-	5522 Salangen	*	*	*	*	*	*	*	*	*	*	*
-	5524 Målselv	5	4	10	8	6	5	5	4	5	4	*
-	5526 Sørreisa	*	*	*	*	*	*	*	*	*	*	*
-	5528 Dyrøy	*	*	*	*	*	*	*	*	*	*	*
-	5530 Senja	8	12	10	10	15	10	6	6	*	6	5
-	5532 Balsfjord	7	11	11	12	6	4	5	5	6	4	*
-	5534 Karlsøy	*	*	*	*	*	*	*	*	*	*	*
-	5536 Lyngen - Ivgu - Yykeä	6	6	9	8	9	8	10	7	4	*	*
-	5538 Storfjord - Omasvuotna - Omasvuono	*	*	*	*	*	*	*	*	*	*	*
-	5540 Gáivuotna - Kåfjord - Kaivuono	*	*	*	*	*	*	8	5	*	*	*
-	5542 Skjervøy	4	7	5	5	5	4	*	*	*	*	*
-	5544 Nordreisa - Ráisa - Raisi	4	*	*	5	5	*	*	*	5	4	*
-	5546 Kvænangen	*	*	*	*	*	*	*	*	*	*	*
-	5601 Alta	17	17	17	23	23	18	11	8	11	20	26
-	5603 Hammerfest - Hámmerfeasta	12	12	13	12	13	12	14	11	12	9	12
-	5605 Sør-Varanger	17	15	18	15	19	18	17	14	16	16	22
-	5607 Vadsø	5	4	*	4	7	7	5	*	4	4	5
-	5610 Kárášjohka - Karasjok	*	*	*	*	*	*	*	*	*	*	*
-	5612 Guovdageaidnu - Kautokeino	*	*	*	*	*	*	*	*	*	*	*
-	5614 Loppa	*	*	*	*	*	*	*	*	*	*	*
-	5616 Hasvik	*	*	*	*	*	*	*	*	*	*	*
-	5618 Måsøy	*	*	*	*	*	*	*	*	*	*	*
-	5620 Nordkapp	*	*	*	*	*	*	*	*	*	*	*
-	5622 Porsanger - Porsángu - Porsanki	*	5	*	*	*	*	*	*	*	*	*
-	5624 Lebesby	*	*	*	*	*	*	*	*	*	*	*
-	5626 Gamvik	*	*	*	*	*	*	*	*	*	*	*
-	5628 Deatnu - Tana	*	*	*	4	5	4	*	*	*	*	*
-	5630 Berlevåg	*	*	*	*	*	*	*	*	*	*	*
-	5632 Båtsfjord	*	*	*	*	*	*	*	*	*	*	*
-	5634 Vardø	*	4	4	4	*	*	*	*	*	*	*
-	5636 Unjárga - Nesseby	*	*	*	*	*	*	*	*	*	*	*
-	2100 Svalbard	*	*	*	*	*	*	*	*	*	*	*
-	Ukjent	6	4	5	6	10	8	6	*	*	7	9
+gruppe	rad		Tiltak og kommune									Rapport oppdatert: 02.12.2026
+gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+Januar 2026 - November 2026	I alt arbeidsforberedende trening	7806	7497	7521	7518	7598	7661	8050	8007	8008	7991	8022	7992
+Januar 2026 - November 2026	0301 Oslo - Oslove	993	967	941	934	928	918	1040	1092	1070	1020	1024	992
+Januar 2026 - November 2026	1101 Eigersund	14	14	14	14	11	11	12	14	15	15	15	15
+Januar 2026 - November 2026	1103 Stavanger	180	170	171	173	181	181	180	183	185	190	184	183
+Januar 2026 - November 2026	1106 Haugesund	62	63	62	60	63	62	67	61	60	58	60	61
+Januar 2026 - November 2026	1108 Sandnes	128	104	113	121	128	132	137	136	133	134	136	131
+Januar 2026 - November 2026	1111 Sokndal	*	4	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	1112 Lund	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	1114 Bjerkreim	*	*	*	4	4	*	*	*	*	*	*	*
+Januar 2026 - November 2026	1119 Hå	14	13	12	10	11	12	12	12	16	16	17	18
+Januar 2026 - November 2026	1120 Klepp	16	16	20	18	15	15	16	16	14	14	14	15
+Januar 2026 - November 2026	1121 Time	10	9	8	8	9	9	11	11	10	11	10	10
+Januar 2026 - November 2026	1122 Gjesdal	14	14	15	14	16	16	16	14	13	13	13	13
+Januar 2026 - November 2026	1124 Sola	17	18	16	19	21	19	15	14	16	16	17	19
+Januar 2026 - November 2026	1127 Randaberg	5	*	*	*	5	5	6	7	7	6	6	6
+Januar 2026 - November 2026	1130 Strand	14	14	15	15	14	14	15	14	13	12	13	13
+Januar 2026 - November 2026	1133 Hjelmeland	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	1134 Suldal	5	5	5	5	5	7	5	5	5	5	6	7
+Januar 2026 - November 2026	1135 Sauda	7	8	8	8	6	6	6	6	6	9	7	7
+Januar 2026 - November 2026	1144 Kvitsøy	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	1145 Bokn	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	1146 Tysvær	6	*	4	4	4	4	5	5	6	10	13	10
+Januar 2026 - November 2026	1149 Karmøy	48	47	46	47	46	49	51	49	47	51	47	48
+Januar 2026 - November 2026	1160 Vindafjord	*	*	*	*	4	*	*	*	*	*	4	*
+Januar 2026 - November 2026	1505 Kristiansund	35	40	36	35	33	32	35	32	33	31	36	39
+Januar 2026 - November 2026	1506 Molde	27	26	26	24	25	27	28	28	28	28	27	27
+Januar 2026 - November 2026	1508 Ålesund	48	38	43	43	43	49	51	51	54	52	54	54
+Januar 2026 - November 2026	1511 Vanylven	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	1514 Sande	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	1515 Herøy (Møre og Romsdal)	5	6	6	6	6	5	5	5	4	*	*	*
+Januar 2026 - November 2026	1516 Ulstein	*	7	6	4	4	*	*	*	*	*	*	*
+Januar 2026 - November 2026	1517 Hareid	*	*	*	*	*	*	*	*	*	4	*	*
+Januar 2026 - November 2026	1520 Ørsta	9	7	8	7	7	7	10	10	10	10	9	9
+Januar 2026 - November 2026	1525 Stranda	7	4	5	5	4	5	9	8	7	10	10	8
+Januar 2026 - November 2026	1528 Sykkylven	8	7	6	6	7	5	11	11	11	9	8	8
+Januar 2026 - November 2026	1531 Sula	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	1532 Giske	6	*	*	5	6	6	8	8	7	6	6	5
+Januar 2026 - November 2026	1535 Vestnes	7	6	6	6	6	5	6	8	9	9	10	9
+Januar 2026 - November 2026	1539 Rauma	*	*	*	*	*	*	*	*	*	*	4	4
+Januar 2026 - November 2026	1547 Aukra	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	1554 Averøy	*	*	*	*	4	4	*	*	*	*	*	*
+Januar 2026 - November 2026	1557 Gjemnes	*	*	*	*	*	*	*	*	*	4	4	4
+Januar 2026 - November 2026	1560 Tingvoll	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	1563 Sunndal	5	*	*	*	5	5	4	4	5	7	7	6
+Januar 2026 - November 2026	1566 Surnadal	6	7	8	6	4	4	6	6	9	8	7	5
+Januar 2026 - November 2026	1573 Smøla	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	1576 Aure	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	1577 Volda	11	7	7	9	9	10	13	13	14	12	11	11
+Januar 2026 - November 2026	1578 Fjord	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	1579 Hustadvika	18	18	15	17	17	12	19	20	20	21	18	18
+Januar 2026 - November 2026	1580 Haram	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	1804 Bodø	102	96	92	94	93	95	107	118	111	107	103	102
+Januar 2026 - November 2026	1806 Narvik	37	40	39	39	34	34	34	36	36	38	37	38
+Januar 2026 - November 2026	1811 Bindal	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	1812 Sømna	5	4	4	5	5	5	5	5	6	6	7	7
+Januar 2026 - November 2026	1813 Brønnøy	13	14	16	13	11	12	15	14	14	13	10	10
+Januar 2026 - November 2026	1815 Vega	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	1816 Vevelstad	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	1818 Herøy (Nordland)	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	1820 Alstahaug	9	5	6	8	11	13	10	9	9	9	9	9
+Januar 2026 - November 2026	1822 Leirfjord	4	4	4	5	5	5	4	4	4	4	4	*
+Januar 2026 - November 2026	1824 Vefsn	20	18	19	20	20	22	20	20	19	21	20	22
+Januar 2026 - November 2026	1825 Grane	4	4	4	4	4	*	*	*	4	5	4	*
+Januar 2026 - November 2026	1826 Aarborte - Hattfjelldal	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	1827 Dønna	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	1828 Nesna	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	1832 Hemnes	8	7	7	7	8	8	8	9	8	9	9	9
+Januar 2026 - November 2026	1833 Rana - Raane	35	39	35	30	31	37	39	35	33	34	37	36
+Januar 2026 - November 2026	1834 Lurøy	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	1835 Træna	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	1836 Rødøy	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	1837 Meløy	5	4	5	6	4	5	5	*	*	5	6	6
+Januar 2026 - November 2026	1838 Gildeskål	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	1839 Beiarn	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	1840 Saltdal	6	5	5	5	6	7	6	7	7	7	7	6
+Januar 2026 - November 2026	1841 Fauske - Fuossko	20	20	20	20	20	20	21	20	22	21	18	16
+Januar 2026 - November 2026	1845 Sørfold - Fuolldá	*	*	*	*	*	*	4	4	4	*	*	*
+Januar 2026 - November 2026	1848 Steigen	5	5	5	6	4	5	4	4	4	5	5	4
+Januar 2026 - November 2026	1851 Lødingen	9	6	8	8	7	10	10	10	12	11	11	10
+Januar 2026 - November 2026	1853 Evenes - Evenášši	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	1856 Røst	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	1857 Værøy	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	1859 Flakstad	*	*	*	*	*	*	*	*	*	4	6	6
+Januar 2026 - November 2026	1860 Vestvågøy	32	31	32	32	33	33	31	31	31	31	32	32
+Januar 2026 - November 2026	1865 Vågan	9	11	11	12	11	10	9	9	8	8	7	7
+Januar 2026 - November 2026	1866 Hadsel	16	16	17	17	16	16	16	16	17	16	16	16
+Januar 2026 - November 2026	1867 Bø	6	5	7	6	5	5	6	6	5	6	6	5
+Januar 2026 - November 2026	1868 Øksnes	5	7	8	8	7	6	4	*	*	4	4	4
+Januar 2026 - November 2026	1870 Sortland - Suortá	18	23	19	20	19	20	17	18	18	15	17	15
+Januar 2026 - November 2026	1871 Andøy	11	12	12	12	11	10	11	11	11	11	10	10
+Januar 2026 - November 2026	1874 Moskenes	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	1875 Hábmer - Hamarøy	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	3101 Halden	49	43	43	38	39	42	44	43	58	61	63	64
+Januar 2026 - November 2026	3103 Moss	89	76	81	84	84	92	99	97	95	98	89	86
+Januar 2026 - November 2026	3105 Sarpsborg	135	132	139	142	149	133	133	130	130	129	129	134
+Januar 2026 - November 2026	3107 Fredrikstad	138	128	128	134	141	142	148	143	137	135	143	136
+Januar 2026 - November 2026	3110 Hvaler	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	3112 Råde	13	11	11	14	15	14	16	14	15	12	13	13
+Januar 2026 - November 2026	3114 Våler (Østfold)	11	18	14	12	11	11	9	9	9	10	10	7
+Januar 2026 - November 2026	3116 Skiptvet	12	14	14	13	12	12	13	13	12	11	10	8
+Januar 2026 - November 2026	3118 Indre Østfold	106	100	100	97	103	104	115	112	108	110	107	108
+Januar 2026 - November 2026	3120 Rakkestad	14	12	12	11	16	17	15	14	15	13	13	11
+Januar 2026 - November 2026	3122 Marker	5	7	6	5	5	5	6	6	4	4	5	6
+Januar 2026 - November 2026	3124 Aremark	*	*	*	4	4	*	*	*	*	*	*	*
+Januar 2026 - November 2026	3201 Bærum	111	101	105	105	109	108	119	116	115	113	119	116
+Januar 2026 - November 2026	3203 Asker	83	81	80	79	76	85	84	85	87	86	85	87
+Januar 2026 - November 2026	3205 Lillestrøm	151	121	128	129	150	154	155	156	162	169	169	163
+Januar 2026 - November 2026	3207 Nordre Follo	58	51	51	50	49	48	58	62	62	68	70	71
+Januar 2026 - November 2026	3209 Ullensaker	63	50	56	56	58	65	68	74	68	68	64	63
+Januar 2026 - November 2026	3212 Nesodden	19	18	18	19	18	20	19	18	20	18	20	22
+Januar 2026 - November 2026	3214 Frogn	11	12	9	10	11	14	13	10	11	11	11	12
+Januar 2026 - November 2026	3216 Vestby	28	23	25	27	29	30	28	25	31	31	31	31
+Januar 2026 - November 2026	3218 Ås	41	30	31	32	34	31	47	45	47	49	53	50
+Januar 2026 - November 2026	3220 Enebakk	10	11	11	11	12	11	9	9	10	11	8	10
+Januar 2026 - November 2026	3222 Lørenskog	58	56	55	55	53	47	59	63	63	64	62	66
+Januar 2026 - November 2026	3224 Rælingen	16	13	9	9	13	13	15	17	21	22	23	25
+Januar 2026 - November 2026	3226 Aurskog-Høland	43	40	39	37	39	37	42	45	45	46	48	50
+Januar 2026 - November 2026	3228 Nes	37	38	39	38	35	36	33	39	37	38	37	36
+Januar 2026 - November 2026	3230 Gjerdrum	5	*	*	*	*	4	7	7	7	6	5	6
+Januar 2026 - November 2026	3232 Nittedal	23	24	24	23	25	20	19	20	23	24	25	27
+Januar 2026 - November 2026	3234 Lunner	8	8	7	8	7	8	8	8	9	8	11	11
+Januar 2026 - November 2026	3236 Jevnaker	7	9	8	6	5	6	6	8	9	6	5	6
+Januar 2026 - November 2026	3238 Nannestad	11	6	7	8	8	12	11	13	12	14	15	15
+Januar 2026 - November 2026	3240 Eidsvoll	55	46	50	52	52	57	64	64	60	53	52	50
+Januar 2026 - November 2026	3242 Hurdal	4	*	*	*	*	4	5	4	5	5	4	4
+Januar 2026 - November 2026	3301 Drammen	132	123	123	123	119	124	134	137	142	142	142	145
+Januar 2026 - November 2026	3303 Kongsberg	42	40	40	40	39	40	44	40	43	45	46	45
+Januar 2026 - November 2026	3305 Ringerike	38	41	42	36	38	35	38	37	35	39	38	44
+Januar 2026 - November 2026	3310 Hole	4	4	4	4	4	4	4	4	5	5	*	*
+Januar 2026 - November 2026	3312 Lier	19	16	16	16	15	20	21	21	21	21	21	20
+Januar 2026 - November 2026	3314 Øvre Eiker	16	14	16	17	16	17	16	16	17	17	17	18
+Januar 2026 - November 2026	3316 Modum	20	20	22	20	20	19	21	20	18	18	19	18
+Januar 2026 - November 2026	3318 Krødsherad	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	3320 Flå	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	3322 Nesbyen	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	3324 Gol	7	4	5	5	5	4	7	8	8	8	9	9
+Januar 2026 - November 2026	3326 Hemsedal	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	3328 Ål	*	5	4	4	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	3330 Hol	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	3332 Sigdal	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	3334 Flesberg	5	*	*	*	*	*	5	6	7	8	8	9
+Januar 2026 - November 2026	3336 Rollag	*	5	5	4	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	3338 Nore og Uvdal	5	5	5	4	6	6	6	6	7	6	5	4
+Januar 2026 - November 2026	3401 Kongsvinger	50	58	54	47	46	43	55	55	62	49	43	40
+Januar 2026 - November 2026	3403 Hamar	45	42	41	44	46	45	50	49	51	46	39	41
+Januar 2026 - November 2026	3405 Lillehammer	39	38	41	40	37	37	40	37	39	38	40	43
+Januar 2026 - November 2026	3407 Gjøvik	47	40	41	37	42	46	53	49	54	57	53	47
+Januar 2026 - November 2026	3411 Ringsaker	76	75	78	80	80	78	77	74	73	71	73	73
+Januar 2026 - November 2026	3412 Løten	12	13	11	9	8	9	10	11	12	16	15	14
+Januar 2026 - November 2026	3413 Stange	32	35	32	35	33	31	26	27	28	29	37	43
+Januar 2026 - November 2026	3414 Nord-Odal	11	11	10	8	11	10	13	14	13	11	11	11
+Januar 2026 - November 2026	3415 Sør-Odal	11	17	14	12	11	10	10	10	9	9	8	11
+Januar 2026 - November 2026	3416 Eidskog	13	15	15	13	14	14	13	12	12	13	14	13
+Januar 2026 - November 2026	3417 Grue	9	10	10	10	8	10	14	9	8	5	7	6
+Januar 2026 - November 2026	3418 Åsnes	14	19	17	18	16	15	13	12	11	12	12	13
+Januar 2026 - November 2026	3419 Våler (Innlandet)	4	*	*	*	4	5	5	5	5	4	4	*
+Januar 2026 - November 2026	3420 Elverum	42	42	39	40	38	39	47	47	50	46	42	37
+Januar 2026 - November 2026	3421 Trysil	14	13	12	10	13	15	16	15	14	17	16	15
+Januar 2026 - November 2026	3422 Åmot	8	9	7	7	6	6	8	8	8	10	10	11
+Januar 2026 - November 2026	3423 Stor-Elvdal	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	3424 Rendalen	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	3425 Engerdal	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	3426 Tolga	*	*	*	*	*	*	4	*	*	*	*	*
+Januar 2026 - November 2026	3427 Tynset	6	7	8	6	7	7	6	4	4	4	4	5
+Januar 2026 - November 2026	3428 Alvdal	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	3429 Folldal	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	3430 Os	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	3431 Dovre	*	*	*	*	*	*	*	4	4	4	*	*
+Januar 2026 - November 2026	3432 Lesja	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	3433 Skjåk	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	3434 Lom	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	3435 Vågå	5	7	7	7	6	6	4	4	*	*	5	5
+Januar 2026 - November 2026	3436 Nord-Fron	*	*	*	*	*	*	4	4	4	4	5	4
+Januar 2026 - November 2026	3437 Sel	9	8	9	9	10	10	8	8	9	9	8	8
+Januar 2026 - November 2026	3438 Sør-Fron	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	3439 Ringebu	11	9	10	12	12	12	12	9	10	10	12	11
+Januar 2026 - November 2026	3440 Øyer	6	5	7	7	6	7	6	6	4	5	7	8
+Januar 2026 - November 2026	3441 Gausdal	8	8	7	7	7	7	8	8	9	8	8	8
+Januar 2026 - November 2026	3442 Østre Toten	31	24	21	25	27	29	37	36	34	36	36	35
+Januar 2026 - November 2026	3443 Vestre Toten	25	25	29	24	25	23	28	29	26	24	22	19
+Januar 2026 - November 2026	3446 Gran	33	28	32	31	33	34	36	33	35	36	34	34
+Januar 2026 - November 2026	3447 Søndre Land	17	18	19	16	16	17	17	18	15	16	15	15
+Januar 2026 - November 2026	3448 Nordre Land	26	28	26	28	26	32	30	26	23	25	23	24
+Januar 2026 - November 2026	3449 Sør-Aurdal	4	*	*	4	4	4	4	5	5	5	4	4
+Januar 2026 - November 2026	3450 Etnedal	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	3451 Nord-Aurdal	6	8	5	6	6	6	4	5	5	6	6	5
+Januar 2026 - November 2026	3452 Vestre Slidre	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	3453 Øystre Slidre	*	*	*	*	*	*	*	4	4	5	4	5
+Januar 2026 - November 2026	3454 Vang	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	3901 Horten	50	47	47	48	50	47	48	51	52	54	54	52
+Januar 2026 - November 2026	3903 Holmestrand	55	54	55	54	54	55	55	56	55	54	55	54
+Januar 2026 - November 2026	3905 Tønsberg	113	117	112	109	101	114	115	117	113	120	112	116
+Januar 2026 - November 2026	3907 Sandefjord	138	139	142	143	137	132	145	139	135	135	133	133
+Januar 2026 - November 2026	3909 Larvik	116	121	120	117	111	110	115	107	110	114	124	127
+Januar 2026 - November 2026	3911 Færder	32	32	31	33	34	31	32	32	34	32	33	30
+Januar 2026 - November 2026	4001 Porsgrunn	93	89	92	90	85	89	92	92	97	95	103	103
+Januar 2026 - November 2026	4003 Skien	131	127	132	119	124	130	128	126	128	141	142	142
+Januar 2026 - November 2026	4005 Notodden	27	26	28	29	29	27	26	25	26	27	28	27
+Januar 2026 - November 2026	4010 Siljan	6	5	5	4	5	8	8	8	8	6	4	4
+Januar 2026 - November 2026	4012 Bamble	38	40	41	45	46	39	37	38	34	31	34	32
+Januar 2026 - November 2026	4014 Kragerø	16	16	18	17	18	18	16	16	16	16	13	15
+Januar 2026 - November 2026	4016 Drangedal	5	5	4	5	5	5	5	4	5	5	5	5
+Januar 2026 - November 2026	4018 Nome	6	6	5	6	6	7	7	7	6	6	5	4
+Januar 2026 - November 2026	4020 Midt-Telemark	12	13	14	12	12	12	11	11	12	10	12	12
+Januar 2026 - November 2026	4022 Seljord	7	8	8	7	7	6	8	8	7	7	7	8
+Januar 2026 - November 2026	4024 Hjartdal	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	4026 Tinn	7	7	5	6	7	7	7	7	7	7	6	7
+Januar 2026 - November 2026	4028 Kviteseid	4	*	*	*	4	4	4	7	7	4	4	4
+Januar 2026 - November 2026	4030 Nissedal	*	5	4	5	4	*	*	*	*	*	*	*
+Januar 2026 - November 2026	4032 Fyresdal	5	6	5	4	4	4	5	5	6	6	6	6
+Januar 2026 - November 2026	4034 Tokke	*	*	*	*	*	4	*	*	*	4	4	5
+Januar 2026 - November 2026	4036 Vinje	4	5	5	5	5	4	*	*	*	*	*	*
+Januar 2026 - November 2026	4201 Risør	10	11	11	10	11	11	10	10	9	10	10	10
+Januar 2026 - November 2026	4202 Grimstad	39	42	38	40	38	35	39	40	41	40	39	39
+Januar 2026 - November 2026	4203 Arendal	80	76	81	75	81	82	84	82	82	81	79	81
+Januar 2026 - November 2026	4204 Kristiansand	170	165	161	163	171	158	174	175	177	175	176	170
+Januar 2026 - November 2026	4205 Lindesnes	27	35	31	30	26	23	26	22	21	25	27	28
+Januar 2026 - November 2026	4206 Farsund	15	16	14	15	14	13	15	14	17	14	16	14
+Januar 2026 - November 2026	4207 Flekkefjord	13	11	11	13	12	13	12	11	12	14	14	16
+Januar 2026 - November 2026	4211 Gjerstad	5	5	7	7	8	4	4	4	4	4	4	4
+Januar 2026 - November 2026	4212 Vegårshei	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	4213 Tvedestrand	10	9	9	9	9	11	11	11	10	11	9	8
+Januar 2026 - November 2026	4214 Froland	11	12	11	11	11	11	12	12	11	10	12	13
+Januar 2026 - November 2026	4215 Lillesand	15	16	16	15	15	17	15	15	15	14	14	15
+Januar 2026 - November 2026	4216 Birkenes	10	11	10	10	11	11	9	9	10	11	10	8
+Januar 2026 - November 2026	4217 Åmli	*	4	4	4	4	*	*	*	*	*	*	5
+Januar 2026 - November 2026	4218 Iveland	*	*	*	*	*	*	*	*	*	*	*	4
+Januar 2026 - November 2026	4219 Evje og Hornnes	7	7	8	9	9	8	6	6	6	7	6	6
+Januar 2026 - November 2026	4220 Bygland	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	4221 Valle	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	4222 Bykle	*	*	*	*	*	*	*	*	*	*	4	4
+Januar 2026 - November 2026	4223 Vennesla	31	37	36	35	33	33	30	28	25	29	30	28
+Januar 2026 - November 2026	4224 Åseral	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	4225 Lyngdal	17	14	16	19	19	19	16	15	17	15	15	17
+Januar 2026 - November 2026	4226 Hægebostad	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	4227 Kvinesdal	12	15	13	10	13	11	12	13	11	12	11	10
+Januar 2026 - November 2026	4228 Sirdal	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	4601 Bergen	357	343	348	349	356	360	359	340	357	368	375	372
+Januar 2026 - November 2026	4602 Kinn	35	31	31	37	41	39	37	34	34	36	35	35
+Januar 2026 - November 2026	4611 Etne	4	5	5	5	*	*	4	*	*	*	4	*
+Januar 2026 - November 2026	4612 Sveio	6	8	9	7	6	6	5	4	5	6	6	6
+Januar 2026 - November 2026	4613 Bømlo	10	10	9	9	10	11	10	10	9	8	9	10
+Januar 2026 - November 2026	4614 Stord	23	25	22	24	22	24	26	23	22	20	23	20
+Januar 2026 - November 2026	4615 Fitjar	*	*	*	*	4	*	*	*	5	5	4	4
+Januar 2026 - November 2026	4616 Tysnes	4	4	4	5	*	5	4	4	4	4	4	4
+Januar 2026 - November 2026	4617 Kvinnherad	12	12	12	10	11	13	12	12	13	13	13	11
+Januar 2026 - November 2026	4618 Ullensvang	13	13	14	14	12	11	13	15	13	15	14	14
+Januar 2026 - November 2026	4619 Eidfjord	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	4620 Ulvik	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	4621 Voss	18	20	17	16	16	16	19	19	20	18	19	20
+Januar 2026 - November 2026	4622 Kvam	15	12	14	17	13	19	16	16	15	14	15	15
+Januar 2026 - November 2026	4623 Samnanger	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	4624 Bjørnafjorden	17	18	19	18	17	16	15	15	15	18	15	16
+Januar 2026 - November 2026	4625 Austevoll	8	5	5	7	8	9	10	10	10	8	10	10
+Januar 2026 - November 2026	4626 Øygarden	57	56	56	55	52	60	61	60	59	58	59	56
+Januar 2026 - November 2026	4627 Askøy	57	41	43	50	55	63	68	65	64	63	58	55
+Januar 2026 - November 2026	4628 Vaksdal	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	4629 Modalen	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	4630 Osterøy	9	5	7	9	9	9	11	12	10	10	10	11
+Januar 2026 - November 2026	4631 Alver	31	29	32	32	27	33	32	32	31	31	28	31
+Januar 2026 - November 2026	4632 Austrheim	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	4633 Fedje	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	4634 Masfjorden	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	4635 Gulen	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	4636 Solund	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	4637 Hyllestad	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	4638 Høyanger	*	*	*	*	*	*	*	*	5	5	*	*
+Januar 2026 - November 2026	4639 Vik	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	4640 Sogndal	15	12	12	14	14	15	15	15	17	17	16	15
+Januar 2026 - November 2026	4641 Aurland	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	4642 Lærdal	4	*	5	5	*	4	4	*	*	4	4	*
+Januar 2026 - November 2026	4643 Årdal	8	7	7	7	7	8	9	9	8	8	8	8
+Januar 2026 - November 2026	4644 Luster	*	4	4	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	4645 Askvoll	*	*	*	*	4	*	4	4	*	5	6	5
+Januar 2026 - November 2026	4646 Fjaler	4	5	5	6	5	5	4	*	*	*	*	*
+Januar 2026 - November 2026	4647 Sunnfjord	19	22	22	21	21	18	19	16	17	16	17	15
+Januar 2026 - November 2026	4648 Bremanger	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	4649 Stad	8	7	7	7	9	10	8	8	7	7	7	7
+Januar 2026 - November 2026	4650 Gloppen	16	14	15	15	14	13	14	14	16	20	18	19
+Januar 2026 - November 2026	4651 Stryn	15	17	16	15	15	14	16	16	14	16	16	12
+Januar 2026 - November 2026	5001 Trondheim - Tråante	327	304	308	311	319	322	331	333	333	338	352	350
+Januar 2026 - November 2026	5006 Steinkjer - Stïentje	50	45	46	49	51	51	57	53	46	49	50	52
+Januar 2026 - November 2026	5007 Namsos - Nåavmesjenjaelmie	31	36	36	38	33	31	30	28	28	31	25	27
+Januar 2026 - November 2026	5014 Frøya	6	8	4	5	5	5	8	7	8	8	7	6
+Januar 2026 - November 2026	5021 Oppdal	9	10	11	12	12	12	10	9	7	8	6	5
+Januar 2026 - November 2026	5022 Rennebu	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	5025 Røros - Rossen	7	6	6	7	8	8	8	7	7	6	6	6
+Januar 2026 - November 2026	5026 Holtålen	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	5027 Midtre Gauldal	11	8	10	11	12	10	12	12	10	9	11	12
+Januar 2026 - November 2026	5028 Melhus	18	18	17	15	17	20	19	19	20	19	18	15
+Januar 2026 - November 2026	5029 Skaun	12	12	10	9	12	12	12	13	12	13	12	11
+Januar 2026 - November 2026	5031 Malvik	17	17	18	17	16	18	19	18	16	16	15	16
+Januar 2026 - November 2026	5032 Selbu	6	6	6	4	5	6	7	7	7	8	7	6
+Januar 2026 - November 2026	5033 Tydal	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	5034 Meråker	4	*	5	5	5	4	*	*	4	*	*	*
+Januar 2026 - November 2026	5035 Stjørdal	37	31	32	32	37	36	36	39	38	41	43	43
+Januar 2026 - November 2026	5036 Frosta	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	5037 Levanger - Levangke	34	32	33	35	34	33	34	33	33	32	34	38
+Januar 2026 - November 2026	5038 Verdal	29	33	32	31	30	29	30	30	27	27	27	28
+Januar 2026 - November 2026	5041 Snåase - Snåsa	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	5042 Lierne	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	5043 Raarvihke - Røyrvik	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	5044 Namsskogan	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	5045 Grong	7	8	8	7	7	6	8	8	7	7	5	5
+Januar 2026 - November 2026	5046 Høylandet	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	5047 Overhalla	12	8	9	8	9	10	15	14	13	15	15	15
+Januar 2026 - November 2026	5049 Flatanger	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	5052 Leka	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	5053 Inderøy	8	11	9	10	10	8	7	7	8	6	6	7
+Januar 2026 - November 2026	5054 Indre Fosen	13	13	13	13	13	14	16	15	13	12	12	14
+Januar 2026 - November 2026	5055 Heim	9	8	7	7	7	8	10	10	10	10	9	9
+Januar 2026 - November 2026	5056 Hitra	8	9	10	9	9	7	7	7	7	8	7	7
+Januar 2026 - November 2026	5057 Ørland	8	13	11	9	8	7	7	7	7	9	7	7
+Januar 2026 - November 2026	5058 Åfjord	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	5059 Orkland	33	36	38	37	35	32	34	34	32	30	30	29
+Januar 2026 - November 2026	5060 Nærøysund	24	26	27	24	23	26	24	23	23	21	22	24
+Januar 2026 - November 2026	5061 Rindal	4	4	*	4	*	*	*	*	4	4	4	5
+Januar 2026 - November 2026	5501 Tromsø	91	74	82	95	98	104	104	101	94	84	79	89
+Januar 2026 - November 2026	5503 Harstad - Hárstták	52	52	53	54	52	55	52	49	53	46	52	54
+Januar 2026 - November 2026	5510 Kvæfjord	5	7	7	6	6	5	5	4	4	4	6	6
+Januar 2026 - November 2026	5512 Dielddanuorri - Tjeldsund	12	11	10	12	11	13	13	14	12	10	10	12
+Januar 2026 - November 2026	5514 Ibestad	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	5516 Gratangen - Rivtták	5	5	5	4	4	4	5	5	4	4	6	5
+Januar 2026 - November 2026	5518 Loabák - Lavangen	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	5520 Bardu	11	12	12	11	11	10	10	10	9	12	13	13
+Januar 2026 - November 2026	5522 Salangen	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	5524 Målselv	12	13	14	12	13	12	14	11	12	12	10	11
+Januar 2026 - November 2026	5526 Sørreisa	8	8	8	8	7	9	9	7	5	7	9	9
+Januar 2026 - November 2026	5528 Dyrøy	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	5530 Senja	32	27	25	27	32	35	36	35	35	33	29	34
+Januar 2026 - November 2026	5532 Balsfjord	10	11	9	10	13	13	10	10	11	7	8	10
+Januar 2026 - November 2026	5534 Karlsøy	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	5536 Lyngen - Ivgu - Yykeä	6	7	5	4	7	6	7	7	4	5	6	6
+Januar 2026 - November 2026	5538 Storfjord - Omasvuotna - Omasvuono	*	*	*	*	*	*	*	*	*	*	4	5
+Januar 2026 - November 2026	5540 Gáivuotna - Kåfjord - Kaivuono	4	4	4	4	4	*	*	*	*	*	4	6
+Januar 2026 - November 2026	5542 Skjervøy	9	10	8	7	8	10	10	8	8	9	10	9
+Januar 2026 - November 2026	5544 Nordreisa - Ráisa - Raisi	19	18	20	20	20	22	17	17	17	19	19	16
+Januar 2026 - November 2026	5546 Kvænangen	4	5	5	5	5	5	4	4	*	*	4	4
+Januar 2026 - November 2026	5601 Alta	47	43	47	47	50	45	45	47	51	44	45	51
+Januar 2026 - November 2026	5603 Hammerfest - Hámmerfeasta	12	15	11	13	13	10	8	9	11	10	13	14
+Januar 2026 - November 2026	5605 Sør-Varanger	18	17	20	17	19	20	19	17	20	16	19	18
+Januar 2026 - November 2026	5607 Vadsø	7	8	7	6	7	6	6	8	8	7	7	9
+Januar 2026 - November 2026	5610 Kárášjohka - Karasjok	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	5612 Guovdageaidnu - Kautokeino	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	5614 Loppa	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	5616 Hasvik	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	5618 Måsøy	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	5620 Nordkapp	6	*	7	7	7	8	8	7	4	5	4	4
+Januar 2026 - November 2026	5622 Porsanger - Porsángu - Porsanki	5	*	4	4	4	4	5	5	4	8	9	10
+Januar 2026 - November 2026	5624 Lebesby	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	5626 Gamvik	4	*	*	*	*	*	4	4	*	5	6	5
+Januar 2026 - November 2026	5628 Deatnu - Tana	7	8	8	8	7	7	7	7	9	5	5	6
+Januar 2026 - November 2026	5630 Berlevåg	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	5632 Båtsfjord	8	9	9	8	8	8	8	8	6	9	9	9
+Januar 2026 - November 2026	5634 Vardø	8	8	7	9	8	7	7	7	7	7	8	8
+Januar 2026 - November 2026	5636 Unjárga - Nesseby	*	*	*	*	*	*	*	*	4	*	*	*
+Januar 2026 - November 2026	2100 Svalbard	*	*	*	*	*	*	*	*	*	*	*	*
+Januar 2026 - November 2026	Ukjent	5	*	*	*	*	*	4	6	6	6	8	9
+	I alt arbeidstrening	7008	6859	7350	7707	8261	8154	6985	5515	5604	6318	6937	7398
+	0301 Oslo - Oslove	650	614	665	682	702	709	709	530	560	626	657	693
+	1101 Eigersund	14	9	9	12	14	12	11	12	11	18	17	25
+	1103 Stavanger	281	275	289	323	363	335	269	216	214	240	274	298
+	1106 Haugesund	76	76	79	96	92	82	66	56	61	73	76	76
+	1108 Sandnes	148	117	129	139	162	160	156	149	136	146	165	169
+	1111 Sokndal	5	4	8	8	10	7	*	*	*	*	*	4
+	1112 Lund	7	6	7	10	10	9	6	*	7	7	7	10
+	1114 Bjerkreim	5	5	6	7	8	8	*	*	*	*	4	7
+	1119 Hå	34	27	32	33	36	43	33	33	33	36	35	36
+	1120 Klepp	30	30	29	31	37	39	28	20	24	30	35	31
+	1121 Time	29	29	25	29	42	46	25	17	19	24	33	30
+	1122 Gjesdal	19	17	18	14	13	19	18	18	20	23	23	24
+	1124 Sola	41	44	45	39	39	43	37	33	38	37	47	52
+	1127 Randaberg	47	48	53	48	60	60	45	41	35	37	45	46
+	1130 Strand	28	32	30	31	32	27	20	13	21	30	37	40
+	1133 Hjelmeland	*	*	*	*	*	*	*	*	*	4	4	*
+	1134 Suldal	8	9	12	10	8	5	*	*	*	8	12	12
+	1135 Sauda	6	9	10	11	9	9	*	*	*	5	5	*
+	1144 Kvitsøy	*	*	*	*	*	*	*	*	*	*	*	*
+	1145 Bokn	*	*	*	*	*	*	*	*	*	*	*	*
+	1146 Tysvær	16	18	20	20	24	18	11	6	10	11	15	20
+	1149 Karmøy	52	38	51	51	66	62	54	42	39	48	54	62
+	1160 Vindafjord	10	*	5	6	8	8	12	12	17	15	15	14
+	1505 Kristiansund	38	50	49	39	47	43	36	22	23	37	37	36
+	1506 Molde	52	51	44	55	61	70	61	39	36	49	51	60
+	1508 Ålesund	80	73	71	77	82	88	93	74	76	79	85	85
+	1511 Vanylven	4	*	4	4	5	6	6	*	*	*	6	7
+	1514 Sande	*	*	*	*	*	*	*	*	*	*	*	*
+	1515 Herøy (Møre og Romsdal)	17	20	19	22	19	20	14	15	13	12	14	22
+	1516 Ulstein	11	13	10	8	5	5	9	8	12	16	17	15
+	1517 Hareid	7	7	9	11	10	12	8	4	4	4	5	5
+	1520 Ørsta	13	15	17	14	12	12	9	8	9	13	15	15
+	1525 Stranda	4	8	5	4	5	6	4	*	*	4	5	4
+	1528 Sykkylven	23	24	20	27	23	31	30	24	21	18	18	18
+	1531 Sula	22	15	19	26	30	28	26	19	19	23	19	22
+	1532 Giske	17	12	15	18	21	18	19	16	18	17	16	22
+	1535 Vestnes	16	12	19	19	20	19	18	11	11	12	15	18
+	1539 Rauma	6	4	5	7	7	7	6	*	*	5	6	9
+	1547 Aukra	11	11	13	12	12	13	12	8	8	9	8	10
+	1554 Averøy	13	8	15	22	24	19	9	8	7	10	12	14
+	1557 Gjemnes	7	*	5	8	9	9	10	9	9	6	4	4
+	1560 Tingvoll	*	*	*	*	*	*	*	*	*	*	4	4
+	1563 Sunndal	8	9	12	12	8	8	7	5	4	6	10	10
+	1566 Surnadal	6	12	10	10	11	11	6	*	*	*	*	5
+	1573 Smøla	5	5	6	5	*	4	*	*	5	8	8	10
+	1576 Aure	12	9	15	17	14	15	14	7	7	14	12	9
+	1577 Volda	12	13	19	20	16	9	11	8	6	8	11	9
+	1578 Fjord	*	*	*	*	*	*	*	*	*	*	*	*
+	1579 Hustadvika	14	15	14	15	13	15	15	9	12	13	16	13
+	1580 Haram	10	6	8	12	8	11	14	10	10	10	12	14
+	1804 Bodø	47	48	51	44	66	54	49	34	36	33	44	58
+	1806 Narvik	26	25	27	26	39	34	26	17	19	23	21	26
+	1811 Bindal	*	5	5	4	4	4	*	*	*	*	*	*
+	1812 Sømna	*	6	5	6	6	5	*	*	*	*	*	*
+	1813 Brønnøy	28	30	36	37	33	32	23	21	20	22	25	25
+	1815 Vega	4	7	6	7	6	7	*	*	*	*	*	*
+	1816 Vevelstad	*	4	5	5	4	*	*	*	*	*	*	*
+	1818 Herøy (Nordland)	*	*	*	*	*	*	*	*	*	*	*	*
+	1820 Alstahaug	10	10	12	13	15	11	7	6	4	7	9	13
+	1822 Leirfjord	*	*	*	*	*	*	*	*	*	*	*	*
+	1824 Vefsn	24	26	29	31	31	24	28	21	18	19	19	22
+	1825 Grane	*	*	*	*	*	*	*	*	*	*	*	*
+	1826 Aarborte - Hattfjelldal	*	*	*	*	*	*	*	*	*	*	*	*
+	1827 Dønna	7	6	7	7	9	8	6	5	5	9	8	4
+	1828 Nesna	*	*	*	*	4	4	*	*	*	*	*	*
+	1832 Hemnes	7	6	11	13	15	12	6	5	*	*	4	*
+	1833 Rana - Raane	34	31	34	25	33	38	43	33	33	34	39	35
+	1834 Lurøy	*	*	*	*	*	*	*	*	*	*	*	*
+	1835 Træna	*	*	*	*	*	*	*	*	*	*	*	*
+	1836 Rødøy	*	*	*	*	*	*	*	*	*	*	*	*
+	1837 Meløy	8	9	12	14	11	7	5	5	5	9	8	6
+	1838 Gildeskål	*	4	5	5	*	*	*	*	*	*	*	*
+	1839 Beiarn	*	*	*	*	*	*	*	*	*	*	*	*
+	1840 Saltdal	9	12	11	7	11	9	9	7	8	7	10	12
+	1841 Fauske - Fuossko	6	6	7	7	7	9	7	6	7	*	5	6
+	1845 Sørfold - Fuolldá	4	6	5	5	6	5	4	4	*	*	*	*
+	1848 Steigen	4	5	4	4	5	6	4	*	*	*	4	7
+	1851 Lødingen	*	*	*	*	*	*	*	*	*	*	*	*
+	1853 Evenes - Evenášši	*	*	*	*	*	*	*	*	*	*	*	*
+	1856 Røst	*	*	*	*	*	*	*	*	*	*	*	*
+	1857 Værøy	*	*	*	*	*	*	*	*	*	*	*	*
+	1859 Flakstad	*	*	*	*	*	*	*	*	*	*	*	*
+	1860 Vestvågøy	4	*	4	4	6	6	5	*	4	*	*	*
+	1865 Vågan	5	8	7	6	6	5	5	4	5	6	4	*
+	1866 Hadsel	4	6	5	6	7	5	4	*	*	*	*	*
+	1867 Bø	5	8	8	9	8	6	4	4	*	*	*	*
+	1868 Øksnes	6	5	8	10	7	7	5	4	4	4	4	5
+	1870 Sortland - Suortá	10	14	14	12	10	9	11	7	7	5	8	13
+	1871 Andøy	9	8	9	8	8	9	8	7	9	8	11	11
+	1874 Moskenes	*	*	*	*	*	*	*	*	*	*	*	*
+	1875 Hábmer - Hamarøy	*	*	*	*	5	5	*	*	*	*	*	*
+	3101 Halden	48	39	43	56	55	59	46	44	50	44	45	50
+	3103 Moss	44	43	42	41	46	47	43	43	38	46	46	51
+	3105 Sarpsborg	62	55	67	68	68	62	62	55	49	50	65	80
+	3107 Fredrikstad	113	93	105	103	130	147	129	101	94	108	118	118
+	3110 Hvaler	*	*	4	4	*	*	*	*	*	*	*	*
+	3112 Råde	6	8	7	9	8	8	5	4	4	4	6	6
+	3114 Våler (Østfold)	5	*	7	5	10	10	6	5	*	*	4	4
+	3116 Skiptvet	4	4	4	*	*	*	6	7	6	*	4	5
+	3118 Indre Østfold	63	62	60	62	73	73	67	55	46	59	63	76
+	3120 Rakkestad	10	10	10	9	11	9	7	9	8	11	12	11
+	3122 Marker	4	*	*	*	*	4	*	*	5	5	6	8
+	3124 Aremark	*	*	*	*	*	*	*	*	*	*	*	*
+	3201 Bærum	107	114	119	114	127	124	114	88	94	99	96	93
+	3203 Asker	152	146	156	166	165	157	153	139	127	145	152	165
+	3205 Lillestrøm	112	111	120	132	142	136	115	93	84	89	100	111
+	3207 Nordre Follo	96	76	86	101	108	108	96	92	89	95	104	102
+	3209 Ullensaker	40	27	30	30	43	46	47	38	39	41	48	48
+	3212 Nesodden	30	22	31	36	37	40	34	30	25	21	24	34
+	3214 Frogn	20	27	30	27	24	22	17	13	10	14	16	15
+	3216 Vestby	30	38	40	43	41	31	28	24	17	22	23	20
+	3218 Ås	23	27	32	30	32	31	21	16	14	11	15	20
+	3220 Enebakk	9	7	8	7	8	10	11	13	12	7	8	7
+	3222 Lørenskog	45	44	47	43	45	46	43	43	42	41	53	52
+	3224 Rælingen	26	16	25	30	25	25	31	24	21	25	26	34
+	3226 Aurskog-Høland	24	12	23	27	26	28	27	21	18	24	25	32
+	3228 Nes	24	27	25	27	30	30	33	16	13	18	19	22
+	3230 Gjerdrum	5	*	*	*	4	7	8	6	7	5	7	4
+	3232 Nittedal	25	17	21	23	30	25	26	12	23	31	32	33
+	3234 Lunner	7	9	7	9	9	7	6	4	5	9	9	8
+	3236 Jevnaker	7	5	6	7	7	8	6	4	6	7	9	12
+	3238 Nannestad	8	5	*	6	6	6	10	8	11	13	13	12
+	3240 Eidsvoll	18	15	15	19	21	23	17	13	19	18	20	19
+	3242 Hurdal	6	*	5	6	8	8	7	7	6	7	7	4
+	3301 Drammen	108	105	104	109	129	128	98	74	82	98	119	141
+	3303 Kongsberg	32	25	32	31	36	43	36	29	29	30	33	30
+	3305 Ringerike	56	59	61	68	69	69	55	49	46	46	46	49
+	3310 Hole	7	5	7	8	7	7	6	6	6	8	7	12
+	3312 Lier	27	20	22	29	34	38	31	23	24	29	25	23
+	3314 Øvre Eiker	33	27	35	38	31	40	35	31	24	28	33	41
+	3316 Modum	30	24	30	30	30	28	29	24	24	31	41	41
+	3318 Krødsherad	*	*	*	*	*	*	*	*	*	*	*	*
+	3320 Flå	*	*	*	*	*	*	*	*	*	*	*	*
+	3322 Nesbyen	*	*	*	*	*	*	*	*	*	*	*	4
+	3324 Gol	4	7	5	4	4	5	*	*	*	*	*	4
+	3326 Hemsedal	*	*	*	*	*	*	*	*	*	*	*	*
+	3328 Ål	5	*	5	7	9	6	*	*	*	5	6	5
+	3330 Hol	*	*	*	*	*	5	4	*	*	*	*	4
+	3332 Sigdal	*	*	*	*	*	*	*	*	*	*	*	*
+	3334 Flesberg	*	*	*	*	4	6	4	5	4	*	*	*
+	3336 Rollag	*	*	*	*	*	*	*	*	*	*	*	*
+	3338 Nore og Uvdal	*	*	*	*	*	*	*	*	*	*	*	*
+	3401 Kongsvinger	32	33	38	41	40	40	37	28	28	25	23	21
+	3403 Hamar	55	53	56	59	66	62	50	38	36	45	60	79
+	3405 Lillehammer	27	29	34	39	38	31	20	17	13	22	28	26
+	3407 Gjøvik	41	46	42	39	44	46	44	37	34	45	38	41
+	3411 Ringsaker	73	96	76	85	89	93	50	40	48	47	87	91
+	3412 Løten	22	17	20	20	25	28	26	19	23	20	22	22
+	3413 Stange	30	39	35	30	29	33	24	16	23	35	34	33
+	3414 Nord-Odal	10	13	11	14	14	11	10	8	9	9	9	7
+	3415 Sør-Odal	20	20	23	23	22	18	18	20	19	20	19	19
+	3416 Eidskog	22	18	26	26	24	21	22	21	24	19	19	19
+	3417 Grue	9	6	7	7	9	9	12	11	13	10	9	9
+	3418 Åsnes	12	6	10	12	13	12	13	8	11	14	14	14
+	3419 Våler (Innlandet)	7	7	9	7	10	6	6	5	7	7	6	8
+	3420 Elverum	29	27	31	31	31	30	19	15	22	35	32	42
+	3421 Trysil	10	11	10	13	16	15	13	5	5	6	8	12
+	3422 Åmot	9	8	5	9	11	14	10	6	9	9	9	10
+	3423 Stor-Elvdal	*	*	*	4	5	4	4	*	*	*	*	*
+	3424 Rendalen	*	*	*	4	5	6	*	*	*	*	*	*
+	3425 Engerdal	*	*	*	*	4	*	*	*	*	*	*	*
+	3426 Tolga	*	*	*	*	*	*	*	*	*	*	*	*
+	3427 Tynset	13	14	17	18	21	17	10	*	6	10	11	13
+	3428 Alvdal	*	*	*	4	5	5	*	*	*	*	4	*
+	3429 Folldal	*	5	5	5	5	*	*	*	*	*	*	*
+	3430 Os	*	*	*	*	*	*	*	*	*	*	*	*
+	3431 Dovre	4	*	6	6	4	4	4	5	*	4	*	*
+	3432 Lesja	*	*	*	*	4	5	*	*	*	*	4	*
+	3433 Skjåk	*	*	*	*	*	*	4	4	4	*	*	*
+	3434 Lom	5	4	5	4	4	4	5	4	7	7	7	7
+	3435 Vågå	4	*	5	6	6	7	4	*	*	*	*	4
+	3436 Nord-Fron	6	10	8	8	7	7	6	7	5	4	4	4
+	3437 Sel	5	4	4	5	8	8	4	8	4	4	4	*
+	3438 Sør-Fron	*	4	*	*	*	*	*	*	*	*	*	4
+	3439 Ringebu	6	9	7	6	7	7	6	6	7	5	5	5
+	3440 Øyer	8	8	10	10	8	7	9	8	6	5	7	8
+	3441 Gausdal	7	11	12	10	8	8	6	*	4	6	5	6
+	3442 Østre Toten	17	19	19	18	21	22	19	12	10	15	16	12
+	3443 Vestre Toten	11	9	15	11	10	12	11	9	10	11	11	11
+	3446 Gran	11	10	13	11	12	13	13	8	11	13	11	10
+	3447 Søndre Land	6	6	8	10	10	6	*	*	*	*	5	6
+	3448 Nordre Land	11	10	11	13	14	14	11	9	12	8	9	13
+	3449 Sør-Aurdal	6	5	8	7	7	8	*	*	6	6	7	8
+	3450 Etnedal	*	*	*	*	*	*	*	*	*	*	*	*
+	3451 Nord-Aurdal	16	12	11	15	20	19	19	15	13	16	17	19
+	3452 Vestre Slidre	*	*	*	4	*	*	*	*	*	*	*	*
+	3453 Øystre Slidre	5	4	*	5	6	7	4	4	4	4	4	5
+	3454 Vang	*	4	*	*	*	*	*	*	*	*	*	*
+	3901 Horten	26	28	26	28	25	28	28	24	23	25	27	28
+	3903 Holmestrand	44	51	56	54	62	54	43	34	29	32	32	35
+	3905 Tønsberg	55	42	47	56	62	65	55	50	46	60	65	59
+	3907 Sandefjord	57	48	57	59	59	57	67	55	51	51	61	57
+	3909 Larvik	42	43	51	61	43	46	50	31	34	35	36	34
+	3911 Færder	46	47	52	52	60	57	47	38	39	35	40	39
+	4001 Porsgrunn	46	48	49	56	53	52	42	39	39	43	40	41
+	4003 Skien	51	55	49	55	48	46	55	40	42	49	59	61
+	4005 Notodden	18	21	17	21	17	18	19	16	15	17	16	18
+	4010 Siljan	*	*	*	*	*	*	*	*	*	*	*	*
+	4012 Bamble	12	11	11	14	16	13	11	5	6	13	20	16
+	4014 Kragerø	9	13	15	11	15	6	6	*	*	8	11	10
+	4016 Drangedal	5	5	*	*	5	4	7	6	6	4	7	6
+	4018 Nome	10	9	10	10	8	9	8	7	10	10	12	12
+	4020 Midt-Telemark	17	21	17	20	17	21	18	17	15	15	15	15
+	4022 Seljord	6	*	8	7	9	7	5	*	4	6	6	5
+	4024 Hjartdal	*	*	*	*	5	5	*	*	*	*	*	*
+	4026 Tinn	4	*	5	4	*	4	*	4	*	*	6	5
+	4028 Kviteseid	*	*	*	*	*	*	*	*	*	*	*	*
+	4030 Nissedal	*	*	*	*	*	*	*	*	*	*	*	*
+	4032 Fyresdal	*	*	*	*	*	*	*	*	*	*	*	*
+	4034 Tokke	*	*	4	*	4	*	*	*	*	*	*	*
+	4036 Vinje	5	7	5	7	6	7	*	6	*	4	5	4
+	4201 Risør	10	8	9	15	15	16	10	9	8	10	8	7
+	4202 Grimstad	40	53	55	54	57	55	27	20	22	32	32	38
+	4203 Arendal	72	72	85	88	102	98	60	35	42	60	70	85
+	4204 Kristiansand	151	153	165	164	178	177	151	111	125	136	146	159
+	4205 Lindesnes	53	56	64	65	69	68	50	35	41	47	45	47
+	4206 Farsund	19	15	17	23	27	24	17	14	12	14	19	23
+	4207 Flekkefjord	16	17	18	22	23	25	14	8	9	18	15	10
+	4211 Gjerstad	*	*	*	*	*	*	*	*	*	*	*	*
+	4212 Vegårshei	*	*	*	*	4	4	*	*	*	*	*	*
+	4213 Tvedestrand	4	*	*	*	5	7	4	*	*	7	5	8
+	4214 Froland	5	7	8	9	10	9	*	*	*	*	*	*
+	4215 Lillesand	18	23	20	18	17	20	18	7	13	19	19	19
+	4216 Birkenes	9	9	12	12	8	8	5	4	4	9	12	16
+	4217 Åmli	*	*	*	*	*	*	*	*	*	*	*	*
+	4218 Iveland	4	6	7	7	6	5	4	*	*	*	*	*
+	4219 Evje og Hornnes	8	8	8	10	12	12	8	7	7	7	5	5
+	4220 Bygland	*	*	*	*	*	*	*	*	*	*	*	*
+	4221 Valle	*	*	*	*	*	*	*	*	*	*	*	*
+	4222 Bykle	5	7	7	8	7	7	6	4	4	4	*	*
+	4223 Vennesla	32	34	28	30	31	32	33	22	32	36	38	39
+	4224 Åseral	*	*	*	*	*	*	*	*	*	*	*	*
+	4225 Lyngdal	16	17	18	15	15	21	13	12	9	20	17	15
+	4226 Hægebostad	*	*	*	*	*	*	*	*	*	*	*	*
+	4227 Kvinesdal	11	9	10	12	15	11	8	6	7	9	17	15
+	4228 Sirdal	*	*	*	*	4	4	4	*	*	*	*	*
+	4601 Bergen	330	343	354	358	377	380	339	256	252	286	327	360
+	4602 Kinn	20	19	25	23	29	29	21	16	13	19	14	14
+	4611 Etne	6	8	9	7	7	5	4	*	6	7	5	5
+	4612 Sveio	7	9	9	12	13	9	4	*	*	6	7	7
+	4613 Bømlo	24	20	25	25	27	29	24	17	24	24	27	21
+	4614 Stord	31	34	30	34	37	38	25	17	23	30	37	36
+	4615 Fitjar	*	*	*	*	*	*	*	*	*	*	*	*
+	4616 Tysnes	*	*	*	*	*	*	*	*	*	*	*	*
+	4617 Kvinnherad	13	12	14	13	10	16	14	13	9	13	14	14
+	4618 Ullensvang	13	9	10	13	12	12	13	10	11	16	17	15
+	4619 Eidfjord	*	*	*	*	*	*	*	*	*	*	*	*
+	4620 Ulvik	*	*	*	*	*	*	*	*	*	*	*	*
+	4621 Voss	21	28	29	31	36	29	17	6	9	14	13	15
+	4622 Kvam	12	17	17	17	17	18	12	6	7	7	9	10
+	4623 Samnanger	7	5	6	7	6	7	6	6	8	12	7	9
+	4624 Bjørnafjorden	33	40	36	38	36	33	34	32	31	26	31	26
+	4625 Austevoll	4	*	*	*	*	*	*	4	4	4	6	5
+	4626 Øygarden	21	19	21	26	22	26	21	17	20	21	19	20
+	4627 Askøy	25	30	29	25	31	35	31	20	21	16	16	19
+	4628 Vaksdal	6	5	*	8	7	7	5	*	4	8	8	12
+	4629 Modalen	*	*	*	*	*	*	*	*	*	*	*	*
+	4630 Osterøy	5	5	5	4	*	*	*	4	5	5	7	7
+	4631 Alver	34	39	41	38	45	45	33	24	23	29	31	30
+	4632 Austrheim	*	*	*	*	*	*	*	*	*	*	*	*
+	4633 Fedje	*	*	*	*	*	*	*	*	*	*	*	*
+	4634 Masfjorden	*	*	*	*	*	*	*	*	*	*	*	*
+	4635 Gulen	*	4	4	*	*	*	*	*	*	*	*	*
+	4636 Solund	*	*	*	*	*	*	*	*	*	*	*	*
+	4637 Hyllestad	*	*	*	*	*	*	*	*	*	*	*	*
+	4638 Høyanger	11	6	8	10	17	15	8	9	10	12	14	14
+	4639 Vik	*	*	*	*	*	*	*	*	*	*	*	*
+	4640 Sogndal	12	11	10	9	14	16	10	11	11	14	10	13
+	4641 Aurland	*	*	*	*	*	*	*	*	*	*	*	*
+	4642 Lærdal	*	*	*	*	*	*	*	*	*	*	*	*
+	4643 Årdal	10	6	8	9	11	8	11	10	10	12	14	14
+	4644 Luster	5	5	*	4	5	5	*	4	*	5	9	11
+	4645 Askvoll	4	5	5	5	8	6	*	*	*	4	5	*
+	4646 Fjaler	*	5	5	*	4	5	*	*	*	*	*	*
+	4647 Sunnfjord	9	10	10	10	8	11	9	5	6	8	11	13
+	4648 Bremanger	*	*	*	*	*	*	*	*	*	*	*	*
+	4649 Stad	6	5	6	7	9	9	7	6	4	4	4	4
+	4650 Gloppen	4	*	*	5	8	8	6	5	5	*	*	*
+	4651 Stryn	6	8	6	8	11	7	*	*	*	4	6	5
+	5001 Trondheim - Tråante	412	408	431	464	495	504	395	322	329	364	402	418
+	5006 Steinkjer - Stïentje	43	43	36	43	50	56	45	38	36	39	44	48
+	5007 Namsos - Nåavmesjenjaelmie	18	16	21	20	23	20	17	15	13	14	17	19
+	5014 Frøya	11	13	13	16	14	10	7	9	8	8	13	13
+	5021 Oppdal	8	8	9	10	10	9	8	6	5	7	8	9
+	5022 Rennebu	7	9	9	9	11	10	6	5	4	5	*	4
+	5025 Røros - Rossen	9	8	7	8	8	9	9	8	8	11	9	11
+	5026 Holtålen	5	8	7	5	4	4	5	4	*	5	6	6
+	5027 Midtre Gauldal	17	25	22	20	17	18	18	18	15	11	9	12
+	5028 Melhus	43	37	41	48	51	50	46	41	36	38	41	49
+	5029 Skaun	19	18	15	20	25	23	20	17	16	16	21	21
+	5031 Malvik	26	30	29	27	24	28	29	18	23	27	25	28
+	5032 Selbu	5	6	7	6	8	5	9	5	4	4	*	*
+	5033 Tydal	*	*	*	*	*	*	*	*	*	*	*	*
+	5034 Meråker	6	5	6	6	6	7	6	5	5	5	6	6
+	5035 Stjørdal	52	57	54	56	62	58	56	39	35	44	51	60
+	5036 Frosta	4	*	*	*	*	*	*	4	4	4	8	8
+	5037 Levanger - Levangke	37	36	36	37	50	53	42	28	30	34	30	33
+	5038 Verdal	36	42	43	47	42	30	25	22	24	35	44	42
+	5041 Snåase - Snåsa	4	5	5	5	4	5	4	*	4	*	5	5
+	5042 Lierne	*	*	*	*	*	*	*	*	*	*	*	*
+	5043 Raarvihke - Røyrvik	*	*	*	*	*	*	*	*	*	*	*	*
+	5044 Namsskogan	*	*	*	*	*	*	*	*	*	*	*	*
+	5045 Grong	*	*	*	*	*	*	*	*	*	*	*	*
+	5046 Høylandet	5	7	10	6	6	6	*	*	4	*	*	*
+	5047 Overhalla	4	*	6	7	5	5	4	4	*	*	*	4
+	5049 Flatanger	*	*	*	*	*	*	*	*	*	*	*	*
+	5052 Leka	*	*	*	*	*	*	*	*	*	*	*	*
+	5053 Inderøy	9	8	6	5	10	13	9	7	9	9	12	14
+	5054 Indre Fosen	12	7	11	12	12	14	14	9	12	12	14	11
+	5055 Heim	16	14	20	20	16	18	18	12	13	12	15	15
+	5056 Hitra	10	9	11	12	14	11	10	10	8	8	9	10
+	5057 Ørland	17	14	18	15	19	20	18	15	19	18	17	17
+	5058 Åfjord	4	5	6	6	5	4	*	*	*	*	*	5
+	5059 Orkland	30	28	30	31	44	44	27	15	24	30	23	29
+	5060 Nærøysund	16	15	16	17	20	17	16	12	14	17	15	15
+	5061 Rindal	*	*	*	*	*	*	5	5	5	*	*	*
+	5501 Tromsø	26	19	27	24	33	37	31	24	20	23	25	26
+	5503 Harstad - Hárstták	20	15	22	21	27	25	20	18	14	16	17	20
+	5510 Kvæfjord	*	4	*	*	*	*	*	4	*	*	*	*
+	5512 Dielddanuorri - Tjeldsund	4	5	4	4	4	4	6	5	4	*	*	*
+	5514 Ibestad	*	*	5	5	6	5	*	*	*	*	*	*
+	5516 Gratangen - Rivtták	*	*	*	*	*	*	*	*	*	*	*	*
+	5518 Loabák - Lavangen	*	*	*	*	*	*	*	*	*	*	*	*
+	5520 Bardu	5	5	6	6	7	6	*	*	*	4	6	5
+	5522 Salangen	*	*	*	*	*	*	*	*	*	*	*	*
+	5524 Målselv	5	4	10	8	6	5	5	4	5	4	*	*
+	5526 Sørreisa	*	*	*	*	*	*	*	*	*	*	*	*
+	5528 Dyrøy	*	*	*	*	*	*	*	*	*	*	*	*
+	5530 Senja	8	12	10	10	15	10	6	6	*	6	5	6
+	5532 Balsfjord	6	11	11	12	6	4	5	5	6	4	*	4
+	5534 Karlsøy	*	*	*	*	*	*	*	*	*	*	*	*
+	5536 Lyngen - Ivgu - Yykeä	6	6	9	8	9	8	10	7	4	*	*	*
+	5538 Storfjord - Omasvuotna - Omasvuono	*	*	*	*	*	*	*	*	*	*	*	*
+	5540 Gáivuotna - Kåfjord - Kaivuono	*	*	*	*	*	*	8	5	*	*	*	*
+	5542 Skjervøy	*	7	5	5	5	4	*	*	*	*	*	*
+	5544 Nordreisa - Ráisa - Raisi	4	*	*	5	5	*	*	*	5	4	*	*
+	5546 Kvænangen	*	*	*	*	*	*	*	*	*	*	*	*
+	5601 Alta	18	17	17	23	23	18	11	8	11	20	26	27
+	5603 Hammerfest - Hámmerfeasta	12	12	13	12	13	12	14	11	12	9	12	16
+	5605 Sør-Varanger	18	15	18	15	19	18	17	14	16	16	22	23
+	5607 Vadsø	5	4	*	4	7	7	5	*	4	4	5	4
+	5610 Kárášjohka - Karasjok	*	*	*	*	*	*	*	*	*	*	*	*
+	5612 Guovdageaidnu - Kautokeino	*	*	*	*	*	*	*	*	*	*	*	*
+	5614 Loppa	*	*	*	*	*	*	*	*	*	*	*	*
+	5616 Hasvik	*	*	*	*	*	*	*	*	*	*	*	*
+	5618 Måsøy	*	*	*	*	*	*	*	*	*	*	*	*
+	5620 Nordkapp	*	*	*	*	*	*	*	*	*	*	*	*
+	5622 Porsanger - Porsángu - Porsanki	*	5	*	*	*	*	*	*	*	*	*	*
+	5624 Lebesby	*	*	*	*	*	*	*	*	*	*	*	*
+	5626 Gamvik	*	*	*	*	*	*	*	*	*	*	*	*
+	5628 Deatnu - Tana	*	*	*	4	5	4	*	*	*	*	*	*
+	5630 Berlevåg	*	*	*	*	*	*	*	*	*	*	*	*
+	5632 Båtsfjord	*	*	*	*	*	*	*	*	*	*	*	*
+	5634 Vardø	*	4	4	4	*	*	*	*	*	*	*	*
+	5636 Unjárga - Nesseby	*	*	*	*	*	*	*	*	*	*	*	*
+	2100 Svalbard	*	*	*	*	*	*	*	*	*	*	*	*
+	Ukjent	6	4	5	6	10	8	6	*	*	7	9	8

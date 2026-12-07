@@ -1,17 +1,21 @@
 # Kilde: Nav
 # Tabell: Tiltaksdeltakere på tilrettelagt arbeid, demografi, tidsserie måned (TILT170)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/tiltaksdeltakere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Tiltak og kjønn
 # TILT170 Tiltaksdeltakere på tilrettelagt arbeid. Demografi. Tidsserie måned
-gruppe	rad		Tiltak og kjønn									Rapport oppdatert: 02.11.2026
-gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-Januar 2026 - Oktober 2026	I alt varig tilrettelagt arbeid i ordinær virksomhet	4351	4257	4288	4275	4310	4312	4368	4370	4399	4482	4447
-Januar 2026 - Oktober 2026	Kvinner	1656	1619	1622	1633	1641	1646	1665	1664	1672	1706	1689
-Januar 2026 - Oktober 2026	Menn	2695	2638	2666	2642	2669	2666	2703	2706	2727	2776	2758
-	I alt varig tilrettelagt arbeid i skjermet virksomhet	10058	10002	10012	10029	10039	10078	10093	10042	10080	10088	10115
-	Kvinner	3828	3811	3820	3813	3817	3833	3842	3823	3835	3839	3850
-	Menn	6230	6191	6192	6216	6222	6245	6251	6219	6245	6249	6265
-	I alt varig vernet arbeid (vva)	5	6	5	5	5	5	5	5	5	5	4
-	Kvinner	*	*	*	*	*	*	*	*	*	*	*
-	Menn	4	5	4	4	4	4	4	4	4	4	*
+gruppe	rad		Tiltak og kjønn									Rapport oppdatert: 02.12.2026
+gruppe	rad	Gjennomsnitt hittil i år	November
+Januar 2026 - November 2026	I alt tilrettelagt arbeid i ordinær virksomhet	*	22
+Januar 2026 - November 2026	Kvinner	*	9
+Januar 2026 - November 2026	Menn	*	13
+gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+	I alt varig tilrettelagt arbeid i ordinær virksomhet	4356	4257	4288	4275	4310	4312	4368	4370	4399	4482	4447	4412
+	Kvinner	1658	1619	1622	1633	1641	1646	1665	1664	1672	1706	1689	1679
+	Menn	2699	2638	2666	2642	2669	2666	2703	2706	2727	2776	2758	2733
+	I alt varig tilrettelagt arbeid i skjermet virksomhet	10063	10002	10012	10029	10039	10078	10093	10042	10080	10088	10115	10120
+	Kvinner	3830	3811	3820	3813	3817	3833	3842	3823	3835	3839	3850	3849
+	Menn	6233	6191	6192	6216	6222	6245	6251	6219	6245	6249	6265	6271
+	I alt varig vernet arbeid (vva)	5	6	5	5	5	5	5	5	5	5	4	4
+	Kvinner	*	*	*	*	*	*	*	*	*	*	*	*
+	Menn	4	5	4	4	4	4	4	4	4	4	*	*

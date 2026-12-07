@@ -1,15 +1,16 @@
 # Kilde: Nav
 # Tabell: Dagpengemottakere med godkjent utdanning, måned (A365)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/stonader-til-arbeidssokere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Tidsserie beholdning
 # Dagpengemottakere med godkjent utdanning. Måned
 # Tidsserie beholdning måned
 # Ny ordning fra okt 2021
 År-måned	Antall godkjent utdanning	Introduksjons-programmet	Norsk og samfunns-kunnskap for innvandrere	Grunnskole og videregående skole	Fagskole-utdanning	Høyere utdanning	Kurs og annen opplæring	Antall godkjent utdanning gml ordning	Andel med godkjent utdanning
-202610	*	*	*	*	*	*	*	*	*
-202609	670	*	35	224	195	189	25	*	0.014128
-202608	509	*	27	155	163	142	21	*	0.010275
+202611	*	*	*	*	*	*	*	*	*
+202610	820	*	55	277	222	241	23	*	0.01714
+202609	676	*	37	225	195	192	25	*	0.014254
+202608	519	*	28	159	165	146	20	*	0.010477
 202607	451	4	20	143	158	104	22	*	0.009597
 202606	739	*	61	275	211	162	27	*	**
 202605	964	*	71	353	256	241	40	*	0.018727

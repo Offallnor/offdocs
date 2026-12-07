@@ -1,11 +1,11 @@
 # Kilde: Nav
 # Tabell: Tiltaksdeltakere på avklaring, demografi, tidsserie måned (TILT150)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/tiltaksdeltakere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Tiltak og kjønn
 # TILT150 Tiltaksdeltakere på avklaring. Demografi. Tidsserie måned
-gruppe	rad		Tiltak og kjønn									Rapport oppdatert: 02.11.2026
-gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-Januar 2026 - Oktober 2026	I alt avklaring	3928	3567	3696	3792	4044	4071	3837	3177	4135	4397	4568
-Januar 2026 - Oktober 2026	Kvinner	2348	2085	2180	2274	2415	2458	2261	1812	2454	2739	2804
-Januar 2026 - Oktober 2026	Menn	1580	1482	1516	1518	1629	1613	1576	1365	1681	1658	1764
+gruppe	rad		Tiltak og kjønn									Rapport oppdatert: 02.12.2026
+gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+Januar 2026 - November 2026	I alt avklaring	3984	3567	3696	3792	4044	4071	3837	3177	4135	4397	4568	4541
+Januar 2026 - November 2026	Kvinner	2383	2085	2180	2274	2415	2458	2261	1812	2454	2739	2804	2734
+Januar 2026 - November 2026	Menn	1601	1482	1516	1518	1629	1613	1576	1365	1681	1658	1764	1807

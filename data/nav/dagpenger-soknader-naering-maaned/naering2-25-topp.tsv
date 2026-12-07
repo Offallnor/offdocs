@@ -1,8 +1,8 @@
 # Kilde: Nav
 # Tabell: Søknader om dagpenger etter næring, én måned
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/stonader-til-arbeidssokere
-# Lagt inn: 2026-11-09
-# Perioder: 2025-12 2026-01 2026-02 2026-03 2026-04 2026-05 2026-06 2026-07 2026-08 2026-09
+# Lagt inn: 2026-12-07
+# Perioder: 2025-12 2026-01 2026-02 2026-03 2026-04 2026-05 2026-06 2026-07 2026-08 2026-09 2026-11
 # Ark: Næring2 25 topp
 # Søknader om dagpenger. Næring. En måned
 # Merknad: Antall arbeidsforhold i Aa-register - 25 største næringer på 2-siffer nivå
@@ -278,3 +278,30 @@ maaned	rad			Dagpenger - antall arbeidsforhold	Dagpenger - andel av arbeidsforho
 2026-09	52	Lagring og andre tjenester tilknyttet transport		128	0.003311	88
 2026-09	53	Post og distribusjonsvirksomhet		117	0.007162	41
 2026-09	74	Annen faglig, vitenskapelig og teknisk virksomhet		117	0.007617	85
+2026-11		Antall som har søkt om dagpenger		12935		
+2026-11		- herav i Aa-register		10362		
+2026-11	43	Spesialisert bygge- og anleggsvirksomhet		1175	0.007489	706
+2026-11	78	Arbeidskrafttjenester		969	0.011725	325
+2026-11	10	Produksjon av nærings- og nytelsesmidler		945	0.016961	224
+2026-11	56	Serveringsvirksomhet		833	0.006345	667
+2026-11	47	Detaljhandel, unntatt med motorvogner		769	0.003326	688
+2026-11	41	Oppføring av bygninger		650	0.007904	358
+2026-11	81	Tjenester tilknyttet eiendomsdrift		409	0.00612	275
+2026-11	88	Sosiale omsorgstjenester uten botilbud		393	0.001971	321
+2026-11	55	Overnattingsvirksomhet		372	0.007243	260
+2026-11	49	Landtransport og rørtransport		368	0.00515	288
+2026-11	Ukjent	Ukjent		334	0.005168	261
+2026-11	46	Agentur- og engroshandel, unntatt med motorvogner		330	0.002909	280
+2026-11	87	Pleie- og omsorgstjenester i institusjon		307	0.001834	267
+2026-11	85	Undervisning		302	0.001261	232
+2026-11	86	Helsetjenester		300	0.001129	224
+2026-11	45	Handel med og reparasjon av motorvogner		283	0.004778	244
+2026-11	71	Arkitektvirksomhet og teknisk konsulentvirksomhet, og teknisk prøving og analyse		266	0.003947	195
+2026-11	93	Sports- og fritidsaktiviteter og drift av fornøyelsesetablissementer		247	0.003261	202
+2026-11	59	Film-, video- og fjernsynsprogramproduksjon, utgivelse av musikk- og lydopptak		238	0.021627	84
+2026-11	42	Anleggsvirksomhet		215	0.006772	97
+2026-11	62	Tjenester tilknyttet informasjonsteknologi		204	0.002991	163
+2026-11	01	Jordbruk og tjenester tilknyttet jordbruk, jakt og viltstell		172	0.003957	117
+2026-11	52	Lagring og andre tjenester tilknyttet transport		159	0.004161	93
+2026-11	68	Omsetning og drift av fast eiendom		148	0.002863	130
+2026-11	84	Offentlig administrasjon og forsvar, og trygdeordninger underlagt offentlig forvaltning		140	0.000838	108

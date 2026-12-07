@@ -1,14 +1,14 @@
 # Kilde: Nav
 # Tabell: Tiltaksdeltakere på arbeidspraksis, demografi, tidsserie måned (TILT120)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/tiltaksdeltakere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Tiltak og innvandrer status
 # TILT120 Tiltaksdeltakere på arbeidspraksis. Demografi. Tidsserie måned
-gruppe	rad		Tiltak og innvandrer status									Rapport oppdatert: 02.11.2026
-gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-Januar 2026 - Oktober 2026	I alt arbeidsforberedende trening	7787	7497	7521	7518	7598	7661	8050	8007	8008	7991	8022
-Januar 2026 - Oktober 2026	Ikke innvandrer	5799	5598	5610	5635	5706	5753	5999	5947	5920	5901	5916
-Januar 2026 - Oktober 2026	Innvandrer	1989	1899	1911	1883	1892	1908	2051	2060	2088	2090	2106
-	I alt arbeidstrening	6969	6859	7350	7707	8261	8154	6985	5515	5604	6318	6937
-	Ikke innvandrer	3693	3561	3735	3930	4328	4286	3772	3090	3100	3426	3706
-	Innvandrer	3276	3298	3615	3777	3933	3868	3213	2425	2504	2892	3231
+gruppe	rad		Tiltak og innvandrer status									Rapport oppdatert: 02.12.2026
+gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+Januar 2026 - November 2026	I alt arbeidsforberedende trening	7806	7497	7521	7518	7598	7661	8050	8007	8008	7991	8022	7992
+Januar 2026 - November 2026	Ikke innvandrer	5810	5598	5610	5635	5706	5753	5999	5947	5920	5901	5916	5928
+Januar 2026 - November 2026	Innvandrer	1996	1899	1911	1883	1892	1908	2051	2060	2088	2090	2106	2064
+	I alt arbeidstrening	7008	6859	7350	7707	8261	8154	6985	5515	5604	6318	6937	7398
+	Ikke innvandrer	3715	3561	3735	3930	4328	4286	3772	3090	3100	3426	3706	3929
+	Innvandrer	3293	3298	3615	3777	3933	3868	3213	2425	2504	2892	3231	3469

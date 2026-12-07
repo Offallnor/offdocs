@@ -1,25 +1,25 @@
 # Kilde: Nav
 # Tabell: Søknader om dagpenger, tidsserie måned
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/stonader-til-arbeidssokere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Bydel
 # Søknader om dagpenger Måned
-gruppe	rad	Bydel. Antall søknader										Data til oktober, oppdatert: 02.11.26
-gruppe	rad		202601	202602	202603	202604	202605	202606	202607	202608	202609	202610
-Dagpenger	1103 Stavanger	Eiganes og Våland	76	52	56	36	38	56	54	54	66	62
-Dagpenger		Finnøy	*	6	*	27	*	7	6	6	4	41
-Dagpenger		Hillevåg	46	44	35	22	28	51	42	32	38	43
-Dagpenger		Hinna	62	45	44	34	48	38	49	40	56	39
-Dagpenger		Hundvåg	46	28	29	22	17	31	19	36	37	27
-Dagpenger		Madla	51	41	24	42	32	42	44	43	37	43
-Dagpenger		Rennesøy	6	14	6	6	15	8	7	17	12	9
-Dagpenger		Storhaug	76	50	61	46	46	51	55	63	70	51
-Dagpenger		Tasta	35	19	25	24	23	31	31	39	32	31
-Dagpenger	4601 Bergen	Arna	40	37	22	17	13	23	29	31	23	32
-Dagpenger		Bergenhus	126	89	87	77	75	102	102	110	113	112
-Dagpenger		Fana	94	66	72	62	46	86	78	62	74	71
-Dagpenger		Fyllingsdalen	46	30	34	30	22	42	40	54	49	45
-Dagpenger		Laksevåg	97	74	64	59	55	82	84	88	98	102
-Dagpenger		Ytrebygda	53	56	29	37	32	57	43	55	59	40
-Dagpenger		Årstad	115	80	77	64	81	101	90	115	120	89
-Dagpenger		Åsane	67	67	47	62	51	64	71	63	84	69
+gruppe	rad	Bydel. Antall søknader										Data til november, oppdatert: 02.12.26
+gruppe	rad		202601	202602	202603	202604	202605	202606	202607	202608	202609	202610	202611
+Dagpenger	1103 Stavanger	Eiganes og Våland	76	52	56	36	38	56	54	54	66	62	59
+Dagpenger		Finnøy	*	6	*	27	*	7	6	6	4	41	18
+Dagpenger		Hillevåg	46	44	35	22	28	51	42	32	38	43	39
+Dagpenger		Hinna	62	45	44	34	48	38	49	40	56	39	42
+Dagpenger		Hundvåg	46	28	29	22	17	31	19	36	37	27	21
+Dagpenger		Madla	51	41	24	42	32	42	44	43	37	43	42
+Dagpenger		Rennesøy	6	14	6	6	15	8	7	17	12	9	*
+Dagpenger		Storhaug	76	50	61	46	46	51	55	63	70	51	63
+Dagpenger		Tasta	35	19	25	24	23	31	31	39	32	31	20
+Dagpenger	4601 Bergen	Arna	40	37	22	17	13	23	29	31	23	32	30
+Dagpenger		Bergenhus	126	89	87	77	75	102	102	110	113	112	102
+Dagpenger		Fana	94	66	72	62	46	86	78	62	74	71	58
+Dagpenger		Fyllingsdalen	46	30	34	30	22	42	40	54	49	45	43
+Dagpenger		Laksevåg	97	74	64	59	55	82	84	88	98	102	87
+Dagpenger		Ytrebygda	53	56	29	37	32	57	43	55	59	40	57
+Dagpenger		Årstad	115	80	77	64	81	101	90	115	120	89	87
+Dagpenger		Åsane	67	67	47	62	51	64	71	63	84	69	69

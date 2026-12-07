@@ -1,13 +1,13 @@
 # Kilde: Nav
 # Tabell: Tiltaksdeltakere på jobbskaping, egenetablering og tilrettelegging, demografi, tidsserie måned (TILT180)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/tiltaksdeltakere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Tiltak
 # TILT180 Tiltaksdeltakere på jobbskaping og egenetablering og tilrettelegging. Demografi. Tidsserie måned
-gruppe	rad		Tiltak									Rapport oppdatert: 02.11.2026
-gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-Januar 2026 - Oktober 2026	I alt	985	725	901	989	1025	1044	1105	992	976	994	1100
-Januar 2026 - Oktober 2026	Egenetablering	70	90	81	71	69	62	65	68	68	65	61
-Januar 2026 - Oktober 2026	Funksjonsassistanse	324	312	322	323	316	322	327	326	327	326	334
-Januar 2026 - Oktober 2026	Inkluderingstilskudd	63	47	62	55	52	64	70	78	73	65	66
-Januar 2026 - Oktober 2026	Tilskudd til ekspertbistand	528	276	436	540	588	596	643	520	508	538	639
+gruppe	rad		Tiltak									Rapport oppdatert: 02.12.2026
+gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+Januar 2026 - November 2026	I alt	1003	725	901	989	1025	1044	1105	992	976	994	1100	1178
+Januar 2026 - November 2026	Egenetablering	69	90	81	71	69	62	65	68	68	65	61	60
+Januar 2026 - November 2026	Funksjonsassistanse	325	312	322	323	316	322	327	326	327	326	334	335
+Januar 2026 - November 2026	Inkluderingstilskudd	64	47	62	55	52	64	70	78	73	65	66	75
+Januar 2026 - November 2026	Tilskudd til ekspertbistand	545	276	436	540	588	596	643	520	508	538	639	708

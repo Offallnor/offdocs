@@ -1,17 +1,17 @@
 # Kilde: Nav
 # Tabell: Tiltaksdeltakere på oppfølging, demografi, tidsserie måned (TILT140)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/tiltaksdeltakere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Tiltak
 # TILT140 Tiltaksdeltakere på oppfølging. Demografi. Tidsserie måned
-gruppe	rad		Tiltak									Rapport oppdatert: 02.11.2026
-gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-Januar 2026 - Oktober 2026	I alt	22087	21673	21926	21962	22274	21836	22072	21735	22121	22521	22745
-Januar 2026 - Oktober 2026	Arbeid med støtte	6637	6804	6767	6621	6593	6588	6709	6883	6595	6470	6343
-Januar 2026 - Oktober 2026	Digital oppfølging/jobbklubb	1126	1095	1134	1189	1268	978	1078	997	1155	1164	1204
-Januar 2026 - Oktober 2026	Individuell jobbstøtte	3706	3619	3674	3737	3727	3717	3763	3761	3675	3639	3747
-Januar 2026 - Oktober 2026	Individuell Karrierestøtte (IPS Ung)	594	627	616	601	598	596	604	591	577	559	568
-Januar 2026 - Oktober 2026	Jobbklubb	966	839	1024	1116	1139	918	744	568	893	1191	1230
-Januar 2026 - Oktober 2026	Mentor	231	202	208	231	232	239	260	215	235	232	257
-Januar 2026 - Oktober 2026	Oppfølging	8780	8455	8466	8428	8674	8758	8860	8664	8936	9204	9357
-Januar 2026 - Oktober 2026	Utvidet oppfølging i opplæring	46	32	37	39	43	42	54	56	55	62	39
+gruppe	rad		Tiltak									Rapport oppdatert: 02.12.2026
+gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+Januar 2026 - November 2026	I alt	22145	21673	21926	21962	22274	21836	22072	21735	22121	22521	22745	22734
+Januar 2026 - November 2026	Arbeid med støtte	6612	6804	6767	6621	6593	6588	6709	6883	6595	6470	6343	6356
+Januar 2026 - November 2026	Digital oppfølging/jobbklubb	1129	1095	1134	1189	1268	978	1078	997	1155	1164	1204	1161
+Januar 2026 - November 2026	Individuell jobbstøtte	3709	3619	3674	3737	3727	3717	3763	3761	3675	3639	3747	3736
+Januar 2026 - November 2026	Individuell Karrierestøtte (IPS Ung)	592	627	616	601	598	596	604	591	577	559	568	575
+Januar 2026 - November 2026	Jobbklubb	989	839	1024	1116	1139	918	744	568	893	1191	1230	1212
+Januar 2026 - November 2026	Mentor	233	202	208	231	232	239	260	215	235	232	257	248
+Januar 2026 - November 2026	Oppfølging	8835	8455	8466	8428	8674	8758	8860	8664	8936	9204	9357	9381
+Januar 2026 - November 2026	Utvidet oppfølging i opplæring	48	32	37	39	43	42	54	56	55	62	39	65

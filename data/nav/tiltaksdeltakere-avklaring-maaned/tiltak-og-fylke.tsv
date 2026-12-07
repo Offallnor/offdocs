@@ -1,25 +1,25 @@
 # Kilde: Nav
 # Tabell: Tiltaksdeltakere på avklaring, demografi, tidsserie måned (TILT150)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/tiltaksdeltakere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Tiltak og fylke
 # TILT150 Tiltaksdeltakere på avklaring. Demografi. Tidsserie måned
-gruppe	rad		Tiltak og fylke									Rapport oppdatert: 02.11.2026
-gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-Januar 2026 - Oktober 2026	I alt avklaring	3928	3567	3696	3792	4044	4071	3837	3177	4135	4397	4568
-Januar 2026 - Oktober 2026	03 Oslo - Oslove	517	425	464	457	519	596	442	443	583	587	650
-Januar 2026 - Oktober 2026	11 Rogaland	295	273	272	285	297	311	307	259	309	317	318
-Januar 2026 - Oktober 2026	15 Møre og Romsdal	94	87	87	95	96	108	95	14	110	129	120
-Januar 2026 - Oktober 2026	18 Nordland - Nordlánnda	129	130	132	131	134	122	123	106	116	145	155
-Januar 2026 - Oktober 2026	31 Østfold	464	402	411	441	468	440	490	454	494	511	533
-Januar 2026 - Oktober 2026	32 Akershus	495	417	442	466	533	484	476	401	562	584	582
-Januar 2026 - Oktober 2026	33 Buskerud	257	217	238	235	250	269	249	258	279	278	293
-Januar 2026 - Oktober 2026	34 Innlandet	307	338	342	330	343	333	279	164	288	323	332
-Januar 2026 - Oktober 2026	39 Vestfold	119	95	99	108	97	110	120	122	129	156	154
-Januar 2026 - Oktober 2026	40 Telemark	69	79	81	75	74	68	59	29	62	77	82
-Januar 2026 - Oktober 2026	42 Agder	283	250	256	267	270	278	303	282	311	307	306
-Januar 2026 - Oktober 2026	46 Vestland	365	347	343	361	401	399	337	175	380	432	474
-Januar 2026 - Oktober 2026	50 Trøndelag - Trööndelage	323	292	323	320	337	316	340	314	326	317	344
-Januar 2026 - Oktober 2026	55 Troms - Romsa - Tromssa	167	170	163	174	184	186	173	135	140	174	169
-Januar 2026 - Oktober 2026	56 Finnmark - Finnmárku - Finmarkku	39	43	38	39	39	46	35	13	38	51	48
-Januar 2026 - Oktober 2026	Ukjent	6	*	5	8	*	5	9	8	8	9	8
+gruppe	rad		Tiltak og fylke									Rapport oppdatert: 02.12.2026
+gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+Januar 2026 - November 2026	I alt avklaring	3984	3567	3696	3792	4044	4071	3837	3177	4135	4397	4568	4541
+Januar 2026 - November 2026	03 Oslo - Oslove	530	425	464	457	519	596	442	443	583	587	650	659
+Januar 2026 - November 2026	11 Rogaland	298	273	272	285	297	311	307	259	309	317	318	328
+Januar 2026 - November 2026	15 Møre og Romsdal	95	87	87	95	96	108	95	14	110	129	120	102
+Januar 2026 - November 2026	18 Nordland - Nordlánnda	132	130	132	131	134	122	123	106	116	145	155	161
+Januar 2026 - November 2026	31 Østfold	469	402	411	441	468	440	490	454	494	511	533	514
+Januar 2026 - November 2026	32 Akershus	502	417	442	466	533	484	476	401	562	584	582	580
+Januar 2026 - November 2026	33 Buskerud	260	217	238	235	250	269	249	258	279	278	293	293
+Januar 2026 - November 2026	34 Innlandet	310	338	342	330	343	333	279	164	288	323	332	336
+Januar 2026 - November 2026	39 Vestfold	122	95	99	108	97	110	120	122	129	156	154	150
+Januar 2026 - November 2026	40 Telemark	69	79	81	75	74	68	59	29	62	77	82	76
+Januar 2026 - November 2026	42 Agder	286	250	256	267	270	278	303	282	311	307	306	317
+Januar 2026 - November 2026	46 Vestland	372	347	343	361	401	399	337	175	380	432	474	446
+Januar 2026 - November 2026	50 Trøndelag - Trööndelage	325	292	323	320	337	316	340	314	326	317	344	351
+Januar 2026 - November 2026	55 Troms - Romsa - Tromssa	168	170	163	174	184	186	173	135	140	174	169	175
+Januar 2026 - November 2026	56 Finnmark - Finnmárku - Finmarkku	40	43	38	39	39	46	35	13	38	51	48	47
+Januar 2026 - November 2026	Ukjent	6	*	5	8	*	5	9	8	8	9	8	6

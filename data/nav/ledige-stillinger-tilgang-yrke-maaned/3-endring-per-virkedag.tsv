@@ -1,25 +1,25 @@
 # Kilde: Nav
 # Tabell: Tilgang ledige stillinger etter yrke, tidsserie måned (STIL040)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/ledige-stillinger
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: 3. Endring per virkedag
 # Tilgang ledige stillinger. Yrke. Tidsserie måned
 # Estimert endring per virkedag fra i fjor. Prosent
-# Januar - oktober 2026
-rad	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-I alt	-3	-3	22	-10	33	0	-14	-2	3	10
-Ledere	12	-7	31	-21	52	5	-6	15	17	13
-Ingeniør- og ikt-fag	-1	-9	28	-27	44	7	-12	-19	10	21
-Undervisning	-19	-15	12	10	21	7	-22	10	13	-4
-Akademiske yrker	2	-7	15	-2	52	19	17	6	14	21
-Helse, pleie og omsorg	1	1	17	3	19	1	-13	12	6	13
-Barne- og ungdomsarbeid	6	2	31	29	47	7	-10	32	30	14
-Meglere og konsulenter	-7	-13	36	-16	70	11	-6	10	25	25
-Kontorarbeid	-15	-8	26	-28	47	-11	-17	-9	3	13
-Butikk- og salgsarbeid	11	1	17	-10	45	-2	-15	-11	-17	1
-Jordbruk, skogbruk og fiske	27	-37	-6	-19	76	27	14	10	-34	1
-Bygg og anlegg	1	7	43	-11	26	5	-28	-2	-9	5
-Industriarbeid	-7	-14	23	-30	19	-10	-30	-23	1	4
-Reiseliv og transport	-15	-6	17	-16	21	-5	-18	-23	-1	1
-Serviceyrker og annet arbeid	-10	14	31	-16	32	-9	-1	8	2	9
-Ingen yrkesbakgrunn eller uoppgitt	-94	-50	-12	-67	147	68	-46	-41	-37	-78
+# Januar - november 2026
+rad	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+I alt	-3	-3	22	-10	33	0	-14	-2	3	10	-5
+Ledere	12	-7	31	-21	52	5	-6	15	17	13	-2
+Ingeniør- og ikt-fag	-1	-9	28	-27	44	7	-12	-19	10	21	3
+Undervisning	-19	-15	12	10	21	7	-22	10	13	-4	2
+Akademiske yrker	2	-7	15	-2	52	19	17	6	14	21	-5
+Helse, pleie og omsorg	1	1	17	3	19	1	-13	12	6	13	2
+Barne- og ungdomsarbeid	6	2	31	29	47	7	-10	32	30	14	4
+Meglere og konsulenter	-7	-13	36	-16	70	11	-6	10	25	25	3
+Kontorarbeid	-15	-8	26	-28	47	-11	-17	-9	3	13	-15
+Butikk- og salgsarbeid	11	1	17	-10	45	-2	-15	-11	-17	1	-6
+Jordbruk, skogbruk og fiske	27	-37	-6	-19	76	27	14	10	-34	1	-25
+Bygg og anlegg	1	7	43	-11	26	5	-28	-2	-9	5	-13
+Industriarbeid	-7	-14	23	-30	19	-10	-30	-23	1	4	-12
+Reiseliv og transport	-15	-6	17	-16	21	-5	-18	-23	-1	1	-15
+Serviceyrker og annet arbeid	-10	14	31	-16	32	-9	-1	8	2	9	-16
+Ingen yrkesbakgrunn eller uoppgitt	-94	-50	-12	-67	147	68	-46	-41	-37	-78	100

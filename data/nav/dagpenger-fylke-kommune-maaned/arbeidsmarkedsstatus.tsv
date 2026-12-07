@@ -1,15 +1,15 @@
 # Kilde: Nav
 # Tabell: Mottakere av dagpenger etter fylke og kommune, tidsserie måned (ARBS052)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/stonader-til-arbeidssokere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Arbeidsmarkedsstatus
 # Mottakere av dagpenger. Fylke og kommune. Tidsserie, måned
 # Arbeidsmarkedsstatus²
-# Januar - oktober 2026
-rad	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-I alt	49715	51971	51410	50436	48984	47764	47260	46099	45843	46292
-Helt ledige	31468	31859	31043	29829	28517	28134	31675	29180	27272	27267
-Delvis ledige	9930	11254	11409	11392	11505	11065	7663	8466	9655	9840
-Arbeidssøkere på tiltak	3948	4293	4351	4520	4374	3971	3476	4096	4467	4722
-Andre	4369	4565	4607	4695	4588	4594	4446	4357	4449	4463
-Andel helt ledige med dagpenger. Prosent	45.650786	47.728839	47.487418	47.769966	48.935221	48.420074	49.476726	46.441304	45.902412	46.104291
+# Januar - november 2026
+rad	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+I alt	49715	51971	51410	50436	48985	47739	47247	46083	45842	46281	47068
+Helt ledige	31468	31859	31043	29829	28517	28129	31665	29172	27275	27266	27598
+Delvis ledige	9930	11254	11409	11392	11506	11050	7662	8458	9654	9839	10131
+Arbeidssøkere på tiltak	3948	4293	4351	4520	4374	3970	3475	4096	4467	4722	4776
+Andre	4369	4565	4607	4695	4588	4590	4445	4357	4446	4454	4563
+Andel helt ledige med dagpenger. Prosent	45.650786	47.728839	47.487418	47.769966	48.935221	48.411469	49.461106	46.428571	45.907461	46.102601	46.714513

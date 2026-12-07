@@ -1,12 +1,12 @@
 # Kilde: Nav
 # Tabell: Helt ledige etter kjønn og alder, tidsserie måned (HL050)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/helt-ledige
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: 1. Kjønn Antall
 # Helt ledige. Kjønn og alder. Tidsserie måned
 # Kjønn. Antall²
-# Januar - oktober 2026
-rad	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-I alt	68932	66750	65371	62443	58275	58104	64020	62832	59413	59142
-Kvinner	27056	25963	25250	24665	23560	24236	27734	26860	24410	23817
-Menn	41876	40787	40121	37778	34715	33868	36286	35972	35003	35325
+# Januar - november 2026
+rad	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+I alt	68932	66750	65371	62443	58275	58104	64020	62832	59413	59142	59078
+Kvinner	27056	25963	25250	24665	23560	24236	27734	26860	24410	23817	23314
+Menn	41876	40787	40121	37778	34715	33868	36286	35972	35003	35325	35764

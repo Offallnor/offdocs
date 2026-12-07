@@ -1,8 +1,8 @@
 # Kilde: Nav
 # Tabell: Søknader om dagpenger etter næring, én måned
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/stonader-til-arbeidssokere
-# Lagt inn: 2026-11-09
-# Perioder: 2025-12 2026-01 2026-02 2026-03 2026-04 2026-05 2026-06 2026-07 2026-08 2026-09
+# Lagt inn: 2026-12-07
+# Perioder: 2025-12 2026-01 2026-02 2026-03 2026-04 2026-05 2026-06 2026-07 2026-08 2026-09 2026-11
 # Ark: Næring
 # Søknader om dagpenger. Næring. En måned
 maaned	rad		Dagpenger - antall arbeidsforhold	Dagpenger - andel av arbeidsforhold	Dagpenger - antall virksomheter
@@ -226,3 +226,25 @@ maaned	rad		Dagpenger - antall arbeidsforhold	Dagpenger - andel av arbeidsforhol
 2026-09	Private tjenester ellers		623	0.003231	486
 2026-09	Ukjent		281	*	216
 2026-09			10	*	10
+2026-11	Antall som har søkt om dagpenger		12935		
+2026-11	- herav i Aa-register		10362		
+2026-11	Antall arbeidsforhold i Aa-register		12970	0.003876	8344
+2026-11	Jordbruk, skogbruk og fiske		316	0.00454	212
+2026-11	Bergverksdrift og utvinning		97	0.00133	49
+2026-11	Industri		1577	0.006469	594
+2026-11	Elektrisitet-, vann og renovasjon		72	0.001718	57
+2026-11	Bygge- og anleggsvirksomhet		2040	0.007531	1161
+2026-11	Varehandel, reparasjon av motorvogner		1382	0.003422	1212
+2026-11	Transport og lagring		849	0.005503	478
+2026-11	Overnattings- og serveringsvirksomhet		1205	0.006598	927
+2026-11	Informasjon og kommunikasjon		545	0.004572	314
+2026-11	Finansierings- og forsikringsvirksomhet		39	0.000712	35
+2026-11	Omsetning og drift av fast eiendom		148	0.002863	130
+2026-11	Faglig, vitenskapelig og teknisk tjenesteyting		593	0.0034	466
+2026-11	Forretningsmessig tjenesteyting		1698	0.008391	809
+2026-11	Off. adm., forsvar, sosialforsikring		140	0.000838	108
+2026-11	Undervisning		302	0.001261	232
+2026-11	Helse- og sosialtjenester		1000	0.001581	812
+2026-11	Private tjenester ellers		610	0.003096	469
+2026-11	Ukjent		334	*	261
+2026-11			23	*	18

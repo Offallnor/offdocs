@@ -1,8 +1,8 @@
 # Kilde: Nav
 # Tabell: Søknader om dagpenger etter næring, én måned
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/stonader-til-arbeidssokere
-# Lagt inn: 2026-11-09
-# Perioder: 2025-12 2026-01 2026-02 2026-03 2026-04 2026-05 2026-06 2026-07 2026-08 2026-09
+# Lagt inn: 2026-12-07
+# Perioder: 2025-12 2026-01 2026-02 2026-03 2026-04 2026-05 2026-06 2026-07 2026-08 2026-09 2026-11
 # Ark: Næring. Kommune. Andel
 # Søknader om dagpenger. Næring. En måned
 maaned	gruppe	rad		I alt	Jordbruk, skogbruk og fiske	Bergverksdrift og utvinning	Industri	Elektrisitet-, vann og renovasjon	Bygge- og anleggsvirksomhet	Varehandel, reparasjon av motorvogner	Transport og lagring	Overnattings- og serveringsvirksomhet	Informasjon og kommunikasjon	Finansierings- og forsikringsvirksomhet	Omsetning og drift av fast eiendom	Faglig, vitenskapelig og teknisk tjenesteyting	Forretningsmessig tjenesteyting	Off. adm., forsvar, sosialforsikring	Undervisning	Helse- og sosialtjenester	Private tjenester ellers	Ukjent
@@ -258,3 +258,28 @@ maaned	gruppe	rad		I alt	Jordbruk, skogbruk og fiske	Bergverksdrift og utvinning
 2026-09	Inntil 25 kommuner med flest søknader	5501 Tromsø		0.002244	*	*	0.002423	*	0.00337	0.002629	0.002418	0.004714	*	*	*	0.002856	0.005864	*	0.000677	0.001304	0.002456	*	*
 2026-09	Inntil 25 kommuner med flest søknader	5632 Båtsfjord		0.091144	0.170455	*	0.254181	*	*	0.037383	*	*	*	*	*	*	*	*	*	*	*	*	*
 2026-09	Inntil 25 kommuner med flest søknader	Ukjent		0.004483	*	0.003346	0.005654	*	0.005257	0.004134	0.002032	0.003652	*	*	*	0.002547	0.007105	*	*	0.001307	0.006182	*	*
+2026-11	Inntil 25 kommuner med flest søknader	0301 Oslo - Oslove		0.0042	0.006012	*	0.003389	0.001433	0.01017	0.003911	0.00633	0.006192	0.007383	0.000847	0.003814	0.003396	0.008259	0.000723	0.001371	0.001929	0.003994	*	*
+2026-11	Inntil 25 kommuner med flest søknader	1103 Stavanger		0.00345	0.008547	0.000887	0.00221	*	0.004185	0.003708	0.011393	0.004597	0.004003	*	*	0.005041	0.007959	*	0.002133	0.001992	0.004793	*	*
+2026-11	Inntil 25 kommuner med flest søknader	1108 Sandnes		0.003218	0.008446	0.000841	0.004314	*	0.001897	0.002788	0.005481	0.005718	0.002216	*	*	0.006489	0.008235	*	0.001487	0.002112	0.001531	*	*
+2026-11	Inntil 25 kommuner med flest søknader	1508 Ålesund		0.004827	*	*	0.014486	*	0.007943	0.002606	0.006472	0.00396	0.005269	*	*	*	0.013468	*	0.002475	0.001008	0.001842	*	*
+2026-11	Inntil 25 kommuner med flest søknader	1804 Bodø		0.002427	0.009671	*	0.003876	*	0.004486	0.002614	*	0.004931	*	*	*	*	0.006586	*	*	*	0.003935	*	*
+2026-11	Inntil 25 kommuner med flest søknader	3103 Moss		0.003744	*	*	*	*	0.007092	0.003138	0.005814	*	0.006856	*	*	0.006038	0.007794	*	0.002607	0.00283	0.003695	*	*
+2026-11	Inntil 25 kommuner med flest søknader	3105 Sarpsborg		0.004455	*	*	0.002699	*	0.011518	0.003206	0.006024	0.007502	*	*	*	0.006217	0.010929	*	0.001775	0.003375	*	*	*
+2026-11	Inntil 25 kommuner med flest søknader	3107 Fredrikstad		0.004121	*	*	0.002662	*	0.007384	0.004429	0.00375	0.007591	0.004363	*	*	0.004253	0.012566	*	0.001402	0.002346	0.006165	*	*
+2026-11	Inntil 25 kommuner med flest søknader	3201 Bærum		0.002899	*	*	0.002419	*	0.010212	0.002502	0.00797	0.0038	0.00197	*	0.004828	0.002843	0.006407	0.000936	*	0.001875	0.001655	*	*
+2026-11	Inntil 25 kommuner med flest søknader	3203 Asker		0.002959	0.014925	*	0.001481	*	0.006194	0.002875	0.003306	0.003268	0.004315	*	*	0.003633	0.006716	*	0.001421	0.002008	0.00184	*	*
+2026-11	Inntil 25 kommuner med flest søknader	3205 Lillestrøm		0.004322	*	*	0.003868	*	0.009487	0.004097	0.007261	0.004326	0.004764	*	*	0.00335	0.010019	*	*	0.001648	0.005281	*	*
+2026-11	Inntil 25 kommuner med flest søknader	3207 Nordre Follo		0.003133	*	*	*	*	0.009509	0.002374	0.004222	0.003411	0.002889	*	*	0.004362	0.007884	*	*	0.001998	0.001384	*	*
+2026-11	Inntil 25 kommuner med flest søknader	3209 Ullensaker		0.005715	*	*	0.003895	*	0.011483	0.003676	0.007871	0.006637	*	*	*	0.004348	0.020159	*	*	0.003055	0.004639	*	*
+2026-11	Inntil 25 kommuner med flest søknader	3222 Lørenskog		0.00333	*	*	0.006548	*	0.005888	0.002643	0.004764	0.002924	0.003534	*	*	0.00347	0.008994	*	*	0.002229	*	*	*
+2026-11	Inntil 25 kommuner med flest søknader	3301 Drammen		0.004512	*	*	0.003188	*	0.009936	0.004567	0.008673	0.008478	0.002915	*	*	0.005307	0.01375	*	*	0.001616	0.00325	*	*
+2026-11	Inntil 25 kommuner med flest søknader	3905 Tønsberg		0.004531	*	*	0.00252	*	0.01098	0.002351	0.010733	0.01037	0.004019	*	*	0.007602	0.013553	0.002227	*	0.001309	0.006204	*	*
+2026-11	Inntil 25 kommuner med flest søknader	3907 Sandefjord		0.004097	*	*	0.005368	*	0.008008	0.004609	0.004449	0.007026	*	*	*	0.002987	0.009669	*	*	0.002197	0.003387	*	*
+2026-11	Inntil 25 kommuner med flest søknader	3909 Larvik		0.004144	0.010929	*	0.006661	*	0.010421	0.003606	0.00686	0.009346	*	*	*	0.005056	0.005545	*	*	0.001169	*	*	*
+2026-11	Inntil 25 kommuner med flest søknader	4003 Skien		0.004252	*	*	0.002274	*	0.006745	0.004046	0.010111	0.015084	*	*	*	*	0.00918	0.005976	*	0.002601	0.002123	*	*
+2026-11	Inntil 25 kommuner med flest søknader	4204 Kristiansand		0.003091	*	*	0.003617	0.005442	0.002212	0.00317	0.004321	0.005664	0.005266	*	*	0.002621	0.007064	*	0.00256	0.001696	0.002535	*	*
+2026-11	Inntil 25 kommuner med flest søknader	4601 Bergen		0.002711	*	0.001313	0.002371	0.002553	0.004634	0.002472	0.003832	0.006048	0.002652	*	0.002907	0.001935	0.00794	0.000788	0.001779	0.00121	0.002618	*	*
+2026-11	Inntil 25 kommuner med flest søknader	5001 Trondheim - Tråante		0.004405	0.007279	*	0.007338	*	0.014129	0.004151	0.006564	0.009059	0.002414	*	0.003667	0.002043	0.010342	0.001078	0.002653	0.001382	0.003351	*	*
+2026-11	Inntil 25 kommuner med flest søknader	5501 Tromsø		0.002006	*	*	0.00243	*	0.003808	0.002828	0.003026	0.003994	*	*	*	*	0.005375	*	0.001507	0.000642	0.001172	*	*
+2026-11	Inntil 25 kommuner med flest søknader	5632 Båtsfjord		0.132645	0.16129	*	0.42623	*	*	0.035714	*	*	*	*	*	*	*	*	*	0.017937	*	*	*
+2026-11	Inntil 25 kommuner med flest søknader	Ukjent		0.005506	0.002777	0.002824	0.008306	*	0.009221	0.005508	0.005527	0.004066	*	*	*	0.004159	0.004801	*	*	*	0.004143	*	*

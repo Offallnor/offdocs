@@ -1,14 +1,14 @@
 # Kilde: Nav
 # Tabell: Tiltaksdeltakere på avklaring, demografi, tidsserie måned (TILT150)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/tiltaksdeltakere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Tiltak og utdanning
 # TILT150 Tiltaksdeltakere på avklaring. Demografi. Tidsserie måned
-gruppe	rad		Tiltak og utdanning									Rapport oppdatert: 02.11.2026
-gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-Januar 2026 - Oktober 2026	I alt avklaring	3928	3567	3696	3792	4044	4071	3837	3177	4135	4397	4568
-Januar 2026 - Oktober 2026	Grunnskolenivå	1297	1208	1262	1215	1290	1290	1292	1115	1363	1439	1497
-Januar 2026 - Oktober 2026	Videregående skolenivå	1481	1323	1373	1430	1571	1567	1427	1192	1576	1663	1687
-Januar 2026 - Oktober 2026	Universitets- og høgskolenivå, kort inntil 4 år	791	685	702	768	842	880	764	573	814	906	971
-Januar 2026 - Oktober 2026	Universitets- og høgskolenivå, lang over 4 år	205	181	208	204	192	192	193	168	220	231	257
-Januar 2026 - Oktober 2026	Uoppgitt eller ingen fullført utdanning	155	170	151	175	149	142	161	129	162	158	156
+gruppe	rad		Tiltak og utdanning									Rapport oppdatert: 02.12.2026
+gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+Januar 2026 - November 2026	I alt avklaring	3984	3567	3696	3792	4044	4071	3837	3177	4135	4397	4568	4541
+Januar 2026 - November 2026	Grunnskolenivå	1318	1208	1262	1215	1290	1290	1292	1115	1363	1439	1497	1524
+Januar 2026 - November 2026	Videregående skolenivå	1498	1323	1373	1430	1571	1567	1427	1192	1576	1663	1687	1669
+Januar 2026 - November 2026	Universitets- og høgskolenivå, kort inntil 4 år	803	685	702	768	842	880	764	573	814	906	971	924
+Januar 2026 - November 2026	Universitets- og høgskolenivå, lang over 4 år	209	181	208	204	192	192	193	168	220	231	257	251
+Januar 2026 - November 2026	Uoppgitt eller ingen fullført utdanning	157	170	151	175	149	142	161	129	162	158	156	173

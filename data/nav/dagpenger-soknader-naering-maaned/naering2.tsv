@@ -1,8 +1,8 @@
 # Kilde: Nav
 # Tabell: Søknader om dagpenger etter næring, én måned
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/stonader-til-arbeidssokere
-# Lagt inn: 2026-11-09
-# Perioder: 2025-12 2026-01 2026-02 2026-03 2026-04 2026-05 2026-06 2026-07 2026-08 2026-09
+# Lagt inn: 2026-12-07
+# Perioder: 2025-12 2026-01 2026-02 2026-03 2026-04 2026-05 2026-06 2026-07 2026-08 2026-09 2026-11
 # Ark: Næring2
 # Søknader om dagpenger. Næring. En måned
 maaned	gruppe	rad			Dagpenger - antall arbeidsforhold	Dagpenger - andel av arbeidsforhold	Dagpenger - antall virksomheter
@@ -916,3 +916,94 @@ maaned	gruppe	rad			Dagpenger - antall arbeidsforhold	Dagpenger - andel av arbei
 2026-09	Antall arbeidsforhold i Aa-register	97	Lønnet arbeid i private husholdninger		6	0.001174	6
 2026-09	Antall arbeidsforhold i Aa-register	99	Internasjonale organisasjoner og organer		*	*	*
 2026-09	Antall arbeidsforhold i Aa-register	Ukjent	Ukjent		281	*	216
+2026-11	I alt		Antall som har søkt om dagpenger		12935		
+2026-11	I alt		- herav i Aa-register		10362		
+2026-11	Antall arbeidsforhold i Aa-register	00	Uoppgitt		23	*	18
+2026-11	Antall arbeidsforhold i Aa-register	01	Jordbruk og tjenester tilknyttet jordbruk, jakt og viltstell		172	0.003957	117
+2026-11	Antall arbeidsforhold i Aa-register	02	Skogbruk og tjenester tilknyttet skogbruk		39	0.007361	26
+2026-11	Antall arbeidsforhold i Aa-register	03	Fiske, fangst og akvakultur		105	0.00504	69
+2026-11	Antall arbeidsforhold i Aa-register	05	Bryting av steinkull og brunkull		*	*	*
+2026-11	Antall arbeidsforhold i Aa-register	06	Utvinning av råolje og naturgass		*	*	*
+2026-11	Antall arbeidsforhold i Aa-register	07	Bryting av metallholdig malm		4	0.004435	*
+2026-11	Antall arbeidsforhold i Aa-register	08	Bryting og bergverksdrift ellers		18	0.004469	11
+2026-11	Antall arbeidsforhold i Aa-register	09	Tjenester tilknyttet bergverksdrift og utvinning		74	0.001835	34
+2026-11	Antall arbeidsforhold i Aa-register	10	Produksjon av nærings- og nytelsesmidler		945	0.016961	224
+2026-11	Antall arbeidsforhold i Aa-register	11	Produksjon av drikkevarer		15	0.004024	10
+2026-11	Antall arbeidsforhold i Aa-register	12	Produksjon av tobakksvarer		*	*	*
+2026-11	Antall arbeidsforhold i Aa-register	13	Produksjon av tekstiler		20	0.00624	13
+2026-11	Antall arbeidsforhold i Aa-register	14	Produksjon av klær		6	0.004216	*
+2026-11	Antall arbeidsforhold i Aa-register	15	Produksjon av lær og lærvarer		*	*	*
+2026-11	Antall arbeidsforhold i Aa-register	16	Produksjon av trelast og varer av tre, kork, strå og flettematerialer, unntatt møbler		57	0.004784	40
+2026-11	Antall arbeidsforhold i Aa-register	17	Produksjon av papir og papirvarer		34	0.01394	7
+2026-11	Antall arbeidsforhold i Aa-register	18	Trykking og reproduksjon av innspilte opptak		13	0.003733	11
+2026-11	Antall arbeidsforhold i Aa-register	19	Produksjon av kull- og raffinerte petroleumsprodukter		*	*	*
+2026-11	Antall arbeidsforhold i Aa-register	20	Produksjon av kjemikalier og kjemiske produkter		11	0.00111	8
+2026-11	Antall arbeidsforhold i Aa-register	21	Produksjon av farmasøytiske råvarer og preparater		5	0.001473	*
+2026-11	Antall arbeidsforhold i Aa-register	22	Produksjon av gummi- og plastprodukter		25	0.005013	14
+2026-11	Antall arbeidsforhold i Aa-register	23	Produksjon av andre ikke-metallholdige mineralprodukter		87	0.008407	39
+2026-11	Antall arbeidsforhold i Aa-register	24	Produksjon av metaller		18	0.001763	16
+2026-11	Antall arbeidsforhold i Aa-register	25	Produksjon av metallvarer, unntatt maskiner og utstyr		91	0.002932	57
+2026-11	Antall arbeidsforhold i Aa-register	26	Produksjon av datamaskiner og elektroniske og optiske produkter		9	0.000787	8
+2026-11	Antall arbeidsforhold i Aa-register	27	Produksjon av elektrisk utstyr		29	0.002888	11
+2026-11	Antall arbeidsforhold i Aa-register	28	Produksjon av maskiner og utstyr til generell bruk, ikke nevnt annet sted		33	0.001776	28
+2026-11	Antall arbeidsforhold i Aa-register	29	Produksjon av motorvogner og tilhengere		14	0.005273	7
+2026-11	Antall arbeidsforhold i Aa-register	30	Produksjon av andre transportmidler		54	0.003235	18
+2026-11	Antall arbeidsforhold i Aa-register	31	Produksjon av møbler		18	0.004353	13
+2026-11	Antall arbeidsforhold i Aa-register	32	Annen industriproduksjon		8	0.002026	8
+2026-11	Antall arbeidsforhold i Aa-register	33	Reparasjon og installasjon av maskiner og utstyr		85	0.003639	56
+2026-11	Antall arbeidsforhold i Aa-register	35	Elektrisitets-, gass-, damp- og varmtvannsforsyning		7	0.000351	6
+2026-11	Antall arbeidsforhold i Aa-register	36	Uttak fra kilde, rensing og distribusjon av vann		5	0.001295	4
+2026-11	Antall arbeidsforhold i Aa-register	37	Oppsamling og behandling av avløpsvann		10	0.002765	6
+2026-11	Antall arbeidsforhold i Aa-register	38	Innsamling, behandling, disponering og gjenvinning av avfall		49	0.003462	40
+2026-11	Antall arbeidsforhold i Aa-register	39	Miljørydding, miljørensing og lignende virksomhet		*	*	*
+2026-11	Antall arbeidsforhold i Aa-register	41	Oppføring av bygninger		650	0.007904	358
+2026-11	Antall arbeidsforhold i Aa-register	42	Anleggsvirksomhet		215	0.006772	97
+2026-11	Antall arbeidsforhold i Aa-register	43	Spesialisert bygge- og anleggsvirksomhet		1175	0.007489	706
+2026-11	Antall arbeidsforhold i Aa-register	45	Handel med og reparasjon av motorvogner		283	0.004778	244
+2026-11	Antall arbeidsforhold i Aa-register	46	Agentur- og engroshandel, unntatt med motorvogner		330	0.002909	280
+2026-11	Antall arbeidsforhold i Aa-register	47	Detaljhandel, unntatt med motorvogner		769	0.003326	688
+2026-11	Antall arbeidsforhold i Aa-register	49	Landtransport og rørtransport		368	0.00515	288
+2026-11	Antall arbeidsforhold i Aa-register	50	Sjøfart		90	0.003921	55
+2026-11	Antall arbeidsforhold i Aa-register	51	Lufttransport		124	0.019145	9
+2026-11	Antall arbeidsforhold i Aa-register	52	Lagring og andre tjenester tilknyttet transport		159	0.004161	93
+2026-11	Antall arbeidsforhold i Aa-register	53	Post og distribusjonsvirksomhet		108	0.007106	33
+2026-11	Antall arbeidsforhold i Aa-register	55	Overnattingsvirksomhet		372	0.007243	260
+2026-11	Antall arbeidsforhold i Aa-register	56	Serveringsvirksomhet		833	0.006345	667
+2026-11	Antall arbeidsforhold i Aa-register	58	Forlagsvirksomhet		55	0.002871	35
+2026-11	Antall arbeidsforhold i Aa-register	59	Film-, video- og fjernsynsprogramproduksjon, utgivelse av musikk- og lydopptak		238	0.021627	84
+2026-11	Antall arbeidsforhold i Aa-register	60	Radio- og fjernsynskringkasting		20	0.003563	8
+2026-11	Antall arbeidsforhold i Aa-register	61	Telekommunikasjon		9	0.001028	7
+2026-11	Antall arbeidsforhold i Aa-register	62	Tjenester tilknyttet informasjonsteknologi		204	0.002991	163
+2026-11	Antall arbeidsforhold i Aa-register	63	Informasjonstjenester		19	0.002938	17
+2026-11	Antall arbeidsforhold i Aa-register	64	Finansieringsvirksomhet		12	0.000375	12
+2026-11	Antall arbeidsforhold i Aa-register	65	Forsikringsvirksomhet og pensjonskasser, unntatt trygdeordninger underlagt offentlig forvaltning		8	0.000665	6
+2026-11	Antall arbeidsforhold i Aa-register	66	Tjenester tilknyttet finansierings- og forsikringsvirksomhet		19	0.001768	17
+2026-11	Antall arbeidsforhold i Aa-register	68	Omsetning og drift av fast eiendom		148	0.002863	130
+2026-11	Antall arbeidsforhold i Aa-register	69	Juridisk og regnskapsmessig tjenesteyting		36	0.000928	34
+2026-11	Antall arbeidsforhold i Aa-register	70	Hovedkontortjenester, administrativ rådgivning		92	0.004691	79
+2026-11	Antall arbeidsforhold i Aa-register	71	Arkitektvirksomhet og teknisk konsulentvirksomhet, og teknisk prøving og analyse		266	0.003947	195
+2026-11	Antall arbeidsforhold i Aa-register	72	Forskning og utviklingsarbeid		31	0.001743	26
+2026-11	Antall arbeidsforhold i Aa-register	73	Annonse- og reklamevirksomhet og markedsundersøkelser		63	0.005499	46
+2026-11	Antall arbeidsforhold i Aa-register	74	Annen faglig, vitenskapelig og teknisk virksomhet		99	0.006425	80
+2026-11	Antall arbeidsforhold i Aa-register	75	Veterinærtjenester		6	0.001523	6
+2026-11	Antall arbeidsforhold i Aa-register	77	Utleie- og leasingvirksomhet		71	0.005411	57
+2026-11	Antall arbeidsforhold i Aa-register	78	Arbeidskrafttjenester		969	0.011725	325
+2026-11	Antall arbeidsforhold i Aa-register	79	Reisebyrå- og reisearrangørvirksomhet og tilknyttede tjenester		54	0.005275	47
+2026-11	Antall arbeidsforhold i Aa-register	80	Vakttjeneste og etterforsking		98	0.007252	46
+2026-11	Antall arbeidsforhold i Aa-register	81	Tjenester tilknyttet eiendomsdrift		409	0.00612	275
+2026-11	Antall arbeidsforhold i Aa-register	82	Annen forretningsmessig tjenesteyting		97	0.006061	59
+2026-11	Antall arbeidsforhold i Aa-register	84	Offentlig administrasjon og forsvar, og trygdeordninger underlagt offentlig forvaltning		140	0.000838	108
+2026-11	Antall arbeidsforhold i Aa-register	85	Undervisning		302	0.001261	232
+2026-11	Antall arbeidsforhold i Aa-register	86	Helsetjenester		300	0.001129	224
+2026-11	Antall arbeidsforhold i Aa-register	87	Pleie- og omsorgstjenester i institusjon		307	0.001834	267
+2026-11	Antall arbeidsforhold i Aa-register	88	Sosiale omsorgstjenester uten botilbud		393	0.001971	321
+2026-11	Antall arbeidsforhold i Aa-register	90	Kunstnerisk virksomhet og underholdningsvirksomhet		86	0.004435	68
+2026-11	Antall arbeidsforhold i Aa-register	91	Drift av biblioteker, arkiver, museer og annen kulturvirksomhet		47	0.003134	26
+2026-11	Antall arbeidsforhold i Aa-register	92	Lotteri og totalisatorspill		*	*	*
+2026-11	Antall arbeidsforhold i Aa-register	93	Sports- og fritidsaktiviteter og drift av fornøyelsesetablissementer		247	0.003261	202
+2026-11	Antall arbeidsforhold i Aa-register	94	Aktiviteter i medlemsorganisasjoner		86	0.001573	68
+2026-11	Antall arbeidsforhold i Aa-register	95	Reparasjon av datamaskiner, husholdningsvarer og varer til personlig bruk		7	0.003215	7
+2026-11	Antall arbeidsforhold i Aa-register	96	Annen personlig tjenesteyting		129	0.005449	91
+2026-11	Antall arbeidsforhold i Aa-register	97	Lønnet arbeid i private husholdninger		5	0.001037	5
+2026-11	Antall arbeidsforhold i Aa-register	99	Internasjonale organisasjoner og organer		*	*	*
+2026-11	Antall arbeidsforhold i Aa-register	Ukjent	Ukjent		334	*	261

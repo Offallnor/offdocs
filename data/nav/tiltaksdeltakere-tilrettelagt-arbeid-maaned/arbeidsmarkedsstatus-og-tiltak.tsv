@@ -1,12 +1,13 @@
 # Kilde: Nav
 # Tabell: Tiltaksdeltakere på tilrettelagt arbeid, demografi, tidsserie måned (TILT170)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/tiltaksdeltakere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Arbeidsmarkedsstatus og tiltak
 # TILT170 Tiltaksdeltakere på tilrettelagt arbeid. Demografi. Tidsserie måned
-gruppe	rad		Arbeidsmarkedsstatus og tiltak									Rapport oppdatert: 02.11.2026
-gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-Januar 2026 - Oktober 2026	I alt Nedsatt arbeidsevne, på tiltak	14414	14265	14305	14309	14354	14395	14466	14417	14484	14575	14566
-Januar 2026 - Oktober 2026	Varig tilrettelagt arbeid i ordinær virksomhet	4351	4257	4288	4275	4310	4312	4368	4370	4399	4482	4447
-Januar 2026 - Oktober 2026	Varig tilrettelagt arbeid i skjermet virksomhet	10058	10002	10012	10029	10039	10078	10093	10042	10080	10088	10115
-Januar 2026 - Oktober 2026	Varig vernet arbeid (VVA)	5	6	5	5	5	5	5	5	5	5	4
+gruppe	rad		Arbeidsmarkedsstatus og tiltak									Rapport oppdatert: 02.12.2026
+gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+Januar 2026 - November 2026	I alt Nedsatt arbeidsevne, på tiltak	14427	14265	14305	14309	14354	14395	14466	14417	14484	14575	14566	14558
+Januar 2026 - November 2026	Tilrettelagt arbeid i ordinær virksomhet	*	*	*	*	*	*	*	*	*	*	*	22
+Januar 2026 - November 2026	Varig tilrettelagt arbeid i ordinær virksomhet	4356	4257	4288	4275	4310	4312	4368	4370	4399	4482	4447	4412
+Januar 2026 - November 2026	Varig tilrettelagt arbeid i skjermet virksomhet	10063	10002	10012	10029	10039	10078	10093	10042	10080	10088	10115	10120
+Januar 2026 - November 2026	Varig vernet arbeid (VVA)	5	6	5	5	5	5	5	5	5	5	4	4

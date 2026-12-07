@@ -1,7 +1,7 @@
 # Kilde: Nav
 # Tabell: Dagpengemottakere med godkjent utdanning, måned (A365)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/stonader-til-arbeidssokere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Tidsserie år
 # Dagpengemottakere med godkjent utdanning. Måned
 # Tidsserie år
@@ -10,7 +10,7 @@
 # Merknad: Dette omfatter de som avslutter ordningen mens de er i Nav. Personer som avsluttet dagpengeperiode (f.eks pga arbeid) før planlagt slutt på utdanning er ikke med. Statistkk for avgang kun for ny ordning fra oktober 2021.
 # Merknad: Utdanningskategori og avslutningsårsak registreres kun for ny ordning fra oktober 2021.
 gruppe	år	Antall innom utdanning	Introduksjons-programmet	Norsk og samfunns-kunnskap for innvandrere	Grunnskole og videregående skole	Fagskole-utdanning	Høyere utdanning	Kurs og annen opplæring	Antall godkjent utdanning gml ordning
-År	2026	1874	15	138	605	484	526	113	*
+År	2026	2060	15	156	660	520	600	118	*
 År	2025	2252	15	169	782	563	613	139	*
 År	2024	1922	13	173	720	439	434	118	25
 År	2023	1777	9	172	718	374	368	105	31
@@ -19,7 +19,7 @@ gruppe	år	Antall innom utdanning	Introduksjons-programmet	Norsk og samfunns-kun
 År	2020	8025	*	*	*	*	*	*	8025
 År	2019	1690	*	*	*	*	*	*	1690
 gruppe	år	Antall avsluttet utdanning	Andre årsaker	Avbrutt utdanning	Fullført utdanning	Vesentlig avvik fra opplærings
-Antall som avsluttet utdanning med dagpenger i året	2026	1014	8	52	953	*
+Antall som avsluttet utdanning med dagpenger i året	2026	1072	10	62	1001	*
 Antall som avsluttet utdanning med dagpenger i året	2025	1061	9	77	978	*
 Antall som avsluttet utdanning med dagpenger i året	2024	916	17	62	842	*
 Antall som avsluttet utdanning med dagpenger i året	2023	861	15	48	797	*

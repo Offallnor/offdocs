@@ -1,367 +1,367 @@
 # Kilde: Nav
 # Tabell: Søknader om dagpenger, tidsserie måned
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/stonader-til-arbeidssokere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Kommune 
 # Søknader om dagpenger Måned
-gruppe	rad	Kommune . Antall søknader										Data til oktober, oppdatert: 02.11.26
-gruppe	rad		202601	202602	202603	202604	202605	202606	202607	202608	202609	202610
-Dagpenger	I alt		16085	12456	12603	10801	10177	11813	11120	13301	13561	13868
-Dagpenger	0301 Oslo - Oslove		2190	1608	1862	1601	1615	1990	1814	2022	2146	2094
-Dagpenger	1101 Eigersund		39	44	78	17	27	19	34	40	45	43
-Dagpenger	1103 Stavanger		401	299	283	259	250	315	307	330	352	346
-Dagpenger	1106 Haugesund		90	74	60	59	53	73	74	97	95	101
-Dagpenger	1108 Sandnes		171	144	153	126	123	137	163	166	177	160
-Dagpenger	1111 Sokndal		10	*	11	4	*	6	*	5	5	*
-Dagpenger	1112 Lund		8	*	7	*	*	*	*	4	4	*
-Dagpenger	1114 Bjerkreim		6	*	4	*	*	*	*	*	5	*
-Dagpenger	1119 Hå		47	29	28	23	18	21	18	30	36	32
-Dagpenger	1120 Klepp		44	25	27	24	29	44	31	39	45	30
-Dagpenger	1121 Time		43	24	36	24	37	26	23	36	32	23
-Dagpenger	1122 Gjesdal		17	22	15	25	108	52	28	19	21	24
-Dagpenger	1124 Sola		66	54	49	28	43	78	54	51	55	66
-Dagpenger	1127 Randaberg		20	14	19	11	16	16	13	25	24	14
-Dagpenger	1130 Strand		27	39	19	35	23	17	24	22	19	22
-Dagpenger	1133 Hjelmeland		14	*	4	30	30	*	5	5	*	4
-Dagpenger	1134 Suldal		10	5	4	*	5	4	4	5	*	6
-Dagpenger	1135 Sauda		9	4	5	*	*	4	10	*	10	7
-Dagpenger	1144 Kvitsøy		*	*	*	*	*	*	*	*	*	*
-Dagpenger	1145 Bokn		*	*	*	*	*	*	*	*	*	*
-Dagpenger	1146 Tysvær		21	18	13	8	7	8	14	15	27	16
-Dagpenger	1149 Karmøy		91	52	63	55	62	78	90	81	96	76
-Dagpenger	1151 Utsira		*	*	*	*	*	*	*	*	*	*
-Dagpenger	1160 Vindafjord		4	11	14	8	5	14	13	8	10	10
-Dagpenger	1505 Kristiansund		63	42	44	43	41	41	33	64	62	59
-Dagpenger	1506 Molde		64	39	42	80	57	39	52	61	73	60
-Dagpenger	1508 Ålesund		174	111	132	117	83	111	147	153	135	108
-Dagpenger	1511 Vanylven		14	*	4	4	6	*	4	*	*	6
-Dagpenger	1514 Sande		7	6	14	*	*	4	4	15	9	16
-Dagpenger	1515 Herøy (Møre og Romsdal)		44	143	23	20	25	28	23	23	27	15
-Dagpenger	1516 Ulstein		28	23	16	18	10	17	22	16	12	14
-Dagpenger	1517 Hareid		25	16	23	13	8	15	17	17	11	16
-Dagpenger	1520 Ørsta		24	15	18	24	17	15	21	15	22	24
-Dagpenger	1525 Stranda		10	7	5	9	6	8	8	9	5	6
-Dagpenger	1528 Sykkylven		8	12	13	11	12	11	34	13	12	17
-Dagpenger	1531 Sula		22	21	18	20	15	14	9	14	18	10
-Dagpenger	1532 Giske		17	15	20	6	8	23	20	9	13	12
-Dagpenger	1535 Vestnes		14	11	5	7	*	9	11	13	11	10
-Dagpenger	1539 Rauma		23	14	10	8	*	6	12	11	13	11
-Dagpenger	1547 Aukra		8	*	*	*	*	6	6	5	6	*
-Dagpenger	1554 Averøy		13	10	11	14	33	14	13	14	9	13
-Dagpenger	1557 Gjemnes		5	7	5	4	*	4	6	5	8	5
-Dagpenger	1560 Tingvoll		10	6	6	*	*	*	*	*	11	4
-Dagpenger	1563 Sunndal		21	5	8	6	7	13	15	10	6	7
-Dagpenger	1566 Surnadal		10	8	9	11	5	5	6	*	12	12
-Dagpenger	1573 Smøla		*	4	*	*	*	*	*	4	4	*
-Dagpenger	1576 Aure		*	*	*	*	*	*	*	*	*	6
-Dagpenger	1577 Volda		33	20	17	10	18	18	31	27	17	12
-Dagpenger	1578 Fjord		*	8	4	*	*	5	7	6	5	4
-Dagpenger	1579 Hustadvika		31	16	20	14	19	48	24	35	32	26
-Dagpenger	1580 Haram		24	13	13	28	16	38	32	31	25	16
-Dagpenger	1804 Bodø		163	78	59	51	56	110	66	86	69	86
-Dagpenger	1806 Narvik		33	20	26	17	24	32	27	35	34	34
-Dagpenger	1811 Bindal		*	*	*	9	*	*	*	*	*	*
-Dagpenger	1812 Sømna		4	*	4	*	*	*	*	6	4	*
-Dagpenger	1813 Brønnøy		17	13	16	10	11	6	14	8	16	18
-Dagpenger	1815 Vega		5	*	*	*	*	*	*	*	4	5
-Dagpenger	1816 Vevelstad		*	*	*	*	*	*	*	*	*	*
-Dagpenger	1818 Herøy (Nordland)		*	7	78	*	*	*	*	*	4	*
-Dagpenger	1820 Alstahaug		16	7	12	7	11	5	11	13	12	20
-Dagpenger	1822 Leirfjord		6	4	*	*	*	4	*	4	4	10
-Dagpenger	1824 Vefsn		25	21	26	14	14	8	10	14	25	23
-Dagpenger	1825 Grane		*	5	5	4	*	*	*	*	4	*
-Dagpenger	1826 Aarborte - Hattfjelldal		5	*	5	6	4	*	*	4	*	7
-Dagpenger	1827 Dønna		*	5	4	*	*	*	*	*	*	4
-Dagpenger	1828 Nesna		5	*	*	*	4	*	*	8	5	*
-Dagpenger	1832 Hemnes		8	4	9	*	*	12	10	11	11	5
-Dagpenger	1833 Rana - Raane		71	62	41	40	36	37	29	46	39	54
-Dagpenger	1834 Lurøy		5	25	8	*	*	*	*	6	6	*
-Dagpenger	1835 Træna		*	5	7	4	*	*	*	*	*	4
-Dagpenger	1836 Rødøy		*	*	*	*	*	*	*	*	*	4
-Dagpenger	1837 Meløy		11	8	9	9	10	14	12	13	12	12
-Dagpenger	1838 Gildeskål		7	*	*	*	*	*	4	*	6	*
-Dagpenger	1839 Beiarn		*	*	*	*	*	5	*	*	*	*
-Dagpenger	1840 Saltdal		15	20	20	14	4	5	9	6	*	7
-Dagpenger	1841 Fauske - Fuossko		21	44	29	11	12	12	16	18	21	7
-Dagpenger	1845 Sørfold - Fuolldá		*	13	19	*	*	4	*	*	7	*
-Dagpenger	1848 Steigen		9	*	*	4	*	4	*	5	5	5
-Dagpenger	1851 Lødingen		7	7	7	*	5	*	4	4	*	*
-Dagpenger	1853 Evenes - Evenášši		*	*	*	*	*	*	*	*	*	*
-Dagpenger	1856 Røst		*	*	*	20	7	4	*	5	*	*
-Dagpenger	1857 Værøy		*	4	14	16	*	*	20	6	*	*
-Dagpenger	1859 Flakstad		*	*	5	*	*	*	*	*	5	4
-Dagpenger	1860 Vestvågøy		26	19	20	14	19	29	28	30	44	20
-Dagpenger	1865 Vågan		30	19	26	36	23	19	27	29	39	67
-Dagpenger	1866 Hadsel		15	93	22	8	79	36	16	20	5	12
-Dagpenger	1867 Bø		11	11	15	4	4	*	12	12	5	8
-Dagpenger	1868 Øksnes		14	6	83	50	17	16	12	29	16	28
-Dagpenger	1870 Sortland - Suortá		24	32	24	21	55	33	22	24	11	19
-Dagpenger	1871 Andøy		5	5	4	6	*	*	*	4	7	11
-Dagpenger	1874 Moskenes		4	*	*	5	*	*	*	*	5	17
-Dagpenger	1875 Hábmer - Hamarøy		14	*	*	5	7	7	4	4	4	4
-Dagpenger	3101 Halden		85	55	42	45	47	75	60	77	80	60
-Dagpenger	3103 Moss		146	109	97	87	84	114	115	141	159	141
-Dagpenger	3105 Sarpsborg		179	131	128	113	106	127	138	165	164	143
-Dagpenger	3107 Fredrikstad		292	192	233	174	164	199	180	211	230	196
-Dagpenger	3110 Hvaler		8	11	10	5	8	5	11	9	11	10
-Dagpenger	3112 Råde		24	10	17	12	12	17	18	18	16	15
-Dagpenger	3114 Våler (Østfold)		12	12	8	7	9	10	4	11	15	10
-Dagpenger	3116 Skiptvet		7	4	17	*	8	*	4	8	8	4
-Dagpenger	3118 Indre Østfold		110	105	99	73	74	101	92	105	102	109
-Dagpenger	3120 Rakkestad		20	12	9	8	9	14	7	15	21	13
-Dagpenger	3122 Marker		6	4	6	4	5	*	*	6	*	*
-Dagpenger	3124 Aremark		*	4	*	*	*	*	4	*	*	*
-Dagpenger	3201 Bærum		314	217	244	212	219	277	224	256	259	246
-Dagpenger	3203 Asker		196	162	184	150	149	196	179	214	215	210
-Dagpenger	3205 Lillestrøm		271	219	241	200	192	231	212	218	242	223
-Dagpenger	3207 Nordre Follo		135	119	126	120	94	142	132	154	136	155
-Dagpenger	3209 Ullensaker		147	119	129	105	104	125	115	130	145	151
-Dagpenger	3212 Nesodden		39	34	46	45	39	35	39	43	44	39
-Dagpenger	3214 Frogn		62	35	30	25	29	31	35	47	27	42
-Dagpenger	3216 Vestby		61	46	53	40	41	37	35	53	59	48
-Dagpenger	3218 Ås		85	47	44	37	37	56	45	57	56	68
-Dagpenger	3220 Enebakk		32	32	22	16	25	26	30	28	36	26
-Dagpenger	3222 Lørenskog		130	118	133	104	109	124	93	112	122	104
-Dagpenger	3224 Rælingen		59	42	45	41	33	35	35	51	58	51
-Dagpenger	3226 Aurskog-Høland		63	36	41	27	28	33	38	49	33	40
-Dagpenger	3228 Nes		54	49	61	46	46	45	44	64	33	63
-Dagpenger	3230 Gjerdrum		24	12	14	16	10	19	15	15	16	12
-Dagpenger	3232 Nittedal		54	55	47	51	44	45	46	48	48	49
-Dagpenger	3234 Lunner		31	20	24	10	24	11	18	23	22	21
-Dagpenger	3236 Jevnaker		19	21	20	5	8	8	7	10	16	15
-Dagpenger	3238 Nannestad		49	40	45	43	26	25	37	36	48	38
-Dagpenger	3240 Eidsvoll		94	61	68	58	64	61	57	90	81	69
-Dagpenger	3242 Hurdal		7	7	5	4	4	*	*	*	7	7
-Dagpenger	3301 Drammen		338	240	261	213	180	218	247	299	306	283
-Dagpenger	3303 Kongsberg		51	30	39	32	33	56	58	56	55	55
-Dagpenger	3305 Ringerike		86	66	67	51	47	70	44	88	69	59
-Dagpenger	3310 Hole		18	11	9	8	6	21	15	15	14	16
-Dagpenger	3312 Lier		75	37	61	37	35	53	52	69	52	68
-Dagpenger	3314 Øvre Eiker		66	53	40	41	38	46	38	54	45	36
-Dagpenger	3316 Modum		41	20	28	27	14	23	21	34	34	34
-Dagpenger	3318 Krødsherad		7	*	*	5	*	5	5	*	7	4
-Dagpenger	3320 Flå		6	*	*	*	*	*	*	*	7	*
-Dagpenger	3322 Nesbyen		7	5	4	*	*	6	*	7	9	9
-Dagpenger	3324 Gol		17	10	11	11	9	9	4	11	10	11
-Dagpenger	3326 Hemsedal		9	*	4	10	15	13	5	7	11	19
-Dagpenger	3328 Ål		22	7	12	9	6	11	9	8	7	11
-Dagpenger	3330 Hol		8	7	9	14	13	11	6	13	10	13
-Dagpenger	3332 Sigdal		19	6	8	9	*	5	7	11	16	7
-Dagpenger	3334 Flesberg		12	7	8	4	5	*	*	6	6	9
-Dagpenger	3336 Rollag		5	*	6	*	*	4	*	*	*	*
-Dagpenger	3338 Nore og Uvdal		6	4	5	7	4	*	*	7	*	10
-Dagpenger	3401 Kongsvinger		35	35	52	26	29	47	34	39	38	56
-Dagpenger	3403 Hamar		96	52	62	48	39	56	56	70	74	61
-Dagpenger	3405 Lillehammer		55	47	54	50	27	44	31	66	46	55
-Dagpenger	3407 Gjøvik		73	71	42	47	40	64	47	73	52	59
-Dagpenger	3411 Ringsaker		105	74	59	46	52	42	53	76	57	69
-Dagpenger	3412 Løten		22	17	18	11	11	5	18	15	15	14
-Dagpenger	3413 Stange		58	29	28	19	36	32	26	56	39	41
-Dagpenger	3414 Nord-Odal		8	9	7	5	6	8	6	9	9	7
-Dagpenger	3415 Sør-Odal		17	18	26	23	11	12	15	17	28	22
-Dagpenger	3416 Eidskog		15	12	13	4	9	8	9	16	8	19
-Dagpenger	3417 Grue		13	9	8	4	4	9	5	5	*	8
-Dagpenger	3418 Åsnes		24	11	12	7	25	16	9	8	15	17
-Dagpenger	3419 Våler (Innlandet)		4	12	10	4	14	6	*	7	5	9
-Dagpenger	3420 Elverum		44	30	35	31	32	35	32	46	34	40
-Dagpenger	3421 Trysil		11	10	22	59	23	16	13	32	14	21
-Dagpenger	3422 Åmot		6	9	*	6	*	8	7	6	4	11
-Dagpenger	3423 Stor-Elvdal		4	*	4	*	4	*	*	4	*	4
-Dagpenger	3424 Rendalen		4	*	*	*	*	*	*	*	*	*
-Dagpenger	3425 Engerdal		7	*	*	*	*	*	*	*	*	*
-Dagpenger	3426 Tolga		*	*	*	*	*	*	4	4	4	*
-Dagpenger	3427 Tynset		12	10	4	6	5	5	4	5	7	10
-Dagpenger	3428 Alvdal		8	*	*	5	*	*	*	6	*	*
-Dagpenger	3429 Folldal		*	*	*	*	*	*	*	*	*	*
-Dagpenger	3430 Os		5	*	*	*	*	*	*	*	5	*
-Dagpenger	3431 Dovre		7	5	*	*	*	*	*	4	*	4
-Dagpenger	3432 Lesja		6	*	*	*	4	*	*	*	4	*
-Dagpenger	3433 Skjåk		4	*	4	4	*	*	*	*	5	*
-Dagpenger	3434 Lom		6	4	*	*	*	*	*	*	*	4
-Dagpenger	3435 Vågå		18	7	6	6	*	*	*	*	4	7
-Dagpenger	3436 Nord-Fron		12	7	9	12	4	6	6	9	10	22
-Dagpenger	3437 Sel		14	13	15	21	10	9	5	11	16	18
-Dagpenger	3438 Sør-Fron		9	5	7	4	6	4	*	8	6	15
-Dagpenger	3439 Ringebu		9	5	6	23	4	4	4	9	9	11
-Dagpenger	3440 Øyer		14	8	10	26	7	*	6	11	12	17
-Dagpenger	3441 Gausdal		13	12	12	8	12	7	6	*	7	20
-Dagpenger	3442 Østre Toten		26	23	19	30	22	19	18	26	21	31
-Dagpenger	3443 Vestre Toten		34	16	24	15	15	19	18	33	23	23
-Dagpenger	3446 Gran		21	16	14	13	11	10	17	24	19	22
-Dagpenger	3447 Søndre Land		15	12	15	5	8	5	*	5	9	12
-Dagpenger	3448 Nordre Land		13	17	12	14	5	15	5	13	6	13
-Dagpenger	3449 Sør-Aurdal		6	4	6	5	*	*	4	4	10	*
-Dagpenger	3450 Etnedal		*	*	*	*	*	*	*	*	*	*
-Dagpenger	3451 Nord-Aurdal		12	8	8	17	11	12	7	14	10	8
-Dagpenger	3452 Vestre Slidre		6	*	6	*	4	*	*	*	*	6
-Dagpenger	3453 Øystre Slidre		6	5	7	11	4	4	*	7	*	6
-Dagpenger	3454 Vang		*	*	*	*	*	*	*	*	*	*
-Dagpenger	3901 Horten		79	59	46	50	41	55	55	59	57	70
-Dagpenger	3903 Holmestrand		74	55	41	40	34	46	40	75	71	65
-Dagpenger	3905 Tønsberg		181	136	131	103	94	131	120	166	126	139
-Dagpenger	3907 Sandefjord		237	154	143	140	102	149	122	175	164	169
-Dagpenger	3909 Larvik		121	88	78	90	66	99	93	114	121	93
-Dagpenger	3911 Færder		82	46	55	49	43	51	48	64	66	57
-Dagpenger	4001 Porsgrunn		114	56	80	63	40	59	61	84	107	73
-Dagpenger	4003 Skien		163	115	105	83	75	96	109	144	159	124
-Dagpenger	4005 Notodden		36	37	14	18	12	25	16	15	42	28
-Dagpenger	4010 Siljan		7	*	6	4	*	5	5	*	*	*
-Dagpenger	4012 Bamble		42	35	33	23	20	35	16	44	35	33
-Dagpenger	4014 Kragerø		25	18	16	14	20	15	16	28	19	21
-Dagpenger	4016 Drangedal		12	7	8	*	7	7	*	17	7	12
-Dagpenger	4018 Nome		16	9	5	8	9	8	11	13	16	14
-Dagpenger	4020 Midt-Telemark		41	31	23	7	11	16	15	26	18	20
-Dagpenger	4022 Seljord		6	*	5	4	5	*	5	5	4	7
-Dagpenger	4024 Hjartdal		*	6	*	*	*	4	*	*	4	4
-Dagpenger	4026 Tinn		16	6	*	5	12	6	11	7	9	17
-Dagpenger	4028 Kviteseid		5	*	4	*	*	*	*	*	4	*
-Dagpenger	4030 Nissedal		*	*	*	*	*	*	*	*	*	*
-Dagpenger	4032 Fyresdal		*	*	*	*	*	*	*	*	*	4
-Dagpenger	4034 Tokke		5	*	5	*	*	4	*	*	6	4
-Dagpenger	4036 Vinje		7	6	7	7	5	5	8	7	8	9
-Dagpenger	4201 Risør		17	9	13	10	12	7	14	15	17	21
-Dagpenger	4202 Grimstad		56	45	40	41	59	45	43	44	54	50
-Dagpenger	4203 Arendal		124	72	88	73	154	84	95	104	77	74
-Dagpenger	4204 Kristiansand		338	219	258	191	181	211	239	317	297	261
-Dagpenger	4205 Lindesnes		58	42	55	41	24	32	30	54	50	41
-Dagpenger	4206 Farsund		12	13	23	8	12	12	15	14	18	12
-Dagpenger	4207 Flekkefjord		13	15	21	10	11	13	14	25	19	10
-Dagpenger	4211 Gjerstad		*	7	5	4	5	*	4	5	6	*
-Dagpenger	4212 Vegårshei		5	*	7	*	*	*	*	5	5	*
-Dagpenger	4213 Tvedestrand		18	8	14	11	17	14	14	15	19	16
-Dagpenger	4214 Froland		13	18	17	8	11	11	11	14	8	13
-Dagpenger	4215 Lillesand		24	26	16	15	20	25	26	40	22	20
-Dagpenger	4216 Birkenes		7	9	11	5	5	14	12	9	9	11
-Dagpenger	4217 Åmli		*	*	4	*	*	*	*	*	*	*
-Dagpenger	4218 Iveland		*	*	*	*	*	*	*	*	*	*
-Dagpenger	4219 Evje og Hornnes		9	4	6	*	*	6	*	6	*	10
-Dagpenger	4220 Bygland		4	*	*	*	4	4	*	*	*	*
-Dagpenger	4221 Valle		*	*	*	*	*	4	*	*	*	*
-Dagpenger	4222 Bykle		*	*	*	5	5	*	*	4	*	*
-Dagpenger	4223 Vennesla		40	27	35	18	24	26	38	32	27	30
-Dagpenger	4224 Åseral		*	*	*	6	*	*	*	*	*	*
-Dagpenger	4225 Lyngdal		23	21	22	11	21	7	11	24	13	22
-Dagpenger	4226 Hægebostad		6	*	*	*	*	*	*	*	*	*
-Dagpenger	4227 Kvinesdal		17	13	11	6	13	5	15	22	12	15
-Dagpenger	4228 Sirdal		*	4	*	6	*	5	5	5	4	5
-Dagpenger	4601 Bergen		638	499	432	408	375	557	537	578	620	560
-Dagpenger	4602 Kinn		60	68	67	75	37	46	52	57	64	61
-Dagpenger	4611 Etne		5	10	*	*	5	8	*	7	*	*
-Dagpenger	4612 Sveio		14	4	7	*	7	7	9	7	12	8
-Dagpenger	4613 Bømlo		88	69	46	12	46	46	19	32	36	26
-Dagpenger	4614 Stord		33	28	18	16	15	31	21	50	63	38
-Dagpenger	4615 Fitjar		8	6	5	*	*	*	10	8	*	*
-Dagpenger	4616 Tysnes		8	*	*	*	*	*	*	*	6	8
-Dagpenger	4617 Kvinnherad		19	10	17	15	10	9	16	14	24	14
-Dagpenger	4618 Ullensvang		24	15	13	10	6	10	9	19	18	21
-Dagpenger	4619 Eidfjord		*	*	6	*	*	*	*	*	*	5
-Dagpenger	4620 Ulvik		4	5	*	*	*	*	*	*	*	8
-Dagpenger	4621 Voss		41	21	35	28	14	17	14	32	30	36
-Dagpenger	4622 Kvam		18	14	15	12	9	11	8	15	7	15
-Dagpenger	4623 Samnanger		6	*	*	4	*	5	6	*	*	5
-Dagpenger	4624 Bjørnafjorden		90	26	43	18	25	34	41	40	45	42
-Dagpenger	4625 Austevoll		8	5	4	11	5	6	5	13	6	15
-Dagpenger	4626 Øygarden		114	92	87	54	56	80	92	79	77	74
-Dagpenger	4627 Askøy		66	42	38	35	34	46	53	62	65	76
-Dagpenger	4628 Vaksdal		5	5	7	5	*	6	4	7	7	*
-Dagpenger	4629 Modalen		*	4	*	*	*	*	*	*	*	*
-Dagpenger	4630 Osterøy		8	13	9	7	5	15	12	18	11	6
-Dagpenger	4631 Alver		64	57	31	31	28	38	42	44	51	56
-Dagpenger	4632 Austrheim		*	8	*	4	*	4	*	5	6	5
-Dagpenger	4633 Fedje		*	*	*	*	*	*	*	*	*	*
-Dagpenger	4634 Masfjorden		7	9	*	*	5	*	*	*	4	4
-Dagpenger	4635 Gulen		8	13	*	*	*	*	*	*	*	*
-Dagpenger	4636 Solund		*	*	*	*	*	*	*	*	*	*
-Dagpenger	4637 Hyllestad		*	*	*	*	*	*	*	*	*	*
-Dagpenger	4638 Høyanger		7	10	12	*	*	*	*	6	5	*
-Dagpenger	4639 Vik		*	*	4	5	*	4	*	9	*	*
-Dagpenger	4640 Sogndal		15	23	15	14	19	13	16	16	22	19
-Dagpenger	4641 Aurland		11	8	5	*	*	*	*	6	8	13
-Dagpenger	4642 Lærdal		*	*	6	*	*	*	*	*	5	7
-Dagpenger	4643 Årdal		6	11	7	*	5	5	6	9	6	10
-Dagpenger	4644 Luster		21	13	11	9	*	6	6	11	14	20
-Dagpenger	4645 Askvoll		6	*	8	*	*	4	4	*	*	26
-Dagpenger	4646 Fjaler		6	*	8	4	7	4	*	*	*	4
-Dagpenger	4647 Sunnfjord		60	30	31	25	22	28	30	35	34	35
-Dagpenger	4648 Bremanger		5	32	10	6	6	*	27	13	13	8
-Dagpenger	4649 Stad		28	47	25	25	7	18	12	22	9	11
-Dagpenger	4650 Gloppen		12	11	11	7	8	5	7	11	5	*
-Dagpenger	4651 Stryn		15	12	9	4	5	7	12	11	21	17
-Dagpenger	5001 Trondheim - Tråante		636	482	456	468	381	435	471	563	536	553
-Dagpenger	5006 Steinkjer - Stïentje		69	50	86	31	25	46	46	53	58	62
-Dagpenger	5007 Namsos - Nåavmesjenjaelmie		33	19	17	13	12	22	22	26	31	22
-Dagpenger	5014 Frøya		13	9	14	4	5	7	6	12	9	8
-Dagpenger	5020 Osen		*	*	*	*	*	*	*	5	*	*
-Dagpenger	5021 Oppdal		19	16	12	6	6	11	13	14	9	24
-Dagpenger	5022 Rennebu		6	4	5	4	*	5	*	*	6	*
-Dagpenger	5025 Røros - Rossen		21	9	*	4	*	5	9	9	13	13
-Dagpenger	5026 Holtålen		*	4	*	*	*	*	*	*	*	6
-Dagpenger	5027 Midtre Gauldal		21	28	8	7	6	11	5	10	12	11
-Dagpenger	5028 Melhus		52	41	35	31	25	27	31	43	30	41
-Dagpenger	5029 Skaun		16	12	13	13	14	11	10	14	15	18
-Dagpenger	5031 Malvik		41	32	33	31	24	14	31	40	33	38
-Dagpenger	5032 Selbu		15	9	9	*	10	5	6	6	4	12
-Dagpenger	5033 Tydal		*	*	*	*	*	*	*	*	*	*
-Dagpenger	5034 Meråker		7	9	9	*	*	4	4	*	*	6
-Dagpenger	5035 Stjørdal		36	46	36	37	32	50	61	49	45	45
-Dagpenger	5036 Frosta		10	5	4	6	*	*	7	*	5	4
-Dagpenger	5037 Levanger - Levangke		38	52	41	28	25	35	41	69	41	38
-Dagpenger	5038 Verdal		80	43	46	27	36	37	36	49	44	45
-Dagpenger	5041 Snåase - Snåsa		*	*	*	4	4	*	4	*	4	9
-Dagpenger	5042 Lierne		*	4	5	*	*	*	*	*	*	*
-Dagpenger	5043 Raarvihke - Røyrvik		*	*	*	*	*	*	*	*	*	*
-Dagpenger	5044 Namsskogan		*	*	*	*	*	*	*	*	5	*
-Dagpenger	5045 Grong		*	4	*	*	*	*	6	*	5	6
-Dagpenger	5046 Høylandet		*	*	*	*	*	*	*	8	*	*
-Dagpenger	5047 Overhalla		6	7	7	4	6	*	*	10	9	8
-Dagpenger	5049 Flatanger		*	*	*	*	*	*	*	*	*	8
-Dagpenger	5052 Leka		*	*	*	*	*	*	*	*	*	*
-Dagpenger	5053 Inderøy		17	10	13	5	10	9	13	19	16	13
-Dagpenger	5054 Indre Fosen		35	13	15	15	15	10	11	20	19	31
-Dagpenger	5055 Heim		12	22	7	*	*	9	6	11	13	11
-Dagpenger	5056 Hitra		22	14	14	10	8	10	8	9	17	33
-Dagpenger	5057 Ørland		31	10	18	22	12	13	14	40	22	26
-Dagpenger	5058 Åfjord		12	7	23	26	18	28	6	5	8	6
-Dagpenger	5059 Orkland		78	24	32	30	15	24	29	40	35	92
-Dagpenger	5060 Nærøysund		32	30	92	11	9	8	19	24	30	24
-Dagpenger	5061 Rindal		*	*	6	*	*	*	4	*	*	7
-Dagpenger	5501 Tromsø		145	121	158	179	123	117	109	149	114	101
-Dagpenger	5503 Harstad - Hárstták		53	22	27	31	32	36	29	36	45	34
-Dagpenger	5510 Kvæfjord		*	7	*	*	*	4	4	*	7	*
-Dagpenger	5512 Dielddanuorri - Tjeldsund		*	*	6	*	*	*	7	5	6	9
-Dagpenger	5514 Ibestad		*	*	24	4	*	*	*	*	7	6
-Dagpenger	5516 Gratangen - Rivtták		4	9	18	9	13	15	*	4	*	*
-Dagpenger	5518 Loabák - Lavangen		4	5	*	6	*	*	*	*	*	5
-Dagpenger	5520 Bardu		5	5	7	5	*	7	4	*	*	9
-Dagpenger	5522 Salangen		6	19	6	4	*	6	*	*	10	18
-Dagpenger	5524 Målselv		9	7	9	5	6	19	11	10	6	11
-Dagpenger	5526 Sørreisa		6	6	*	6	5	*	*	4	14	4
-Dagpenger	5528 Dyrøy		4	*	*	*	*	*	*	5	*	*
-Dagpenger	5530 Senja		32	22	54	26	34	19	24	35	48	38
-Dagpenger	5532 Balsfjord		14	16	10	15	9	10	11	7	10	8
-Dagpenger	5534 Karlsøy		*	*	*	8	4	*	*	*	*	8
-Dagpenger	5536 Lyngen - Ivgu - Yykeä		*	*	5	5	*	*	4	*	6	7
-Dagpenger	5538 Storfjord - Omasvuotna - Omasvuono		5	6	7	4	*	*	6	8	6	4
-Dagpenger	5540 Gáivuotna - Kåfjord - Kaivuono		4	*	5	*	*	5	9	5	*	6
-Dagpenger	5542 Skjervøy		44	84	11	53	17	8	10	6	6	12
-Dagpenger	5544 Nordreisa - Ráisa - Raisi		14	12	13	11	6	13	7	10	14	8
-Dagpenger	5546 Kvænangen		5	*	*	*	*	4	*	*	*	*
-Dagpenger	5601 Alta		54	40	46	42	24	34	26	36	38	20
-Dagpenger	5603 Hammerfest - Hámmerfeasta		32	23	24	18	20	29	23	25	27	18
-Dagpenger	5605 Sør-Varanger		22	21	19	18	13	14	13	13	25	19
-Dagpenger	5607 Vadsø		16	10	9	9	6	10	8	14	5	12
-Dagpenger	5610 Kárášjohka - Karasjok		14	7	10	11	11	12	4	*	7	8
-Dagpenger	5612 Guovdageaidnu - Kautokeino		12	11	9	6	5	10	7	9	11	10
-Dagpenger	5614 Loppa		*	*	*	4	6	4	*	8	*	*
-Dagpenger	5616 Hasvik		*	*	*	11	40	5	5	15	12	15
-Dagpenger	5618 Måsøy		13	15	11	16	33	16	9	17	9	10
-Dagpenger	5620 Nordkapp		13	15	16	5	16	5	6	13	14	7
-Dagpenger	5622 Porsanger - Porsángu - Porsanki		7	7	4	*	5	7	*	8	13	5
-Dagpenger	5624 Lebesby		5	9	4	4	*	*	*	*	9	6
-Dagpenger	5626 Gamvik		*	*	15	5	5	*	17	4	5	4
-Dagpenger	5628 Deatnu - Tana		11	9	*	5	7	6	*	*	8	9
-Dagpenger	5630 Berlevåg		23	63	106	38	33	72	63	45	23	134
-Dagpenger	5632 Båtsfjord		728	548	357	586	539	478	94	152	271	682
-Dagpenger	5634 Vardø		7	9	5	8	*	4	5	5	11	5
-Dagpenger	5636 Unjárga - Nesseby		4	*	*	*	*	*	*	*	4	*
-Dagpenger	Ukjent		645	703	602	491	343	323	413	396	580	602
+gruppe	rad	Kommune . Antall søknader										Data til november, oppdatert: 02.12.26
+gruppe	rad		202601	202602	202603	202604	202605	202606	202607	202608	202609	202610	202611
+Dagpenger	I alt		16085	12456	12603	10801	10177	11813	11120	13301	13561	13868	14187
+Dagpenger	0301 Oslo - Oslove		2190	1608	1862	1601	1615	1990	1814	2022	2146	2094	1961
+Dagpenger	1101 Eigersund		39	44	78	17	27	19	34	40	45	43	56
+Dagpenger	1103 Stavanger		401	299	283	259	250	315	307	330	352	346	306
+Dagpenger	1106 Haugesund		90	74	60	59	53	73	74	97	95	101	81
+Dagpenger	1108 Sandnes		171	144	153	126	123	137	163	166	177	160	173
+Dagpenger	1111 Sokndal		10	*	11	4	*	6	*	5	5	*	*
+Dagpenger	1112 Lund		8	*	7	*	*	*	*	4	4	*	*
+Dagpenger	1114 Bjerkreim		6	*	4	*	*	*	*	*	5	*	4
+Dagpenger	1119 Hå		47	29	28	23	18	21	18	30	36	32	32
+Dagpenger	1120 Klepp		44	25	27	24	29	44	31	39	45	30	46
+Dagpenger	1121 Time		43	24	36	24	37	26	23	36	32	23	26
+Dagpenger	1122 Gjesdal		17	22	15	25	108	52	28	19	21	24	10
+Dagpenger	1124 Sola		66	54	49	28	43	78	54	51	55	66	57
+Dagpenger	1127 Randaberg		20	14	19	11	16	16	13	25	24	14	14
+Dagpenger	1130 Strand		27	39	19	35	23	17	24	22	19	22	30
+Dagpenger	1133 Hjelmeland		14	*	4	30	30	*	5	5	*	4	*
+Dagpenger	1134 Suldal		10	5	4	*	5	4	4	5	*	6	5
+Dagpenger	1135 Sauda		9	4	5	*	*	4	10	*	10	7	7
+Dagpenger	1144 Kvitsøy		*	*	*	*	*	*	*	*	*	*	*
+Dagpenger	1145 Bokn		*	*	*	*	*	*	*	*	*	*	*
+Dagpenger	1146 Tysvær		21	18	13	8	7	8	14	15	27	16	13
+Dagpenger	1149 Karmøy		91	52	63	55	62	78	90	81	96	76	87
+Dagpenger	1151 Utsira		*	*	*	*	*	*	*	*	*	*	*
+Dagpenger	1160 Vindafjord		4	11	14	8	5	14	13	8	10	10	20
+Dagpenger	1505 Kristiansund		63	42	44	43	41	41	33	64	62	59	60
+Dagpenger	1506 Molde		64	39	42	80	57	39	52	61	73	60	63
+Dagpenger	1508 Ålesund		174	111	132	117	83	111	147	153	135	108	161
+Dagpenger	1511 Vanylven		14	*	4	4	6	*	4	*	*	6	8
+Dagpenger	1514 Sande		7	6	14	*	*	4	4	15	9	16	6
+Dagpenger	1515 Herøy (Møre og Romsdal)		44	143	23	20	25	28	23	23	27	15	50
+Dagpenger	1516 Ulstein		28	23	16	18	10	17	22	16	12	14	16
+Dagpenger	1517 Hareid		25	16	23	13	8	15	17	17	11	16	32
+Dagpenger	1520 Ørsta		24	15	18	24	17	15	21	15	22	24	9
+Dagpenger	1525 Stranda		10	7	5	9	6	8	8	9	5	6	4
+Dagpenger	1528 Sykkylven		8	12	13	11	12	11	34	13	12	17	9
+Dagpenger	1531 Sula		22	21	18	20	15	14	9	14	18	10	13
+Dagpenger	1532 Giske		17	15	20	6	8	23	20	9	13	12	21
+Dagpenger	1535 Vestnes		14	11	5	7	*	9	11	13	11	10	15
+Dagpenger	1539 Rauma		23	14	10	8	*	6	12	11	13	11	14
+Dagpenger	1547 Aukra		8	*	*	*	*	6	6	5	6	*	4
+Dagpenger	1554 Averøy		13	10	11	14	33	14	13	14	9	13	24
+Dagpenger	1557 Gjemnes		5	7	5	4	*	4	6	5	8	5	6
+Dagpenger	1560 Tingvoll		10	6	6	*	*	*	*	*	11	4	4
+Dagpenger	1563 Sunndal		21	5	8	6	7	13	15	10	6	7	13
+Dagpenger	1566 Surnadal		10	8	9	11	5	5	6	*	12	12	9
+Dagpenger	1573 Smøla		*	4	*	*	*	*	*	4	4	*	5
+Dagpenger	1576 Aure		*	*	*	*	*	*	*	*	*	6	9
+Dagpenger	1577 Volda		33	20	17	10	18	18	31	27	17	12	25
+Dagpenger	1578 Fjord		*	8	4	*	*	5	7	6	5	4	10
+Dagpenger	1579 Hustadvika		31	16	20	14	19	48	24	35	32	26	39
+Dagpenger	1580 Haram		24	13	13	28	16	38	32	31	25	16	32
+Dagpenger	1804 Bodø		163	78	59	51	56	110	66	86	69	86	88
+Dagpenger	1806 Narvik		33	20	26	17	24	32	27	35	34	34	30
+Dagpenger	1811 Bindal		*	*	*	9	*	*	*	*	*	*	*
+Dagpenger	1812 Sømna		4	*	4	*	*	*	*	6	4	*	4
+Dagpenger	1813 Brønnøy		17	13	16	10	11	6	14	8	16	18	14
+Dagpenger	1815 Vega		5	*	*	*	*	*	*	*	4	5	*
+Dagpenger	1816 Vevelstad		*	*	*	*	*	*	*	*	*	*	*
+Dagpenger	1818 Herøy (Nordland)		*	7	78	*	*	*	*	*	4	*	5
+Dagpenger	1820 Alstahaug		16	7	12	7	11	5	11	13	12	20	13
+Dagpenger	1822 Leirfjord		6	4	*	*	*	4	*	4	4	10	5
+Dagpenger	1824 Vefsn		25	21	26	14	14	8	10	14	25	23	28
+Dagpenger	1825 Grane		*	5	5	4	*	*	*	*	4	*	*
+Dagpenger	1826 Aarborte - Hattfjelldal		5	*	5	6	4	*	*	4	*	7	*
+Dagpenger	1827 Dønna		*	5	4	*	*	*	*	*	*	4	4
+Dagpenger	1828 Nesna		5	*	*	*	4	*	*	8	5	*	*
+Dagpenger	1832 Hemnes		8	4	9	*	*	12	10	11	11	5	14
+Dagpenger	1833 Rana - Raane		71	62	41	40	36	37	29	46	39	54	48
+Dagpenger	1834 Lurøy		5	25	8	*	*	*	*	6	6	*	4
+Dagpenger	1835 Træna		*	5	7	4	*	*	*	*	*	4	*
+Dagpenger	1836 Rødøy		*	*	*	*	*	*	*	*	*	4	*
+Dagpenger	1837 Meløy		11	8	9	9	10	14	12	13	12	12	7
+Dagpenger	1838 Gildeskål		7	*	*	*	*	*	4	*	6	*	4
+Dagpenger	1839 Beiarn		*	*	*	*	*	5	*	*	*	*	*
+Dagpenger	1840 Saltdal		15	20	20	14	4	5	9	6	*	7	13
+Dagpenger	1841 Fauske - Fuossko		21	44	29	11	12	12	16	18	21	7	14
+Dagpenger	1845 Sørfold - Fuolldá		*	13	19	*	*	4	*	*	7	*	*
+Dagpenger	1848 Steigen		9	*	*	4	*	4	*	5	5	5	5
+Dagpenger	1851 Lødingen		7	7	7	*	5	*	4	4	*	*	7
+Dagpenger	1853 Evenes - Evenášši		*	*	*	*	*	*	*	*	*	*	*
+Dagpenger	1856 Røst		*	*	*	20	7	4	*	5	*	*	*
+Dagpenger	1857 Værøy		*	4	14	16	*	*	20	6	*	*	*
+Dagpenger	1859 Flakstad		*	*	5	*	*	*	*	*	5	4	*
+Dagpenger	1860 Vestvågøy		26	19	20	14	19	29	28	30	44	20	36
+Dagpenger	1865 Vågan		30	19	26	36	23	19	27	29	39	67	38
+Dagpenger	1866 Hadsel		15	93	22	8	79	36	16	20	5	12	13
+Dagpenger	1867 Bø		11	11	15	4	4	*	12	12	5	8	*
+Dagpenger	1868 Øksnes		14	6	83	50	17	16	12	29	16	28	36
+Dagpenger	1870 Sortland - Suortá		24	32	24	21	55	33	22	24	11	19	19
+Dagpenger	1871 Andøy		5	5	4	6	*	*	*	4	7	11	*
+Dagpenger	1874 Moskenes		4	*	*	5	*	*	*	*	5	17	6
+Dagpenger	1875 Hábmer - Hamarøy		14	*	*	5	7	7	4	4	4	4	5
+Dagpenger	3101 Halden		85	55	42	45	47	75	60	77	80	60	58
+Dagpenger	3103 Moss		146	109	97	87	84	114	115	141	159	141	110
+Dagpenger	3105 Sarpsborg		179	131	128	113	106	127	138	165	164	143	148
+Dagpenger	3107 Fredrikstad		292	192	233	174	164	199	180	211	230	196	184
+Dagpenger	3110 Hvaler		8	11	10	5	8	5	11	9	11	10	8
+Dagpenger	3112 Råde		24	10	17	12	12	17	18	18	16	15	8
+Dagpenger	3114 Våler (Østfold)		12	12	8	7	9	10	4	11	15	10	14
+Dagpenger	3116 Skiptvet		7	4	17	*	8	*	4	8	8	4	7
+Dagpenger	3118 Indre Østfold		110	105	99	73	74	101	92	105	102	109	235
+Dagpenger	3120 Rakkestad		20	12	9	8	9	14	7	15	21	13	13
+Dagpenger	3122 Marker		6	4	6	4	5	*	*	6	*	*	*
+Dagpenger	3124 Aremark		*	4	*	*	*	*	4	*	*	*	*
+Dagpenger	3201 Bærum		314	217	244	212	219	277	224	256	259	246	260
+Dagpenger	3203 Asker		196	162	184	150	149	196	179	214	215	210	208
+Dagpenger	3205 Lillestrøm		271	219	241	200	192	231	212	218	242	223	264
+Dagpenger	3207 Nordre Follo		135	119	126	120	94	142	132	154	136	155	123
+Dagpenger	3209 Ullensaker		147	119	129	105	104	125	115	130	145	151	175
+Dagpenger	3212 Nesodden		39	34	46	45	39	35	39	43	44	39	41
+Dagpenger	3214 Frogn		62	35	30	25	29	31	35	47	27	42	36
+Dagpenger	3216 Vestby		61	46	53	40	41	37	35	53	59	48	39
+Dagpenger	3218 Ås		85	47	44	37	37	56	45	57	56	68	52
+Dagpenger	3220 Enebakk		32	32	22	16	25	26	30	28	36	26	38
+Dagpenger	3222 Lørenskog		130	118	133	104	109	124	93	112	122	104	113
+Dagpenger	3224 Rælingen		59	42	45	41	33	35	35	51	58	51	53
+Dagpenger	3226 Aurskog-Høland		63	36	41	27	28	33	38	49	33	40	36
+Dagpenger	3228 Nes		54	49	61	46	46	45	44	64	33	63	63
+Dagpenger	3230 Gjerdrum		24	12	14	16	10	19	15	15	16	12	20
+Dagpenger	3232 Nittedal		54	55	47	51	44	45	46	48	48	49	61
+Dagpenger	3234 Lunner		31	20	24	10	24	11	18	23	22	21	20
+Dagpenger	3236 Jevnaker		19	21	20	5	8	8	7	10	16	15	11
+Dagpenger	3238 Nannestad		49	40	45	43	26	25	37	36	48	38	61
+Dagpenger	3240 Eidsvoll		94	61	68	58	64	61	57	90	81	69	59
+Dagpenger	3242 Hurdal		7	7	5	4	4	*	*	*	7	7	5
+Dagpenger	3301 Drammen		338	240	261	213	180	218	247	299	306	283	298
+Dagpenger	3303 Kongsberg		51	30	39	32	33	56	58	56	55	55	59
+Dagpenger	3305 Ringerike		86	66	67	51	47	70	44	88	69	59	58
+Dagpenger	3310 Hole		18	11	9	8	6	21	15	15	14	16	14
+Dagpenger	3312 Lier		75	37	61	37	35	53	52	69	52	68	57
+Dagpenger	3314 Øvre Eiker		66	53	40	41	38	46	38	54	45	36	43
+Dagpenger	3316 Modum		41	20	28	27	14	23	21	34	34	34	37
+Dagpenger	3318 Krødsherad		7	*	*	5	*	5	5	*	7	4	*
+Dagpenger	3320 Flå		6	*	*	*	*	*	*	*	7	*	4
+Dagpenger	3322 Nesbyen		7	5	4	*	*	6	*	7	9	9	6
+Dagpenger	3324 Gol		17	10	11	11	9	9	4	11	10	11	6
+Dagpenger	3326 Hemsedal		9	*	4	10	15	13	5	7	11	19	10
+Dagpenger	3328 Ål		22	7	12	9	6	11	9	8	7	11	12
+Dagpenger	3330 Hol		8	7	9	14	13	11	6	13	10	13	11
+Dagpenger	3332 Sigdal		19	6	8	9	*	5	7	11	16	7	*
+Dagpenger	3334 Flesberg		12	7	8	4	5	*	*	6	6	9	4
+Dagpenger	3336 Rollag		5	*	6	*	*	4	*	*	*	*	*
+Dagpenger	3338 Nore og Uvdal		6	4	5	7	4	*	*	7	*	10	6
+Dagpenger	3401 Kongsvinger		35	35	52	26	29	47	34	39	38	56	37
+Dagpenger	3403 Hamar		96	52	62	48	39	56	56	70	74	61	76
+Dagpenger	3405 Lillehammer		55	47	54	50	27	44	31	66	46	55	44
+Dagpenger	3407 Gjøvik		73	71	42	47	40	64	47	73	52	59	67
+Dagpenger	3411 Ringsaker		105	74	59	46	52	42	53	76	57	69	66
+Dagpenger	3412 Løten		22	17	18	11	11	5	18	15	15	14	22
+Dagpenger	3413 Stange		58	29	28	19	36	32	26	56	39	41	38
+Dagpenger	3414 Nord-Odal		8	9	7	5	6	8	6	9	9	7	6
+Dagpenger	3415 Sør-Odal		17	18	26	23	11	12	15	17	28	22	18
+Dagpenger	3416 Eidskog		15	12	13	4	9	8	9	16	8	19	11
+Dagpenger	3417 Grue		13	9	8	4	4	9	5	5	*	8	9
+Dagpenger	3418 Åsnes		24	11	12	7	25	16	9	8	15	17	15
+Dagpenger	3419 Våler (Innlandet)		4	12	10	4	14	6	*	7	5	9	15
+Dagpenger	3420 Elverum		44	30	35	31	32	35	32	46	34	40	51
+Dagpenger	3421 Trysil		11	10	22	59	23	16	13	32	14	21	22
+Dagpenger	3422 Åmot		6	9	*	6	*	8	7	6	4	11	14
+Dagpenger	3423 Stor-Elvdal		4	*	4	*	4	*	*	4	*	4	*
+Dagpenger	3424 Rendalen		4	*	*	*	*	*	*	*	*	*	*
+Dagpenger	3425 Engerdal		7	*	*	*	*	*	*	*	*	*	7
+Dagpenger	3426 Tolga		*	*	*	*	*	*	4	4	4	*	10
+Dagpenger	3427 Tynset		12	10	4	6	5	5	4	5	7	10	9
+Dagpenger	3428 Alvdal		8	*	*	5	*	*	*	6	*	*	5
+Dagpenger	3429 Folldal		*	*	*	*	*	*	*	*	*	*	*
+Dagpenger	3430 Os		5	*	*	*	*	*	*	*	5	*	*
+Dagpenger	3431 Dovre		7	5	*	*	*	*	*	4	*	4	6
+Dagpenger	3432 Lesja		6	*	*	*	4	*	*	*	4	*	4
+Dagpenger	3433 Skjåk		4	*	4	4	*	*	*	*	5	*	*
+Dagpenger	3434 Lom		6	4	*	*	*	*	*	*	*	4	*
+Dagpenger	3435 Vågå		18	7	6	6	*	*	*	*	4	7	11
+Dagpenger	3436 Nord-Fron		12	7	9	12	4	6	6	9	10	22	13
+Dagpenger	3437 Sel		14	13	15	21	10	9	5	11	16	18	25
+Dagpenger	3438 Sør-Fron		9	5	7	4	6	4	*	8	6	15	6
+Dagpenger	3439 Ringebu		9	5	6	23	4	4	4	9	9	11	11
+Dagpenger	3440 Øyer		14	8	10	26	7	*	6	11	12	17	18
+Dagpenger	3441 Gausdal		13	12	12	8	12	7	6	*	7	20	11
+Dagpenger	3442 Østre Toten		26	23	19	30	22	19	18	26	21	31	44
+Dagpenger	3443 Vestre Toten		34	16	24	15	15	19	18	33	23	23	31
+Dagpenger	3446 Gran		21	16	14	13	11	10	17	24	19	22	36
+Dagpenger	3447 Søndre Land		15	12	15	5	8	5	*	5	9	12	31
+Dagpenger	3448 Nordre Land		13	17	12	14	5	15	5	13	6	13	7
+Dagpenger	3449 Sør-Aurdal		6	4	6	5	*	*	4	4	10	*	7
+Dagpenger	3450 Etnedal		*	*	*	*	*	*	*	*	*	*	4
+Dagpenger	3451 Nord-Aurdal		12	8	8	17	11	12	7	14	10	8	18
+Dagpenger	3452 Vestre Slidre		6	*	6	*	4	*	*	*	*	6	*
+Dagpenger	3453 Øystre Slidre		6	5	7	11	4	4	*	7	*	6	6
+Dagpenger	3454 Vang		*	*	*	*	*	*	*	*	*	*	6
+Dagpenger	3901 Horten		79	59	46	50	41	55	55	59	57	70	61
+Dagpenger	3903 Holmestrand		74	55	41	40	34	46	40	75	71	65	63
+Dagpenger	3905 Tønsberg		181	136	131	103	94	131	120	166	126	139	161
+Dagpenger	3907 Sandefjord		237	154	143	140	102	149	122	175	164	169	157
+Dagpenger	3909 Larvik		121	88	78	90	66	99	93	114	121	93	122
+Dagpenger	3911 Færder		82	46	55	49	43	51	48	64	66	57	58
+Dagpenger	4001 Porsgrunn		114	56	80	63	40	59	61	84	107	73	76
+Dagpenger	4003 Skien		163	115	105	83	75	96	109	144	159	124	136
+Dagpenger	4005 Notodden		36	37	14	18	12	25	16	15	42	28	26
+Dagpenger	4010 Siljan		7	*	6	4	*	5	5	*	*	*	*
+Dagpenger	4012 Bamble		42	35	33	23	20	35	16	44	35	33	25
+Dagpenger	4014 Kragerø		25	18	16	14	20	15	16	28	19	21	37
+Dagpenger	4016 Drangedal		12	7	8	*	7	7	*	17	7	12	14
+Dagpenger	4018 Nome		16	9	5	8	9	8	11	13	16	14	15
+Dagpenger	4020 Midt-Telemark		41	31	23	7	11	16	15	26	18	20	20
+Dagpenger	4022 Seljord		6	*	5	4	5	*	5	5	4	7	6
+Dagpenger	4024 Hjartdal		*	6	*	*	*	4	*	*	4	4	*
+Dagpenger	4026 Tinn		16	6	*	5	12	6	11	7	9	17	9
+Dagpenger	4028 Kviteseid		5	*	4	*	*	*	*	*	4	*	*
+Dagpenger	4030 Nissedal		*	*	*	*	*	*	*	*	*	*	*
+Dagpenger	4032 Fyresdal		*	*	*	*	*	*	*	*	*	4	*
+Dagpenger	4034 Tokke		5	*	5	*	*	4	*	*	6	4	*
+Dagpenger	4036 Vinje		7	6	7	7	5	5	8	7	8	9	6
+Dagpenger	4201 Risør		17	9	13	10	12	7	14	15	17	21	17
+Dagpenger	4202 Grimstad		56	45	40	41	59	45	43	44	54	50	64
+Dagpenger	4203 Arendal		124	72	88	73	154	84	95	104	77	74	80
+Dagpenger	4204 Kristiansand		338	219	258	191	181	211	239	317	297	261	227
+Dagpenger	4205 Lindesnes		58	42	55	41	24	32	30	54	50	41	44
+Dagpenger	4206 Farsund		12	13	23	8	12	12	15	14	18	12	14
+Dagpenger	4207 Flekkefjord		13	15	21	10	11	13	14	25	19	10	17
+Dagpenger	4211 Gjerstad		*	7	5	4	5	*	4	5	6	*	7
+Dagpenger	4212 Vegårshei		5	*	7	*	*	*	*	5	5	*	9
+Dagpenger	4213 Tvedestrand		18	8	14	11	17	14	14	15	19	16	17
+Dagpenger	4214 Froland		13	18	17	8	11	11	11	14	8	13	9
+Dagpenger	4215 Lillesand		24	26	16	15	20	25	26	40	22	20	20
+Dagpenger	4216 Birkenes		7	9	11	5	5	14	12	9	9	11	19
+Dagpenger	4217 Åmli		*	*	4	*	*	*	*	*	*	*	*
+Dagpenger	4218 Iveland		*	*	*	*	*	*	*	*	*	*	*
+Dagpenger	4219 Evje og Hornnes		9	4	6	*	*	6	*	6	*	10	13
+Dagpenger	4220 Bygland		4	*	*	*	4	4	*	*	*	*	5
+Dagpenger	4221 Valle		*	*	*	*	*	4	*	*	*	*	4
+Dagpenger	4222 Bykle		*	*	*	5	5	*	*	4	*	*	*
+Dagpenger	4223 Vennesla		40	27	35	18	24	26	38	32	27	30	28
+Dagpenger	4224 Åseral		*	*	*	6	*	*	*	*	*	*	*
+Dagpenger	4225 Lyngdal		23	21	22	11	21	7	11	24	13	22	6
+Dagpenger	4226 Hægebostad		6	*	*	*	*	*	*	*	*	*	*
+Dagpenger	4227 Kvinesdal		17	13	11	6	13	5	15	22	12	15	9
+Dagpenger	4228 Sirdal		*	4	*	6	*	5	5	5	4	5	5
+Dagpenger	4601 Bergen		638	499	432	408	375	557	537	578	620	560	533
+Dagpenger	4602 Kinn		60	68	67	75	37	46	52	57	64	61	49
+Dagpenger	4611 Etne		5	10	*	*	5	8	*	7	*	*	12
+Dagpenger	4612 Sveio		14	4	7	*	7	7	9	7	12	8	7
+Dagpenger	4613 Bømlo		88	69	46	12	46	46	19	32	36	26	37
+Dagpenger	4614 Stord		33	28	18	16	15	31	21	50	63	38	38
+Dagpenger	4615 Fitjar		8	6	5	*	*	*	10	8	*	*	7
+Dagpenger	4616 Tysnes		8	*	*	*	*	*	*	*	6	8	*
+Dagpenger	4617 Kvinnherad		19	10	17	15	10	9	16	14	24	14	17
+Dagpenger	4618 Ullensvang		24	15	13	10	6	10	9	19	18	21	60
+Dagpenger	4619 Eidfjord		*	*	6	*	*	*	*	*	*	5	7
+Dagpenger	4620 Ulvik		4	5	*	*	*	*	*	*	*	8	*
+Dagpenger	4621 Voss		41	21	35	28	14	17	14	32	30	36	23
+Dagpenger	4622 Kvam		18	14	15	12	9	11	8	15	7	15	14
+Dagpenger	4623 Samnanger		6	*	*	4	*	5	6	*	*	5	5
+Dagpenger	4624 Bjørnafjorden		90	26	43	18	25	34	41	40	45	42	36
+Dagpenger	4625 Austevoll		8	5	4	11	5	6	5	13	6	15	9
+Dagpenger	4626 Øygarden		114	92	87	54	56	80	92	79	77	74	73
+Dagpenger	4627 Askøy		66	42	38	35	34	46	53	62	65	76	42
+Dagpenger	4628 Vaksdal		5	5	7	5	*	6	4	7	7	*	8
+Dagpenger	4629 Modalen		*	4	*	*	*	*	*	*	*	*	*
+Dagpenger	4630 Osterøy		8	13	9	7	5	15	12	18	11	6	9
+Dagpenger	4631 Alver		64	57	31	31	28	38	42	44	51	56	41
+Dagpenger	4632 Austrheim		*	8	*	4	*	4	*	5	6	5	7
+Dagpenger	4633 Fedje		*	*	*	*	*	*	*	*	*	*	*
+Dagpenger	4634 Masfjorden		7	9	*	*	5	*	*	*	4	4	5
+Dagpenger	4635 Gulen		8	13	*	*	*	*	*	*	*	*	*
+Dagpenger	4636 Solund		*	*	*	*	*	*	*	*	*	*	*
+Dagpenger	4637 Hyllestad		*	*	*	*	*	*	*	*	*	*	*
+Dagpenger	4638 Høyanger		7	10	12	*	*	*	*	6	5	*	4
+Dagpenger	4639 Vik		*	*	4	5	*	4	*	9	*	*	8
+Dagpenger	4640 Sogndal		15	23	15	14	19	13	16	16	22	19	34
+Dagpenger	4641 Aurland		11	8	5	*	*	*	*	6	8	13	5
+Dagpenger	4642 Lærdal		*	*	6	*	*	*	*	*	5	7	6
+Dagpenger	4643 Årdal		6	11	7	*	5	5	6	9	6	10	6
+Dagpenger	4644 Luster		21	13	11	9	*	6	6	11	14	20	13
+Dagpenger	4645 Askvoll		6	*	8	*	*	4	4	*	*	26	14
+Dagpenger	4646 Fjaler		6	*	8	4	7	4	*	*	*	4	*
+Dagpenger	4647 Sunnfjord		60	30	31	25	22	28	30	35	34	35	35
+Dagpenger	4648 Bremanger		5	32	10	6	6	*	27	13	13	8	19
+Dagpenger	4649 Stad		28	47	25	25	7	18	12	22	9	11	42
+Dagpenger	4650 Gloppen		12	11	11	7	8	5	7	11	5	*	5
+Dagpenger	4651 Stryn		15	12	9	4	5	7	12	11	21	17	14
+Dagpenger	5001 Trondheim - Tråante		636	482	456	468	381	435	471	563	536	553	638
+Dagpenger	5006 Steinkjer - Stïentje		69	50	86	31	25	46	46	53	58	62	44
+Dagpenger	5007 Namsos - Nåavmesjenjaelmie		33	19	17	13	12	22	22	26	31	22	46
+Dagpenger	5014 Frøya		13	9	14	4	5	7	6	12	9	8	11
+Dagpenger	5020 Osen		*	*	*	*	*	*	*	5	*	*	*
+Dagpenger	5021 Oppdal		19	16	12	6	6	11	13	14	9	24	15
+Dagpenger	5022 Rennebu		6	4	5	4	*	5	*	*	6	*	4
+Dagpenger	5025 Røros - Rossen		21	9	*	4	*	5	9	9	13	13	9
+Dagpenger	5026 Holtålen		*	4	*	*	*	*	*	*	*	6	*
+Dagpenger	5027 Midtre Gauldal		21	28	8	7	6	11	5	10	12	11	11
+Dagpenger	5028 Melhus		52	41	35	31	25	27	31	43	30	41	55
+Dagpenger	5029 Skaun		16	12	13	13	14	11	10	14	15	18	19
+Dagpenger	5031 Malvik		41	32	33	31	24	14	31	40	33	38	28
+Dagpenger	5032 Selbu		15	9	9	*	10	5	6	6	4	12	4
+Dagpenger	5033 Tydal		*	*	*	*	*	*	*	*	*	*	*
+Dagpenger	5034 Meråker		7	9	9	*	*	4	4	*	*	6	4
+Dagpenger	5035 Stjørdal		36	46	36	37	32	50	61	49	45	45	57
+Dagpenger	5036 Frosta		10	5	4	6	*	*	7	*	5	4	7
+Dagpenger	5037 Levanger - Levangke		38	52	41	28	25	35	41	69	41	38	47
+Dagpenger	5038 Verdal		80	43	46	27	36	37	36	49	44	45	53
+Dagpenger	5041 Snåase - Snåsa		*	*	*	4	4	*	4	*	4	9	*
+Dagpenger	5042 Lierne		*	4	5	*	*	*	*	*	*	*	*
+Dagpenger	5043 Raarvihke - Røyrvik		*	*	*	*	*	*	*	*	*	*	*
+Dagpenger	5044 Namsskogan		*	*	*	*	*	*	*	*	5	*	*
+Dagpenger	5045 Grong		*	4	*	*	*	*	6	*	5	6	4
+Dagpenger	5046 Høylandet		*	*	*	*	*	*	*	8	*	*	4
+Dagpenger	5047 Overhalla		6	7	7	4	6	*	*	10	9	8	7
+Dagpenger	5049 Flatanger		*	*	*	*	*	*	*	*	*	8	*
+Dagpenger	5052 Leka		*	*	*	*	*	*	*	*	*	*	*
+Dagpenger	5053 Inderøy		17	10	13	5	10	9	13	19	16	13	13
+Dagpenger	5054 Indre Fosen		35	13	15	15	15	10	11	20	19	31	22
+Dagpenger	5055 Heim		12	22	7	*	*	9	6	11	13	11	10
+Dagpenger	5056 Hitra		22	14	14	10	8	10	8	9	17	33	57
+Dagpenger	5057 Ørland		31	10	18	22	12	13	14	40	22	26	20
+Dagpenger	5058 Åfjord		12	7	23	26	18	28	6	5	8	6	5
+Dagpenger	5059 Orkland		78	24	32	30	15	24	29	40	35	92	142
+Dagpenger	5060 Nærøysund		32	30	92	11	9	8	19	24	30	24	22
+Dagpenger	5061 Rindal		*	*	6	*	*	*	4	*	*	7	6
+Dagpenger	5501 Tromsø		145	121	158	179	123	117	109	149	114	101	113
+Dagpenger	5503 Harstad - Hárstták		53	22	27	31	32	36	29	36	45	34	43
+Dagpenger	5510 Kvæfjord		*	7	*	*	*	4	4	*	7	*	4
+Dagpenger	5512 Dielddanuorri - Tjeldsund		*	*	6	*	*	*	7	5	6	9	8
+Dagpenger	5514 Ibestad		*	*	24	4	*	*	*	*	7	6	4
+Dagpenger	5516 Gratangen - Rivtták		4	9	18	9	13	15	*	4	*	*	7
+Dagpenger	5518 Loabák - Lavangen		4	5	*	6	*	*	*	*	*	5	*
+Dagpenger	5520 Bardu		5	5	7	5	*	7	4	*	*	9	*
+Dagpenger	5522 Salangen		6	19	6	4	*	6	*	*	10	18	7
+Dagpenger	5524 Målselv		9	7	9	5	6	19	11	10	6	11	10
+Dagpenger	5526 Sørreisa		6	6	*	6	5	*	*	4	14	4	*
+Dagpenger	5528 Dyrøy		4	*	*	*	*	*	*	5	*	*	*
+Dagpenger	5530 Senja		32	22	54	26	34	19	24	35	48	38	35
+Dagpenger	5532 Balsfjord		14	16	10	15	9	10	11	7	10	8	7
+Dagpenger	5534 Karlsøy		*	*	*	8	4	*	*	*	*	8	8
+Dagpenger	5536 Lyngen - Ivgu - Yykeä		*	*	5	5	*	*	4	*	6	7	9
+Dagpenger	5538 Storfjord - Omasvuotna - Omasvuono		5	6	7	4	*	*	6	8	6	4	5
+Dagpenger	5540 Gáivuotna - Kåfjord - Kaivuono		4	*	5	*	*	5	9	5	*	6	*
+Dagpenger	5542 Skjervøy		44	84	11	53	17	8	10	6	6	12	8
+Dagpenger	5544 Nordreisa - Ráisa - Raisi		14	12	13	11	6	13	7	10	14	8	18
+Dagpenger	5546 Kvænangen		5	*	*	*	*	4	*	*	*	*	*
+Dagpenger	5601 Alta		54	40	46	42	24	34	26	36	38	20	42
+Dagpenger	5603 Hammerfest - Hámmerfeasta		32	23	24	18	20	29	23	25	27	18	18
+Dagpenger	5605 Sør-Varanger		22	21	19	18	13	14	13	13	25	19	18
+Dagpenger	5607 Vadsø		16	10	9	9	6	10	8	14	5	12	4
+Dagpenger	5610 Kárášjohka - Karasjok		14	7	10	11	11	12	4	*	7	8	10
+Dagpenger	5612 Guovdageaidnu - Kautokeino		12	11	9	6	5	10	7	9	11	10	20
+Dagpenger	5614 Loppa		*	*	*	4	6	4	*	8	*	*	4
+Dagpenger	5616 Hasvik		*	*	*	11	40	5	5	15	12	15	8
+Dagpenger	5618 Måsøy		13	15	11	16	33	16	9	17	9	10	40
+Dagpenger	5620 Nordkapp		13	15	16	5	16	5	6	13	14	7	7
+Dagpenger	5622 Porsanger - Porsángu - Porsanki		7	7	4	*	5	7	*	8	13	5	4
+Dagpenger	5624 Lebesby		5	9	4	4	*	*	*	*	9	6	*
+Dagpenger	5626 Gamvik		*	*	15	5	5	*	17	4	5	4	*
+Dagpenger	5628 Deatnu - Tana		11	9	*	5	7	6	*	*	8	9	7
+Dagpenger	5630 Berlevåg		23	63	106	38	33	72	63	45	23	134	140
+Dagpenger	5632 Båtsfjord		728	548	357	586	539	478	94	152	271	682	495
+Dagpenger	5634 Vardø		7	9	5	8	*	4	5	5	11	5	8
+Dagpenger	5636 Unjárga - Nesseby		4	*	*	*	*	*	*	*	4	*	*
+Dagpenger	Ukjent		645	703	602	491	343	323	413	396	580	602	703

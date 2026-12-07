@@ -1,11 +1,11 @@
 # Kilde: Nav
 # Tabell: Helt ledige etter innvandrerbakgrunn, tidsserie måned (HL085)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/helt-ledige
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: 4. Innvandr verdensdel
 # Helt ledige. Innvandrerbakgrunn. Tidsserie måned
 # Innvandrere. Verdensdel. Antall og andel av arbeidsstyrke²
-# Januar - oktober 2026
+# Januar - november 2026
 # Innvandrer
 # 1
 # 2
@@ -17,19 +17,20 @@
 # 8
 # 9
 # 10
-gruppe	rad	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-I alt	I alt	33711	32898	32075	30940	29001	28487	30375	29549	28094	28104
-I alt	Afrika	4404	4334	4269	4228	3996	3915	4052	4109	4099	4069
-I alt	Asia	8019	7862	7798	7673	7396	7246	7661	7650	7358	7310
-I alt	Europa	20072	19489	18863	17878	16527	16245	17465	16629	15515	15590
-I alt	Nord-Amerika, Sør-Amerika og Oceania	1215	1213	1145	1161	1082	1081	1197	1161	1122	1135
-I alt	Ukjent	*	*	*	*	*	*	*	*	*	*
-I alt	Uoppgitt	*	*	*	*	*	*	*	*	*	*
-Innvandrer		1	2	3	4	5	6	7	8	9	10
-I alt	I alt	5.6	5.4	5.3	5.1	4.8	4.7	5	4.8	4.6	4.6
-I alt	Afrika	6.8	6.7	6.6	6.5	6.2	6.1	6.2	6.3	6.3	6.1
-I alt	Asia	5.2	5.1	5	5	4.8	4.7	4.9	4.9	4.7	4.6
-I alt	Europa	5.6	5.5	5.3	5	4.7	4.6	4.9	4.6	4.3	4.3
-I alt	Nord-Amerika, Sør-Amerika og Oceania	4.2	4.2	3.9	4	3.7	3.7	4	3.9	3.8	3.8
-I alt	Ukjent	*	*	*	*	*	*	*	*	*	*
-I alt	Uoppgitt	*	*	*	*	*	*	*	*	*	*
+# 11
+gruppe	rad	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+I alt	I alt	33711	32898	32075	30940	29001	28487	30375	29549	28094	28104	27989
+I alt	Afrika	4404	4334	4269	4228	3996	3915	4052	4109	4099	4069	3984
+I alt	Asia	8019	7862	7798	7673	7396	7246	7661	7650	7358	7310	7246
+I alt	Europa	20072	19489	18863	17878	16527	16245	17465	16629	15515	15590	15627
+I alt	Nord-Amerika, Sør-Amerika og Oceania	1215	1213	1145	1161	1082	1081	1197	1161	1122	1135	1132
+I alt	Ukjent	*	*	*	*	*	*	*	*	*	*	*
+I alt	Uoppgitt	*	*	*	*	*	*	*	*	*	*	*
+Innvandrer		1	2	3	4	5	6	7	8	9	10	11
+I alt	I alt	5.6	5.4	5.3	5.1	4.8	4.7	5	4.8	4.6	4.6	4.5
+I alt	Afrika	6.8	6.7	6.6	6.5	6.2	6.1	6.2	6.3	6.3	6.1	5.9
+I alt	Asia	5.2	5.1	5	5	4.8	4.7	4.9	4.9	4.7	4.6	4.6
+I alt	Europa	5.6	5.5	5.3	5	4.7	4.6	4.9	4.6	4.3	4.3	4.3
+I alt	Nord-Amerika, Sør-Amerika og Oceania	4.2	4.2	3.9	4	3.7	3.7	4	3.9	3.8	3.8	3.8
+I alt	Ukjent	*	*	*	*	*	*	*	*	*	*	*
+I alt	Uoppgitt	*	*	*	*	*	*	*	*	*	*	*

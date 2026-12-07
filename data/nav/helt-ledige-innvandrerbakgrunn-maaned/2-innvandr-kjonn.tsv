@@ -1,11 +1,11 @@
 # Kilde: Nav
 # Tabell: Helt ledige etter innvandrerbakgrunn, tidsserie måned (HL085)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/helt-ledige
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: 2. Innvandr Kjønn
 # Helt ledige. Innvandrerbakgrunn. Tidsserie måned
 # Innvandrerbakgrunn og kjønn. Antall og andel av arbeidsstyrke²
-# Januar - oktober 2026
+# Januar - november 2026
 # Kvinner
 # 1
 # 2
@@ -17,19 +17,20 @@
 # 8
 # 9
 # 10
-gruppe	rad	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-I alt	I alt	27056	25963	25250	24665	23560	24236	27734	26860	24410	23817
-I alt	Ikke innvandrer	12204	11505	11264	10862	10379	10925	13005	12723	11351	10986
-I alt	Innvandrer	14852	14458	13986	13803	13181	13311	14729	14137	13059	12831
-Kvinner		1	2	3	4	5	6	7	8	9	10
-I alt	I alt	1.9	1.9	1.8	1.8	1.7	1.7	2	1.9	1.7	1.7
-I alt	Ikke innvandrer	1.1	1	1	1	0.9	1	1.2	1.1	1	1
-I alt	Innvandrer	5.2	5.1	4.9	4.9	4.7	4.7	5.1	4.9	4.6	4.4
-Menn		1	2	3	4	5	6	7	8	9	10
-I alt	I alt	41876	40787	40121	37778	34715	33868	36286	35972	35003	35325
-I alt	Ikke innvandrer	23017	22347	22032	20641	18895	18692	20640	20560	19968	20052
-I alt	Innvandrer	18859	18440	18089	17137	15820	15176	15646	15412	15035	15273
-Menn		1	2	3	4	5	6	7	8	9	10
-I alt	I alt	2.6	2.5	2.5	2.3	2.1	2.1	2.2	2.2	2.2	2.2
-I alt	Ikke innvandrer	1.8	1.7	1.7	1.6	1.5	1.5	1.6	1.6	1.5	1.5
-I alt	Innvandrer	5.9	5.7	5.6	5.4	4.9	4.7	4.8	4.8	4.6	4.7
+# 11
+gruppe	rad	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+I alt	I alt	27056	25963	25250	24665	23560	24236	27734	26860	24410	23817	23314
+I alt	Ikke innvandrer	12204	11505	11264	10862	10379	10925	13005	12723	11351	10986	10786
+I alt	Innvandrer	14852	14458	13986	13803	13181	13311	14729	14137	13059	12831	12528
+Kvinner		1	2	3	4	5	6	7	8	9	10	11
+I alt	I alt	1.9	1.9	1.8	1.8	1.7	1.7	2	1.9	1.7	1.7	1.7
+I alt	Ikke innvandrer	1.1	1	1	1	0.9	1	1.2	1.1	1	1	0.9
+I alt	Innvandrer	5.2	5.1	4.9	4.9	4.7	4.7	5.1	4.9	4.6	4.4	4.3
+Menn		1	2	3	4	5	6	7	8	9	10	11
+I alt	I alt	41876	40787	40121	37778	34715	33868	36286	35972	35003	35325	35764
+I alt	Ikke innvandrer	23017	22347	22032	20641	18895	18692	20640	20560	19968	20052	20303
+I alt	Innvandrer	18859	18440	18089	17137	15820	15176	15646	15412	15035	15273	15461
+Menn		1	2	3	4	5	6	7	8	9	10	11
+I alt	I alt	2.6	2.5	2.5	2.3	2.1	2.1	2.2	2.2	2.2	2.2	2.2
+I alt	Ikke innvandrer	1.8	1.7	1.7	1.6	1.5	1.5	1.6	1.6	1.5	1.5	1.5
+I alt	Innvandrer	5.9	5.7	5.6	5.4	4.9	4.7	4.8	4.8	4.6	4.7	4.7

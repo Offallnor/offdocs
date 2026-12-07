@@ -1,20 +1,20 @@
 # Kilde: Nav
 # Tabell: Tiltaksdeltakere på arbeidspraksis, demografi, tidsserie måned (TILT120)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/tiltaksdeltakere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Tiltak og utdanning
 # TILT120 Tiltaksdeltakere på arbeidspraksis. Demografi. Tidsserie måned
-gruppe	rad		Tiltak og utdanning									Rapport oppdatert: 02.11.2026
-gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-Januar 2026 - Oktober 2026	I alt arbeidsforberedende trening	7787	7497	7521	7518	7598	7661	8050	8007	8008	7991	8022
-Januar 2026 - Oktober 2026	Grunnskolenivå	3809	3713	3719	3742	3718	3747	3918	3881	3884	3910	3857
-Januar 2026 - Oktober 2026	Videregående skolenivå	2309	2226	2236	2208	2309	2321	2398	2383	2358	2296	2351
-Januar 2026 - Oktober 2026	Universitets- og høgskolenivå, kort inntil 4 år	1181	1065	1074	1087	1115	1144	1240	1252	1256	1273	1307
-Januar 2026 - Oktober 2026	Universitets- og høgskolenivå, lang over 4 år	306	267	269	262	308	293	324	323	328	323	360
-Januar 2026 - Oktober 2026	Uoppgitt eller ingen fullført utdanning	183	226	223	219	148	156	170	168	182	189	147
-	I alt arbeidstrening	6969	6859	7350	7707	8261	8154	6985	5515	5604	6318	6937
-	Grunnskolenivå	2729	2565	2745	2909	3264	3249	2782	2238	2185	2523	2829
-	Videregående skolenivå	1479	1393	1452	1510	1815	1785	1514	1253	1225	1299	1539
-	Universitets- og høgskolenivå, kort inntil 4 år	1133	1064	1103	1122	1355	1328	1138	888	978	1107	1251
-	Universitets- og høgskolenivå, lang over 4 år	698	594	631	647	886	838	685	561	621	681	838
-	Uoppgitt eller ingen fullført utdanning	930	1243	1419	1519	941	954	866	575	595	708	480
+gruppe	rad		Tiltak og utdanning									Rapport oppdatert: 02.12.2026
+gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+Januar 2026 - November 2026	I alt arbeidsforberedende trening	7806	7497	7521	7518	7598	7661	8050	8007	8008	7991	8022	7992
+Januar 2026 - November 2026	Grunnskolenivå	3812	3713	3719	3742	3718	3747	3918	3881	3884	3910	3857	3845
+Januar 2026 - November 2026	Videregående skolenivå	2311	2226	2236	2208	2309	2321	2398	2383	2358	2296	2351	2337
+Januar 2026 - November 2026	Universitets- og høgskolenivå, kort inntil 4 år	1192	1065	1074	1087	1115	1144	1240	1252	1256	1273	1307	1304
+Januar 2026 - November 2026	Universitets- og høgskolenivå, lang over 4 år	310	267	269	262	308	293	324	323	328	323	360	353
+Januar 2026 - November 2026	Uoppgitt eller ingen fullført utdanning	180	226	223	219	148	156	170	168	182	189	147	153
+	I alt arbeidstrening	7008	6859	7350	7707	8261	8154	6985	5515	5604	6318	6937	7398
+	Grunnskolenivå	2756	2565	2745	2909	3264	3249	2782	2238	2185	2523	2829	3024
+	Videregående skolenivå	1493	1393	1452	1510	1815	1785	1514	1253	1225	1299	1539	1637
+	Universitets- og høgskolenivå, kort inntil 4 år	1151	1064	1103	1122	1355	1328	1138	888	978	1107	1251	1325
+	Universitets- og høgskolenivå, lang over 4 år	713	594	631	647	886	838	685	561	621	681	838	860
+	Uoppgitt eller ingen fullført utdanning	896	1243	1419	1519	941	954	866	575	595	708	480	552

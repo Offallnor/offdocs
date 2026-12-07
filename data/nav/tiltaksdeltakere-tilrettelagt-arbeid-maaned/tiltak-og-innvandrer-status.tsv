@@ -1,16 +1,20 @@
 # Kilde: Nav
 # Tabell: Tiltaksdeltakere på tilrettelagt arbeid, demografi, tidsserie måned (TILT170)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/tiltaksdeltakere
-# Lagt inn: 2026-11-09
+# Lagt inn: 2026-12-07
 # Ark: Tiltak og innvandrer status
 # TILT170 Tiltaksdeltakere på tilrettelagt arbeid. Demografi. Tidsserie måned
-gruppe	rad		Tiltak og innvandrer status									Rapport oppdatert: 02.11.2026
-gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober
-Januar 2026 - Oktober 2026	I alt varig tilrettelagt arbeid i ordinær virksomhet	4351	4257	4288	4275	4310	4312	4368	4370	4399	4482	4447
-Januar 2026 - Oktober 2026	Ikke innvandrer	4143	4058	4088	4077	4109	4107	4158	4161	4186	4261	4229
-Januar 2026 - Oktober 2026	Innvandrer	207	199	200	198	201	205	210	209	213	221	218
-	I alt varig tilrettelagt arbeid i skjermet virksomhet	10058	10002	10012	10029	10039	10078	10093	10042	10080	10088	10115
-	Ikke innvandrer	9420	9380	9390	9397	9404	9436	9451	9403	9438	9439	9466
-	Innvandrer	637	622	622	632	635	642	642	639	642	649	649
-	I alt varig vernet arbeid (vva)	5	6	5	5	5	5	5	5	5	5	4
-	Ikke innvandrer	5	6	5	5	5	5	5	5	5	5	4
+gruppe	rad		Tiltak og innvandrer status									Rapport oppdatert: 02.12.2026
+gruppe	rad	Gjennomsnitt hittil i år	November
+Januar 2026 - November 2026	I alt tilrettelagt arbeid i ordinær virksomhet	*	22
+Januar 2026 - November 2026	Ikke innvandrer	*	21
+Januar 2026 - November 2026	Innvandrer	*	*
+gruppe	rad	Gjennomsnitt hittil i år	Januar	Februar	Mars	April	Mai	Juni	Juli	August	September	Oktober	November
+	I alt varig tilrettelagt arbeid i ordinær virksomhet	4356	4257	4288	4275	4310	4312	4368	4370	4399	4482	4447	4412
+	Ikke innvandrer	4148	4058	4088	4077	4109	4107	4158	4161	4186	4261	4229	4199
+	Innvandrer	208	199	200	198	201	205	210	209	213	221	218	213
+	I alt varig tilrettelagt arbeid i skjermet virksomhet	10063	10002	10012	10029	10039	10078	10093	10042	10080	10088	10115	10120
+	Ikke innvandrer	9425	9380	9390	9397	9404	9436	9451	9403	9438	9439	9466	9469
+	Innvandrer	639	622	622	632	635	642	642	639	642	649	649	651
+	I alt varig vernet arbeid (vva)	5	6	5	5	5	5	5	5	5	5	4	4
+	Ikke innvandrer	5	6	5	5	5	5	5	5	5	5	4	4
