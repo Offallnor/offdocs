@@ -2,7 +2,7 @@
 rundskriv: "Rundskriv – Utfyllende regler til Arbeids- og velferdsetatens anvendelse av forskrift om arbeidsmarkedstiltak"
 lov: "Arbeidsmarkedsloven"
 kilde: "original/arbeidsmarkedsloven-rundskriv-r76-12-01.html"
-lagt_inn: "2026-11-04"
+lagt_inn: "2026-12-07"
 paragraf: "§ 7-2"
 gjelder: "forskrift"
 ---
@@ -15,17 +15,27 @@ gjelder: "forskrift"
 
 #### Generelt om § 7-2
 
+\[Endret 12/26\]
+
 Bestemmelsen setter rammene for hva slags type opplæring som kan innvilges som opplæringstiltak. Det er seks hovedtyper opplæringstiltak, jf. bokstavene a-f, heretter omtalt som «tiltaksvarianter».
 
 Tiltaksvariantene b-f innebærer formell opplæring, som reguleres av utdanningssektorens regelverk. Aktuelt regelverk er blant annet reglene for forberedende- og videregående opplæring for voksne [(opplæringsloven)](https://lovdata.no/nav/lov/2023-06-09-30), reglene for høyere yrkesfaglig utdanning [(fagskoleloven)](https://lovdata.no/nav/lov/2018-06-08-28), regler for høyere utdanning [(universitets- og høyskoleloven)](https://lovdata.no/nav/lov/2024-03-08-9) og reglene om nasjonalt kvalifikasjonsrammeverk for livslang læring (NKR-forskriften \[[Forskrift om NKR og EQF](https://lovdata.no/nav/forskrift/2017-11-08-1846)<sup>​\*</sup>\]).
 
 For at Nav skal kunne innvilge et opplæringstiltak må tiltaket inneholde en form for undervisning. Eksamener, prøver eller andre vurderingssituasjoner kan ikke innvilges som opplæringstiltak, hvis ikke bruker har deltatt på noen form for undervisning i forkant, med den hensikt å ta eksamenen, prøven el.
 
-Opplæringstiltak kan ikke innvilges utenfor Norges grenser, jf. [arbeidsmarkedsloven § 2](https://lovdata.no/nav/lov/2004-12-10-76/%C2%A72) og rundskriv til [tiltaksforskriften § 1-6](https://lovdata.no/nav/forskrift/2015-12-11-1598/%C2%A71-6). Dette innebærer at tiltaksarrangøren må være et foretak som driver lovlig virksomhet i Norge, og at tiltaksdeltakeren må befinne seg i Norge i hele opplæringens varighet. Dette betyr at utdanning som inneholder <u>obligatoriske</u> praksis- /utvekslingsopphold i utlandet ikke kan godkjennes som opplæringstiltak. Det betyr også at nettstudier i regi av utenlandske kursarrangører eller skoler ikke kan godkjennes.
+*Opplæringstiltak skal som hovedregel arrangeres og gjennomføres i Norge, jfr. Rundskrivet til arbeidsmarkedsloven § 2 første ledd jfr. tredje ledd og rundskrivet til § 1-6.*
 
-Unntaket fra regelen om at opplæring må gis i Norge er de tilfeller det direkte følger av internasjonale forpliktelser. Eksempler er fellesnordiske arbeidsrettede tiltak ved Stiftelsen Utdanning Nordkalotten i Övertorneå og bruk av arbeidsmarkedstiltak i tilknytning til internasjonale prosjekter innenfor Erasmusprogrammet.
+*Nettstudier fra virksomheter i andre EØS-land kan godkjennes dersom virksomheten driver lovlig i samsvar med relevant regelverk i Norge.*
+
+*Kortvarige opphold i utlandet under opplæringen kan etter en konkret og skjønnsbasert vurdering aksepteres, dersom det er forenlig med formålet med tiltaket. Nødvendighet og hensiktsmessighet vil i alle tilfeller være viktige momenter i vurderingen.*<sup>​1</sup>
+
+*U*nntaket fra regelen om at opplæring må gis i Norge er de tilfeller det direkte følger av internasjonale forpliktelser. Eksempler er fellesnordiske arbeidsrettede tiltak ved Stiftelsen Utdanning Nordkalotten i Övertorneå og bruk av arbeidsmarkedstiltak i tilknytning til internasjonale prosjekter innenfor Erasmusprogrammet.
 
 Opplæringstiltak som foregår på norskregistrerte skip eller andre transportmidler som jevnlig krysser landets grenser er også unntatt regelen om at tiltak må gjennomføres i Norge, jf. § 1-3a.
+
+|     |                                                         |
+|-----|---------------------------------------------------------|
+| 1   | [R11-00 k8](https://lovdata.no/nav/rundskriv/r11-00/k8) |
 
 #### Hvordan skal bestemmelsen forstås?
 

@@ -2,7 +2,7 @@
 rundskriv: "Rundskriv til ftrl kap 12 – Uføretrygd"
 lov: "Folketrygdloven"
 kilde: "original/folketrygdloven-rundskriv-r12-00.html"
-lagt_inn: "2026-11-23"
+lagt_inn: "2026-12-07"
 paragraf: "§ 3-2"
 gjelder: "forskrift"
 ---
@@ -13,9 +13,9 @@ gjelder: "forskrift"
 
 [FOR-2014-12-05-1602-§3-2](https://lovdata.no/nav/forskrift/2014-12-05-1602/%C2%A73-2)  
 
-\[Endret 6/16\]
+\[Endret 6/16, 12/26\]
 
-*Utgangspunktet etter [folketrygdloven § 12-14](https://lovdata.no/nav/lov/1997-02-28-19/%C2%A712-14) er at alle pensjonsgivende inntekter medfører reduksjon av uføretrygd, se bestemmelsens andre ledd tredje punktum. Utgangspunktet etter [folketrygdlovens § 12-16](https://lovdata.no/nav/lov/1997-02-28-19/%C2%A712-16) er at all personinntekt medfører reduksjon av barnetillegg. [§ 3-2](https://lovdata.no/nav/forskrift/2014-12-05-1602/%C2%A73-2) beskriver unntak fra disse.*
+Utgangspunktet etter [folketrygdloven § 12-14](https://lovdata.no/nav/lov/1997-02-28-19/%C2%A712-14) er at alle pensjonsgivende inntekter medfører reduksjon av uføretrygd, se bestemmelsens andre led*d fjerde p*unktum. Utgangspunktet etter [folketrygdlovens § 12-16](https://lovdata.no/nav/lov/1997-02-28-19/%C2%A712-16) er at all personinntekt medfører reduksjon av barnetillegg. [§ 3-2](https://lovdata.no/nav/forskrift/2014-12-05-1602/%C2%A73-2) beskriver unntak fra disse.
 
 ###### Første ledd – Pensjonsgivende inntekter som ikke medfører reduksjon i uføretrygd
 

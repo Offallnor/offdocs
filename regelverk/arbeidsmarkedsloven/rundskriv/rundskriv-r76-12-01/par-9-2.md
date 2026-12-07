@@ -2,7 +2,7 @@
 rundskriv: "Rundskriv – Utfyllende regler til Arbeids- og velferdsetatens anvendelse av forskrift om arbeidsmarkedstiltak"
 lov: "Arbeidsmarkedsloven"
 kilde: "original/arbeidsmarkedsloven-rundskriv-r76-12-01.html"
-lagt_inn: "2026-11-04"
+lagt_inn: "2026-12-07"
 paragraf: "§ 9-2"
 gjelder: "forskrift"
 ---

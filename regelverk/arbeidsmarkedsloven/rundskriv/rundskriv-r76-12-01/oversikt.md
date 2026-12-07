@@ -1,6 +1,6 @@
 # Rundskriv – Utfyllende regler til Arbeids- og velferdsetatens anvendelse av forskrift om arbeidsmarkedstiltak
 
-Rundskriv til Arbeidsmarkedsloven. Lagt inn 2026-11-04 fra `original/arbeidsmarkedsloven-rundskriv-r76-12-01.html`. Dette er ikke lov- eller forskriftstekst.
+Rundskriv til Arbeidsmarkedsloven. Lagt inn 2026-12-07 fra `original/arbeidsmarkedsloven-rundskriv-r76-12-01.html`. Dette er ikke lov- eller forskriftstekst.
 
 Paragrafhenvisningene gjelder forskriften rundskrivet kommenterer, ikke loven.
 

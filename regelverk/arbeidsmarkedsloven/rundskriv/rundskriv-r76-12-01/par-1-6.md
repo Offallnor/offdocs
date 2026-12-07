@@ -2,7 +2,7 @@
 rundskriv: "Rundskriv – Utfyllende regler til Arbeids- og velferdsetatens anvendelse av forskrift om arbeidsmarkedstiltak"
 lov: "Arbeidsmarkedsloven"
 kilde: "original/arbeidsmarkedsloven-rundskriv-r76-12-01.html"
-lagt_inn: "2026-11-04"
+lagt_inn: "2026-12-07"
 paragraf: "§ 1-6"
 gjelder: "forskrift"
 ---
@@ -39,11 +39,11 @@ Det kan også tas i betraktning om vedkommende arbeidsgiver tidligere har tilret
 
 #### Gyldighetsområde:
 
-\[Endret 10/15, 3/16, 6/21, 2/24\]
+\[Omarbeidet 12/26\]
 
-Arbeidsmarkedstiltak skal som hovedregel benyttes i Norge, jf arbeidsmarkedslovens § 2.
+Aktører som tilbyr arbeidsmarkedstiltak må drive lovlig virksomhet i Norge, jf [arbeidsmarkedslovens § 2](https://lovdata.no/nav/lov/2004-12-10-76/%C2%A72). Det er ikke et krav at virksomheten er fysisk etablert i Norge.
 
-Felles europeiske arbeidsmarkedstiltak i andre EU/EØS land godkjent av arbeidsmarkedsmyndighetene sentralt er unntatt. Eksempler er fellesnordisk arbeidsrettede tiltak ved Stiftelsen Utdanning *Nordkalotten* i Övertorneå og bruk av arbeidsmarkedstiltak i tilknytning til internasjonale prosjekter innenfor Erasmusprogrammet.
+Felles europeiske arbeidsmarkedstiltak i andre EU/EØS land godkjent av arbeidsmarkedsmyndighetene sentralt er underordnet egne fellesregler. Eksempler er fellesnordisk utdanningsinstitusjon opprettet av regjeringene i Norge, Sverige og Finland ved Stiftelsen Utdanning Nordkalotten i Övertorneå og opplegg i tilknytning til internasjonale prosjekter innenfor Erasmusprogrammet.
 
 #### Forhold som har betydning for gjennomføringen av tiltaket:
 
