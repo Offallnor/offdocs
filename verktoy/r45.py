@@ -46,7 +46,7 @@ MIN_DEKNING = 0.99
 NIVÅ = re.compile(r'<div data-level="(\d)"[^>]*\bid="([^"]+)"[^>]*>')
 
 
-def hent(url: str = URL, forsok: int = 3) -> str:
+def hent(url: str = URL, forsok: int = 5) -> str:
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (regelverksbasen; Offallnor/offdocs)"})
     for i in range(forsok):
         try:
@@ -56,7 +56,7 @@ def hent(url: str = URL, forsok: int = 3) -> str:
             if i == forsok - 1:
                 raise
             print(f"Henting feilet ({e}), prøver igjen")
-            time.sleep(5 * (i + 1))
+            time.sleep(30 * (i + 1))  # brutt nedlasting fra Lovdata (IncompleteRead) går ofte over etter et par minutter
     raise RuntimeError("uventet")
 
 
