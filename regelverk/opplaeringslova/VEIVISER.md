@@ -38,7 +38,7 @@ Dette er ikke lov- eller forskriftstekst. Oppgi kilden med navn i svaret. Listen
 
 - Høyesteretts avgjørelser fra november 2021 (rettspraksis) (3 filer) – start med `rettspraksis/hoyesterett/oversikt.md`
 - Sivilombudets uttalelser (81 filer) – start med `rundskriv/sivilombudet/oversikt.md`
-- Utdanningsdirektoratets rundskriv og veiledere (264 filer) – start med `rundskriv/udir/oversikt.md`
+- Utdanningsdirektoratets rundskriv og veiledere (265 filer) – start med `rundskriv/udir/oversikt.md`
 
 ## Vedtatte endringer som ikke er i kraft
 
@@ -147,7 +147,7 @@ Dette er ikke lov- eller forskriftstekst.
 - `rundskriv/udir/innforingstilbud-til-nyankomne-minoritetsspraklige-elever/` – 7 filer, start med `rundskriv/udir/innforingstilbud-til-nyankomne-minoritetsspraklige-elever/oversikt.md`
 - `rundskriv/udir/kontrakt-om-opplaring/` – 1 filer, start med `rundskriv/udir/kontrakt-om-opplaring/oversikt.md`
 - `rundskriv/udir/krav-til-kompetanse-for-larere-ansettelse-og-undervisning/` – 1 filer, start med `rundskriv/udir/krav-til-kompetanse-for-larere-ansettelse-og-undervisning/oversikt.md`
-- `rundskriv/udir/lokale-forskrifter-etter-ny-opplaringslov/` – 1 filer, start med `rundskriv/udir/lokale-forskrifter-etter-ny-opplaringslov/oversikt.md`
+- `rundskriv/udir/lokale-forskrifter-opplaringslov/` – 1 filer, start med `rundskriv/udir/lokale-forskrifter-opplaringslov/oversikt.md`
 - `rundskriv/udir/nordiske-sprakfag-sidestilles-med-norsk/` – 1 filer, start med `rundskriv/udir/nordiske-sprakfag-sidestilles-med-norsk/oversikt.md`
 - `rundskriv/udir/nyankomne/` – 1 filer, start med `rundskriv/udir/nyankomne/oversikt.md`
 - `rundskriv/udir/nye-maler-for-opplaringsloven/` – 1 filer, start med `rundskriv/udir/nye-maler-for-opplaringsloven/oversikt.md`
@@ -182,6 +182,7 @@ Dette er ikke lov- eller forskriftstekst.
 - `rundskriv/udir/samarbeidsorgan-for-larebedrifter-opplaringskontor/` – 1 filer, start med `rundskriv/udir/samarbeidsorgan-for-larebedrifter-opplaringskontor/oversikt.md`
 - `rundskriv/udir/sarskilt-sprakopplaring/` – 1 filer, start med `rundskriv/udir/sarskilt-sprakopplaring/oversikt.md`
 - `rundskriv/udir/skoledemokratiet/` – 1 filer, start med `rundskriv/udir/skoledemokratiet/oversikt.md`
+- `rundskriv/udir/skoleruta-skal-fastsettes-forskrift/` – 1 filer, start med `rundskriv/udir/skoleruta-skal-fastsettes-forskrift/oversikt.md`
 - `rundskriv/udir/slik-ivaretar-du-barnekonvensjonen-i-saksbehandlingen/` – 1 filer, start med `rundskriv/udir/slik-ivaretar-du-barnekonvensjonen-i-saksbehandlingen/oversikt.md`
 - `rundskriv/udir/spesialundervisning/` – 43 filer, start med `rundskriv/udir/spesialundervisning/oversikt.md`
 - `rundskriv/udir/tilbud-til-nyankomne-elever-i-overgangen-til-videregaende-opplaring/` – 1 filer, start med `rundskriv/udir/tilbud-til-nyankomne-elever-i-overgangen-til-videregaende-opplaring/oversikt.md`
