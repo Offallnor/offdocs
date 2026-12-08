@@ -1,24 +1,24 @@
 {
   "sesjon": "2026-2027",
   "sporsmal": {
-    "nye": 32,
-    "oppdatert": 30,
-    "total": 40718
+    "nye": 21,
+    "oppdatert": 17,
+    "total": 40739
   },
   "anmodningsvedtak": {
-    "nye": 0,
-    "total": 4116
+    "nye": 69,
+    "total": 4185
   },
   "representantforslag": {
-    "nye": 1,
-    "status_oppdatert": 0,
+    "nye": 2,
+    "status_oppdatert": 7,
     "utfall_lost_opp": 0,
-    "total": 2862
+    "total": 2864
   },
   "saker": {
-    "nye": 0,
-    "endret": 0,
-    "total": 1644
+    "nye": 2,
+    "endret": 3,
+    "total": 1646
   },
   "forslag": {
     "nye": 0,
@@ -29,5 +29,5 @@
     "endret": 0,
     "total": 817
   },
-  "dato": "2026-12-07"
+  "dato": "2026-12-08"
 }
