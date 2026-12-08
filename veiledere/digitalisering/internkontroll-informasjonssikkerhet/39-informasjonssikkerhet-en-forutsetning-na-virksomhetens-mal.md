@@ -2,7 +2,7 @@
 veileder: "Internkontroll i praksis – informasjonssikkerhet (versjon 2.0)"
 utgiver: "Digitaliseringsdirektoratet (Digdir)"
 kilde: "https://www.digdir.no/informasjonssikkerhet/informasjonssikkerhet-en-forutsetning-na-virksomhetens-mal/1123"
-hentet: "2026-11-14"
+hentet: "2026-12-08"
 ---
 
 # Informasjonssikkerhet - en forutsetning for å nå virksomhetens mål

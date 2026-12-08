@@ -2,7 +2,7 @@
 veileder: "Internkontroll i praksis – informasjonssikkerhet (versjon 2.0)"
 utgiver: "Digitaliseringsdirektoratet (Digdir)"
 kilde: "https://www.digdir.no/informasjonssikkerhet/kompetansebeskrivelser-roller-innen-styring-og-kontroll-av-informasjonssikkerhet/1107"
-hentet: "2026-11-14"
+hentet: "2026-12-08"
 ---
 
 # Kompetansebeskrivelser for roller innen styring og kontroll av informasjonssikkerhet

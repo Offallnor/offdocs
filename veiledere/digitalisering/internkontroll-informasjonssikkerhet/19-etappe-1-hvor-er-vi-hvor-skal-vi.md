@@ -2,7 +2,7 @@
 veileder: "Internkontroll i praksis – informasjonssikkerhet (versjon 2.0)"
 utgiver: "Digitaliseringsdirektoratet (Digdir)"
 kilde: "https://www.digdir.no/informasjonssikkerhet/etappe-1-hvor-er-vi-hvor-skal-vi/2622"
-hentet: "2026-11-14"
+hentet: "2026-12-08"
 ---
 
 # Etappe 1 - Hvor er vi? Hvor skal vi?

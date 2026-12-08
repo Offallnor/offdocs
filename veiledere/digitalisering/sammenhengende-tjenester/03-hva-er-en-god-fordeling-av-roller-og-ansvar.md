@@ -2,7 +2,7 @@
 veileder: "Veiledning Styring og organisering av samarbeid"
 utgiver: "Digitaliseringsdirektoratet (Digdir)"
 kilde: "https://www.digdir.no/sammenhengende-tjenester/hva-er-en-god-fordeling-av-roller-og-ansvar/5375"
-hentet: "2026-11-14"
+hentet: "2026-12-08"
 ---
 
 # Hva er en god fordeling av roller og ansvar?

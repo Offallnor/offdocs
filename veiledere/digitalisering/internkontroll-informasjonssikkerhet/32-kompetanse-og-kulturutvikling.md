@@ -2,7 +2,7 @@
 veileder: "Internkontroll i praksis – informasjonssikkerhet (versjon 2.0)"
 utgiver: "Digitaliseringsdirektoratet (Digdir)"
 kilde: "https://www.digdir.no/informasjonssikkerhet/kompetanse-og-kulturutvikling/3052"
-hentet: "2026-11-14"
+hentet: "2026-12-08"
 ---
 
 # Kompetanse- og kulturutvikling

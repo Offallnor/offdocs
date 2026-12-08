@@ -2,7 +2,7 @@
 veileder: "Internkontroll i praksis – informasjonssikkerhet (versjon 2.0)"
 utgiver: "Digitaliseringsdirektoratet (Digdir)"
 kilde: "https://www.digdir.no/informasjonssikkerhet/kva-seier-ns-isoiec-27001/3060"
-hentet: "2026-11-14"
+hentet: "2026-12-08"
 ---
 
 # Kva seier NS-ISO/IEC 27001?

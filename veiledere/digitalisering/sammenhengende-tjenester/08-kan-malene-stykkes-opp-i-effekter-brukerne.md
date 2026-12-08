@@ -2,7 +2,7 @@
 veileder: "Veiledning Styring og organisering av samarbeid"
 utgiver: "Digitaliseringsdirektoratet (Digdir)"
 kilde: "https://www.digdir.no/sammenhengende-tjenester/kan-malene-stykkes-opp-i-effekter-brukerne/5377"
-hentet: "2026-11-14"
+hentet: "2026-12-08"
 ---
 
 # Kan målene stykkes opp i effekter for brukerne?

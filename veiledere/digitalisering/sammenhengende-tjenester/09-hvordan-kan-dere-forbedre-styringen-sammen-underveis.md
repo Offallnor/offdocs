@@ -2,7 +2,7 @@
 veileder: "Veiledning Styring og organisering av samarbeid"
 utgiver: "Digitaliseringsdirektoratet (Digdir)"
 kilde: "https://www.digdir.no/sammenhengende-tjenester/hvordan-kan-dere-forbedre-styringen-sammen-underveis/5378"
-hentet: "2026-11-14"
+hentet: "2026-12-08"
 ---
 
 # Hvordan kan dere forbedre styringen sammen underveis?

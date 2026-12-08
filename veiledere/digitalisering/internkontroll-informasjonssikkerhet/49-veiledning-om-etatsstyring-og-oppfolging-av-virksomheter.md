@@ -2,7 +2,7 @@
 veileder: "Internkontroll i praksis – informasjonssikkerhet (versjon 2.0)"
 utgiver: "Digitaliseringsdirektoratet (Digdir)"
 kilde: "https://www.digdir.no/informasjonssikkerhet/veiledning-om-etatsstyring-og-oppfolging-av-virksomheter/2707"
-hentet: "2026-11-14"
+hentet: "2026-12-08"
 ---
 
 # Veiledning om etatsstyring og oppfølging av virksomheter

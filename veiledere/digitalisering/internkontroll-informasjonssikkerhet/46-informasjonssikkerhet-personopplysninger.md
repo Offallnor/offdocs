@@ -2,7 +2,7 @@
 veileder: "Internkontroll i praksis – informasjonssikkerhet (versjon 2.0)"
 utgiver: "Digitaliseringsdirektoratet (Digdir)"
 kilde: "https://www.digdir.no/informasjonssikkerhet/informasjonssikkerhet-personopplysninger/2282"
-hentet: "2026-11-14"
+hentet: "2026-12-08"
 ---
 
 # Informasjonssikkerhet for personopplysninger
@@ -27,8 +27,6 @@ Personvernforordningen kommer til anvendelse på all behandling av personopplysn
 ## Informasjonssikkerhet ved behandling av personopplysninger
 
 For å oppnå personvernforordningens formål, må enhver som behandler personopplysninger opptre i samsvar med personvernprinsippene. Ett av disse prinsippene er å sørge for at personopplysninger behandles på en måte som sikrer tilstrekkelig sikkerhet for personopplysningene, herunder vern mot uautorisert eller ulovlig behandling og mot utilsiktet tap, ødeleggelse eller skade.
-
-Kilde: Datatilsynet
 
 Informasjonssikkerhet for personopplysninger kan sies å handle om å sikre konfidensialitet, integritet og tilgjengelighet for personopplysninger. Personvernforordningen utvider dette perspektivet til at virksomhetene også skal sikre personopplysningenes robusthet. Robusthet innebærer at organisasjonen, informasjonssystemer og tjenester som behandler personopplysninger skal kunne tåle endringer og ytre påvirkninger. Robusthet skal også sikre stabilitet over tid for informasjonssystemer som behandler personopplysninger. Alle de fire sikkerhetsegenskapene skal sammen bidra til en effektiv ivaretagelse av personvernprinsippene, og ivareta de registrertes rettigheter og friheter.
 

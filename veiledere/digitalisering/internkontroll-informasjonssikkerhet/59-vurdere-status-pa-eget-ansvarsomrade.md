@@ -2,7 +2,7 @@
 veileder: "Internkontroll i praksis – informasjonssikkerhet (versjon 2.0)"
 utgiver: "Digitaliseringsdirektoratet (Digdir)"
 kilde: "https://www.digdir.no/informasjonssikkerhet/vurdere-status-pa-eget-ansvarsomrade/3049"
-hentet: "2026-11-14"
+hentet: "2026-12-08"
 ---
 
 # Vurdere status på eget ansvarsområde

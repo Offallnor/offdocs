@@ -2,12 +2,12 @@
 veileder: "Veiledning Styring og organisering av samarbeid"
 utgiver: "Digitaliseringsdirektoratet (Digdir)"
 kilde: "https://www.digdir.no/sammenhengende-tjenester/styring-og-organisering-av-samarbeid/2978"
-hentet: "2026-11-14"
+hentet: "2026-12-08"
 ---
 
 # Veiledning Styring og organisering av samarbeid
 
-Tekst fra Digitaliseringsdirektoratet, hentet fra [digdir.no](https://www.digdir.no/sammenhengende-tjenester/styring-og-organisering-av-samarbeid/2978) 2026-11-14. Den er veiledning, ikke lov eller forskrift. Hvilke krav som er pålagt statlige virksomheter, står i digitaliseringsrundskrivet.
+Tekst fra Digitaliseringsdirektoratet, hentet fra [digdir.no](https://www.digdir.no/sammenhengende-tjenester/styring-og-organisering-av-samarbeid/2978) 2026-12-08. Den er veiledning, ikke lov eller forskrift. Hvilke krav som er pålagt statlige virksomheter, står i digitaliseringsrundskrivet.
 
 Å utvikle sammenhengende tjenester krever at dere styrer og organiserer på tvers av virksomheter, sektorer og forvaltningsnivåer. Veilederen er for dere som er involvert i slike samarbeid.
 
@@ -53,6 +53,10 @@ I komplekse samarbeid må dere aktivt søke ny kunnskap underveis, og være åpn
 
 Det er mange samarbeid som har gitt resultater. Her har vi samlet noen gode erfaringer og eksempler.
 
+## Organisering av samarbeid
+
+Få hjelp til å vurdere hvilken form for organisering som kan passe best for deres samarbeid og det dere skal oppnå.
+
 ## Kapitler
 
 - Å samarbeide om tjenester er nødvendig – `01-samarbeide-om-tjenester-er-nodvendig.md`
@@ -65,4 +69,5 @@ Det er mange samarbeid som har gitt resultater. Her har vi samlet noen gode erfa
 - Kan målene stykkes opp i effekter for brukerne? – `08-kan-malene-stykkes-opp-i-effekter-brukerne.md`
 - Hvordan kan dere forbedre styringen sammen underveis? – `09-hvordan-kan-dere-forbedre-styringen-sammen-underveis.md`
 - Samarbeid dere kan lære av – `10-samarbeid-dere-kan-laere-av.md`
-- Hva hjelper veilederen samarbeidet med? – `11-hva-hjelper-veilederen-samarbeidet-med.md`
+- Organisering av samarbeid – `11-organisering-av-samarbeid.md`
+- Hva hjelper veilederen samarbeidet med? – `12-hva-hjelper-veilederen-samarbeidet-med.md`

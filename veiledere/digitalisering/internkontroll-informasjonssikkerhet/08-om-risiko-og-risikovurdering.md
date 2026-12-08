@@ -2,7 +2,7 @@
 veileder: "Internkontroll i praksis – informasjonssikkerhet (versjon 2.0)"
 utgiver: "Digitaliseringsdirektoratet (Digdir)"
 kilde: "https://www.digdir.no/informasjonssikkerhet/om-risiko-og-risikovurdering/3048"
-hentet: "2026-11-14"
+hentet: "2026-12-08"
 ---
 
 # Om risiko og risikovurdering

@@ -2,7 +2,7 @@
 veileder: "Internkontroll i praksis – informasjonssikkerhet (versjon 2.0)"
 utgiver: "Digitaliseringsdirektoratet (Digdir)"
 kilde: "https://www.digdir.no/informasjonssikkerhet/ha-oversikt-og-prioritere/7983"
-hentet: "2026-11-14"
+hentet: "2026-12-08"
 ---
 
 # Ha oversikt og prioritere

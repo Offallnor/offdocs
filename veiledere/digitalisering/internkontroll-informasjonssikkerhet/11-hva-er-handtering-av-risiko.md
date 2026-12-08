@@ -2,7 +2,7 @@
 veileder: "Internkontroll i praksis – informasjonssikkerhet (versjon 2.0)"
 utgiver: "Digitaliseringsdirektoratet (Digdir)"
 kilde: "https://www.digdir.no/informasjonssikkerhet/hva-er-handtering-av-risiko/3041"
-hentet: "2026-11-14"
+hentet: "2026-12-08"
 ---
 
 # Hva er håndtering av risiko?

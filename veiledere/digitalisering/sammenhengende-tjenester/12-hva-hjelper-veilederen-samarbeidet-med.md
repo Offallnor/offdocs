@@ -2,7 +2,7 @@
 veileder: "Veiledning Styring og organisering av samarbeid"
 utgiver: "Digitaliseringsdirektoratet (Digdir)"
 kilde: "https://www.digdir.no/sammenhengende-tjenester/hva-hjelper-veilederen-samarbeidet-med/5367"
-hentet: "2026-11-14"
+hentet: "2026-12-08"
 ---
 
 # Hva hjelper veilederen samarbeidet med?

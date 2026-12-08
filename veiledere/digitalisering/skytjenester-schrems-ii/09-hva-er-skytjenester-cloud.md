@@ -2,7 +2,7 @@
 veileder: "Hvordan bruke skytjenester etter Schrems II"
 utgiver: "Direktoratet for forvaltning og økonomistyring (DFØ)"
 kilde: "https://markedsplassen.anskaffelser.no/hva-er-skytjenester-cloud"
-hentet: "2026-12-01"
+hentet: "2026-12-08"
 ---
 
 # Hva er skytjenester (cloud)

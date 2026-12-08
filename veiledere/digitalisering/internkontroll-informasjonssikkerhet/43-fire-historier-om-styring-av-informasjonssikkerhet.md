@@ -2,7 +2,7 @@
 veileder: "Internkontroll i praksis – informasjonssikkerhet (versjon 2.0)"
 utgiver: "Digitaliseringsdirektoratet (Digdir)"
 kilde: "https://www.digdir.no/informasjonssikkerhet/fire-historier-om-styring-av-informasjonssikkerhet/2647"
-hentet: "2026-11-14"
+hentet: "2026-12-08"
 ---
 
 # Fire historier om styring av informasjonssikkerhet

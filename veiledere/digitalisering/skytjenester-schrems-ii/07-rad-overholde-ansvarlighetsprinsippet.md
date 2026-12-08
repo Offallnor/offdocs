@@ -2,7 +2,7 @@
 veileder: "Hvordan bruke skytjenester etter Schrems II"
 utgiver: "Direktoratet for forvaltning og økonomistyring (DFØ)"
 kilde: "https://markedsplassen.anskaffelser.no/rad-overholde-ansvarlighetsprinsippet"
-hentet: "2026-12-01"
+hentet: "2026-12-08"
 ---
 
 # Råd for å overholde ansvarlighetsprinsippet
