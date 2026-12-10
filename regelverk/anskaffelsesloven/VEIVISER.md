@@ -33,7 +33,9 @@ Dette er ikke lov- eller forskriftstekst. Oppgi kilden med navn i svaret. Listen
 
 ## Vedtatte endringer som ikke er i kraft
 
-Ingen funnet i Norsk Lovtidend for regelverket i denne mappen.
+Fra Norsk Lovtidend. Teksten i paragraffilene er gjeldende tekst; ny ordlyd står i filene under.
+
+- **Endr. i anskaffelsesforskriften** (FOR-2026-12-06-2703). Trer i kraft 2027-01-01. Endrer: Anskaffelsesforskriften. Ny tekst: `vedtatte-endringer/for-2026-12-06-2703.md`
 
 ## Innhold
 
