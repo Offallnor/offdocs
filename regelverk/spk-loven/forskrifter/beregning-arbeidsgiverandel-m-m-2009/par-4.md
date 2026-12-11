@@ -16,7 +16,7 @@ Statens pensjonskasse foretar beregningen og fastsettelsen av premien etter før
 
 **4. ledd**
 
-Statens pensjonskasse skal innen 1. juni sende informasjon om påfølgende års premie til virksomheten. Premien forfaller etterskuddsvis med avtalt antall terminer per år. Etter forfall kan Statens pensjonskasse kreve rente, jf. lov Statens pensjonskasse § 17 andre ledd andre punktum.
+Statens pensjonskasse skal hvert år sende informasjon om påfølgende års premie til virksomheten. Premien forfaller etterskuddsvis med avtalt antall terminer per år. Etter forfall kan Statens pensjonskasse kreve rente, jf. lov Statens pensjonskasse § 17 andre ledd andre punktum.
 
 **5. ledd**
 
@@ -26,4 +26,4 @@ Statens pensjonskasse kan bestemme at en virksomhet skal inngå i en fellesordni
 
 **Endringshistorikk:**
 
-- Endret ved forskrift 2 des 2014 nr. 1501 (i kraft 1 jan 2015).
+- Endret ved forskrifter 2 des 2014 nr. 1501 (i kraft 1 jan 2015), 8 des 2026 nr. 2705 .

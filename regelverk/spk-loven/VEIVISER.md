@@ -37,7 +37,7 @@ SPKs informasjon til medlemmene er informasjon, ikke tolkning av loven. Privat A
 - **Forskrift:** Forskrift om pensjonsgrunnlag i Statens pensjonskasse ved midlertidig tjeneste i høyere lønnet stilling og ved delt pensjonsgrunnlag – FOR-1984-03-19-2319. Sist endret i kraft: 2026-05-21. Forvaltes av: Arbeids- og inkluderingsdepartementet.
 - **Forskrift:** Forskrift om vartpenger – FOR-2003-12-17-1783. Sist endret i kraft: 2011-01-01. Forvaltes av: Arbeids- og inkluderingsdepartementet.
 - **Forskrift:** Forskrift om unntak fra medlemskap i Statens pensjonskasse – FOR-2003-12-19-1618. Sist endret i kraft: 2021-08-01. Forvaltes av: Arbeids- og inkluderingsdepartementet.
-- **Forskrift:** Forskrift om beregning av arbeidsgiverandel m.m. – FOR-2009-12-22-1804. Sist endret i kraft: 2015-01-01. Forvaltes av: Arbeids- og inkluderingsdepartementet.
+- **Forskrift:** Forskrift om beregning av arbeidsgiverandel m.m. – FOR-2009-12-22-1804. Sist endret i kraft: 2026-12-08. Forvaltes av: Arbeids- og inkluderingsdepartementet.
 - **Forskrift:** Forskrift om levealdersjustering av alderspensjon når et medlem av Statens pensjonskasse og enkelte andre pensjonsordninger har ny pensjonsopptjening etter fylte 67 år – FOR-2010-11-30-1492. Sist endret i kraft: 2020-06-01. Forvaltes av: Arbeids- og inkluderingsdepartementet.
 - **Forskrift:** Forskrift om vilkår for rett til ytelser etter lov om Statens pensjonskasse og etter enkelte andre lover når det foreligger rett til ytelser etter folketrygdloven – FOR-2010-12-20-1711. Sist endret i kraft: 2025-01-01. Forvaltes av: Arbeids- og inkluderingsdepartementet.
 - **Forskrift:** Forskrift om reduksjon av tidligpensjon og livsvarig reduksjon av særalderspåslag på grunn av inntekt – FOR-2025-10-23-2080. Forvaltes av: Arbeids- og inkluderingsdepartementet.
@@ -62,7 +62,6 @@ Dette er ikke lov- eller forskriftstekst. Oppgi kilden med navn i svaret. Listen
 Fra Norsk Lovtidend. Teksten i paragraffilene er gjeldende tekst; ny ordlyd står i filene under.
 
 - **Endringslov til folketrygdloven mv.** (LOV-2026-06-12-24). Ikrafttredelse: Kongen bestemmer. Satt i kraft ved FOR-2026-06-12-1078 (Delt ikraftsetting av lov 12. juni 2026 nr. 24 om endringer i folketrygdloven og enkelte andre lover (oppfølging av Stortingets vedtak om økt fribeløp for uføre)): 2026-10-01, med virkning fra 2026-01-01. Satt i kraft ved FOR-2026-09-25-1892 (Delt ikraftsetting av lov 12. juni 2026 nr. 24 om endringer i folketrygdloven og enkelte andre lover (oppfølging av Stortingets vedtak om økt fribeløp for uføre)): 2026-10-01, med virkning fra 2026-01-01. Bare deler av endringene er satt i kraft. Sjekk vedtaket for hvilke deler som gjelder. Endrer: § 29. Ny tekst: `vedtatte-endringer/lov-2026-06-12-24.md`
-- **Forskrift om endring i forskrift om beregning av arbeidsgiverandel m.m.** (FOR-2026-12-08-2705). Trådte i kraft 2026-12-08, men er ikke tatt inn i teksten i basen ennå. Endrer: Forskrift om beregning av arbeidsgiverandel m.m. Ny tekst: `vedtatte-endringer/for-2026-12-08-2705.md`
 
 ## Innhold
 
