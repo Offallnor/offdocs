@@ -17,3 +17,9 @@ Passet skal ha tekst på dansk, engelsk, fransk, italiensk, norsk, spansk, svens
 **4. ledd**
 
 Utlendingsdirektoratet kan beslutte at det skal gjøres unntak fra vilkårene i bestemmelsen her for å godta pass som reisedokument.
+
+---
+
+**Endringshistorikk:**
+
+- Endres ved forskrift 10 des 2026 nr. 2729 (i kraft 1 jan 2027).

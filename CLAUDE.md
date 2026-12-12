@@ -45,7 +45,7 @@ Vet du allerede hvilken paragraf det gjelder, kan du gå rett til filen. `indeks
 | Aldersgrenseloven for statsansatte | `regelverk/aldersgrenseloven/VEIVISER.md` | 2026-01-01 |
 | Allmenngjøringsloven | `regelverk/allmenngjoringsloven/VEIVISER.md` | 2025-07-01 |
 | Arbeidsmarkedsloven | `regelverk/arbeidsmarkedsloven/VEIVISER.md` | 2024-12-20 |
-| Arbeidsmiljøloven | `regelverk/arbeidsmiljoloven/VEIVISER.md` | 2026-07-01 |
+| Arbeidsmiljøloven | `regelverk/arbeidsmiljoloven/VEIVISER.md` | 2026-07-01 · **vedtatte endringer venter** |
 | Arbeidstvistloven | `regelverk/arbeidstvistloven/VEIVISER.md` | 2024-01-01 |
 | Arkivlova | `regelverk/arkivlova/VEIVISER.md` | 2026-01-01, Kongen fastset |
 | Diskrimineringsombudsloven | `regelverk/diskrimineringsombudsloven/VEIVISER.md` | 2026-01-01 |

@@ -13,3 +13,9 @@ Sertifikatet må angi det land som har utstedt det, samt nummer og art. Det skal
 **3. ledd**
 
 Sertifikatet skal inneholde fotografi av innehaveren, fullt navn, fødselsdato, statsborgerforhold og underskrift.
+
+---
+
+**Endringshistorikk:**
+
+- Endres ved forskrift 10 des 2026 nr. 2729 (i kraft 1 jan 2027).

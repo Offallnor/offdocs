@@ -25,4 +25,4 @@ Opplysningene kan innhentes fra nasjonale registre.
 
 **Endringshistorikk:**
 
-- Tilføyd ved forskrift 22 juni 2012 nr. 636 (i kraft 23 juni 2012), endret ved forskrifter 16 des 2016 nr. 1602 (i kraft 1 jan 2017), 26 juni 2018 nr. 1077 (i kraft 20 juli 2018, tidligere § 17-7b), 28 feb 2020 nr. 212 (i kraft 5 mars 2020, tidligere § 17-7d), 18 nov 2020 nr. 2402 (i kraft 1 jan 2021), 31 mai 2022 nr. 947 (i kraft 1 juni 2022).
+- Tilføyd ved forskrift 22 juni 2012 nr. 636 (i kraft 23 juni 2012), endret ved forskrifter 16 des 2016 nr. 1602 (i kraft 1 jan 2017), 26 juni 2018 nr. 1077 (i kraft 20 juli 2018, tidligere § 17-7b), 28 feb 2020 nr. 212 (i kraft 5 mars 2020, tidligere § 17-7d), 18 nov 2020 nr. 2402 (i kraft 1 jan 2021), 31 mai 2022 nr. 947 (i kraft 1 juni 2022). Endres ved forskrift 10 des 2026 nr. 2729 (i kraft 1 jan 2027).

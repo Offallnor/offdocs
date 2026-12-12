@@ -23,4 +23,4 @@ Første ledd bokstav b til f gjelder tilsvarende for opplysninger om referansepe
 
 **Endringshistorikk:**
 
-- Tilføyd ved forskrift 22 juni 2012 nr. 636 (i kraft 23 juni 2012), endret ved forskrifter 19 des 2016 nr. 1717 (i kraft 1 jan 2017), 26 juni 2018 nr. 1077 (i kraft 20 juli 2018, tidligere § 17-7e), 28 feb 2020 nr. 212 (i kraft 5 mars 2020, tidligere § 17-7g).
+- Tilføyd ved forskrift 22 juni 2012 nr. 636 (i kraft 23 juni 2012), endret ved forskrifter 19 des 2016 nr. 1717 (i kraft 1 jan 2017), 26 juni 2018 nr. 1077 (i kraft 20 juli 2018, tidligere § 17-7e), 28 feb 2020 nr. 212 (i kraft 5 mars 2020, tidligere § 17-7g). Endres ved forskrift 10 des 2026 nr. 2729 (i kraft 1 jan 2027).

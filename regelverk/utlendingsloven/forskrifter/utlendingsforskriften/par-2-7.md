@@ -21,3 +21,9 @@ Kollektivpass for ungdom under 21 år som er utstedt i henhold til avtale 16. de
 a. utstederstaten har garantert tilbaketakelse selv om disse ikke returnerer sammen med reiseselskapet,
 b. navnene på de oppførte flyktninger og statsløse er adskilt fra navnene på utstederstatens egne borgere med tydelig angivelse av deres status, og
 c. overskriften i kollektivpasset angir tydelig at reiseselskapet ikke bare omfatter utstederstatens egne borgere.
+
+---
+
+**Endringshistorikk:**
+
+- Endres ved forskrift 10 des 2026 nr. 2729 (i kraft 1 jan 2027).

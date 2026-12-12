@@ -17,4 +17,4 @@ f. tildeling av ytelser til utlending som er innkvartert etter lovens § 95.
 
 **Endringshistorikk:**
 
-- Tilføyd ved forskrift 22 juni 2012 nr. 636 (i kraft 23 juni 2012), endret ved forskrifter 4 des 2014 nr. 1698 (i kraft 1 jan 2015), 26 juni 2018 nr. 1077 (i kraft 20 juli 2018, tidligere § 17-7c), 28 feb 2020 nr. 212 (i kraft 5 mars 2020, tidligere § 17-7e).
+- Tilføyd ved forskrift 22 juni 2012 nr. 636 (i kraft 23 juni 2012), endret ved forskrifter 4 des 2014 nr. 1698 (i kraft 1 jan 2015), 26 juni 2018 nr. 1077 (i kraft 20 juli 2018, tidligere § 17-7c), 28 feb 2020 nr. 212 (i kraft 5 mars 2020, tidligere § 17-7e). Endres ved forskrift 10 des 2026 nr. 2729 (i kraft 1 jan 2027).

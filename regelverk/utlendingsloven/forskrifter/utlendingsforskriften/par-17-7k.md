@@ -31,4 +31,4 @@ Opplysningene kan innhentes fra nasjonale registre.
 
 **Endringshistorikk:**
 
-- Tilføyd ved forskrift 31 mai 2022 nr. 947 (i kraft 1 juni 2022).
+- Tilføyd ved forskrift 31 mai 2022 nr. 947 (i kraft 1 juni 2022). Endres ved forskrift 10 des 2026 nr. 2729 (i kraft 1 jan 2027).

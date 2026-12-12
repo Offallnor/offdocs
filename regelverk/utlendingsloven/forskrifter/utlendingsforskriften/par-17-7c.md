@@ -14,4 +14,4 @@ Utlendingsdirektoratet skal foreta jevnlige manuelle kontroller av bruken av aut
 
 **Endringshistorikk:**
 
-- Tilføyd ved forskrift 28 feb 2020 nr. 212 (i kraft 5 mars 2020).
+- Tilføyd ved forskrift 28 feb 2020 nr. 212 (i kraft 5 mars 2020). Endres ved forskrift 10 des 2026 nr. 2729 (i kraft 1 jan 2027).

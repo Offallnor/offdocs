@@ -26,4 +26,4 @@ Opplysninger etter bestemmelsen her kan gis uten hinder av reglene om taushetspl
 
 **Endringshistorikk:**
 
-- Tilføyd ved forskrift 22 juni 2012 nr. 636 (i kraft 23 juni 2012), endret ved forskrifter 26 juni 2018 nr. 1077 (i kraft 20 juli 2018, tidligere § 17-7a), 28 feb 2020 nr. 212 (i kraft 5 mars 2020, tidligere § 17-7c), 18 sep 2024 nr. 2187 , 25 april 2025 nr. 699 (i kraft 2 juni 2025).
+- Tilføyd ved forskrift 22 juni 2012 nr. 636 (i kraft 23 juni 2012), endret ved forskrifter 26 juni 2018 nr. 1077 (i kraft 20 juli 2018, tidligere § 17-7a), 28 feb 2020 nr. 212 (i kraft 5 mars 2020, tidligere § 17-7c), 18 sep 2024 nr. 2187 , 25 april 2025 nr. 699 (i kraft 2 juni 2025). Endres ved forskrift 10 des 2026 nr. 2729 (i kraft 1 jan 2027).

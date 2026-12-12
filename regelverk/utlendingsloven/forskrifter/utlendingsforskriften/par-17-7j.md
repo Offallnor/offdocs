@@ -49,4 +49,4 @@ Folkeregistermyndigheten skal, uten hinder av taushetsplikt, gi opplysninger reg
 
 **Endringshistorikk:**
 
-- Tilføyd ved forskrift 31 juli 2013 nr. 952 , opphevet ved forskrift 20 des 2013 nr. 1683 (i kraft 1 jan 2014), tilføyd ved forskrift 18 sep 2017 nr. 1410 (i kraft 1 okt 2017), endret ved forskrifter 31 jan 2018 nr. 155 (i kraft 1 mars 2018), 26 juni 2018 nr. 1077 (i kraft 20 juli 2018, tidligere § 17-7g), 28 feb 2020 nr. 212 (i kraft 5 mars 2020, tidligere § 17-7i), 29 april 2022 nr. 668 (i kraft 1 mai 2022), 25 april 2025 nr. 699 (i kraft 2 juni 2025).
+- Tilføyd ved forskrift 31 juli 2013 nr. 952 , opphevet ved forskrift 20 des 2013 nr. 1683 (i kraft 1 jan 2014), tilføyd ved forskrift 18 sep 2017 nr. 1410 (i kraft 1 okt 2017), endret ved forskrifter 31 jan 2018 nr. 155 (i kraft 1 mars 2018), 26 juni 2018 nr. 1077 (i kraft 20 juli 2018, tidligere § 17-7g), 28 feb 2020 nr. 212 (i kraft 5 mars 2020, tidligere § 17-7i), 29 april 2022 nr. 668 (i kraft 1 mai 2022), 25 april 2025 nr. 699 (i kraft 2 juni 2025). Endres ved forskrift 10 des 2026 nr. 2729 (i kraft 1 jan 2027).

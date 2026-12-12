@@ -36,4 +36,4 @@ Politiet skal etter anmodning fra Utlendingsdirektoratet eller Utlendingsnemnda 
 
 **Endringshistorikk:**
 
-- Tilføyd ved forskrift 22 juni 2012 nr. 636 (i kraft 23 juni 2012), endret ved forskrifter 4 jan 2013 nr. 11 (i kraft 15 jan 2013), 20 des 2013 nr. 1683 (i kraft 1 jan 2014), 19 des 2014 nr. 1889 (i kraft 15 jan 2015), 17 juni 2016 nr. 712 (i kraft 1 juli 2016), 31 jan 2018 nr. 155 (i kraft 1 mars 2018), 26 juni 2018 nr. 1077 (i kraft 20 juli 2018, tidligere § 17-7f), 28 feb 2020 nr. 212 (i kraft 5 mars 2020, tidligere § 17-7h), 5 juni 2020 nr. 1137 , 12 jan 2021 nr. 67 , 18 mai 2026 nr. 829 .
+- Tilføyd ved forskrift 22 juni 2012 nr. 636 (i kraft 23 juni 2012), endret ved forskrifter 4 jan 2013 nr. 11 (i kraft 15 jan 2013), 20 des 2013 nr. 1683 (i kraft 1 jan 2014), 19 des 2014 nr. 1889 (i kraft 15 jan 2015), 17 juni 2016 nr. 712 (i kraft 1 juli 2016), 31 jan 2018 nr. 155 (i kraft 1 mars 2018), 26 juni 2018 nr. 1077 (i kraft 20 juli 2018, tidligere § 17-7f), 28 feb 2020 nr. 212 (i kraft 5 mars 2020, tidligere § 17-7h), 5 juni 2020 nr. 1137 , 12 jan 2021 nr. 67 , 18 mai 2026 nr. 829 . Endres ved forskrift 10 des 2026 nr. 2729 (i kraft 1 jan 2027).
