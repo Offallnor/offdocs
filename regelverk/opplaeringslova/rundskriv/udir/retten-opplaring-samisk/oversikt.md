@@ -3,12 +3,12 @@ rundskriv: "Rett til opplæring i og på samisk"
 utgiver: "Utdanningsdirektoratet"
 lov: "Opplæringslova"
 kilde: "https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/retten-opplaring-samisk/"
-lagt_inn: "2026-11-12"
+lagt_inn: "2026-12-14"
 ---
 
 # Rett til opplæring i og på samisk
 
-Tekst fra Utdanningsdirektoratet, hentet fra [udir.no](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/retten-opplaring-samisk/) 2026-11-12. Den er veiledning og tolkning, ikke lov- eller forskriftstekst.
+Tekst fra Utdanningsdirektoratet, hentet fra [udir.no](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/retten-opplaring-samisk/) 2026-12-14. Den er veiledning og tolkning, ikke lov- eller forskriftstekst.
 
 Her kan du lese om regelverket som gjelder for opplæring i og på samisk, i og utenfor det samiske forvaltningsområdet.
 
@@ -90,6 +90,8 @@ Vurderingen av om det er «nødvendig for at opplæringen skal være pedagogisk 
 
 Hvor store deler av opplæringen i samisk det eventuelt er nødvendig å gi i et samiskspråklig miljø, kommer an på en konkret vurdering av om opplæringen gir eleven grunnlag for å nå kompetansemålene i læreplanen eller ikke.
 
+[Se også vår tolkninguttalelse om opplæring i et samiskspråklig miljø](https://www.udir.no/regelverkstolkninger/opplaring/Samisk-opplaring/samiskspraklig-miljo/)
+
 **Regelverket:**
 
 Retten til opplæring i og på samisk reguleres av [opplæringsloven § 3-2](https://www.udir.no/regelverkstolkninger/opplaring/lov-om-grunnskoleopplaringa-og-den-vidaregaande-opplaringa-opplaringslova/andre-del--grunnskoleopplaring/kapittel-3-val-av-skriftsprak-og-sarskilde-sprakrettar-i-grunnskoleopplaringa/-3-2-opplaring-i-og-pa-samisk-i-grunnskolen/)i grunnskolen. Retten til opplæring i samisk i videregående reguleres av [opplæringsloven § 6-2](https://www.udir.no/regelverkstolkninger/opplaring/lov-om-grunnskoleopplaringa-og-den-vidaregaande-opplaringa-opplaringslova/tredje-del--vidaregaande-opplaring/kapittel-6-val-av-skriftsprak-og-sarskilde-sprakrettar-i-den-vidaregaande-opplaringa/-6-2-opplaring-i-samisk-i-den-vidaregaande-opplaringa/).
@@ -135,9 +137,9 @@ Privatskoleloven har ingen bestemmelser som gir elevene rett til opplæring i el
 
 Det finnes flere tilskuddsordninger knyttet til samisk opplæring:
 
-- [Tilskudd til opplæring i samisk i grunnskolen](https://www.udir.no/om-udir/tilskudd-og-prosjektmidler/midler-kommuner/tilskudd-til-opplaring-i-samisk-i-grunnskolen/)
-- [Tilskudd til opplæring i samisk i videregående](https://www.udir.no/om-udir/tilskudd-og-prosjektmidler/tilskudd-og-prosjektmidler-for-fylkeskommuner/opplaring-i-samisk-i-videregaende/)
-- [Tilskudd til studiepermisjoner for videreutdanning og stipender for studier i samisk språk](https://www.udir.no/om-udir/tilskudd-og-prosjektmidler/midler-kommuner/studiepermisjon-for-videreutdanning-i-samisk/)
+- [Tilskudd til opplæring i samisk i grunnskolen](https://www.udir.no/om-udir/tilskudd-og-prosjektmidler/tilskudd-for-skoler/tilskudd-til-opplaring-i-samisk-i-grunnskolen/)
+- [Tilskudd til opplæring i samisk i videregående](https://www.udir.no/om-udir/tilskudd-og-prosjektmidler/tilskudd-for-skoler/opplaring-i-samisk-i-videregaende/)
+- [Tilskudd til studiepermisjoner for videreutdanning og stipender for studier i samisk språk](https://www.udir.no/om-udir/tilskudd-og-prosjektmidler/tilskudd-for-skoler/studiepermisjon-for-videreutdanning-i-samisk/)
 - [Sametingets tilskudd og stipend](https://sametinget.no/stipend-og-tilskudd/)
 
 ### Nyttige ressurser

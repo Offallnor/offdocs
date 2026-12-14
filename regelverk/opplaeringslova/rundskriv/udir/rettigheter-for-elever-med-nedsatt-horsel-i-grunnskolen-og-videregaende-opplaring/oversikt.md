@@ -3,12 +3,12 @@ rundskriv: "Rettigheter for elever med nedsatt hørsel i grunnskolen og videreg�
 utgiver: "Utdanningsdirektoratet"
 lov: "Opplæringslova"
 kilde: "https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/rettigheter-for-elever-med-nedsatt-horsel-i-grunnskolen-og-videregaende-opplaring/"
-lagt_inn: "2026-11-12"
+lagt_inn: "2026-12-14"
 ---
 
 # Rettigheter for elever med nedsatt hørsel i grunnskolen og videregående opplæring
 
-Tekst fra Utdanningsdirektoratet, hentet fra [udir.no](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/rettigheter-for-elever-med-nedsatt-horsel-i-grunnskolen-og-videregaende-opplaring/) 2026-11-12. Den er veiledning og tolkning, ikke lov- eller forskriftstekst.
+Tekst fra Utdanningsdirektoratet, hentet fra [udir.no](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/rettigheter-for-elever-med-nedsatt-horsel-i-grunnskolen-og-videregaende-opplaring/) 2026-12-14. Den er veiledning og tolkning, ikke lov- eller forskriftstekst.
 
 Elever med nedsatt hørsel kan ha rett på ekstra tilrettelegging i skolen.
 
@@ -22,9 +22,9 @@ Hvis eleven kun får opplæring i norsk tegnspråk betyr det at hen får opplær
 
 Hvis eleven får **opplæring i og på norsk tegnspråk**, følger hen alle læreplanene for elever med tegnspråk. I tillegg får hen opplæring på tegnspråk i de fagene der det ikke finnes egne læreplaner.
 
-Kommunen har ansvaret for å ha personell med relevant kompetanse som kan gi opplæringen eleven har krav på. Hvis skolen ikke har tegnspråkkompetanse selv, må skolen ha tegnspråktolk.
+Kommunen og fylkeskommunen har ansvaret for å ha personell med relevant kompetanse som kan gi opplæringen eleven har krav på. Hvis skolen ikke har tegnspråkkompetanse selv, må skolen ha tegnspråktolk.
 
-[Det er utviklet fire læreplaner i fag for elever med tegnspråk.](https://www.udir.no/laring-og-trivsel/lareplanverket/kunnskapsloftet-elever-med-tegnsprak/)
+[Det er utviklet læreplaner i fag for elever med tegnspråk.](https://www.udir.no/laring-og-trivsel/lareplanverket/kunnskapsloftet-elever-med-tegnsprak/)
 
 ## Opplæring på annet sted enn nærskolen
 

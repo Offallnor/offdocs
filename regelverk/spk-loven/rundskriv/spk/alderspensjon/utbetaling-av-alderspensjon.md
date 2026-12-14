@@ -3,7 +3,7 @@ rundskriv: "Alderspensjon for offentlig ansatte"
 utgiver: "Statens pensjonskasse"
 lov: "Lov om Statens pensjonskasse"
 kilde: "https://www.spk.no/alderspensjon/utbetaling-av-alderspensjon/"
-lagt_inn: "2026-12-07"
+lagt_inn: "2026-12-14"
 ---
 
 # Alderspensjon for offentlig ansatte: Utbetaling av alderspensjon
@@ -103,7 +103,7 @@ Du vil få ei todelt berekning av alderspensjonen frå folketrygda. Samordningsf
 
 ## Inntekt - gjeld både alderspensjon før og etter 67 år
 
-Arbeidsinntekt kan kombinerast med alderspensjon, men slik inntekt vil i mange tilfelle påverke pensjonen. Inntekt frå tilsetjingsforhold som gir medlemskap i SPK, eller i andre offentlege ordningar omfatta av [overføringsavtalen](https://www.spk.no/Ord-og-uttrykk-om-pensjon/overforingsavtalen/)OverføringsavtalenHar du vore medlem av fleire offentlege tenestepensjonsordningar, vil den norske overføringsavtalen sikre at dei ulike periodane blir slått saman.[Mer om Overføringsavtalen](https://www.spk.no/Ord-og-uttrykk-om-pensjon/overforingsavtalen/), gir avkorting i pensjonen frå SPK. Tilsetjingsforhold der du får [pensjonistavlønning](https://www.spk.no/Ord-og-uttrykk-om-pensjon/Pensjonistlonn/)PensjonistlønnAlderspensjonistar kan bli engasjerte i staten eller skuleverket på pensjonistlønn. Då blir som hovudregel ikkje alderspensjonen frå oss redusert. Pensjonistlønn fra 1. januar 2026: 269 kroner per time.[Mer om Pensjonistlønn](https://www.spk.no/Ord-og-uttrykk-om-pensjon/Pensjonistlonn/) gir ikkje avkorting.
+Arbeidsinntekt kan kombinerast med alderspensjon, men slik inntekt vil i mange tilfelle påverke pensjonen. Inntekt frå tilsetjingsforhold som gir medlemskap i SPK, eller i andre offentlege ordningar omfatta av [overføringsavtalen](https://www.spk.no/Ord-og-uttrykk-om-pensjon/overforingsavtalen/)OverføringsavtalenHar du vore medlem av fleire offentlege tenestepensjonsordningar, vil den norske overføringsavtalen sikre at dei ulike periodane blir slått saman.[Mer om Overføringsavtalen](https://www.spk.no/Ord-og-uttrykk-om-pensjon/overforingsavtalen/), gir avkorting i pensjonen frå SPK. Tilsetjingsforhold der du får [pensjonistavlønning](https://www.spk.no/Ord-og-uttrykk-om-pensjon/Pensjonistlonn/)PensjonistlønnDu kan inngå avtale med arbeidsgivaren din om å jobbe på pensjonistvilkår. For enkelte grupper betyr dette at dei kan jobbe i offentleg sektor utan at pensjonen frå oss blir redusert. Pensjonistlønn frå 1. januar 2026 er 269 kroner per time.[Mer om Pensjonistlønn](https://www.spk.no/Ord-og-uttrykk-om-pensjon/Pensjonistlonn/) gir ikkje avkorting.
 
 ## Regulering av pensjon - gjeld både alderspensjon før og etter 67 år
 

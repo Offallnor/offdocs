@@ -3,12 +3,12 @@ rundskriv: "Retten til videregående opplæring"
 utgiver: "Utdanningsdirektoratet"
 lov: "Opplæringslova"
 kilde: "https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/retten-til-videregaende-opplaring/"
-lagt_inn: "2026-11-12"
+lagt_inn: "2026-12-14"
 ---
 
 # Retten til videregående opplæring
 
-Tekst fra Utdanningsdirektoratet, hentet fra [udir.no](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/retten-til-videregaende-opplaring/) 2026-11-12. Den er veiledning og tolkning, ikke lov- eller forskriftstekst.
+Tekst fra Utdanningsdirektoratet, hentet fra [udir.no](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/retten-til-videregaende-opplaring/) 2026-12-14. Den er veiledning og tolkning, ikke lov- eller forskriftstekst.
 
 ## Felles rettigheter
 

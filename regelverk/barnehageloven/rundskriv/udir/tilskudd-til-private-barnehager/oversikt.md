@@ -3,12 +3,12 @@ rundskriv: "Tilskudd til private barnehager"
 utgiver: "Utdanningsdirektoratet"
 lov: "Barnehageloven"
 kilde: "https://www.udir.no/regelverk-og-tilsyn/barnehage/tilskudd-til-private-barnehager/"
-lagt_inn: "2026-11-12"
+lagt_inn: "2026-12-14"
 ---
 
 # Tilskudd til private barnehager
 
-Tekst fra Utdanningsdirektoratet, hentet fra [udir.no](https://www.udir.no/regelverk-og-tilsyn/barnehage/tilskudd-til-private-barnehager/) 2026-11-12. Den er veiledning og tolkning, ikke lov- eller forskriftstekst.
+Tekst fra Utdanningsdirektoratet, hentet fra [udir.no](https://www.udir.no/regelverk-og-tilsyn/barnehage/tilskudd-til-private-barnehager/) 2026-12-14. Den er veiledning og tolkning, ikke lov- eller forskriftstekst.
 
 ## Dette gjelder fra 1.8.2026
 
@@ -55,7 +55,6 @@ Nyopprettede private barnehager må fra høsten søke om godkjenning for etabler
 - Eksempel - rapportering av barn i private barnehager – `eksempel-rapportering-av-barn-i-private-barnehager.md`
 - Eksempel - telling av barn i kommunale barnehager – `eksempel-telling-av-barn-i-kommunale-barnehager.md`
 - Finansiering av private barnehager – `finansiering-av-private-barnehager-2016.md`
-- Informasjon om tilskuddssatser til foreldrebetaling – `foreldrebetaling-og-tilskuddssatser.md`
 - Nye regler om driftstilskudd til private barnehager – `nye-regler-om-driftstilskudd-til-private-barnehager.md`
 - Overgangsordning for samlet tilskudd – `overgangsordning-samlet-tilskudd.md`
 - Nye regler for godkjenning av private barnehager – `regler-godkjenning.md`

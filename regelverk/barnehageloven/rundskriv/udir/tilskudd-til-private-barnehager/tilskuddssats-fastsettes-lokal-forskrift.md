@@ -3,7 +3,7 @@ rundskriv: "Tilskudd til private barnehager"
 utgiver: "Utdanningsdirektoratet"
 lov: "Barnehageloven"
 kilde: "https://www.udir.no/regelverk-og-tilsyn/barnehage/tilskudd-til-private-barnehager/tilskuddssats-fastsettes-lokal-forskrift/"
-lagt_inn: "2026-11-12"
+lagt_inn: "2026-12-14"
 ---
 
 # Tilskudd til private barnehager: Tilskuddssatser for private barnehager skal fastsettes som lokal forskrift
@@ -18,6 +18,8 @@ De nye lovbestemmelsene og forskriften vil gjelde for beregningen som kommunene 
 
 Det følger av forskriften at kommunene skal fastsette satser for grunntilskudd og satser for beregning av ekstra grunntilskudd i egne lokale forskrifter. Det betyr at kommunen må følge reglene i forvaltningsloven for forskrifter når de fastsetter tilskuddssatsene som skal gjelde for tilskuddsåret 2027.
 
+## Høring
+
 Dette betyr blant annet at
 
 - kommunene må sende forslag til forskrift på høring.
@@ -31,6 +33,16 @@ Private barnehager kan fortsatt klage på vedtak om tilskudd til den enkelte bar
 Tilskuddssatser for grunntilskuddet skal fortsatt fastsettes innen 31. oktober året før. Kommunen må beregne tid til å innarbeide høringsinnspillene etter at høringsfristen er utløpt, før de fastsetter forskriften.
 
 > Kunnskapsdepartementet har fastsatt en overgangsregel med utsatt frist for den lokale forskriften for første tilskuddsår i ny ordning. Fristen for å fastsette lokale forskrifter for tilskuddssats for tilskuddsåret 2027 er 30. november 2026.
+
+### Hva hvis kommunen endrer forskriftsforslaget etter høringen?
+
+Det er ikke uvanlig at kommunen justerer forslaget etter at høringsinnspillene er mottatt, eller retter feil som oppdages i beregningsgrunnlaget. Slike endringer innebærer ikke automatisk at forslaget må sendes på ny høring.
+
+Etter forvaltningsloven § 37 fjerde ledd bokstav c kan høring unnlates dersom den må anses åpenbart unødvendig. Om det er nødvendig med en ny høring, beror blant annet på om høringsinstansene har fått en reell mulighet til å uttale seg om de forholdene som ligger til grunn for det endelige forslaget. Dersom endringene innebærer at de private barnehagene ikke har fått anledning til å uttale seg om deler av det forslaget som faktisk blir vedtatt, bør kommunen sende et revidert forslag på ny høring. Hvis endringene bare gjelder enkelte deler av beregningsgrunnlaget eller enkelte satser, kan det være tilstrekkelig å sende disse delene på høring.
+
+Selv om kommunen vurderer at ny høring ikke er nødvendig, anbefaler vi å informere eller ha dialog med de private barnehagene om endringene før forskriften vedtas.
+
+Dersom kommunen vurderer at ny høring kan unnlates, bør vurderingen dokumenteres skriftlig.
 
 ## Unntak fra kravet om å fastsette lokal forskrift
 

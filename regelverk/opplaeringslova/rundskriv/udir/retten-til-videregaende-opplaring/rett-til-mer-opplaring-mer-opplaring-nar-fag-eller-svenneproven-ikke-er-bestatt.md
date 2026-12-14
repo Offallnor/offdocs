@@ -3,7 +3,7 @@ rundskriv: "Retten til videregående opplæring"
 utgiver: "Utdanningsdirektoratet"
 lov: "Opplæringslova"
 kilde: "https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/retten-til-videregaende-opplaring/rett-til-mer-opplaring/mer-opplaring--nar-fag--eller-svenneproven-ikke-er-bestatt/"
-lagt_inn: "2026-11-12"
+lagt_inn: "2026-12-14"
 ---
 
 # Retten til videregående opplæring: 3. Mer opplæring når fag- eller svenneprøven ikke er bestått

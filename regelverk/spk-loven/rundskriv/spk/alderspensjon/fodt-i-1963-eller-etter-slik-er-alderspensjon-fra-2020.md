@@ -3,7 +3,7 @@ rundskriv: "Alderspensjon for offentlig ansatte"
 utgiver: "Statens pensjonskasse"
 lov: "Lov om Statens pensjonskasse"
 kilde: "https://www.spk.no/alderspensjon/fodt-i-1963-eller-etter/slik-er-alderspensjon-fra-2020/"
-lagt_inn: "2026-12-07"
+lagt_inn: "2026-12-14"
 ---
 
 # Alderspensjon for offentlig ansatte: Slik er alderspensjon fra 2020
@@ -24,7 +24,7 @@ Delingstallet vi skal bruke i pensjonsberegningen fastsettes av Statistisk sentr
 
 Pensjonen blir utbetalt livsvarig uavhengig av når du velger å starte utbetalingen. Den årlige utbetalingen blir imidlertid høyere jo lenger du venter med ta ut pensjonen, siden det da blir færre år med forventet utbetaling av pensjon. Du kan altså velge om du vil ha lavere pensjon i mange år, eller høyere pensjon i færre år. Jo lengre du venter med å ta ut pensjonen, jo høyere vil beholdningen bli, og delingstallet vil bli lavere.
 
-#### Eksempel
+### Eksempel
 
 Henrik er født i 1963 og har fått et delingstall ved 62 år som er 20,06. Dersom han har en pensjonsbeholdning på fire millioner kroner når han fyller 62 år, får han utbetalt en årlig pensjon på 199 492 kroner (4 000 000/20,06).
 

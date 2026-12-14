@@ -3,7 +3,7 @@ rundskriv: "Gjeld og betaling"
 utgiver: "Lånekassen"
 lov: "Utdanningsstøtteloven"
 kilde: "https://lanekassen.no/nb-NO/gjeld-og-betaling/renter-og-gebyrer/rentetap-og-rentegevinst/"
-lagt_inn: "2026-12-07"
+lagt_inn: "2026-12-14"
 ---
 
 # Gjeld og betaling: Rentetap og rentegevinst

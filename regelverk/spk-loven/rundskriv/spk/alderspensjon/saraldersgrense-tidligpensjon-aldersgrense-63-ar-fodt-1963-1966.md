@@ -3,7 +3,7 @@ rundskriv: "Alderspensjon for offentlig ansatte"
 utgiver: "Statens pensjonskasse"
 lov: "Lov om Statens pensjonskasse"
 kilde: "https://www.spk.no/alderspensjon/saraldersgrense/tidligpensjon/aldersgrense-63-ar-fodt-1963--1966/"
-lagt_inn: "2026-12-07"
+lagt_inn: "2026-12-14"
 ---
 
 # Alderspensjon for offentlig ansatte: Særaldersgrense 63 år, født 1963–1966
@@ -15,7 +15,7 @@ Særalderspensjon bytter navn til tidligpensjon, og du kan få et livsvarig sær
 - Du kan ta ut tidligpensjonen tre år før aldersgrensen, fra 60 år, dersom summen av alderen din og opptjeningstiden er minst 85 år (dette kaller vi [85-årsregelen](https://www.spk.no/Ord-og-uttrykk-om-pensjon/85-arsregelen/)Åttifem- / 85-årsregelenDu som jobber i ei stilling med særaldersgrense kan som hovudregel ta ut alderspensjon frå Statens pensjonskasse inntil tre år før aldersgrensa dersom summen av alderen din og oppteningstida di er minst 85 år.[Mer om Åttifem- / 85-årsregelen](https://www.spk.no/Ord-og-uttrykk-om-pensjon/85-arsregelen/))
 - Tidligpensjonen utgjør 66 prosent av pensjonsgrunnlaget om du har jobbet 30 år i 100 prosent stilling med offentlig tjenestepensjon. Har du kortere tid eller jobbet redusert, vil pensjonen utgjøre mindre.
 - Du må stå i stilling med særaldersgrense frem til du tar ut tidligpensjon. Da må du slutte helt eller delvis i stillingen for å få pensjon.
-- Inntekt fra offentlig sektor vil redusere tidligpensjonen, mens inntekt fra privat sektor ikke påvirker pensjonen.
+- Inntekt fra offentlig sektor vil redusere tidligpensjonen, mens inntekt fra privat sektor ikke påvirker pensjonen. [Les mer om inntektsreglene](https://www.spk.no/alderspensjon/saraldersgrense/saralderspensjon/inntekt-og-saralderspensjon/)
 
 ## Slik søker du om tidligpensjon
 

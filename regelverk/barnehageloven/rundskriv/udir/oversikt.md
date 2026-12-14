@@ -15,5 +15,5 @@ Tekst fra Utdanningsdirektoratet. Den er veiledning og tolkning, ikke lov- eller
 | Rettigheter for barn under opplæringspliktig alder med nedsatt hørsel | 1 | `regelverk/barnehageloven/rundskriv/udir/rettigheter-for-barn-under-opplaringspliktig-alder-med-nedsatt-horsel/oversikt.md` |
 | Rundskriv og veiledere – barnehage | 1 | `regelverk/barnehageloven/rundskriv/udir/rundskriv-og-veiledere/oversikt.md` |
 | Temasider og artikler – barnehage | 1 | `regelverk/barnehageloven/rundskriv/udir/tema-artikler/oversikt.md` |
-| Tilskudd til private barnehager | 15 | `regelverk/barnehageloven/rundskriv/udir/tilskudd-til-private-barnehager/oversikt.md` |
+| Tilskudd til private barnehager | 14 | `regelverk/barnehageloven/rundskriv/udir/tilskudd-til-private-barnehager/oversikt.md` |
 | Veileder om tilstrekkelig bemanning i barnehagen | 7 | `regelverk/barnehageloven/rundskriv/udir/tilstrekkelig-bemanning-barnehagen/oversikt.md` |

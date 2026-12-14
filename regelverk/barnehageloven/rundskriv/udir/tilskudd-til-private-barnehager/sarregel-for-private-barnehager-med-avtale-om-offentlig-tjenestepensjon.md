@@ -3,7 +3,7 @@ rundskriv: "Tilskudd til private barnehager"
 utgiver: "Utdanningsdirektoratet"
 lov: "Barnehageloven"
 kilde: "https://www.udir.no/regelverk-og-tilsyn/barnehage/tilskudd-til-private-barnehager/sarregel-for-private-barnehager-med-avtale-om-offentlig-tjenestepensjon/"
-lagt_inn: "2026-11-12"
+lagt_inn: "2026-12-14"
 ---
 
 # Tilskudd til private barnehager: Særregel for private barnehager med avtale om offentlig tjenestepensjon

@@ -3,7 +3,7 @@ rundskriv: "Gjeld og betaling"
 utgiver: "Lånekassen"
 lov: "Utdanningsstøtteloven"
 kilde: "https://lanekassen.no/nb-NO/gjeld-og-betaling/renter-og-gebyrer/historisk-renteutvikling2/"
-lagt_inn: "2026-12-07"
+lagt_inn: "2026-12-14"
 ---
 
 # Gjeld og betaling: Historisk renteutvikling
@@ -16,7 +16,7 @@ Diagram over historisk renteutvikling
 
 | Dato | Flytende rente | Fast rente i 3 år | Fast rente i 5 år | Fast rente i 10 år |
 |---|---|---|---|---|
-| Jan. 2027 | 4.784 % |  |  |  |
+| Jan. 2027 | 4.784 % | 5.480 % | 5.309 % | 5.118 % |
 | Nov. 2026 | 4.707 % | 5.347 % | 5.223 % | 5.109 % |
 | Sep. 2026 | 4.602 % | 5.233 % | 5.099 % | 4.946 % |
 | Juli 2026 | 4.602 % | 5.261 % | 5.195 % | 5.070 % |
@@ -47,12 +47,6 @@ Diagram over historisk renteutvikling
 | Mai 2022 | 1.667 % | 2.774 % | 2.901 % | 3.018 % |
 | Mars 2022 | 1.490 % | 2.403 % | 2.589 % | 2.667 % |
 | Jan. 2022 | 1.322 % | 2.257 % | 2.501 % | 2.667 % |
-| Nov. 2021 | 1.312 % | 1.952 % | 2.217 % | 2.413 % |
-| Sep. 2021 | 1.342 % | 1.933 % | 2.257 % | 2.550 % |
-| Juli 2021 | 1.421 % | 1.795 % | 2.149 % | 2.609 % |
-| Mai 2021 | 1.421 % | 1.756 % | 2.070 % | 2.511 % |
-| Mars 2021 | 1.401 % | 1.569 % | 1.775 % | 2.070 % |
-| Jan. 2021 | 1.391 % | 1.480 % | 1.638 % | 1.933 % |
 
 ## Om renten i Lånekassen
 

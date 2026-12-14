@@ -3,7 +3,7 @@ rundskriv: "Alderspensjon for offentlig ansatte"
 utgiver: "Statens pensjonskasse"
 lov: "Lov om Statens pensjonskasse"
 kilde: "https://www.spk.no/alderspensjon/andre-pensjonsordninger/"
-lagt_inn: "2026-12-07"
+lagt_inn: "2026-12-14"
 ---
 
 # Alderspensjon for offentlig ansatte: Andre pensjonsordninger
@@ -11,6 +11,8 @@ lagt_inn: "2026-12-07"
 Statens pensjonskasse (SPK) har som hovedoppgave å levere pensjon til ansatte i staten, skoleverket og offentlige virksomheter. I tillegg administrerer vi flere andre mindre pensjonsordninger.
 
 I tillegg til den vanlige SPK-ordningen, som har over én million medlemmer som jobber eller har jobbet i det offentlige, så administerer vi en rekke andre pensjonsordninger. Disse kan vi kalle særordninger. [Se også oversikten over offentlige og private pensjonsordninger som har tilknytning til det offentlige.](https://www.spk.no/alderspensjon/oversikt-over-offentlege-og-private-pensjonskassar-med-offentleg-tilknyting/)
+
+## Ordninger vi forvalter
 
 ### Pensjonsordningen for apotekvirksomhet (POA)
 

@@ -3,7 +3,7 @@ rundskriv: "Alderspensjon for offentlig ansatte"
 utgiver: "Statens pensjonskasse"
 lov: "Lov om Statens pensjonskasse"
 kilde: "https://www.spk.no/alderspensjon/fodt-1962-eller-for/For-deg-fodt-mellom-1943-og-1953/"
-lagt_inn: "2026-12-07"
+lagt_inn: "2026-12-14"
 ---
 
 # Alderspensjon for offentlig ansatte: Beregning for deg født 1943 - 1953
@@ -18,7 +18,7 @@ Størrelsen på pensjonen er avhengig av
 
 Hvis du forsørger barn under 18 år, kan du også få [barnetillegg](https://www.spk.no/Ord-og-uttrykk-om-pensjon/Barnetillegg/)BarnetilleggDersom du som pensjonist forsørgjer barn under 18 år, kan du ha krav på tillegg i pensjonsutbetalinga.[Mer om Barnetillegg](https://www.spk.no/Ord-og-uttrykk-om-pensjon/Barnetillegg/).
 
-### Eksempel - brutto alderspensjon
+## Eksempel - brutto alderspensjon
 
 Pål skal ta ut alderspensjon fra fylte 67 år. Han har en pensjonsgivende sluttlønn på 400 000 kroner. Pål har jobbet i stilling med medlemskap i Statens pensjonskasse i 25 år. Han har jobbet 5 år i 50 prosent stilling og 20 år i 100 prosent stilling. Gjennomsnittlig stillingsstørrelse er derfor 90 prosent.
 
@@ -31,7 +31,7 @@ Størrelsen på pensjonen er også avhengig av når du ble født og når du tar 
 
 Den opptjente pensjonen din skal fordeles på det antall år årskullet ditt forventes å leve. Dette kalles [levealdersjustering](https://www.spk.no/Ord-og-uttrykk-om-pensjon/levealdersjustering/)LevealdersjusteringPensjonen du har tent opp skal fordelast på gjennomsnittlig forventa levealder for ditt årskull. Dette blir kalla levealdersjustering. Kvart årskull må jobbe lenger for å få same pensjon som dei som er eldre enn seg.[Mer om Levealdersjustering](https://www.spk.no/Ord-og-uttrykk-om-pensjon/levealdersjustering/). Så lenge levealderen øker, må hvert årskull jobbe lenger enn det forrige for å oppnå samme pensjon. Alle født i 1943 eller senere vil få pensjonen sin levealdersjustert. Dette gjelder både pensjon fra folketrygden og pensjon fra Statens pensjonskasse. Pensjonen levealdersjusteres ved at vi deler bruttopensjonen på et [forholdstall](https://www.spk.no/Ord-og-uttrykk-om-pensjon/forholdstal/)Forholdstal / forholdstallPensjonen din skal fordelast på antal år som folk i ditt årskull er forventa å leve.[Mer om Forholdstal / forholdstall](https://www.spk.no/Ord-og-uttrykk-om-pensjon/forholdstal/).
 
-## Eksempel
+### Eksempel
 
 - Du er født i 1953 og tar ut tjenestepensjon som 67-åring.
 - Pensjonsgrunnlag er 500 000 kroner.

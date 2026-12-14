@@ -3,7 +3,7 @@ rundskriv: "Alderspensjon for offentlig ansatte"
 utgiver: "Statens pensjonskasse"
 lov: "Lov om Statens pensjonskasse"
 kilde: "https://www.spk.no/alderspensjon/saraldersgrense/tidligpensjon/60-ars-aldersgrense-fodt-1963--1969/"
-lagt_inn: "2026-12-07"
+lagt_inn: "2026-12-14"
 ---
 
 # Alderspensjon for offentlig ansatte: Særaldersgrense 60 år, født 1963–1969
@@ -15,7 +15,7 @@ Særalderspensjon bytter navn til tidligpensjon, og du kan få et livsvarig sær
 - Du kan gå av med tidligpensjonen tre år før aldersgrensen, fra 57 år, dersom summen av alderen din og opptjeningstiden er minst 85 år (dette kaller vi [85-årsregelen](https://www.spk.no/Ord-og-uttrykk-om-pensjon/85-arsregelen/)Åttifem- / 85-årsregelenDu som jobber i ei stilling med særaldersgrense kan som hovudregel ta ut alderspensjon frå Statens pensjonskasse inntil tre år før aldersgrensa dersom summen av alderen din og oppteningstida di er minst 85 år.[Mer om Åttifem- / 85-årsregelen](https://www.spk.no/Ord-og-uttrykk-om-pensjon/85-arsregelen/)).
 - Tidligpensjonen utgjør 66 prosent av [pensjonsgrunnlaget](https://www.spk.no/Ord-og-uttrykk-om-pensjon/Pensjonsgrunnlag/)PensjonsgrunnlagPensjonsgrunnlaget er den arbeidsinntekta det er trekt pensjonsinnskot av og som pensjonen skal bli berekna ut frå.[Mer om Pensjonsgrunnlag](https://www.spk.no/Ord-og-uttrykk-om-pensjon/Pensjonsgrunnlag/) om du har jobbet 30 år i 100 prosent stilling med offentlig tjenestepensjon. Har du kortere tid eller jobbet redusert, vil pensjonen utgjøre mindre.
 - Du må stå i stilling med særaldersgrense frem til du tar ut tidligpensjon. Da må du slutte helt eller delvis i stillingen for å få pensjon.
-- Inntekt fra offentlig sektor vil redusere tidligpensjonen, mens inntekt fra privat sektor ikke påvirker pensjonen.
+- Inntekt fra offentlig sektor vil redusere tidligpensjonen, mens inntekt fra privat sektor ikke påvirker pensjonen. [Les mer om inntektsreglene](https://www.spk.no/alderspensjon/saraldersgrense/saralderspensjon/inntekt-og-saralderspensjon/)
 
 ## Slik søker du om tidligpensjon
 
@@ -33,7 +33,7 @@ Når dette trer i kraft, vil hvert årskull få utbetalt tidligpensjon én til t
 
 Du kan også få [særalderspåslag](https://www.spk.no/Ord-og-uttrykk-om-pensjon/saralderspaslag/)SæralderspåslagSæralderspåslag er eit livsvarig tillegg til alderspensjonen for personar med særaldersgrense (aldersgrense lågare enn 72 år). Gjeld for dei som er fødde i 1963 eller seinare.[Mer om Særalderspåslag](https://www.spk.no/Ord-og-uttrykk-om-pensjon/saralderspaslag/) utbetalt sammen med alderspensjon fra SPK. Dette er en ny ytelse og et tillegg til alderspensjon som skal kompensere for pensjonsopptjening dersom du slutter å jobbe tidlig.
 
-- Særalderspåslaget utgjør 7,7 prosent av pensjonsgrunnlaget. Har du mindre enn 30 års opptjening, eller har jobbet deltid, vil påslaget reduseres.
+- Særalderspåslag utgjør 7,7 prosent av pensjonsgrunnlaget. Har du mindre enn 30 års opptjening, eller har jobbet deltid, vil påslaget reduseres.
 
 ## Hva får jeg i pensjon?
 

@@ -3,7 +3,7 @@ rundskriv: "Alderspensjon for offentlig ansatte"
 utgiver: "Statens pensjonskasse"
 lov: "Lov om Statens pensjonskasse"
 kilde: "https://www.spk.no/alderspensjon/fodt-1962-eller-for/For-deg-fodt-1954-1958/"
-lagt_inn: "2026-12-07"
+lagt_inn: "2026-12-14"
 ---
 
 # Alderspensjon for offentlig ansatte: Beregning for deg født 1954 - 1958
@@ -18,7 +18,7 @@ Størrelsen på pensjonen er avhengig av
 
 Hvis du forsørger barn under 18 år, kan du også få [barnetillegg](https://www.spk.no/Ord-og-uttrykk-om-pensjon/Barnetillegg/)BarnetilleggDersom du som pensjonist forsørgjer barn under 18 år, kan du ha krav på tillegg i pensjonsutbetalinga.[Mer om Barnetillegg](https://www.spk.no/Ord-og-uttrykk-om-pensjon/Barnetillegg/).
 
-### Eksempel på beregning av alderspensjon før samordning og skatt
+## Eksempel på beregning av alderspensjon før samordning og skatt
 
 Jan ønsker å vite hva han vil få i alderspensjon fra SPK. Han har jobbet i 100 prosent stilling i 25 år og har en pensjonsgivende sluttlønn på 600 000 kroner.
 

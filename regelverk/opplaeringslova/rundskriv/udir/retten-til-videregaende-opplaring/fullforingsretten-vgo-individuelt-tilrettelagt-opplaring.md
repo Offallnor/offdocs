@@ -3,7 +3,7 @@ rundskriv: "Retten til videregående opplæring"
 utgiver: "Utdanningsdirektoratet"
 lov: "Opplæringslova"
 kilde: "https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/retten-til-videregaende-opplaring/fullforingsretten-vgo-individuelt-tilrettelagt-opplaring/"
-lagt_inn: "2026-11-12"
+lagt_inn: "2026-12-14"
 ---
 
 # Retten til videregående opplæring: Fullføringsretten for elever med individuelt tilrettelagt opplæring
@@ -50,7 +50,7 @@ Reglene om inntak til videregående opplæring er fastsatt i kapittel 4 i opplæ
 
 ## Tilpassede løp i videregående opplæring
 
-Det er åpnet for at fylkeskommunen kan tilby en elev å gjennomføre den videregående opplæringen på lengre eller kortere tid enn det som følger av fag- og timefordelingen, dersom hensynet til eleven tilsier det. Dette står i opplæringsforskriften § 5-1 tredje ledd. Dette er altså en mulighet for fylkeskommunen til å tilpasse løpet for en enkelt elev, og dermed fravike [fag- og timefordelingen](https://www.udir.no/regelverkstolkninger/opplaring/Innhold-i-opplaringen/tidligere-rundskriv/udir-1-2024/), dersom dette vil være til det beste for eleven og eleven samtykker til det. Det er ikke en rettighet elevene har, men noe fylkeskommunen kan velge å tilby.
+Det er åpnet for at fylkeskommunen kan tilby en elev å gjennomføre den videregående opplæringen på lengre eller kortere tid enn det som følger av fag- og timefordelingen, dersom hensynet til eleven tilsier det. Dette står i opplæringsforskriften § 5-1 tredje ledd. Dette er altså en mulighet for fylkeskommunen til å tilpasse løpet for en enkelt elev, og dermed fravike fag- og timefordelingen, dersom dette vil være til det beste for eleven og eleven samtykker til det. Det er ikke en rettighet elevene har, men noe fylkeskommunen kan velge å tilby.
 
 Det er ikke krav om sakkyndig vurdering eller at eleven ikke har utbytte av ordinær opplæring for å kunne gi tilpassede løp, men et tilpasset løp over lengre tid enn det som følger av fag, og timefordelingen kan blant annet være aktuelt for elever som ikke vil klare å fullføre med studie- eller yrkeskompetanse innen tiden som følger av fag- og timefordelingen og har behov for en lavere progresjon i fagene. Dette kan også være elever med individuelt tilrettelagt opplæring og som etter tidligere opplæringslov ville fått vedtak om inntil to år ekstra opplæringstid.
 

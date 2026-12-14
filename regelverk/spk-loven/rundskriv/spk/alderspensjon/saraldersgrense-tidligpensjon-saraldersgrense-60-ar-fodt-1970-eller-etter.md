@@ -3,7 +3,7 @@ rundskriv: "Alderspensjon for offentlig ansatte"
 utgiver: "Statens pensjonskasse"
 lov: "Lov om Statens pensjonskasse"
 kilde: "https://www.spk.no/alderspensjon/saraldersgrense/tidligpensjon/saraldersgrense-60-ar-fodt-1970-eller-etter/"
-lagt_inn: "2026-12-07"
+lagt_inn: "2026-12-14"
 ---
 
 # Alderspensjon for offentlig ansatte: Særaldersgrense 60 år, født 1970 eller etter
@@ -39,7 +39,7 @@ Tidligpensjon beregnes ut fra [pensjonsgrunnlag](https://www.spk.no/Ord-og-uttry
 
 Du må slutte helt eller delvis i stillingen med særaldersgrense for å få utbetalt tidligpensjon.
 
-Har du full tidligpensjon vil inntekt over 2,7 G ([grunnbeløpet i folketrygden](https://www.spk.no/Ord-og-uttrykk-om-pensjon/Grunnbelop/)Grunnbeløp (G)Grunnbeløpet i folketrygda, som vi ofte kallar G, er 136 549 kroner per 01.05.2026. Beløpet blir justert ein gong i året.[Mer om Grunnbeløp (G)](https://www.spk.no/Ord-og-uttrykk-om-pensjon/Grunnbelop/)) samtidig som du mottar tidligpensjon redusere pensjonsutbetalingen. Dersom du har inntekt over denne grensen, blir pensjonen redusert med 66 prosent av inntekt du har over 2,7 G.  
+Dersom du mottar full tidligpensjon vil inntekt over 2,7 G ([grunnbeløpet i folketrygden](https://www.spk.no/Ord-og-uttrykk-om-pensjon/Grunnbelop/)Grunnbeløp (G)Grunnbeløpet i folketrygda, som vi ofte kallar G, er 136 549 kroner per 01.05.2026. Beløpet blir justert ein gong i året.[Mer om Grunnbeløp (G)](https://www.spk.no/Ord-og-uttrykk-om-pensjon/Grunnbelop/)) samtidig som du mottar tidligpensjon redusere pensjonsutbetalingen. Har du inntekt over denne grensen vil pensjonen bli redusert med 66 prosent av inntekt du har over 2,7 G.  
 [Les mer om inntekt i kombinasjon med tidligpensjon](https://www.spk.no/alderspensjon/saraldersgrense/tidligpensjon/inntekt-og-tidligpensjon/)
 
 ## Overgang til alderspensjon
