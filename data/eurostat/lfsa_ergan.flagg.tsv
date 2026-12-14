@@ -1,7 +1,7 @@
 # Kilde: Eurostat, tabell lfsa_ergan
 # Tabell: Sysselsettingsrate etter statsborgerskap, årlig (prosent)
 # Eurostat-tittel: Employment rates by citizenship
-# Oppdatert hos Eurostat: 2026-10-30T11:00:00+0100
+# Oppdatert hos Eurostat: 2026-12-10T23:00:00+0100
 # Spørring: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_ergan?format=JSON&lang=EN&sinceTimePeriod=2005&geo=NO&geo=SE&geo=DK&geo=FI&geo=IS&geo=DE&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=EE&geo=FR&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=EU27_2020&unit=PC&sex=T&age=Y20-64&citizen=NAT&citizen=FOR&citizen=NEU27_2020_FOR
 # geo: EU27_2020=European Union - 27 countries (from 2020); BE=Belgium; BG=Bulgaria; CZ=Czechia; DK=Denmark; DE=Germany; EE=Estonia; IE=Ireland; EL=Greece; ES=Spain; FR=France; HR=Croatia; IT=Italy; CY=Cyprus; LV=Latvia; LT=Lithuania; LU=Luxembourg; HU=Hungary; MT=Malta; NL=Netherlands; AT=Austria; PL=Poland; PT=Portugal; RO=Romania; SI=Slovenia; SK=Slovakia; FI=Finland; SE=Sweden; IS=Iceland; NO=Norway
 # unit: PC=Percentage
@@ -123,6 +123,7 @@ LU	PC	T	Y20-64	FOR	2009	b
 LU	PC	T	Y20-64	FOR	2015	b
 LU	PC	T	Y20-64	FOR	2021	b
 MT	PC	T	Y20-64	FOR	2005	b
+MT	PC	T	Y20-64	FOR	2021	b
 NL	PC	T	Y20-64	FOR	2005	b
 NL	PC	T	Y20-64	FOR	2006	b
 NL	PC	T	Y20-64	FOR	2013	b
@@ -245,6 +246,7 @@ LU	PC	T	Y20-64	NAT	2009	b
 LU	PC	T	Y20-64	NAT	2015	b
 LU	PC	T	Y20-64	NAT	2021	b
 MT	PC	T	Y20-64	NAT	2005	b
+MT	PC	T	Y20-64	NAT	2021	b
 NL	PC	T	Y20-64	NAT	2005	b
 NL	PC	T	Y20-64	NAT	2006	b
 NL	PC	T	Y20-64	NAT	2013	b
@@ -389,6 +391,7 @@ LU	PC	T	Y20-64	NEU27_2020_FOR	2009	b
 LU	PC	T	Y20-64	NEU27_2020_FOR	2015	b
 LU	PC	T	Y20-64	NEU27_2020_FOR	2021	b
 MT	PC	T	Y20-64	NEU27_2020_FOR	2005	b
+MT	PC	T	Y20-64	NEU27_2020_FOR	2021	b
 NL	PC	T	Y20-64	NEU27_2020_FOR	2005	b
 NL	PC	T	Y20-64	NEU27_2020_FOR	2006	b
 NL	PC	T	Y20-64	NEU27_2020_FOR	2013	b

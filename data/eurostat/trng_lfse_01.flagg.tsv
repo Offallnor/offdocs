@@ -1,7 +1,7 @@
 # Kilde: Eurostat, tabell trng_lfse_01
 # Tabell: Deltakelse i utdanning og opplæring siste fire uker, 25–64 og 55–64 år, etter kjønn, årlig (prosent)
 # Eurostat-tittel: Participation rate in education and training (last 4 weeks)
-# Oppdatert hos Eurostat: 2026-10-30T23:00:00+0100
+# Oppdatert hos Eurostat: 2026-12-10T23:00:00+0100
 # Spørring: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/trng_lfse_01?format=JSON&lang=EN&sinceTimePeriod=2005&geo=NO&geo=SE&geo=DK&geo=FI&geo=IS&geo=DE&geo=AT&geo=BE&geo=BG&geo=HR&geo=CY&geo=CZ&geo=EE&geo=FR&geo=EL&geo=HU&geo=IE&geo=IT&geo=LV&geo=LT&geo=LU&geo=MT&geo=NL&geo=PL&geo=PT&geo=RO&geo=SK&geo=SI&geo=ES&geo=EU27_2020&unit=PC&sex=T&sex=M&sex=F&age=Y25-64&age=Y55-64
 # geo: EU27_2020=European Union - 27 countries (from 2020); BE=Belgium; BG=Bulgaria; CZ=Czechia; DK=Denmark; DE=Germany; EE=Estonia; IE=Ireland; EL=Greece; ES=Spain; FR=France; HR=Croatia; IT=Italy; CY=Cyprus; LV=Latvia; LT=Lithuania; LU=Luxembourg; HU=Hungary; MT=Malta; NL=Netherlands; AT=Austria; PL=Poland; PT=Portugal; RO=Romania; SI=Slovenia; SK=Slovakia; FI=Finland; SE=Sweden; IS=Iceland; NO=Norway
 # unit: PC=Percentage
@@ -263,7 +263,6 @@ MT	PC	F	Y55-64	2006	bu
 MT	PC	F	Y55-64	2007	u
 MT	PC	F	Y55-64	2017	b
 MT	PC	F	Y55-64	2021	b
-MT	PC	F	Y55-64	2023	u
 NL	PC	F	Y55-64	2005	b
 NL	PC	F	Y55-64	2006	b
 NL	PC	F	Y55-64	2021	b
@@ -600,7 +599,6 @@ MT	PC	M	Y55-64	2012	u
 MT	PC	M	Y55-64	2014	u
 MT	PC	M	Y55-64	2017	b
 MT	PC	M	Y55-64	2021	b
-MT	PC	M	Y55-64	2022	u
 MT	PC	M	Y55-64	2023	u
 NL	PC	M	Y55-64	2005	b
 NL	PC	M	Y55-64	2006	b
