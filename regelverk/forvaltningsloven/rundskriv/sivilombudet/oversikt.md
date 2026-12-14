@@ -1,6 +1,6 @@
 # Sivilombudets uttalelser om forvaltningsloven
 
-863 uttalelser fra 2010 og senere der loven nevnes med paragraf, nyeste først. Kolonnen «Paragrafer» viser paragrafene i loven som nevnes i uttalelsen. Uttalelser som nevner denne loven oftere enn andre lover i basen, ligger her. Andre lover som nevnes, står i kolonnen «Også». Uttalelsene er ikke bindende, men tillegges stor vekt i forvaltningen.
+862 uttalelser fra 2010 og senere der loven nevnes med paragraf, nyeste først. Kolonnen «Paragrafer» viser paragrafene i loven som nevnes i uttalelsen. Uttalelser som nevner denne loven oftere enn andre lover i basen, ligger her. Andre lover som nevnes, står i kolonnen «Også». Uttalelsene er ikke bindende, men tillegges stor vekt i forvaltningen.
 
 Søk i tabellen etter paragraf eller stikkord i tittelen, og åpne filen før du bruker uttalelsen.
 
@@ -125,7 +125,6 @@ Søk i tabellen etter paragraf eller stikkord i tittelen, og åpne filen før du
 | 2024-12-20 | 2024/1117 | Mangelfull vurdering etter naturmangfoldloven – reguleringsplan for hytteutbygging på Kjelhovda | § 24, § 25, § 33, § 34, § 41 |  | `mangelfull-vurdering-etter-naturmangfoldloven-reguleringsplan-for-hytteutbygging-pa-kjelhovda.md` |
 | 2024-12-18 | 2024/2034 | Nav Klageinstans’ behandlingstid i saker om uføretrygd – sammenlegging av trygdetid | § 11a | Folketrygdloven | `nav-klageinstans-behandlingstid-i-saker-om-uforetrygd-sammenlegging-av-trygdetid.md` |
 | 2024-12-16 | 2024/2366 | Lang saksbehandlingstid i sak om uføretrygd – sammenlegging av trygdetid – berostillelse | § 11a | Folketrygdloven | `lang-saksbehandlingstid-i-sak-om-uforetrygd-sammenlegging-av-trygdetid-berostillelse.md` |
-| 2024-12-13 | 2024/5313 | Helsedirektoratets tidsbruk ved behandling av søknader om autorisasjon | § 11a, § 17 |  | `helsedirektoratets-tidsbruk-ved-behandling-av-soknader-om-autorisasjon.md` |
 | 2024-12-13 | 2024/4613 | Nav kontaktsenters behandling av krav om partsinnsyn | § 11a, § 18, § 36 | Offentleglova | `nav-kontaktsenters-behandling-av-krav-om-partsinnsyn.md` |
 | 2024-12-05 | 2024/3486 | Fellingstillatelser – beslutningsgrunnlag og ansvar for sakens opplysning | § 11, § 17, § 24, § 25, § 33 |  | `fellingstillatelser-beslutningsgrunnlag-og-ansvar-for-sakens-opplysning.md` |
 | 2024-12-05 | 2024/2886 | Skjønnsfastsettelse av inntekt når bidragspliktig er under utdanning – nye omstendigheter og klageinstansens prøving | § 2, § 11, § 34 |  | `skjonnsfastsettelse-av-inntekt-nar-bidragspliktig-er-under-utdanning-nye-omstendigheter-og-klageinstansens-proving.md` |
