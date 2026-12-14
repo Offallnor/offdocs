@@ -4525,15 +4525,17 @@ aar	hendelse	kap	post	kapnavn	postnavn	departement	fra_kap	fra_post	fra_kapnavn	
 2027	borte	490	75	Utlendingsdirektoratet	Reiseutgifter for flyktninger fra utlandet	Justis- og beredskapsdepartementet							
 2027	borte	553	64	Regional- og distriktsutvikling	Pilot nærtjenestesentre	Kommunal- og distriktsdepartementet							
 2027	borte	553	67	Regional- og distriktsutvikling	Utviklingstiltak i Andøy kommune	Kommunal- og distriktsdepartementet							
-2027	borte	553	69	Regional- og distriktsutvikling	Mobilisering til forskningsbasert innovasjon	Kommunal- og distriktsdepartementet							
+2027	nytt_postnavn	553	69	Regional- og distriktsutvikling	Forskningsbasert innovasjon i regionene		553	69	Regional- og distriktsutvikling	Mobilisering til forskningsbasert innovasjon	Kommunal- og distriktsdepartementet		
 2027	borte	560	21	Tariffavtalte avsetningar mv.	Særskilde driftsutgifter								
 2027	borte	560	70	Tariffavtalte avsetningar mv.	Kompetanseutvikling mv.								
 2027	borte	560	71	Tariffavtalte avsetningar mv.	Opplæring og utvikling av tillitsvalde								
 2027	ny	573	60	Kommunestruktur	Virkemidler for frivillige kommunesammenslåinger	Kommunal- og distriktsdepartementet							
 2027	nytt_kapittelnavn	577	01	Partistøtte	Driftsutgifter	Kommunal- og distriktsdepartementet	577	01	Tilskudd til de politiske partier	Driftsutgifter	Kommunal- og distriktsdepartementet		
+2027	ny	581	61	Bolig- og bomiljøtiltak	Tilskudd til etablering og tilpasning i distriktskommuner								
+2027	flyttet	581	61	Bolig- og bomiljøtiltak	Tilskudd til etablering og tilpasning i distriktskommuner		581	72	Bolig- og bomiljøtiltak	Etablering og tilpasning i distriktskommuner	Kommunal- og distriktsdepartementet	mulig	
 2027	borte	581	62	Bolig- og bomiljøtiltak	(Ny) Forsøk med tilskudd til komunale kjøp av borettslagsleiligheter								
 2027	borte	581	72	Bolig- og bomiljøtiltak	Etablering og tilpasning i distriktskommuner	Kommunal- og distriktsdepartementet							
-2027	borte	581	76	Bolig- og bomiljøtiltak	Utleieboliger	Kommunal- og distriktsdepartementet							
+2027	nytt_postnavn	581	76	Bolig- og bomiljøtiltak	Tilskudd til utleieboliger i kommunene		581	76	Bolig- og bomiljøtiltak	Utleieboliger	Kommunal- og distriktsdepartementet		
 2027	borte	581	79	Bolig- og bomiljøtiltak	Heis og tilstandsvurdering	Kommunal- og distriktsdepartementet							
 2027	borte	587	01	Direktoratet for byggkvalitet	Driftsutgifter	Kommunal- og distriktsdepartementet							
 2027	borte	587	22	Direktoratet for byggkvalitet	Kunnskapsutvikling og informasjonsformidling	Kommunal- og distriktsdepartementet							
@@ -4592,12 +4594,14 @@ aar	hendelse	kap	post	kapnavn	postnavn	departement	fra_kap	fra_post	fra_kapnavn	
 2027	borte	1142	82	Landbruksdirektoratet	Tilleggsareal for vinterbeite for Fosen reinbeitedistrikt	Landbruks- og matdepartementet							
 2027	ny	1142	84	Landbruksdirektoratet	Tilskudd til mentorordningen for veterinærer	Landbruks- og matdepartementet							
 2027	borte	1149	53	Verdiskapings- og utviklingstiltak i landbruket	(Ny) Utvikling av metodikk for flerbruk i skogbruksplanleggingen,bevilges med								
+2027	ny	1149	75	Verdiskapings- og utviklingstiltak i landbruket	Utvikling av kunnskap og erfaring med fleralderskogbruk								
 2027	nytt_kapittelnavn	1152	70	Innovasjon Norge	Bionova - tilskudd til bioøkonomi og klimatiltak i jordbruket	Landbruks- og matdepartementet	1152	70	Bionova	Tilskudd til bioøkonomi og klimatiltak i jordbruket	Landbruks- og matdepartementet		
 2027	ny	1152	81	Innovasjon Norge	Tilskudd til næringsmiddelbedrifter i Troms og Finnmark	Landbruks- og matdepartementet							
 2027	borte	1320	64	Statens vegvesen	Utbedring på fylkesveier for tømmertransport	Samferdselsdepartementet							
 2027	borte	1320	66	Statens vegvesen	Tilskudd til tryggere skoleveier og nærmiljøer	Samferdselsdepartementet							
 2027	ny	1330	72	Særskilte transporttiltak	Pilotprosjekt for samordning av offentlig betalt transport	Samferdselsdepartementet							
 2027	borte	1352	77	Jernbanedirektoratet	Kompensasjon til godstogselskaper etter uforutsette hendelser	Samferdselsdepartementet							
+2027	ny	1372	70	Tilskudd til omstilling	Tilskudd								
 2027	nytt_postnavn	1410	23	Kunnskap om klima og miljø	Mareano-programmet	Klima- og miljødepartementet	1410	23	Kunnskap om klima og miljø	MAREANO	Klima- og miljødepartementet		
 2027	borte	1410	70	Kunnskap om klima og miljø	Nasjonale oppgaver ved miljøinstituttene	Klima- og miljødepartementet							
 2027	borte	1420	54	Miljødirektoratet	CO2-kompensasjonsordning for industrien - klima og  energieffektiviseringstiltak	Klima- og miljødepartementet							
@@ -4609,7 +4613,7 @@ aar	hendelse	kap	post	kapnavn	postnavn	departement	fra_kap	fra_post	fra_kapnavn	
 2027	nytt_postnavn	1540	22	Digitaliseringsdirektoratet	Tredjepartskostnader nasjonale fellesløsninger	Digitaliserings- og forvaltningsdepartementet	1540	22	Digitaliseringsdirektoratet	Bruk av nasjonale fellesløsninger	Digitaliserings- og forvaltningsdepartementet		
 2027	nytt_postnavn	1540	29	Digitaliseringsdirektoratet	Brukerutløste kostnader Altinn	Digitaliserings- og forvaltningsdepartementet	1540	29	Digitaliseringsdirektoratet	Tjenesteeierfinansiert drift av Altinn	Digitaliserings- og forvaltningsdepartementet		
 2027	nytt_kapittelnavn	1541	22	Digitaliserings- og ekompolitikk	Utvikling, gjennomføring og samordning av digitaliserings- og ekompolitikken	Digitaliserings- og forvaltningsdepartementet	1541	22	IT- og ekompolitikk	Utvikling, gjennomføring og samordning av IT- og ekompolitikken	Digitaliserings- og forvaltningsdepartementet		
-2027	borte	1541	60	IT- og ekompolitikk	Bredbåndsutbygging	Digitaliserings- og forvaltningsdepartementet							
+2027	nytt_postnavn	1541	60	Digitaliserings- og ekompolitikk	Bredbånd i distriktene		1541	60	IT- og ekompolitikk	Bredbåndsutbygging	Digitaliserings- og forvaltningsdepartementet		
 2027	ny	1541	61	Digitaliserings- og ekompolitikk	Forebygging og håndtering av digitale hendelser	Digitaliserings- og forvaltningsdepartementet							
 2027	ny	1545	01	Datatilsynet	Driftsutgifter	Digitaliserings- og forvaltningsdepartementet							
 2027	flyttet	1545	01	Datatilsynet	Driftsutgifter	Digitaliserings- og forvaltningsdepartementet	1550	01	Datatilsynet	Driftsutgifter	Digitaliserings- og forvaltningsdepartementet	sikker	
@@ -4619,6 +4623,7 @@ aar	hendelse	kap	post	kapnavn	postnavn	departement	fra_kap	fra_post	fra_kapnavn	
 2027	borte	1551	01	Personvernnemnda	Driftsutgifter	Digitaliserings- og forvaltningsdepartementet							
 2027	ny	1600	50	Finansdepartementet	Forskningssenter	Finansdepartementet							
 2027	borte	1700	43	Forsvarsdepartementet	Til disposisjon for Forsvarsdepartementet	Forsvarsdepartementet							
+2027	ny	1800	73	Energidepartementet	Tilskudd til organisasjoner								
 2027	borte	1820	61	Norges vassdrags- og energidirektorat	Tilskudd til krise- og hastetiltak i forbindelse med flom- og skredhendelser	Energidepartementet							
 2027	borte	1820	76	Norges vassdrags- og energidirektorat	Strømstønad for nærvarme	Energidepartementet							
 2027	borte	1825	60	Energieffektivisering og -omlegging	Tilskudd til energitiltak i kommunale bygg	Energidepartementet							
@@ -4657,6 +4662,7 @@ aar	hendelse	kap	post	kapnavn	postnavn	departement	fra_kap	fra_post	fra_kapnavn	
 2027	nytt_postnavn	3907	03	Norsk nukleær dekommisjonering	Leieinntekter for tomt i Halden	Nærings- og fiskeridepartementet	3907	03	Norsk nukleær dekommisjonering	(Ny) Leieinntekter for tomt i Halden,bevilges med			
 2027	borte	3917	13	Fiskeridirektoratet	Inntekter fra salg av oppdrettstillatelser	Nærings- og fiskeridepartementet							
 2027	borte	3950	50	Forvaltning av statlig eierskap	Tilbakeføring av tapsavsetning for lån til Norwegian Air Shuttle ASA	Nærings- og fiskeridepartementet							
+2027	ny	3950	52	Forvaltning av statlig eierskap	Fonds- og matchinginvesteringer i Nord-Norge								
 2027	borte	3950	90	Forvaltning av statlig eierskap	Avdrag på lån	Nærings- og fiskeridepartementet							
 2027	ny	3950	95	Forvaltning av statlig eierskap	Tilbakeføring av kapitalinnskudd	Nærings- og fiskeridepartementet							
 2027	borte	3955	96	Equinor ASA	Salg av aksjer	Nærings- og fiskeridepartementet							
@@ -4664,7 +4670,7 @@ aar	hendelse	kap	post	kapnavn	postnavn	departement	fra_kap	fra_post	fra_kapnavn	
 2027	borte	4313	02	Luftfartstilsynet	Refusjon av diverse utgifter	Samferdselsdepartementet							
 2027	borte	4420	41	Miljødirektoratet	Salg av eiendom i verneområder, herunder makeskifte eiendommer og innløsning av festetomter	Klima- og miljødepartementet							
 2027	nytt_postnavn	4424	50	Statens villreinfond	Overføring fra Statens villreinfond	Klima- og miljødepartementet	4424	50	Statens villreinfond	(Ny) Overføring fra Statens villreinfond,bevilges med			
-2027	borte	4428	51	Enova SF	Tilbakeføring av bevilgninger til midlertidig energitilskuddsordning til næringslivet ifm. høye strømpriser	Klima- og miljødepartementet							
+2027	nytt_postnavn	4428	51	Enova	Tilbakeføring av ubenyttet bevilgning til strømstøtteordning for næringslivet		4428	51	Enova SF	Tilbakeføring av bevilgninger til midlertidig energitilskuddsordning til næringslivet ifm. høye strømpriser	Klima- og miljødepartementet		
 2027	borte	4520	02	Statsforvalterne	Diverse inntekter	Digitaliserings- og forvaltningsdepartementet							
 2027	borte	4531	01	Eiendommer til kongelige formål	Ymse inntekter	Digitaliserings- og forvaltningsdepartementet							
 2027	nytt_postnavn	4540	05	Digitaliseringsdirektoratet	Tredjepartsinntekter nasjonale fellesløsninger	Digitaliserings- og forvaltningsdepartementet	4540	05	Digitaliseringsdirektoratet	Bruk av nasjonale fellesløsninger	Digitaliserings- og forvaltningsdepartementet		
@@ -4685,6 +4691,7 @@ aar	hendelse	kap	post	kapnavn	postnavn	departement	fra_kap	fra_post	fra_kapnavn	
 2027	borte	5310	04	Statens lånekasse for utdanning	Refusjon av ODA-godkjente utgifter	Kunnskapsdepartementet							
 2027	nytt_kapittelnavn	5312	01	Husbanken - Bolig- og bygningsdirektoratet	Gebyr utlån m.m.	Kommunal- og distriktsdepartementet	5312	01	Husbanken	Gebyr utlån m.m.	Kommunal- og distriktsdepartementet		
 2027	ny	5312	03	Husbanken - Bolig- og bygningsdirektoratet	Gebyr sentral godkjenning	Kommunal- og distriktsdepartementet							
+2027	ny	5325	51	Innovasjon Norge	Tilbakeføring fra Grønn plattform								
 2027	borte	5325	52	Innovasjon Norge	Tilbakeføring av tapsavsetning til låneordning for lav- og nullutslippsskip	Nærings- og fiskeridepartementet							
 2027	borte	5325	53	Innovasjon Norge	Tilbakeføring av ubrukte tiltaksmidler	Nærings- og fiskeridepartementet							
 2027	borte	5325	54	Innovasjon Norge	Tilbakeføring av tapsavsetning til Grønn industrifinansiering	Nærings- og fiskeridepartementet							
