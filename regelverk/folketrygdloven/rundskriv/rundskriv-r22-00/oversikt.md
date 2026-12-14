@@ -1,6 +1,6 @@
 # Rundskriv til ftrl kap 22 – Utbetaling
 
-Rundskriv til Folketrygdloven. Lagt inn 2026-11-04 fra `original/folketrygdloven-rundskriv-r22-00.html`. Dette er ikke lov- eller forskriftstekst.
+Rundskriv til Folketrygdloven. Lagt inn 2026-12-14 fra `original/folketrygdloven-rundskriv-r22-00.html`. Dette er ikke lov- eller forskriftstekst.
 
 ## Innhold
 

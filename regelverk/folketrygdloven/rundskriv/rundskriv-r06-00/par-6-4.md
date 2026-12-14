@@ -2,7 +2,7 @@
 rundskriv: "Rundskriv til ftrl kap 6: Grunnstønad og hjelpestønad"
 lov: "Folketrygdloven"
 kilde: "original/folketrygdloven-rundskriv-r06-00.html"
-lagt_inn: "2026-11-04"
+lagt_inn: "2026-12-14"
 paragraf: "§ 6-4"
 gjelder: "lov"
 ---
@@ -15,7 +15,7 @@ gjelder: "lov"
 
 Utarbeidet av Rikstrygdeverket Uførhetskontoret 01.05.97.
 
-Sist endret 15.10.2024, se avsnitt merket 10/24
+Sist endret 11.12.2026, se § 6-4 tredje ledd og avsnittet «Hjelpebehovets størrelse – svare til satsen»
 
 #### Kort om saksbehandling ved krav om hjelpestønad
 
@@ -228,7 +228,9 @@ Medlemmets behov for *tilsyn og pleie* blir ofte dekket ved innsats fra andre ut
 
 ##### Hjelpebehovets størrelse – svare til satsen
 
-*Tilsyns- og pleie*behovet må være så omfattende at det gir grunnlag for et vederlag som minst svarer til hjelpestønadssatsen. Dette svarer omtrent til hva det på årsbasis koster å betale for 2 - 2 1/2 timer hjelp pr. uke. I praksis gjøres det fradrag for .rimelig familiehjelp. før grunnlaget fastsettes.
+\[Endret 12/26\]
+
+Tilsyns- og pleiebehovet må være så omfattende at det gir grunnlag for et vederlag som minst svarer til hjelpestønadssatse*n. I* praksis gjøres det fradrag for rimelig familiehjelp før grunnlaget fastsettes.
 
 ##### Fradrag for vederlagsfri hjelp fra familiemedlemmer
 

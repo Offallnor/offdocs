@@ -1,6 +1,6 @@
 # Rundskriv til ftrl kap 6: Grunnstønad og hjelpestønad
 
-Rundskriv til Folketrygdloven. Lagt inn 2026-11-04 fra `original/folketrygdloven-rundskriv-r06-00.html`. Dette er ikke lov- eller forskriftstekst.
+Rundskriv til Folketrygdloven. Lagt inn 2026-12-14 fra `original/folketrygdloven-rundskriv-r06-00.html`. Dette er ikke lov- eller forskriftstekst.
 
 ## Innhold
 

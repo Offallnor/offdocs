@@ -2,7 +2,7 @@
 rundskriv: "Rundskriv til ftrl kap 6: Grunnstønad og hjelpestønad"
 lov: "Folketrygdloven"
 kilde: "original/folketrygdloven-rundskriv-r06-00.html"
-lagt_inn: "2026-11-04"
+lagt_inn: "2026-12-14"
 paragraf: "§ 6-8"
 gjelder: "lov"
 ---

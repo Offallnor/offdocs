@@ -2,7 +2,7 @@
 rundskriv: "Rundskriv til ftrl kap 22 – Utbetaling"
 lov: "Folketrygdloven"
 kilde: "original/folketrygdloven-rundskriv-r22-00.html"
-lagt_inn: "2026-11-04"
+lagt_inn: "2026-12-14"
 ---
 
 # Rundskriv til ftrl kap 22 – Utbetaling
@@ -13,16 +13,12 @@ Myndighet: NAV – Arbeids- og velferdsetaten
 Dato: 1997-05-01  
 Doknr/publisert: R22-00  
 Sammendrag: Rundskriv til ftrl kap 22: Utbetaling Henvisninger: Folketrygdloven (1997) kap 22  
-Sist endret: 2026-10-12  
+Sist endret: 2026-12-09  
 Henvisninger i teksten: Folketrygdloven (1997) §22-1 , §22-1a , §22-2 , §22-2a , §22-3 , §22-3a , §22-3b , §22-4 , §22-5 , §22-6 , §22-7 , §22-8 , §22-9 , §22-10 , §22-11 , §22-12 , §22-13 , §22-14 , §22-15 , §22-15a , §22-16 , §22-17 , §22-17a , §22-17b  
 
  
 
-Sist endret 12.10.2026, se avsnitt markert 10/26 under:  
-- § 22-15 første ledd første punktum  
-- § 22-15 fjerde ledd generell del og fjerde punktum  
-- § 22-15 sjette ledd  
-- § 22-17a «Hvordan skal bestemmelsen forstås»
+Sist endret 09.12.2026, se § 22-14 Foreldelse
 
 ## Generell del
 

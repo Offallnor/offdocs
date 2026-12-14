@@ -2,7 +2,7 @@
 rundskriv: "Rundskriv til ftrl kap 6: Grunnstønad og hjelpestønad"
 lov: "Folketrygdloven"
 kilde: "original/folketrygdloven-rundskriv-r06-00.html"
-lagt_inn: "2026-11-04"
+lagt_inn: "2026-12-14"
 ---
 
 # Rundskriv til ftrl kap 6: Grunnstønad og hjelpestønad
@@ -13,13 +13,13 @@ Myndighet: NAV – Arbeids- og velferdsetaten
 Dato: 1997-05-01  
 Doknr/publisert: R06-00  
 Sammendrag: Rundskriv til ftrl kap 6: Grunnstønad og hjelpestønad Henvisninger: Folketrygdloven (1997) kap 6 , §6-1 , §6-2 , §6-3 , §6-4 , §6-5 , §6-6 , §6-7 , §6-8 , §6-9  
-Sist endret: 2026-07-01  
+Sist endret: 2026-12-11  
 Sist oppdatert: 2026-07-27  
 Henvisninger i teksten: Vedtak om folketrygdytelser, 2000 (1999) \| Vedtak om folketrygdytelser, 2001 (2000) \| Vedtak om ytelser etter folketrygdloven, 2002 (2001)  
 
  
 
-Sist endret 01.07.2026, se § 6-3 første ledd bokstav f – Fordyret kosthold: Cøliaki og avsnitt merket 7/26
+Sist endret 11.12.2026, se § 6-4 tredje ledd og avsnittet «Hjelpebehovets størrelse – svare til satsen»
 
 ## Generell del
 
