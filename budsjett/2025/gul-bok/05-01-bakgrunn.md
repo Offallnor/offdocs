@@ -1,0 +1,9 @@
+<!-- Kilde: prp202420250001gulddddocx.docx. Generert av verktoy/budsjett.py, skal ikke redigeres for hånd. -->
+
+# Bakgrunn
+
+*Del av: Budsjettkonsekvenser 2026–2028*
+
+Oversikten over budsjettkonsekvenser for perioden 2026–2028 skal synliggjøre konsekvensene for kommende års budsjetter av regjeringens forslag til statsbudsjett for 2025. Sammen med forventet utvikling i skatte- og avgiftsinntektene og overføringer fra Statens pensjonsfond utland (SPU) gir dette informasjon om handlingsrommet i budsjettpolitikken de nærmeste årene. Oversikten kan imidlertid ikke anses som et forventningsrett anslag på utgiftsveksten i budsjettene. Utover konsekvensene som følger direkte av regjeringens budsjettforslag er det en rekke planer og forventninger om utgiftsvekst som vil kunne kreve betydelige bevilgningsøkninger i fremtidige budsjetter. Dette gjelder blant annet vekst i tråd med demografiske behov i helseforetak og kommuner og oppfølging av langtidsplan for forsvarssektoren og Nasjonal transportplan. Denne type mer løselige forventninger og planer fremgår ikke av tabell 5.1 og 5.2, men er omtalt i avsnitt 5.4.
+
+Det er viktig at det er fleksibilitet på statsbudsjettet til å omprioritere når uforutsette behov oppstår og for å kunne finansiere ny politikk. Utgiftene i statsbudsjettet er i stor grad bundet opp av rettighetsbaserte ordninger og driftsutgifter som det er krevende å redusere betydelig fra ett år til det neste. Flerårige satsinger begrenser fleksibiliteten ytterligere. Prioriteringer i statsbudsjettet må gjøres åpent og reelt, slik at det er tydelig hvilke forpliktelser og hvilken risiko staten påtar seg. Ordninger som tilslører reelle kostnader eller unndrar utgifter fra prioritering, som å skyve utgifter til senere budsjettår eller å budsjettere ordinære utgifter som lånetransaksjoner, vil gjøre finanspolitikken mindre forståelig og forutsigbar. Budsjettering for bærekraftige statsfinanser er nærmere omtalt i boks 5.1.

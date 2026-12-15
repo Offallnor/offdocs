@@ -1,0 +1,74 @@
+name: Hent budsjettdokumenter fra regjeringen.no
+
+# Henter Word-filene for Prop. 1 S (departementene i budsjett.json), Gul bok og Nasjonalbudsjettet
+# når de mangler for siste budsjettår, og legger dem inn med budsjett_innboks.py. Word-filene lagres
+# aldri i repoet. Hver dag i oktober (budsjettet legges fram), ellers hver mandag.
+on:
+  schedule:
+    - cron: "40 6 * 10 *"
+    - cron: "40 6 * 1-9,11,12 1"
+  workflow_dispatch:
+    inputs:
+      aar:
+        description: "Budsjettår (tomt = siste)"
+        default: ""
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: budsjett-innboks
+  cancel-in-progress: false
+
+jobs:
+  hent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Hent Word-filer
+        env:
+          AAR: ${{ inputs.aar }}
+        run: |
+          if [ -n "$AAR" ]; then python3 verktoy/budsjett_hent.py --aar "$AAR"; else python3 verktoy/budsjett_hent.py; fi
+
+      - name: Legg inn
+        run: |
+          [ -s budsjett-hentet.txt ] || exit 0
+          pip install -q python-docx==1.1.2 openpyxl==3.1.5
+          python3 verktoy/budsjett_innboks.py
+          python3 verktoy/poststruktur.py
+          # Filer som ikke ble lagt inn, skal ikke lagres i repoet: feilen står i loggen.
+          while read -r f; do
+            [ -f "budsjett/innboks/$f.FEIL.txt" ] && { echo "Ikke lagt inn: $f"; cat "budsjett/innboks/$f.FEIL.txt"; }
+            rm -f "budsjett/innboks/$f" "budsjett/innboks/$f.FEIL.txt"
+          done < budsjett-hentet.txt
+
+      - name: Lagre
+        run: |
+          rm -f budsjett-hentet.txt
+          [ -f budsjett-rapport.txt ] || exit 0
+          mv budsjett-rapport.txt "$RUNNER_TEMP/melding.txt"
+          git add budsjett
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -F "$RUNNER_TEMP/melding.txt"
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase --autostash origin main && git push && exit 0
+            sleep $((i * 10))
+          done
+          exit 1
+
+      - name: Varsle om feil
+        if: failure() && github.event_name == 'schedule'
+        uses: ./.github/actions/driftsvarsel
+        with:
+          tittel: "Henting av budsjettdokumenter: feil"
+          tekst: "den automatiske hentingen av budsjettdokumenter fra regjeringen.no feilet. Se kjøringen, eller be Claude se på det."

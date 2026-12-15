@@ -1,0 +1,19 @@
+<!-- Kilde: stm202520260001000ddddocx.docx. Generert av verktoy/budsjett.py, skal ikke redigeres for hånd. -->
+
+# Risikobildet
+
+*Del av: De økonomiske utsiktene*
+
+Anslagene i denne meldingen tegner et bilde av at norsk økonomi går godt. Aktiviteten vokser raskere enn i foregående år, og arbeidsledigheten holder seg stabilt lav. Prisveksten anslås å avta gradvis, og reallønnen ventes å øke både i år og de to neste årene.
+
+Bakteppet for anslagene er en urolig verden. Det anslås moderat vekst blant Norges handelspartnere, samtidig som prisveksten kommer ned og ledigheten holder seg nokså stabil. Geopolitiske spenninger og stor usikkerhet om utviklingen av betingelsene for internasjonal handel bidrar til at det er betydelig risiko for en utvikling som er svakere enn lagt til grunn.
+
+En viktig forutsetning for anslagene i meldingen er at det ikke skjer nye store skift i global handelspolitikk. Det er fortsatt betydelig risiko knyttet til utviklingen i internasjonale handelsbetingelser, selv om usikkerheten rundt handelspolitikken har avtatt siden før sommeren og det nå virker mindre sannsynlig å få en eskalert handelskonflikt hvor mange land innfører høye tollsatser mot hverandre. Det internasjonale pengefondet (IMF) fremholder at fortsatt handelspolitisk usikkerhet utgjør en nedsiderisiko for verdensøkonomien. Det kan også påvirke økonomien her hjemme, enten som følge av redusert global vekst eller fordi usikkerheten i seg selv kan føre til utsettelse av konsum- og investeringsbeslutninger og uro i finansmarkedene.
+
+Utover handelskonflikter, utgjør mer generell uro og militære konflikter i flere områder også en risiko. Ytterligere eskalering av konflikter vil ikke bare ha menneskelige kostnader, men kan også ha betydelige økonomiske konsekvenser gjennom nye kostnadssjokk, høyere prisvekst og lavere økonomisk vekst. I motsatt fall, dersom pågående konflikter demper seg, vil det kunne styrke optimismen blant husholdninger og bedrifter, og løfte aktiviteten mer enn lagt til grunn.
+
+En mer spent geopolitisk situasjon kan på kort sikt også vise seg å løfte veksten i norsk og europeisk økonomi mer enn lagt til grunn. Blant annet som følge av nye NATO-målsettinger planlegger europeiske land å øke forsvarsutgiftene kraftig. Det kan gi større positive økonomiske ringvirkninger enn lagt til grunn i anslagene, også for Norge.
+
+Anslagene forutsetter at utgiftsøkninger knyttet til blant annet forsvar og grønn omstilling ikke vil skape problemer med statsgjelden, som allerede er høy i mange land. Dersom det oppstår mistillit til landenes evne til å betjene sin statsgjeld vil det kunne føre til høyere renter, lavere økonomisk vekst og behov for innstramminger i offentlige budsjetter, jf. boks 2.3.
+
+Lønnsveksten i Norge og hvordan den vil påvirke konsumprisveksten fremover er en annen viktig forutsetning for anslagene. Prisveksten anslås å avta videre mot inflasjonsmålet på 2 pst. de neste årene. Det forutsetter at lønnsveksten kommer ned. Skulle den bli høyere enn anslått, vil det på kort sikt trolig bidra til å løfte husholdningenes etterspørsel. På den annen side vil høyere lønnsvekst, eller sterkere gjennomslag fra lønnsveksten til prisveksten enn lagt til grunn, kunne føre til at den videre normaliseringen av prisveksten tar lengre tid. Dersom prisveksten tiltar igjen, eller ikke kommer videre ned, kan renten måtte holdes oppe lenger. Det kan i så fall svekke vekstutsiktene, særlig for byggenæringen, men også husholdningenes forbruk, og veksten i både BNP og sysselsettingen kan bli svakere enn det som nå er anslått. Motsatt kan sterkere produktivitetsvekst enn lagt til grunn gjøre at lønns- og kostnadsvekst i mindre grad enn ventet påvirker prisveksten. Det vil i så fall legge grunnlaget for sterkere reallønnsutvikling og raskere rentenedgang enn ellers.

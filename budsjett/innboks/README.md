@@ -2,6 +2,8 @@
 
 Legg budsjettdokumenter her, så legges de inn i `budsjett/` automatisk i løpet av et par minutter.
 
+Prop. 1 S (for departementene i `budsjett.json`), Gul bok og Nasjonalbudsjettet hentes automatisk fra regjeringen.no når de mangler for siste budsjettår (jobben `budsjett-hent.yml`, hver dag i oktober og ellers hver mandag). Dem trenger du bare laste opp her når det kommer en ny versjon, eller for år før 2025. Tillegg til Prop. 1 S, datagrunnlaget og statsregnskapet lastes fortsatt opp her.
+
 ## Slik gjør du
 
 1. Last ned dokumentet fra regjeringen.no (Word for proposisjoner, Excel for datagrunnlaget).
