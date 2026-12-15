@@ -27,4 +27,4 @@ Denne forskrift kommer ikke til anvendelse på
 
 **Endringshistorikk:**
 
-- Endret ved forskrifter 17 des 1999 nr. 1352 (i kraft 1 jan 2000), 19 des 2003 nr. 1599 (i kraft 1 jan 2004), 28 jan 2005 nr. 51 (i kraft 1 feb 2005), 12 feb 2010 nr. 159 (i kraft 1 jan 2011), 2 des 2011 nr. 1148 , 6 juni 2025 nr. 941 (i kraft 1 jan 2026).
+- Endret ved forskrifter 17 des 1999 nr. 1352 (i kraft 1 jan 2000), 19 des 2003 nr. 1599 (i kraft 1 jan 2004), 28 jan 2005 nr. 51 (i kraft 1 feb 2005), 12 feb 2010 nr. 159 (i kraft 1 jan 2011), 2 des 2011 nr. 1148 , 6 juni 2025 nr. 941 (i kraft 1 jan 2026). Endres ved forskrift 11 des 2026 nr. 2732 (i kraft 1 jan 2027).

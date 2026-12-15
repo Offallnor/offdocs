@@ -13,3 +13,9 @@ Søkarar som har utanlandsk vidaregåande opplæring frå land utanfor Norden, s
 **3. ledd**
 
 Søkarar som har utanlandsk vidaregåande opplæring frå land utanfor Norden og som ikkje oppfyller krava i andre ledd, er kvalifisert når dei kan dokumentere å ha bestått fag i samsvar med § 2-2 andre ledd .
+
+---
+
+**Endringshistorikk:**
+
+- Vert endra ved forskrift 7 des 2026 nr. 2752 (i kraft 1 jan 2027).

@@ -9,3 +9,9 @@ Søkarar med utanlandsk vidaregåande opplæring skal rangerast på grunnlag av 
 **2. ledd**
 
 For søkarar med utanlandsk vidaregåande opplæring som kvalifiserer for opptak etter § 2-3 tredje ledd skal tilleggspoeng for fag som nemnd i § 5-7 som er avlagt i norsk vidaregåande opplæring, reknast inn i karakterpoengsummen etter ei gjennomsnittsutrekning som om søkaren hadde 25 karakterar frå det utanlandske vitnemålet.
+
+---
+
+**Endringshistorikk:**
+
+- Vert endra ved forskrift 7 des 2026 nr. 2752 (i kraft 1 jan 2027).

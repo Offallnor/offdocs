@@ -21,5 +21,4 @@ For militærpersonell som tilhører medlemsstat i NATO, herunder militærpersone
 
 **Endringshistorikk:**
 
-- Endret ved forskrift 27 feb 2023 nr. 258 .
-- Endres ved forskrift 10 des 2026 nr. 2729 (i kraft 1 jan 2027).
+- Endret ved forskrift 27 feb 2023 nr. 258 . Endres ved forskrift 10 des 2026 nr. 2729 (i kraft 1 jan 2027).
