@@ -1,11 +1,11 @@
 ---
 name: "felles-dokumenter"
-description: "Offentlige dokumenter om utdanning, arbeid og velferd: NOU-er, stortingsmeldinger, lovproposisjoner, strategier, handlingsplaner og tildelingsbrev til etatene (Nav, IMDi, Arbeidstilsynet, Lånekassen, HK-dir, universiteter og høyskoler). Bruk ved spørsmål om hva et dokument sier, foreslår eller pålegger, også når det omtales med kortnavn (integreringsmeldingen, arbeidsmarkedsmeldingen, perspektivmeldingen, pensjonsmeldingen) eller etter utvalget (hva foreslo Lavlønnsutvalget), f.eks. «hovedbudskapet i …-meldingen», «hva står i tildelingsbrevet til Nav», «forarbeidene til lovendringen». Ikke for gjeldende lovtekst (felles-regelverk) eller bevilgninger i Prop. 1 S (felles-budsjett). Last den før nettsøk, og svar ikke fra hukommelsen."
+description: "Offentlige dokumenter om utdanning, arbeid og velferd: NOU-er, stortingsmeldinger, lovproposisjoner, strategier, handlingsplaner og tildelingsbrev til etatene (Nav, IMDi, Arbeidstilsynet, Lånekassen, HK-dir, universiteter og høyskoler). Bruk ved spørsmål om hva et dokument sier, foreslår eller pålegger, også når det omtales med kortnavn (integreringsmeldingen, arbeidsmarkedsmeldingen, pensjonsmeldingen, fullføringsmeldingen, profesjonsmeldingen, fagskolemeldingen) eller etter utvalget (hva foreslo Lavlønnsutvalget eller Fellesskoleutvalget), f.eks. «hovedbudskapet i …-meldingen», «hva står i tildelingsbrevet til Nav», «forarbeidene til lovendringen». Ikke for gjeldende lovtekst (felles-regelverk) eller bevilgninger i Prop. 1 S (felles-budsjett). Last den før nettsøk, og svar ikke fra hukommelsen."
 ---
 
 # Dokumenter om utdanning, arbeid og velferd
 
-**Versjon 2026-11-14.** Hent også `https://raw.githubusercontent.com/Offallnor/offdocs/main/SKILLVERSJONER.md`. Står det en nyere versjon for denne skillen der, avslutt svaret med en skillelinje og denne linjen, etter eventuelle kilder: «**Ny versjon:** Det finnes nyere versjoner av de felles skillene. Si "oppdater skillene" for å få dem.» Si det bare én gang i samtalen. Står det et driftsvarsel der for et område svaret bygger på, si kort aller først i svaret, før selve svaret, at det nyeste fra kilden kan mangle. Feiler hentingen, la det være.
+**Versjon 2026-12-15.** Hent også `https://raw.githubusercontent.com/Offallnor/offdocs/main/SKILLVERSJONER.md`. Står det en nyere versjon for denne skillen der, avslutt svaret med en skillelinje og denne linjen, etter eventuelle kilder: «**Ny versjon:** Det finnes nyere versjoner av de felles skillene. Si "oppdater skillene" for å få dem.» Si det bare én gang i samtalen. Står det et driftsvarsel der for et område svaret bygger på, si kort aller først i svaret, før selve svaret, at det nyeste fra kilden kan mangle. Feiler hentingen, la det være.
 
 Dokumentene ligger ikke i denne skillen. De ligger i en felles base på GitHub og hentes ved hvert oppslag. Hva basen dekker, står i basen.
 
@@ -13,7 +13,7 @@ Dokumentene ligger ikke i denne skillen. De ligger i en felles base på GitHub o
 
 1. **Sjekk basen før nettsøk.** Søk ikke på nettet før du har sett etter dokumentet i basen, heller ikke når du kjenner dokumentet fra før.
 2. Hent `https://raw.githubusercontent.com/Offallnor/offdocsfor/main/CLAUDE.md` med `curl -sL` i kodeverktøyet, eller med hentverktøyet ditt. Følg den. Hent deretter `VEIVISER.md` fra samme sted.
-3. Finn dokumentet. Brukerne omtaler ofte dokumenter med kortnavn («integreringsmeldingen», «arbeidsmarkedsmeldingen») eller etter utvalget («Lavlønnsutvalget»), mens lista har nummeret («Meld. St. 17 (2023–2024)»). Søk derfor også på emneord i sammendraget og i `dokumenter.tsv`. Tildelingsbrev finnes på mottaker og år.
+3. Finn dokumentet. Lista har nummer, hovedtittel og kortnavn («Meld. St. 17 (2023–2024) … (integreringsmeldingen)»), og NOU-er har utvalgets navn («Lavlønnsutvalget»). Finner du ikke kortnavnet brukeren bruker, søk også på emneord i sammendraget og i `dokumenter.tsv`. Tildelingsbrev finnes på mottaker og år.
 4. Åpne hovedfila og bare delen eller delene du trenger. Svar med kildehenvisning etter reglene i CLAUDE.md, og si hvilken type dokument det er.
 5. **Nettsøk etterpå, bare for det som er nyere.** Har det skjedd noe etter dokumentet (for eksempel en ny strategi eller en senere avtale), kan du søke på nettet for å supplere. Si da tydelig hva som kommer fra dokumentet, og hva som kommer fra nettsøket.
 6. **Finnes ikke dokumentet i basen,** følg regel 5 i CLAUDE.md.

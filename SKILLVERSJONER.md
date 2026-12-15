@@ -4,11 +4,11 @@ Nyeste versjon av hver skill. Skillene sammenligner sin egen versjonslinje med d
 
 | Skill | Versjon |
 |---|---|
-| felles-intern | 2026-11-14.4 |
+| felles-intern | 2026-11-16 |
 | felles-sprak | 2026-11-12 |
-| felles-regelverk | 2026-11-14 |
-| felles-dokumenter | 2026-11-14 |
-| felles-budsjett | 2026-11-12 |
+| felles-regelverk | 2026-12-15 |
+| felles-dokumenter | 2026-12-15 |
+| felles-budsjett | 2026-12-15 |
 | felles-data | 2026-11-12 |
 | felles-analyse | 2026-11-14 |
 | felles-skillbygger | 2026-11-14.2 |
