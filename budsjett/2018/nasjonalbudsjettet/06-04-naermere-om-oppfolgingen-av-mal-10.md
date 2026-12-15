@@ -1,0 +1,29 @@
+<!-- Kilde: stm201720180001000dddrtfz.docx. Generert av verktoy/budsjett.py, skal ikke redigeres for hånd. -->
+
+# Nærmere om oppfølgingen av mål 10
+
+*Del av: Norges oppfølging av FNs bærekraftsmål*
+
+Inntektsulikheten i Norge målt ved Gini-indeksen er blant de laveste i OECD-området. Det gjelder både fordeling av inntekt opptjent i markedet og disponibel inntekt etter overføringer og skatt. Sysselsettingen er høy og arbeidsledigheten lav. En stor andel av befolkningen deltar i inntektsskapende arbeid. Norge har gode ordninger for å kompensere for tap av inntekt pga. arbeidsledighet, sykdom og uførhet. Sammen med høy sysselsetting bidrar det til å jevne ut ulikhet i inntekt. Også skattesystemet bidrar til å jevnere inntektsfordeling, ved at skattebyrden stiger med økt inntekt og formue.
+
+Tilgang på offentlig finansierte tjenester som gratis helsetjenenester og utdanning fanges ikke opp av vanlige mål på inntektsulikhet, men det bidrar i stor grad til å redusere forskjeller i muligheter og levekår.
+
+Inntektsulikheten i OECD-landene har økt noe de siste tiårene. Fallende lønnsandeler, endringer i arbeidsmarkedet og endringer i demografi og husholdningsstruktur har gitt større ulikhet i markedsinntekt i mange land, inklusive Norge. Studier, basert på noe usikre data, antyder likevel at forskjellene på individnivå trolig ikke har økt i perioden, for verden sett under ett. Det skyldes at sterk inntektsvekst i mange fattige og fremvoksende økonomier har motvirket økte forskjeller innen de enkelte landene.
+
+Inntektsfordelingen i Norge og de andre nordiske landene er blant de jevneste i Europa. Selv om inntektsulikheten, målt med Gini-koeffisienten, også i Norge har økt siden midten av 1980-tallet, har økningen vært mer moderat enn i land som Sverige, USA og Finland.
+
+OECD definerer lavinntekt som inntekt under 50 pst. av medianinntekten, mens EU setter lavinntektsgrensen ved 60 pst. Norge har ikke noen offisiell lavinntektsdefinisjon, og de internasjonale definisjonene blir brukt til å belyse tilstanden. Beregnet med utgangspunkt i 60 pst. av medianinntekten har andelen med vedvarende lavinntekt, definert som gjennomsnittsinntekt de siste tre år, vært relativt stabil på om lag 8 pst. i Norge siden slutten av 1990-årene, men med en økning gjennom det siste tiåret til drøyt 9 pst. Beregnet med utgangspunkt i 50 pst. av medianinntekten har andelen gjennom det siste tiåret økt fra rundt 3 ½ pst. til vel 4 pst. Økningen fra 2009 må ses i sammenheng med noe økt arbeidsledighet i kjølvannet av finanskrisen, høy arbeidsinnvandring, familiegjenforening og nye asylsøkere. Blant personer med flyktningebakgrunn har mer enn fire av ti vedvarende lavinntekt.
+
+#### Innenlandsk oppfølging
+
+Skal vi redusere ulikhet på lengre sikt, må vårt utdanningssystem gi barn og unge god kompetanse. Skattesystemet og stønadsordningene må utformes slik at de understøtter verdiskaping og høy deltakelse i arbeidslivet. Økt deltakelse i arbeid er det viktigste virkemidlet for ytterligere å forebygge varig lavinntekt og øke inntektene i lavinntektsgruppene. I et internasjonalt perspektiv har Norge høy sysselsetting og relativt lav arbeidsledighet. Ny uføretrygd fra 2015 gjør det enklere å kombinere arbeid og uføretrygd, og er et skritt i riktig retning. God makroøkonomisk styring, en aktiv arbeidsmarkedspolitikk og koordinert lønnsdannelse bidrar også til å jevne ut inntektsforskjeller.
+
+Skattesystemet er utformet slik at det bidrar til å redusere forskjeller. Skattesystemets viktigste utjevnende rolle er likevel bidraget til å finansiere utdanning, helse og omsorg og inntektssikring gjennom folketrygden. Også i et fordelingsmessig perspektiv er det derfor viktig at skattesystemet fremmer produktivitet og god ressursbruk.
+
+Den store innvandringen fra EØS-området de siste ti årene har bidratt til sterk økonomisk vekst ved å redusere flaskehalser i økonomien og bedre tilgangen på knapp kompetanse. Norge har også hatt høy innvandring fra lavinntektsland. Mange av disse migrantene har klart lavere yrkesdeltakelse enn befolkningen for øvrig, blant annet som følge av manglende utdanning og svakere norskkunnskaper. Dette gir tilstrømming til lavinntektsgruppene. Det kan også bidra til press nedover på lønninger til personer med lav utdanning. Norge fører en streng, men rettferdig flyktning- og migrasjonspolitikk ved å regulere innvandringen, men gir opphold og beskyttelse til personer som har krav på det etter folkerettslige forpliktelser. For å motvirke økte inntektsforskjeller er det særlig viktig å få til en rask integrering av innvandrere i arbeidsmarkedet. I 2015 innførte regjeringen en ordning med gratis kjernetid i barnehager for lavinntektsfamilier. Dessuten ble det innført en grense for hvor stor andel av husholdningens inntekt som skulle gå til foreldrebetaling i barnehage. Ordningen med gratis kjernetid ble utvidet i 2016 og 2017.
+
+Frafallet i den videregående skolen gir økt risiko for arbeidsledighet og svak tilknytning til arbeidslivet. Risikoen forsterkes av en vedvarende utvikling mot økende kvalifikasjonskrav i arbeidslivet, blant annet som følge av automatisering og raskt økende bruk av IKT. For å fremme arbeidslinjen og motvirke varig lavinntekt har regjeringen innført en plikt for kommunene til å stille vilkår om aktivitet til personer under 30 år som mottar økonomisk stønad.
+
+#### Norges internasjonale oppfølging
+
+Internasjonalt bidrar Norge til å redusere ulikhet gjennom vårt arbeid for et fritt internasjonalt økonomisk samkvem. Vår bistand har samme mål, og Norge er blant de land som regnet per innbygger gir mest bistand til utviklingsland. Norge gir dessuten preferanser til de minst utviklede land i vår utenrikshandel, bl.a. tollpreferanser for import. Norge arbeider også for utvikling og redusert ulikhet gjennom støtte til internasjonale organisasjoner, blant andre Verdensbanken.

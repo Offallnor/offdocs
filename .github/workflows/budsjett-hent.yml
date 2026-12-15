@@ -1,8 +1,8 @@
 name: Hent budsjettdokumenter fra regjeringen.no
 
-# Henter Word-filene for Prop. 1 S (departementene i budsjett.json), Gul bok og Nasjonalbudsjettet
-# når de mangler for siste budsjettår, og legger dem inn med budsjett_innboks.py. Word-filene lagres
-# aldri i repoet. Hver dag i oktober (budsjettet legges fram), ellers hver mandag.
+# Henter Prop. 1 S (departementene i budsjett.json), Gul bok, Nasjonalbudsjettet, tilleggene og
+# Meld. St. 3 når de mangler for de tre siste budsjettårene, og legger dem inn med budsjett_innboks.py.
+# Filene lagres aldri i repoet. Hver dag i oktober (budsjettet legges fram), ellers hver mandag.
 on:
   schedule:
     - cron: "40 6 * 10 *"
@@ -10,7 +10,10 @@ on:
   workflow_dispatch:
     inputs:
       aar:
-        description: "Budsjettår (tomt = siste)"
+        description: "Budsjettår (tomt = de tre siste)"
+        default: ""
+      fra:
+        description: "Alle budsjettår fra og med (f.eks. 2013)"
         default: ""
 
 permissions:
@@ -35,13 +38,20 @@ jobs:
       - name: Hent Word-filer
         env:
           AAR: ${{ inputs.aar }}
+          FRA: ${{ inputs.fra }}
         run: |
-          if [ -n "$AAR" ]; then python3 verktoy/budsjett_hent.py --aar "$AAR"; else python3 verktoy/budsjett_hent.py; fi
+          if [ -n "$AAR" ]; then python3 verktoy/budsjett_hent.py --aar "$AAR"
+          elif [ -n "$FRA" ]; then python3 verktoy/budsjett_hent.py --fra "$FRA"
+          else python3 verktoy/budsjett_hent.py; fi
 
       - name: Legg inn
         run: |
           [ -s budsjett-hentet.txt ] || exit 0
           pip install -q python-docx==1.1.2 openpyxl==3.1.5
+          # Eldre dokumenter finnes bare som RTF eller EPUB og gjøres om til Word med LibreOffice
+          if grep -qv 'docx$' budsjett-hentet.txt; then
+            sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends libreoffice-writer-nogui
+          fi
           python3 verktoy/budsjett_innboks.py
           python3 verktoy/poststruktur.py
           # Filer som ikke ble lagt inn, skal ikke lagres i repoet: feilen står i loggen.

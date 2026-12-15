@@ -130,9 +130,10 @@ def epub_til_docx(sti: Path, ut: Path) -> Path:
             return
         bredde = max(len(r) for r in rader)
         t = dok.add_table(rows=len(rader), cols=bredde)
-        for i, r in enumerate(rader):
-            for j, c in enumerate(r):
-                t.cell(i, j).text = c
+        # Rad for rad: t.cell(i, j) går gjennom hele tabellen hver gang og blir svært tregt for store tabeller
+        for rad, r in zip(t.rows, rader):
+            for celle, c in zip(rad.cells, r):
+                celle.text = c
 
     def gå(el):
         navn = el.tag.replace(XHTML, "")

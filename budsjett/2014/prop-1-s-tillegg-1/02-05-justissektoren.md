@@ -1,0 +1,11 @@
+<!-- Kilde: prp201320140001t01dddepub.docx. Generert av verktoy/budsjett.py, skal ikke redigeres for hånd. -->
+
+# Justissektoren
+
+*Del av: Endringer i statsbudsjettet for 2014*
+
+Regjeringen vil bidra til et sterkere nærpoliti for å skape mer trygghet i samfunnet. Regjeringen foreslår derfor å øke bevilgningen for 2014 med 100 mill. kroner for å kunne frigjøre opp mot 90 politiårsverk til arbeid med politiets kjerneoppgaver. Sivile vil overta enkelte oppgaver som politiet i dag utfører, og det opprettes sivile stillinger til etterforskning av blant annet økonomisk kriminalitet og cyberkriminalitet. For å øke den nasjonale beredskapskapasiteten, foreslår Regjeringen å øke bevilgningen for 2014 med 15 mill. kroner til 13 nye stillinger i politiets beredskapstropp. Videre foreslås det å øke bevilgningen for 2014 med 10 mill. kroner til bedre informasjonshåndtering og kommunikasjonsløsninger i Politiets sikkerhetstjeneste (PST).
+
+Regjeringen vil ha en mer effektiv behandling av asylsøknader og raskere retur av personer uten lovlig opphold samt kriminelle og foreslår til sammen 200 mill. kroner til tiltak som vil bidra til dette. 150 mill. kroner av forslaget gjelder politiets utgifter til uttransporteringer. I Gul bok 2014 er det lagt til rette for 4 900 uttransporteringer i 2014. Regjeringen foreslår å øke måltallet med 1 800 til 6 700 uttransporteringer i 2014. Videre omfatter det samlede forslaget 50 mill. kroner til saksbehandlingskapasitet og IKT-utvikling i Utlendingsdirektoratet. Regjeringen legger til rette for at Utlendingsdirektoratet kan behandle 1 000 flere asylsaker og 10 000 flere oppholdssaker enn det som er lagt til grunn i Gul bok 2014.
+
+Regjeringen vil prioritere å skape balanse i straffesakskjeden. Frigjøring av flere politiårsverk og økt kapasitet til etterforsking forventes å medføre behov for økt kapasitet i domstolene og i fengslene. Regjeringen foreslår i tråd med dette å øke bemanningen i domstolene for å få en raskere behandling av saker. Kapasitetsutnyttelsen i fengslene er høy, og dette gjør det vanskelig å stille et tilstrekkelig antall varetektsplasser til rådighet for politiet. Regjeringen foreslår derfor å øke kapasiteten i fengslene med 70 plasser ved en utvidelse av Oslo fengsel med 20 plasser og deling av fengselsceller i flere fengsler tilsvarende til sammen 50 plasser.

@@ -1,0 +1,15 @@
+<!-- Kilde: prp201420150001guldddrtfz.docx. Generert av verktoy/budsjett.py, skal ikke redigeres for hånd. -->
+
+# Større planer og satsinger mv. som ikke inngår i budsjettframskrivingene
+
+*Del av: Flerårige budsjettkonsekvenser 2016-2018*
+
+I framskrivingene tas det kun med framtidige konsekvenser av vedtak som er innarbeidet i Regjeringens budsjettforslag til Stortinget. Politiske målsettinger som er kommet til uttrykk i for eksempel intensjonserklæringer, stortingsmeldinger, flertallsmerknader i Stortinget mv., men som ikke er innarbeidet i Regjeringens budsjettforslag, er ikke tatt med i tallmaterialet. Enkelte av disse målsettingene er forholdsvis konkrete når det gjelder framtidige bevilgningsbehov. Utenom regelstyrte ordninger slik som pensjonsutgiftene i folketrygden og barnetrygden, er heller ikke økte utgifter som følger av demografiske endringer tatt med i framskrivingene over. Dette gjelder blant annet utgiftsøkninger til helse- og omsorgstjenester som følger av at det blir flere eldre. Det gis her en grov oversikt over hvordan disse områdene kan påvirke utgiftene framover.
+
+Ytterligere innskudd i Klimafondet, i tråd med Regjeringens opptrappingsplan, vil øke avkastningen og tilhørende utgifter til nærmere 2 mrd. kroner i 2017 og etterfølgende år.
+
+I Meld. St. 26 (2012-2013) Nasjonal transportplan 2014-2023 (NTP) angis det økonomiske rammer for veg, jernbane og kystformål i perioden 2014-2023. Det framgår av Regjeringens politiske plattform at Regjeringen vil øke bevilgningene til veg og kollektivtransport ut over de økonomiske rammene i NTP 2014-2023. For 2015 foreslår Regjeringen bevilgninger til NTP-formål på til sammen 47,7 mrd. kroner. Etter to av fire år av planperioden 2014-2017 utgjør da de samlede bevilgningene 48,7 pst. av den økonomiske rammen i NTP. Bevilgningsforslaget for 2015 ligger 436 mill. kroner over årlig gjennomsnittlig planramme for de første fire årene. Samlet bevilgningsnivå for perioden 2014-2017 i tråd med rammene som ble varslet i NTP, tilsier bevilgninger til NTP-formål som i gjennomsnitt er 780 mill. kroner høyere i årene 2016 og 2017 enn i budsjettforslaget for 2015.
+
+I framskrivingene over er det lagt til grunn at kommunesektorens inntekter og overføringene til helseforetakene videreføres reelt uendret fra 2015. Det må forventes at det innenfor begge disse områdene vil være behov for økte ressurser i framtiden, blant annet for å ivareta oppgaver som følge av en aldrende befolkning. For de nærmeste årene er denne utgiftsveksten anslått til i størrelsesorden 4 mrd. 2015-kroner per år ved videreføring av dagens standard og dekningsgrad og før en tar hensyn til at produksjonen kan bli mer effektiv og at befolkningens helse forbedres.
+
+Disse eksemplene illustrerer at oppfølging av varslede satsinger i tråd med målsettingene vil kreve betydelige bevilgningsøkninger. Samtidig er handlingsrommet i budsjettpolitikken begrenset, jf. også omtalen av budsjettpolitikken på mellomlang sikt i Meld. St. 1 (2014-2015) Nasjonalbudsjettet 2015.

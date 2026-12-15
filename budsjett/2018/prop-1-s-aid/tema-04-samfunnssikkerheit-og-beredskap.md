@@ -1,0 +1,35 @@
+<!-- Kilde: prp201720180001asddddrtfz.docx. Generert av verktoy/budsjett.py, skal ikke redigeres for hånd. -->
+
+# Samfunnssikkerheit og beredskap
+
+Arbeids- og sosialdepartementet har eit todelt ansvar for samfunnssikkerheit og beredskap. Det gjeld arbeids- og velferdsområdet og arbeidsmiljø- og sikkerheitsområdet, under dette petroleumsverksemda. Myndigheitsansvaret omfattar:
+
+- Folketrygda sine pensjonar og ytingar, offentleg tenestepensjon o.a., også ved kriser eller katastrofar i fredstid og i krig.
+- Å medverke til å dekke samfunnet sitt behov for arbeidskraft ved kriser i fredstid og i krig.
+- Førebygging og beredskap i petroleumsverksemda – både offshore og på nærare gitte landanlegg med tilknytt røyrleidningsystem. Ansvaret omfattar både helse, miljø og sikkerheit inkludert storulykkerisiko, samt sikkerheitstiltak og beredskap mot medvetne handlingar.
+- Arbeidsmiljø- og sikkerheit i arbeidsliv på land, – men her er ansvaret for storulykker plassert hos Direktoratet for samfunnssikkerhet og beredskap (DSB).
+Arbeids- og sosialdepartementet har to overordna mål for arbeidet med samfunnssikkerheit og beredskap:
+
+- Å førebygge uønskte krisehendingar i eigen sektor.
+- På ein god måte vere i stand til å handsame og minske følgene dersom dei like fullt skulle oppstå.
+Departementet nyttar ei rekke verkemiddel i arbeidet med desse måla, som risiko- og sårbarheitsanalyser, regelverksutvikling, krise- og beredskapsplanar, øvingar, evalueringar m.m. Krava, oppgavene og prioriteringane i «Instruks for departementas arbeid med samfunnssikkerheit (Samfunnssikkerheitsinstruksen)» av 1. september 2017 ligg til grunn for bruken av verkemiddel. Instruksen følger av fullmakt i kongeleg resolusjon av 10. mars 2017 «Ansvaret for samfunnssikkerhet i sivil sektor på nasjonalt nivå…».
+
+#### Mål 1: Førebygge uønskte krisehendingar i eigen sektor
+
+I 2015 gjennomførte både Nasjonalt tryggingsorgan og Direktoratet for samfunnssikkerheit og beredskap tilsyn med sikkerheits- og samfunnssikkerheitsarbeidet i Arbeids- og sosialdepartementet. Departementet har i 2016 og 2017 følgt opp funn frå desse tilsyna. Fokus har vore på våre funksjonar og oppgaver i eit krisehandsamingsperspektiv, kva for ansvarsgrensar vi har til andre sektorar, samt risiko og sårbarheiter innan samfunnssikkerheitsarbeidet.
+
+Departementet nyttar risikoarbeidet i sektoren som eit grunnlag for departementet si overordna styring. Arbeidet med systematisk risikotenking er godt utvikla på petroleumsområdet. Styresmaktene gir saman med partane i næringa ut eit årleg trendmålingsverktøy (Risikonivå Norsk Petroleumsverksemd) for risikoutviklinga. Petroleumstilsynet nyttar dette som eit grunnlag for å prioritere eiga oppfølging av aktørane og næringa generelt. Arbeids- og velferdsdirektoratet har i 2016 utarbeidd ei risiko- og sårbarheitsanalyse knytt til etaten sine kritiske samfunnsfunksjonar.
+
+IKT er ei viktig strategisk utfordring som følge av ei auka satsing på digitalisering. Meld. St. 38 (2016–2017) IKT-sikkerhet et felles ansvar viser til at informasjons- og IKT-sikkerheit er blant dei mest relevante truslane for samfunnet. Departementet arbeider fast med eige IKT-sikkerheit. Dette er òg tema i styringa av underliggande verksemder og etatane har ansvaret for IKT-sikkerheit i eigen sektor. Arbeids- og velferdsetaten, Statens pensjonskasse og Pensjonstrygda for sjømenn administrerer arbeidsmarknadstiltak, ytingar, pensjonar og forsikringar. Det er etablert ulike reserveløysingar for å adressere og redusere risikoen for IKT-svikt knytt til desse tenestene. Arbeids- og velferdsetaten styrer arbeidet med informasjonssikkerheit i tråd med anbefalingar i internasjonale standardar. Det er òg foreslått å styrke Petroleumstilsynet gjennom auka satsing på kunnskap og kompetanse, og auka oppfølging av verksemda sitt arbeid med IKT-sikkerheit.
+
+Det er ein ambisjon at norsk petroleumsverksemd skal vere leiande på helse, miljø og sikkerheit. Petroleumslova pålegg operatørane (oljeselskapa) eit sjølvstendig ansvar for beredskap mot fare- og ulykkesituasjonar, samt å sjå til at underentreprenørar m.v. møter krava til beredskaps- og sikkerheitstiltak. Selskapa skal òg ha etablert eit system for eigenkontroll. Gjennom lovgjeving og tilsyn kan styresmaktene kontrollere at næringa tek hand om oppgava på forsvarleg vis. Det er utvikla eit regelverk som stiller strenge krav til dei enkelte selskapa sin innsats, og Petroleumstilsynet fører tilsyn med næringa. I samband med dette har Arbeids- og sosialdepartement tatt del i arbeidet med Prop. 153 L (2016–2017) ny Lov om nasjonal sikkerhet (sikkerhetsloven).
+
+Sjå resultatområde 4 Arbeidsmiljø- og sikkerheit, samt programkategori 09.40 Arbeidsmiljø- og sikkerheit, kap. 640 Arbeidstilsynet og kap. 642 Petroleumstilsynet, for nærare omtale av meir konkrete mål/satsingar for arbeidsmiljø og sikkerheit innan petroleumsverksemda.
+
+#### Mål 2 : Vere i stand til å handsame og minske følgene av ei krisehending i sektoren.
+
+Arbeids- og sosialdepartementet har utvikla eit planverk for krisehandsaming som dekker dei ulike typane kriser som departementet kan bli involvert i. Planverket blir revidert jamleg og det skal gjennomførast ei ny revisjon hausten 2017. I same periode vil departementet òg oppdatere planane for krisehandsaming ved tryggingspolitiske kriser og krig (knytt til Sivilt beredskapssystem, SBS). Dette blir gjort i samarbeid med underliggande etatar.
+
+Erfaringane frå øvingar og reelle hendingar blir lagt til grunn for forbetringar i planverket. Det siste året har departementet utvikla krav til korleis planlegging, gjennomfør og evaluering skal gjerast. Vi har deltatt i ulike øvingar for å øve både departementets krisehandsaming og kontakten med andre departement, underliggande etatar og regjeringas krisestøtteeining. Den største av desse var cyberøvinga IKT16 som involverte ei rekke verksemder på ulike nivå. Frå vår sektor deltok Arbeids- og sosialdepartementet, Petroleumstilsynet og Statens Pensjonskasse. Alle deltakarane arbeider nå med å følge opp dei læringspunkta som blei avdekka. Hausten 2017 er departementet i gang med å planlegge ei øving saman med Arbeids- og velferdsdirektoratet. Departementet vil halde fram med å vidareutvikle det gode samarbeidet med både underliggande etatar og andre verksemder om øving og opplæring i krisehandsaming. Underliggande etatar har i tillegg eit sjølvstendig ansvar for at dei gjennomfører krisehandsamingsøvingar.
+
+Ved ei hending innan petroleumsverksemda er det operatør som er ansvarleg for å sette i verk nødvendige tiltak og rapportere til Petroleumstilsynet, samt andre etatar det angår. Det operative ansvaret for å førebygge og handsame uønskte hendingar er lagt til næringa, og styring av storulykkerisiko skal vere ein integrert del av selskapa sin aktivitet. Petroleumstilsynet har ei beredskapsvaktordning som varslar vidare til andre involverte styresmakter og sikrar effektiv oppfølging av eige ansvarsområde ved krisesituasjonar. Dette omfattar formidling av informasjon til Arbeids- og sosialdepartementet.

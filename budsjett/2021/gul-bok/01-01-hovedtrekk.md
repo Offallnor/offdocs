@@ -1,0 +1,23 @@
+<!-- Kilde: prp202020210001gulddddocx.docx. Generert av verktoy/budsjett.py, skal ikke redigeres for hånd. -->
+
+# Hovedtrekk
+
+*Del av: Hovedtrekk og prioriteringer i budsjettet for 2021*
+
+Koronapandemien har preget Norge og verden sterkt det siste halvåret. Koronaviruset rammer liv og helse. Pandemien og smitteverntiltakene har fått store konsekvenser både for enkeltpersoner og bedrifter, og for norsk og internasjonal økonomi. De langsiktige konsekvensene av viruspandemien kjenner vi ennå ikke omfanget av, og det er fortsatt fare for tilbakeslag i bekjempelsen av viruset både i Norge og andre land.
+
+Norsk økonomi er fortsatt satt tilbake av koronapandemien og de strenge smitteverntiltakene som ble innført her hjemme og i resten av verden. Samtidig har gjeninnhentingen startet raskere enn mange fryktet. Smittesituasjonen i Norge kom raskt under kontroll etter den kraftige smitteøkningen i mars, og mange av de strenge smitteverntiltakene er blitt lempet på. Sammen med de kraftfulle økonomiske krisepakkene har det lagt grunnlag for at aktiviteten i norsk økonomi har kunnet ta seg markert opp igjen etter den dramatiske nedgangen i vår.
+
+Selv om gjenopphentingen har gått raskere enn vi så for oss på forsommeren, vil aktivitetsnivået trolig være lavere enn normalt i lang tid fremover. Mange er fortsatt permitterte og arbeidsledige. Usikkerhet og lav etterspørsel demper investeringslysten, og norsk industri melder om et betydelig fall i investeringene i år og neste år. I en del næringer, særlig innenfor tjenesteyting, vil trolig aktiviteten bli liggende lavere enn normalt så lenge det er nødvendig å opprettholde smitteverntiltak. Smittesituasjonen har nylig blitt forverret i mange europeiske land. Også i Norge har smitten økt den siste tiden. Nye smitteverntiltak er innført, først og fremst lokalt i de områdene hvor smitteøkningen har vært størst. Den positive utviklingen er skjør. Samtidig vet vi nå langt mer om hvordan ulike tiltak virker, og vi er bedre rustet til å håndtere en eventuell ny oppblussing av viruset, både helsemessig og økonomisk. Det er særlig viktig at vi unngår at arbeidsledigheten festner seg på et høyt nivå.
+
+Pandemien og innføringen av strenge smitteverntiltak har gitt behov for ekstraordinære tiltak i finans- og pengepolitikken i inneværende år. Norges Bank satte styringsrenten ned til null, og det er satt inn tiltak over statsbudsjettet med et omfang uten sidestykke i norsk moderne historie. De økonomiske krisetiltakene som er vedtatt eller foreslått, utgjør 126 mrd. kroner i 2020. Tiltakene er midlertidige og skal fases ut etter hvert som den økonomiske situasjonen blir mer normal. Staten har samlet sett kompensert for store deler av inntektsbortfallet i privat sektor og dermed bidratt til økonomisk trygghet for den enkelte og til å forhindre konkurser og tap av arbeidsplasser. Tiltakene har begrenset skadeomfanget for norsk økonomi og øker samtidig muligheten for at Norge kan komme styrket ut av krisen på lang sikt.
+
+Regjeringens strategi for veien videre; Norges vei ut av krisen: Skape mer, inkludere flere, ble lagt frem i mai. Statsbudsjettet for 2021 tar denne strategien videre. Budsjettet skal bidra til å ta Norge ut av koronakrisen. Samtidig skal vi sikre godt smittevern og god behandling i helsetjenesten. Budsjettet skal også svare på de langsiktige utfordringene landet står overfor. Da må vi skape mer og inkludere flere. Den økonomiske politikken skal bidra til å:
+
+- Få folk tilbake i jobb: Bidra til at bedriftene kommer i gang igjen over hele landet og at flest mulig kommer tilbake i jobb.
+- Sikre flere bein å stå på: Vi må skape flere jobber, i flere bransjer, over hele landet. Veksten må komme i privat næringsliv. Vi bygger vei og bane, og bedrer rammebetingelsene for bedriftene.
+- Skape en grønn fremtid: Legge til rette for at næringslivet kan skape grønne jobber og en mer bærekraftig fremtid.
+- Bygge kompetanse: Vi skal sørge for at flere fullfører videregående skole og at flere får den kompetansen som morgendagens arbeids- og næringsliv trenger. Vi skal videreutvikle Utdanningsløftet 2020.
+- Inkludere flere: Alle skal få muligheten til å delta, både i arbeidslivet og samfunnslivet.
+- Bevare tryggheten og tilliten i det norske samfunnet og bevare et sterkt internasjonalt engasjement.
+Denne politikken vil både bidra til å få oss ut av krisen og være et steg på veien mot å løse de mer langsiktige utfordringene Norge står overfor, samtidig som bruken av oljeinntekter bringes ned mot et mer bærekraftig nivå. Bruken av oljeinntekter i budsjettet for 2021 tilsvarer 3 pst. av kapitalen i Statens pensjonsfond utland, i tråd med handlingsregelen.

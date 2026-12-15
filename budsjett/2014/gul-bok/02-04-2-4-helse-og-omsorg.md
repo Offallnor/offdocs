@@ -1,0 +1,15 @@
+<!-- Kilde: prp201320140001guldddepub.docx. Generert av verktoy/budsjett.py, skal ikke redigeres for hånd. -->
+
+# 2.4 Helse og omsorg
+
+*Del av: Hovedprioriteringer i statsbudsjettet*
+
+Regjeringen vil styrke sykehusenes økonomi slik at flere pasienter får behandling. Samlet foreslås det 2,4 mrd. kroner mer til sykehusene sammenlignet med Saldert budsjett 2013. Av dette foreslås vel 2 mrd. kroner til ordinær drift og investeringer. Det innebærer at budsjettforslaget legger til rette for en vekst i pasientbehandlingen på opp mot 2,3 pst. neste år. Det er et mål å kjøpe 200 flere behandlingsplasser fra ideelle organisasjoner til pasienter med samtidige rus- og psykiske lidelser, pasienter med behov for akutt- og abstinensbehandling, gravide eller småbarnsfamilier med rusproblemer og unge med omfattende hjelpebehov. Det foreslås 250 mill. kroner til investeringer i IKT og medisinsk-teknisk utstyr. Midlene skal legge til rette for raskere innføring av elektronisk samhandling mellom sykehus og andre aktører og fornying av medisinsk-teknisk utstyr. Videre foreslås 100 mill. kroner til forskning i helseforetakene, herunder i private ideelle sykehus med driftsavtale med de regionale helseforetakene.
+
+Meld. St. 9 (2012 – 2013) Én innbygger – én journal følges opp gjennom forslag om 50 mill. kroner til elektronisk samhandling, herunder utredning av felles journal. Bevilgningene til arbeidet med kvalitet og pasientsikkerhet foreslås økt med 30 mill. kroner, blant annet til oppstart av femårig nasjonalt program for pasientsikkerhet.
+
+Regjeringen legger vekt på et tilstrekkelig og forsvarlig omsorgstilbud, og vil gi tilsagn om tilskudd til 12 000 heldøgns omsorgsplasser i perioden 2008–2015. For 2014 foreslås det 101 mill. kroner til 2 000 heldøgns plasser. Samlet tilsagnsramme er 2,02 mrd. kroner. Videre følger Regjeringen opp Meld. St. 29 (2012–2013) Morgendagens omsorg og foreslår 100 mill. kroner til utvikling av nye løsninger i omsorgssektoren, gjennom blant annet utvikling og bruk av velferdsteknologi, støtte og veiledning til pårørende og samarbeid med frivillige og utvikling av nye arbeidsformer.
+
+Meld. St. 34 (2012 – 2013) Folkehelsemeldingen følges opp med 45 mill. kroner til blant annet kunnskapsutvikling, informasjonstiltak for å fremme fysisk aktivitet, stimulering til vannverksoppgradering, styrket atomberedskap og nytt nasjonalt senter for mat, helse og fysisk aktivitet i barnehage og skole.
+
+Helsestasjons- og skolehelsetjenesten er en viktig forebyggende tjeneste for barn og unge opp til 20 år. Tjenestene skal bidra til å fremme barns psykiske helse, ernæring og fysisk aktivitet, forebygging og avdekking av vold og overgrep, forebygging av mobbing og redusert frafall i skolen. Tjenestene har høy oppslutning. I Regjeringens forslag om vekst i kommunenes frie inntekter er 180 mill. kroner knyttet til behovet for å styrke helsestasjons- og skolehelsetjenesten. Det foreslås også til sammen 90 mill. kroner til rekruttering av psykologer i kommunene og bedret kompetanse i kommunal legevakt. Vaksine mot rotavirus foreslås innført i barnevaksinasjonsprogrammet fra og med juli 2014.

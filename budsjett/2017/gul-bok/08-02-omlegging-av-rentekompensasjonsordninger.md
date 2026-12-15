@@ -1,0 +1,15 @@
+<!-- Kilde: prp201620170001guldddrtfz.docx. Generert av verktoy/budsjett.py, skal ikke redigeres for hånd. -->
+
+# Omlegging av rentekompensasjonsordninger
+
+*Del av: Omtale av særskilte saker*
+
+Det gis kompensasjon til kommunene tilsvarende renteutgiftene ved lån til enkelte investeringer gjennom rentekompensasjonsordninger på statsbudsjettet. Det finnes rentekompensasjonsordninger under Helse- og omsorgsdepartementet (sykehjemsplasser mv.), Kunnskapsdepartementet (skolebygg og svømmeanlegg), Kulturdepartementet (kirkebygg) og Samferdselsdepartementet (transporttiltak i fylkene).
+
+Beregningen av kompensasjonsbeløpet i rentekompensasjonsordningene er i dag knyttet til ulike rentesatser. For tilsagn gitt før 2015 er renten lik den gjeldende flytende renten i Husbanken. For tilsagn gitt fra og med 2015 fastsettes renten med utgangspunkt i gjennomsnittet av observert markedsrente for statskasseveksler inkludert et påslag på ½ prosentenhet. De ulike rentesatsene innebærer at renten som brukes i beregning av kompensasjonen for tilsagn gitt fra og med 2015 er om lag ½ prosentenhet lavere enn for tilsagn gitt tidligere.
+
+En harmonisering av nivået på rentekompensasjonen for nye og gamle tilsagn anses å være godt forenlig med formålet bak ordningene. I tråd med dette foreslås det at rentenivået for tilsagn gitt før 2015 fra og med 2017 endres til rentenivået for tilsagn gitt fra og med 2015. Effektene av det reduserte rentenivået for tilsagn gitt før 2015 er anslått til totalt om lag 223 mill. kroner i 2017, hvorav 68 mill. kroner for sykehjemsplasser mv., 92 mill. kroner for skolebygg og svømmeanlegg, 15 mill. kroner for kirkebygg samt 48 mill. kroner for transporttiltak i fylkene. Budsjetteffektene er innarbeidet under henholdsvis Helse- og omsorgsdepartementet (kap. 761, post 64), Kunnskapsdepartementet (kap. 225, post 65), Kulturdepartementet (kap. 342, post 60) og Samferdselsdepartementet (kap. 1320, post 61).
+
+For å fullføre harmoniseringen av rentekompensasjonsordningene foreslås det å innføre den samme rentemodellen som grunnlag for å fastsette nivået på rentekompensasjon for henholdsvis nye og gamle tilsagn. Bakgrunnen for dette er at det er innført en ny basisrente som har til formål å speile nivået for renter i det alminnelige rentemarkedet, jf. Prop. 1 S (2015–2016). Fra og med 1. mars 2016 er det basisrenten som legges til grunn for rentefastsettelsen i Husbanken i stedet for statskasseveksler. Dermed er fastsettelsen av rentenivået for tilsagn under rentekompensasjonsordningene gitt før 2015 også basert på basisrenten fremfor statskasseveksler.
+
+Det foreslås derfor at renten som benyttes for både nye og gamle tilsagn fremover blir koblet direkte til den flytende basisrenten. Dette vil sikre en full harmonisering av rentenivået i rentekompensasjonsordningene. Omleggingen skal gjennomføres provenynøytralt slik at rentekompensasjonen for begge typer tilsagn på overgangstidspunktet 1. januar 2017 blir om lag lik det rentenivået for nye tilsagn ville ha vært med dagens rentemodell. Omleggingen av rentene i Husbanken og Lånekassen ble gjort på tilsvarende måte i 1. kvartal 2016.

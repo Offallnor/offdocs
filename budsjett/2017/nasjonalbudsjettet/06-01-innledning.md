@@ -1,0 +1,17 @@
+<!-- Kilde: stm201620170001000dddrtfz.docx. Generert av verktoy/budsjett.py, skal ikke redigeres for hånd. -->
+
+# Innledning
+
+*Del av: Makroovervåking og -tilsyn i finansmarkedene*
+
+Finansdepartementet har det overordnede ansvaret for å fremme finansiell stabilitet i Norge og forvalter lov- og forskriftsverket for finanssektoren. Reguleringen av finanssektoren har tradisjonelt vært rettet inn mot det enkelte foretak med formål å verne kunder og kreditorer mot tap og bidra til økonomisk stabilitet. Finanskrisen i 2008 ble en kraftig påminnelse om at dette ikke er tilstrekkelig. Selv om finansforetakene hver for seg fremstår som solide, kan ulike former for markedssvikt gi opphav til systemrisiko som kan true den finansielle stabiliteten og utviklingen i resten av økonomien.
+
+I årene etter finanskrisen er det internasjonalt lagt vekt på å styrke overvåkingen og reguleringen av finanssystemet som helhet med sikte på å identifisere og redusere systemrisiko. Sentralt i dette står anbefalinger fra IMF, Financial Stability Board (FSB) og Baselkomiteen for banktilsyn, utarbeidet etter initiativ fra G20-lederne. Virkemidlene som er tatt i bruk, har fått betegnelsen makroovervåking og -tilsyn. Virkemidlene er ment å redusere risiko som oppstår i samspillet mellom finanssystemet og resten av økonomien eller mellom ulike deler av finanssystemet. Det legges ofte til grunn to hovedformål for makrotilsyn:
+
+- Dempe oppbyggingen av finansielle ubalanser og bygge buffere for å begrense omfanget av makroøkonomiske tilbakeslag.
+- Identifisere og håndtere smittevirkninger i finanssystemet som følge av likeartet virksomhet i bankene, risikokonsentrasjon og sammenkoblinger.
+EU har fulgt opp de internasjonale anbefalingene og fastsatt nytt regelverk som både krever og legger til rette for makroovervåking og -tilsyn. Det påvirker også Norge gjennom EØS-avtalen. Vi har gjennomført nytt regelverk i tråd med EUs regler. For norske tilsynsmyndigheter er flere av virkemidlene i det nye regelverket allerede godt kjent. I motsetning til i mange andre land, har vi i Norge lang erfaring med å overvåke og motvirke systemrisiko i finansmarkedene. Helt siden den norske bankkrisen tidlig på 1990-tallet er makroøkonomiske utviklingstrekk blitt vektlagt i norsk finansmarkedsregulering. Arbeidet med makrotilsyn er delt mellom Finansdepartementet, Norges Bank og Finanstilsynet, med departementet som øverste myndighet. Norges Bank og Finanstilsynet overvåker utviklingen i finanssystemet, og gir råd om – og rår også selv over flere – virkemidler som kan bidra til å redusere systemrisiko. Tabell 6.2 nedenfor gir en mer detaljert oversikt over arbeidsdelingen.
+
+Det norske finansielle systemet er sårbart for forstyrrelser utenfra. Den norske banksektoren henter rundt halvparten av sin finansiering i utlandet. Systemet er også sårbart for den innenlandske utviklingen. Norske husholdninger har aldri hatt så høy gjeld som nå i forhold til inntekten. De fleste husholdningene eier sin egen bolig, og utviklingen i boligmarkedet er blitt en sentral risikofaktor både for husholdningene, bankene og resten av økonomien.
+
+Dette kapitlet gir en systematisk oversikt over hvordan makrotilsyn til nå er gjennomført i Norge, hvilke instrumenter som kan brukes og hvilke risikoer tiltakene er rettet mot. Rammeverket og virkemidlene er fortsatt under utvikling. Oversikten er begrenset til banksystemet og kredittmarkedet.

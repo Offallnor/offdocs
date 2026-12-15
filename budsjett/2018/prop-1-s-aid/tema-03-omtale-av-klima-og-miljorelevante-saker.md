@@ -1,0 +1,19 @@
+<!-- Kilde: prp201720180001asddddrtfz.docx. Generert av verktoy/budsjett.py, skal ikke redigeres for hånd. -->
+
+# Omtale av klima- og miljørelevante saker
+
+### Arbeidsmiljø- og sikkerheitsområdet – miljøområde, miljømål og miljøutfordringar
+
+Regjeringa sin klima- og miljøpolitikk bygger på at alle samfunnssektorar har eit sjølvstendig ansvar for å legge miljøomsyn til grunn for aktivitetane sine og for å medverke til at dei nasjonale klima- og miljøpolitiske måla kan bli nådd. For omtale av Regjeringa sine samla klima- og miljørelevante saker, sjå Klima- og miljødepartementet sin fagproposisjon.
+
+Å sikre eit trygt arbeidsmiljø er ei overordna målsetting i norsk arbeidsliv. Kunnskap knytt til arbeidsmiljø- og helse, som mellom anna Statens arbeidsmiljøinstitutt bidreg til, vil truleg kunne overførast til ytre miljø, til dømes når det gjeld kjemiske og biologiske eksponeringar, mekanismar og helseeffektar. I tillegg til dette utgjer førebygging av forureining frå petroleumsverksemda eit viktig bidrag frå Arbeids- og sosialdepartementet til Regjeringa sitt heilskaplege arbeid med klima og miljø. Hovudtyngda av Arbeids- og sosialdepartementet sin klima- og miljøinnsats ligg på resultatområdet for forureining.
+
+Arbeidsmiljø- og sikkerheitsstyresmaktene sitt tilsyn med petroleumsverksemda på norsk kontinentalsokkel og på enkelte landanlegg blir utført av Petroleumstilsynet. Petroleumsverksemda er strengt regulert når det gjeld helse, miljø og sikkerheit. I regelverket er det stilt krav til robust utforming av utstyr og anlegg, som mellom anna inneber krav til barrierar mot ulykker og uønskte hendingar som kan føre til akutt forureining. Petroleumstilsynet si oppfølging av at petroleumsverksemdene følger krava i regelverket, medverkar til eit høgt nivå på sikkerheit og arbeidsmiljø i petroleumsindustrien. Dette bidreg til å førebygge akutt forureining til sjø og til luft og samtidig bygge opp om dei nasjonale målsettingane i klima- og miljøpolitikken.
+
+### Rapport 2016
+
+Gjennom arbeidet med Risikonivå i norsk petro-leumsverksemd (RNNP) overvakar Petroleumstilsynet trendar for uønskte hendingar og ulykker i petroleumsverksemda. Dette arbeidet gir viktig informasjon for betre effekt av sikkerheitsarbeid og redusert risiko for akutt forureining. Arbeidet med rapport for 2016 vil vera klart omlag oktober 2017, men foreløpige vurderingar tyder ikkje på at det er nokon endringar i forhold til hovudkonklusjonane i forrige rapport. Talet på akutte råoljeutslepp viser ein nedadgåande trend, men det er ingen endring i utviklinga for større hendingar eller årleg mengde akutte råoljeutslepp. Talet på hendingar som kunne ha gitt akutte råoljeutslepp har også gått ned, men det er ingen endring i utviklinga for potensialet til desse hendingane. Talet på akutte kjemikaliumutslepp har variert rundt eit høgt nivå sidan dette rapporteringsarbeidet starta i 2009. Det er ingen positiv trend når det gjelder årleg utsleppsmengde. Kjemikaliums-utløp er talmessig den klart mest dominerande utsleppstypen på norsk sokkel, og utgjer ca. 80 pst. av alle akutte utslepp med utsleppsmengde over ein kubikkmeter. Det er framleis behov for merksemd på førebygging av akutt forureining i arbeidet med sikkerheit i norsk petroleumsverksemd.
+
+### Vidare arbeid
+
+Petroleumstilsynet vil arbeide vidare med å utvikle og forvalte sikkerheitsregelverket slik at krav til teknologi, operasjonar og styring av verksemdene i petroleumssektoren underbygger nasjonale og regionale miljømål og klimapolitikken. Førebygging av akutt forureining er slik eit positivt miljøbidrag, som blir følgd opp i tilsyn, i trepartsfora og i samarbeid med andre myndigheiter. Petroleumstilsynet vil og føre vidare eit aktivt samarbeid med andre etatar i samband med utvikling og oppfølging av heilskaplege forvaltningsplanar for dei norske havområda.

@@ -1,0 +1,31 @@
+<!-- Kilde: stm202120220001000ddddocx.docx. Generert av verktoy/budsjett.py, skal ikke redigeres for hånd. -->
+
+# Pengepolitikken
+
+*Del av: Den økonomiske politikken*
+
+Norges Bank har ansvar for den operative gjennomføringen av pengepolitikken etter retningslinjer fastsatt av Kongen i statsråd. Det operative målet for pengepolitikken er en årsvekst i konsumprisene som over tid er nær 2 pst. Inflasjonsstyringen skal være fremoverskuende og fleksibel, slik at den kan bidra til høy og stabil produksjon og sysselsetting samt til å motvirke oppbygging av finansielle ubalanser.
+
+Styringsrenten, som er renten på bankenes innskudd over natten i Norges Bank, er det viktigste virkemidlet i pengepolitikken. I normale situasjoner har styringsrenten betydelig gjennomslag i de kortsiktige pengemarkedsrentene. Markedsrentene på lån og plasseringer med lengre løpetider er påvirket av hvordan markedsaktørene venter at styringsrenten kommer til å utvikle seg fremover.
+
+Da de økonomiske utsiktene brått ble endret våren 2020, reagerte Norges Bank raskt i rentesettingen. Styringsrenten ble satt ned med 1,5 prosentenheter til 0 pst. i løpet av to rentemøter i mars og ett i mai. Norges Bank tilførte også ekstra likviditet til banksystemet ved å tilby lån med både korte og lengre løpetider, uten å sette begrensninger på omfanget.
+
+I august i år annonserte Norges Bank at den vil gå tilbake til normal likviditetsstyring. På rentemøtet i september vedtok Norges Banks komité for pengepolitikk og finansiell stabilitet å heve styringsrenten fra 0 til 0,25 prosent. Komiteen varslet også at renten mest sannsynlig vil bli satt videre opp i desember. Renteprognosen i Pengepolitisk rapport (PPR) 3/21 indikerer at styringsrenten vil heves gradvis til 1 prosent om ett år og 1,7 prosent mot slutten av 2024. Norges Bank pekte på at kapasitetsutnyttingen synes å være nær et normalt nivå, og at oppgangen i norsk økonomi trolig vil fortsette utover høsten. Videre peker banken på at normaliseringen av norsk økonomi tilsier at det ikke lenger er behov for en like ekspansiv pengepolitikk, og at også hensynet til å motvirke oppbygging av finansielle ubalanser taler for økte renter.
+
+Samspillet mellom penge- og finanspolitikken
+
+For å oppnå en god og stabil utvikling i økonomien over tid, må de ulike delene av den økonomiske politikken ta hensyn til hverandre. Det er særlig viktig at utformingen av finanspolitikken og pengepolitikken bygger på en felles forståelse av den økonomiske situasjonen og hvordan politikken virker, både hver for seg og i samspill. Finanspolitikken besluttes av Stortinget etter forslag fra regjeringen, mens de pengepolitiske beslutningene er delegert til Norges Bank.
+
+Pengepolitikken har som oppgave å skape et nominelt ankerfeste for økonomien. Lav og stabil inflasjon er det beste bidraget pengepolitikken kan gi til velstand og økonomisk vekst over tid. Pengepolitikken har samtidig en viktig rolle i konjunkturstyringen. Gjennom styringsrenten kan Norges Bank påvirke rentenivået i pengemarkedet og bankenes rente på innskudd og utlån til publikum. Renten virker på økonomien gjennom flere kanaler, blant annet gjennom valutamarkedet, priser på formuesobjekter og etterspørsel etter lån, forbruk og investeringer.
+
+Finanspolitikken bestemmer sammensetningen og nivået på statens utgifter og inntekter. Målet i finanspolitikken er å sikre tilgang til offentlige tjenester og velferdsordninger, og bidra til en stabil og bærekraftig utvikling i økonomien. Finanspolitikken påvirker etterspørselen direkte ved det offentliges kjøp av varer og tjenester, og indirekte, ved endringer i skatter og overføringer til private som påvirker etterspørselen fra husholdninger og bedrifter. Gjennom endringer i nivået for offentlige utgifter og skatter kan finanspolitikken brukes for å motvirke konjunktursvingninger.
+
+Pengepolitikken og finanspolitikken har ulike egenskaper. Pengepolitiske tiltak kan besluttes raskt og har umiddelbar virkning i pengemarkedet, mens det kan ta noe tid før endringer i rentene slår ut i endret privat etterspørsel etter varer og tjenester. Finanspolitiske tiltak besluttes normalt gjennom årlige budsjettvedtak, ofte med lang planleggingshorisont og implementeringstid. I normale situasjoner anses derfor pengepolitikken å virke hurtigst og omtales gjerne som førstelinjeforsvaret i konjunkturstyringen. Det har likevel vært bred faglig enighet om at finanspolitikken også må bidra ved store økonomiske tilbakeslag.
+
+Pandemien har gitt nye erfaringer med arbeidsdelingen i den økonomiske politikken. Store inntekter forsvant brått, og det var risiko for sammenbrudd i hele eller deler av økonomien. Gjennom direkte overføringer og likviditetsstøtte kunne finanspolitikken svært raskt sikre inntekter til husholdninger og foretak som ble hardt rammet av smitteverntiltakene. Renten virker derimot bredt og kan ikke målrettes på samme måte. I krisesituasjoner er det derfor særlig viktig at de ulike politikkområdene ses i sammenheng.
+
+De finanspolitiske tiltakene under pandemien har for en stor del vært utformet slik at støtten automatisk går ned når den økonomiske aktiviteten tar seg opp. Utfasing av midlertidige overføringer vil bidra til å redusere det strukturelle underskuddet i statsbudsjettet, men vil ikke nødvendigvis dempe en sterk oppgang i økonomien, særlig ikke i en situasjon hvor myndighetene samtidig lemper på smitteverntiltak som har begrenset den økonomiske aktiviteten. Ved en uventet sterk vekst i økonomien, som kan gi bekymring for økte priser og lønninger, er pengepolitikken derfor særlig godt egnet for å stramme raskt inn. Renteøkninger kan både besluttes og implementeres raskt. Å øke skattene eller redusere offentlig konsum og investeringer, tar derimot lenger tid å gjennomføre.
+
+Internasjonalt ventes rentenivået å bli liggende lavt i en lang periode. Det gjelder i noen grad også Norge, selv om Norges Bank har varslet økt styringsrente fremover. Et lavt rentenivå kan begrense pengepolitikkens mulighet til å løfte etterspørselen etter varer og tjenester ved kraftige økonomiske tilbakeslag. Et større ansvar for å stabilisere den økonomiske utviklingen kan da falle på andre deler av den økonomiske politikken, og særlig finanspolitikken.
+
+[Boks slutt]

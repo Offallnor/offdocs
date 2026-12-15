@@ -1,0 +1,11 @@
+<!-- Kilde: prp202320240001gulddddocx.docx. Generert av verktoy/budsjett.py, skal ikke redigeres for hånd. -->
+
+# Handlingsrommet i de nærmeste årene
+
+*Del av: Budsjettkonsekvenser 2025–2027*
+
+Fremskrivingene viser de fremtidige konsekvensene av regjeringens budsjettforslag for 2024. Fremskrivingene omfatter ikke eventuelle utgiftsøkninger blant annet for helse- og omsorgstjenester som følge av at det blir flere eldre. Det er heller ikke tatt hensyn til opptrappingsplaner og oppfølging av varslede satsinger som ikke er en del av regjeringens budsjettforslag for 2024. Flere av disse innebærer i sum vesentlige bindinger på handlingsrommet i fremtidige budsjetter. Planlagte satsinger og ambisjoner er nærmere omtalt i avsnitt 5.5.
+
+Det samlede handlingsrommet i budsjettet i årene fremover er usikkert og avhenger av politiske beslutninger, men vil trolig være mindre enn i årene vi har bak oss. Beregninger fra Perspektivmeldingen 2021 viste at inntektene på statsbudsjettet er ventet å vokse mindre i perioden frem mot 2030. Anslagene indikerte både at petroleumsinntektene etter hvert vil avta, og at veksten i sysselsetting og produktivitet vil være lavere enn i foregående tiårsperiode. Dette gir svakere vekst i skatteinngangen, samtidig som en økende andel eldre vil innebære økte utgifter til pensjoner, helse og omsorg. Med en bruk av fondsmidler i tråd med handlingsregelen viste beregningene at handlingsrommet i inneværende tiår vil reduseres og være på størrelse med utgiftsveksten som anslås å følge fra økte demografidrevne kostnader i kommuner og helseforetak. Ser man lengre frem enn 2030, vil utfordringene med økende utgifter som følge av en aldrende befolkning tilta.
+
+Bærekraften i offentlige finanser avhenger videre av utviklingen i fondsverdien og kontantstrømmen fra petroleumsnæringen. Fondsverdien har de siste årene utviklet seg gunstigere enn tidligere lagt til grunn, noe som vil påvirke nye beregninger av inndekningsbehovet. Usikkerheten om fondsverdien fremover er stor, både på grunn av stor usikkerhet om utviklingen i internasjonale finansmarkeder og på grunn av betydelig usikkerhet om statens kontantstrøm fra petroleum fremover, se avsnitt 3.1 i Nasjonalbudsjettet 2024.

@@ -1,0 +1,17 @@
+<!-- Kilde: stm201320140003000dddrtfz.docx. Generert av verktoy/budsjett.py, skal ikke redigeres for hånd. -->
+
+# Prinsipp for føring av statsrekneskapen
+
+*Del av: Statens balanse med kommentarar til finanspostar m.m.*
+
+Desse hovudprinsippa ligg til grunn for statsrekneskapen:
+
+- Statens løyvingsrekneskap og balanse vert ført etter kontantprinsippet, i samsvar med løyvingsvedtak i Stortinget.
+- Rekneskapen vert kvart år sett opp med rekneskapstermin frå 1. januar til 31. desember. Han skal òg innehalda eit oversyn over garantiar, tilsegnsfullmakter og bestillingsfullmakter som gjeld per 31. desember.
+- Løyvingsrekneskapen vert sett opp etter den inndelinga som Stortinget har fastsett for budsjettet.
+- Løyvingsrekneskapen vert ført etter bruttoprinsippet, slik at inntekter og utgifter vert sette opp kvar for seg.
+- Transaksjonar skal førast med verdien på betalingstidspunktet. Verdien i kapitalrekneskapen vert sett til historisk verdi på transaksjonstidspunktet. Eit unnatak er Statens pensjonsfond og Norfund, som nyttar marknadsverdi.
+- Lånetransaksjonar på 90-postar i løyvingsrekneskapen (lån, tilbakebetalingar m.m.) vert førte i kapitalrekneskapen som auke/nedgang i statens eigedelar og gjeld.
+- Statsrekneskapen er bygd på fullstendig rapportering frå alle statlege verksemder som rapporterer til statsrekneskapen, og rapportering frå kvart departement. Tala i rekneskapen og statlege verksemders mellomvære med statskassa er stadfesta av kvart departement.
+- Rapporterte betalingar i kvar verksemd er avstemte mot statens konsernkontosystem i Noregs Bank.
+- Statens løyvingsrekneskap vert gjord opp med eit brutto finansieringsbehov, jf. tabell 1.9. Brutto finansieringsbehov går fram av kapittel 5999 Statslånemidlar og vert ført mot konto for forskyving i balansen (eigenkapitalen) i kapitalrekneskapen. Tabell 1.14 i vedlegg 1 syner samanhengen mellom finansieringsbehovet og faktisk endring i kontantbehaldninga. Netto endring i konto for forskyving i balansen syner endring i eigenkapitalen som skriv seg frå transaksjonar som ikkje er førte frå 90-postar, jf. note 18 i kapittel 4.1.

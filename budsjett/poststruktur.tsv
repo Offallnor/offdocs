@@ -14,8 +14,11 @@ aar	hendelse	kap	post	kapnavn	postnavn	departement	fra_kap	fra_post	fra_kapnavn	
 2013	omtalt	287	60				286	60				omtalt	budsjett/2013/prop-1-s-kd/kap-0286.md: «Løyvinga er flytt til kap. 287 post 60»
 2013	omtalt	288	21				226	21				omtalt	budsjett/2013/prop-1-s-kd/kap-0226.md: «- Løyvinga på 300 000 kroner til deltaking i internasjonalt samarbeid blir foreslått flytt til kap. 288 post 21»
 2013	omtalt	571	60				226	21				omtalt	budsjett/2013/prop-1-s-kd/kap-0226.md: «kroner blir foreslått flytt til kap. 571 post 60 under Kommunal- og regionaldepartementet til ein veketime med kulturskoletilbud i skole/SFO-tida»
+2013	omtalt	634	78				634	21				omtalt	budsjett/2013/prop-1-s-aid/kap-0634.md: «Bevilgningsforslaget og omtalen er derfor flyttet til kap. 634, post 78»
+2013	omtalt	642					3642					omtalt	budsjett/2013/prop-1-s-aid/kap-0642.md: «kroner flyttes fra kap. 3642 Petroleumstilsynet, post 03 Gebyr tilsyn til kap»
 2013	omtalt	854	72				226	21				omtalt	budsjett/2013/prop-1-s-kd/kap-0226.md: «kroner til Senter for problemadferd og innovativ praksis blir foreslått flytt til kap. 854 post 72 under Barne-, likestillings- og inkluderingsdepartementet»
 2013	omtalt	1510	01				226	21				omtalt	budsjett/2013/prop-1-s-kd/kap-0226.md: «- Ei løyving på 500 000 kroner til Fylkesmannen i Hordaland for ivaretaking av oppgåver innanfor grunnopplæring i kriminalomsorga blir foreslott flytt til kap. 1510 post 01 under Fornyings-, administrasjons- og kyrkjedepartementet»
+2013	omtalt	2670					2670	70				omtalt	budsjett/2013/prop-1-s-aid/kap-2670.md: «Videre er en del behovsprøvde tillegg som barnetillegg flyttet fra post 70 til den nye post 73 Særtillegg, pensjonstillegg mv»
 2013	omtalt	3287	87				3286	86				omtalt	budsjett/2013/prop-1-s-kd/kap-3286.md: «Løyvinga er flytt til kap. 3287 post 87»
 2014	omtalt	220	21	Utdanningsdirektoratet	Spesielle driftsutgifter	Kunnskapsdepartementet	226	21	Kvalitetsutvikling i grunnopplæringen	Spesielle driftsutgifter	Kunnskapsdepartementet	omtalt	budsjett/2014/prop-1-s-kd/kap-0220.md: «I tillegg til flyttinga frå kap. 226 post 21 foreslår departementet at dei kostnadene Utdanningsdirektoratet har i samband med nasjonalt gitte eksamenar, i alt 66,2»
 2014	omtalt	220	21	Utdanningsdirektoratet	Spesielle driftsutgifter	Kunnskapsdepartementet	225	01	Tiltak i grunnopplæringen	Driftsutgifter	Kunnskapsdepartementet	omtalt	budsjett/2014/prop-1-s-kd/kap-0220.md: «kroner, blir flytte frå kap. 225 post 01 til kap»
@@ -24,6 +27,7 @@ aar	hendelse	kap	post	kapnavn	postnavn	departement	fra_kap	fra_post	fra_kapnavn	
 2014	omtalt	280	51	Felles enheter	Drift av nasjonale fellesoppgaver	Kunnskapsdepartementet	281	01	Felles tiltak for universiteter og høyskoler	Driftsutgifter	Kunnskapsdepartementet	omtalt	budsjett/2014/prop-1-s-kd/kap-0281.md: «Vidare vert løyvinga til Program for kunstnarleg utviklingsarbeid (PKU) frå 2014 flytt til kap. 280 post 51»
 2014	omtalt	281	50	Felles tiltak for universiteter og høyskoler	Tilskudd til Norges forskningsråd	Kunnskapsdepartementet	285	52	Norges forskningsråd	Forskningsformål	Kunnskapsdepartementet	omtalt	budsjett/2014/prop-1-s-kd/kap-0285.md: «Sidan programmet er retta mot helse- og velferdstenester og dei universiteta og høgskolane som tilbyr utdanning for desse, foreslår departementet at midlane blir flytte til kap. 281 post 50 Tilskott til Noregs forskingsråd»
 2014	omtalt	287	60	Forskningsinstitutter og andre tiltak	Regionale forskningsfond, tilskudd til forskning	Kunnskapsdepartementet	286	60				omtalt	budsjett/2014/prop-1-s-kd/kap-0286.md: «Løyvinga er flytt til kap. 287 post 60»
+2014	omtalt	2670					2670	70	Alderdom	Grunnpensjon	Arbeids- og inkluderingsdepartementet	omtalt	budsjett/2014/prop-1-s-aid/kap-2670.md: «Videre er en del behovsprøvde tillegg som barnetillegg flyttet fra post 70 til den nye post 73 Særtillegg, pensjonstillegg mv»
 2014	omtalt	3287	87	Forskningsinstitutter og andre tiltak	Avkastning - Regionale forskningsfond	Kunnskapsdepartementet	3286	86				omtalt	budsjett/2014/prop-1-s-kd/kap-3286.md: «Løyvinga er flytt til kap. 3287 post 87»
 2015	borte	41	32	Stortinget	Kjøp av leiligheter	Finansdepartementet							
 2015	ny	45	01	Nasjonal institusjon for menneskerettigheter	Driftsutgifter	Finansdepartementet							
@@ -882,6 +886,8 @@ aar	hendelse	kap	post	kapnavn	postnavn	departement	fra_kap	fra_post	fra_kapnavn	
 2016	borte	590	70	Planlegging og byutvikling	Nasjonale oppgaver ved miljøforskningsinstituttene	Kommunal- og distriktsdepartementet							
 2016	ny	590	72	Planlegging og byutvikling	Tilskudd til bolig-, by- og områdeutvikling	Kommunal- og distriktsdepartementet							
 2016	ny	605	22	Arbeids- og velferdsetaten	Forsknings- og utredningsaktiviteter	Arbeids- og inkluderingsdepartementet							
+2016	omtalt	605	22	Arbeids- og velferdsetaten	Forsknings- og utredningsaktiviteter	Arbeids- og inkluderingsdepartementet	605	01	Arbeids- og velferdsetaten	Driftsutgifter	Arbeids- og inkluderingsdepartementet	omtalt	budsjett/2016/prop-1-s-aid/kap-0605.md: «Midlene som foreslås flyttet fra kap. 605, post 01 er knyttet til finansiering av kunnskapsoppsummeringer på arbeids- og velferdsområdet og flere FoU- prosjekter»
+2016	omtalt	605	22	Arbeids- og velferdsetaten	Forsknings- og utredningsaktiviteter	Arbeids- og inkluderingsdepartementet	621	21	Tilskudd til sosiale tjenester og sosial inkludering	Spesielle driftsutgifter	Arbeids- og inkluderingsdepartementet	omtalt	budsjett/2016/prop-1-s-aid/kap-0605.md: «Midlene som foreslås flyttet fra kap. 621, post 21, er knyttet til forsøkene Praksis- og kunnskapsutvikling i NAV og Helhetlig oppfølging for lavinntektsfamilier»
 2016	borte	646	01	Pionerdykkere i Nordsjøen	Driftsutgifter	Arbeids- og inkluderingsdepartementet							
 2016	borte	646	70	Pionerdykkere i Nordsjøen	Tilskudd til pionerdykkere	Arbeids- og inkluderingsdepartementet							
 2016	borte	646	73	Pionerdykkere i Nordsjøen	Kompensasjonsordning	Arbeids- og inkluderingsdepartementet							
@@ -1784,8 +1790,11 @@ aar	hendelse	kap	post	kapnavn	postnavn	departement	fra_kap	fra_post	fra_kapnavn	
 2018	borte	2421	73	Innovasjon Norge	Tilskudd til innkjøpskonsortium for kjøp av kraft	Nærings- og fiskeridepartementet							
 2018	ny	2460	71	Garantiinstituttet for eksportkreditt	Tilskudd til garantiordningen for kjøp av skip fra verft i Norge til bruk i Norge	Nærings- og fiskeridepartementet							
 2018	nytt_postnavn	2620	72	Stønad til enslig mor eller far	Stønad til barnetilsyn til enslig mor eller far i arbeid	Arbeids- og inkluderingsdepartementet	2620	72	Stønad til enslig mor eller far	Stønad til barnetilsyn	Arbeids- og inkluderingsdepartementet		
+2018	omtalt	2620	73	Stønad til enslig mor eller far	Tilleggsstønader og stønad til skolepenger	Arbeids- og inkluderingsdepartementet	2620	72	Stønad til enslig mor eller far	Stønad til barnetilsyn	Arbeids- og inkluderingsdepartementet	omtalt	budsjett/2018/prop-1-s-aid/kap-2620.md: «For at innhold og navn på postene skal være i tråd med regelverksendringene, foreslås det at stønad til barnetilsyn i forbindelse med utdanning og arbeidssøking flyttes fra post 72 til post 73, og at stønad til flytting flyttes fra post 75 til post 73»
+2018	omtalt	2620	73	Stønad til enslig mor eller far	Tilleggsstønader og stønad til skolepenger	Arbeids- og inkluderingsdepartementet	2620	75	Stønad til enslig mor eller far	Tilskudd til flytting for å komme i arbeid	Arbeids- og inkluderingsdepartementet	omtalt	budsjett/2018/prop-1-s-aid/kap-2620.md: «For at innhold og navn på postene skal stemme overens med eksisterende stønadsordninger, foreslås det at stønad til flytting flyttes til post 73»
 2018	nytt_postnavn	2620	73	Stønad til enslig mor eller far	Tilleggsstønader og stønad til skolepenger	Arbeids- og inkluderingsdepartementet	2620	73	Stønad til enslig mor eller far	Utdanningsstønad	Arbeids- og inkluderingsdepartementet		
 2018	borte	2620	75	Stønad til enslig mor eller far	Tilskudd til flytting for å komme i arbeid	Arbeids- og inkluderingsdepartementet							
+2018	omtalt	2650					2650	70	Sykepenger	Sykepenger for arbeidstakere mv.	Arbeids- og inkluderingsdepartementet	omtalt	budsjett/2018/prop-1-s-aid/kap-2650.md: «Utgiftene til personer som mottok opplæringspenger ved omsorg for funksjonshemmet barn og pleiepenger ved pleie av nær pårørende i terminalfasen ble flyttet fra post 70 til 72 i 2016»
 2018	ny	2661	72	Grunn- og hjelpestønad, hjelpemidler mv.	Stønad til servicehund	Arbeids- og inkluderingsdepartementet							
 2018	nytt_postnavn	3100	89	Utenriksdepartementet	Valutagevinst (agio)	Utenriksdepartementet	3100	89	Utenriksdepartementet	Valutagevinst	Utenriksdepartementet		
 2018	nytt_postnavn	3140	89	Utenriksdepartementets administrasjon av utviklingshjelpen	Valutagevinst (agio)	Utenriksdepartementet	3140	89	Utenriksdepartementets administrasjon av utviklingshjelpen	Valutagevinst	Utenriksdepartementet		
@@ -2150,6 +2159,7 @@ aar	hendelse	kap	post	kapnavn	postnavn	departement	fra_kap	fra_post	fra_kapnavn	
 2019	nytt_postnavn	590	81	Planlegging og byutvikling	Kompetansetiltak	Kommunal- og distriktsdepartementet	590	81	Planlegging og byutvikling	Lokal kompetanse innen plan, kart og geodata	Kommunal- og distriktsdepartementet		
 2019	nytt_kapittelnavn	595	01	Statens kartverk	Driftsutgifter	Kommunal- og distriktsdepartementet	595	01	Statens kartverk, arbeid med tinglysing og nasjonal geografisk infrastruktur	Driftsutgifter	Kommunal- og distriktsdepartementet		
 2019	nytt_postnavn	595	30	Statens kartverk	Geodesiobservatoriet	Kommunal- og distriktsdepartementet	595	30	Statens kartverk, arbeid med tinglysing og nasjonal geografisk infrastruktur	Geodesiobservatoriet i Ny-Ålesund	Kommunal- og distriktsdepartementet		
+2019	omtalt	601	21	Utredningsvirksomhet, forskning m.m.	Spesielle driftsutgifter	Arbeids- og inkluderingsdepartementet	601	70	Utredningsvirksomhet, forskning m.m.	Tilskudd	Arbeids- og inkluderingsdepartementet	omtalt	budsjett/2019/prop-1-s-aid/kap-0601.md: «Oppgaven er imidlertid de siste periodene utlyst som anskaffelse, og foreslås derfor flyttet til kap. 601, post 21»
 2019	ny	601	22	Utredningsvirksomhet, forskning m.m.	Kunnskapsutvikling i IA-avtalen m.m.	Arbeids- og inkluderingsdepartementet							
 2019	ny	601	71	Utredningsvirksomhet, forskning m.m.	Tilskudd til bransjeprogrammer under IA-avtalen m.m.	Arbeids- og inkluderingsdepartementet							
 2019	ny	634	01	Arbeidsmarkedstiltak	Driftsutgifter	Arbeids- og inkluderingsdepartementet							
@@ -2318,6 +2328,7 @@ aar	hendelse	kap	post	kapnavn	postnavn	departement	fra_kap	fra_post	fra_kapnavn	
 2019	borte	5578	71	Sektoravgifter under Klima- og miljødepartementet	Jeger- og fellingsavgifter	Klima- og miljødepartementet							
 2019	nytt_kapittelnavn	5611	85	Aksjer i Vygruppen AS	Utbytte	Samferdselsdepartementet	5611	85	Aksjer i NSB AS	Utbytte	Samferdselsdepartementet		
 2019	borte	5652	80	Statskog SF - renter og utbytte	Renter	Landbruks- og matdepartementet							
+2019	omtalt	5701	86	Diverse inntekter	Innkreving feilutbetalinger	Arbeids- og inkluderingsdepartementet	3635	85	Ventelønn mv.	Innfordring av feilutbetaling av ventelønn	Arbeids- og inkluderingsdepartementet	omtalt	budsjett/2019/prop-1-s-aid/kap-3635.md: «Bevilgningen under post 85 foreslås flyttet til kap. 5701, post 86 Innkreving feilutbetalinger»
 2020	ny	20	21	Statsministerens kontor	Spesielle driftsutgifter, Koronakommisjonen	Finansdepartementet							
 2020	nytt_kapittelnavn	115	21	Næringsfremme, kultur og informasjon	Spesielle driftsutgifter	Utenriksdepartementet	115	21	Norgesfremme	Spesielle driftsutgifter	Utenriksdepartementet		
 2020	borte	117	75	EØS-finansieringsordningene	EØS-finansieringsordningen 2009-2014	Utenriksdepartementet							
@@ -2629,6 +2640,7 @@ aar	hendelse	kap	post	kapnavn	postnavn	departement	fra_kap	fra_post	fra_kapnavn	
 2020	borte	5616	85	Kommunalbanken AS	Aksjeutbytte	Kommunal- og distriktsdepartementet							
 2020	borte	5622	85	Aksjer i Avinor AS	Utbytte	Samferdselsdepartementet							
 2020	borte	5625	88	Renter og utbytte fra Innovasjon Norge	Tilbakeføring av utbytte fra såkornkapitalfond	Nærings- og fiskeridepartementet							
+2020	omtalt	5701	86	Diverse inntekter	Innkreving feilutbetalinger	Arbeids- og inkluderingsdepartementet	3635	85				omtalt	budsjett/2020/prop-1-s-aid/kap-3635.md: «Bevilgningen under post 85 er fra 2019 flyttet til kap. 5701, post 86 Innkreving feilutbetalinger»
 2021	borte	116	90	Internasjonale organisasjoner	Innskudd i Den asiatiske investeringsbanken for infrastruktur (AIIB)	Utenriksdepartementet							
 2021	nytt_postnavn	159	77	Regionbevilgninger	Latin-Amerika og Karibia	Utenriksdepartementet	159	77	Regionbevilgninger	Latin-Amerika	Utenriksdepartementet		
 2021	nytt_postnavn	171	72	FNs utviklingsarbeid	FNs fellesfond for bærekraftig utvikling	Utenriksdepartementet	171	72	FNs utviklingsarbeid	Andre tilskudd (FN)	Utenriksdepartementet		

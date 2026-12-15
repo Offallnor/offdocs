@@ -1,0 +1,11 @@
+<!-- Kilde: stm201420150001000dddrtfz.docx. Generert av verktoy/budsjett.py, skal ikke redigeres for hånd. -->
+
+# De økonomiske utsiktene
+
+Veksten i internasjonal økonomi er i ferd med å ta seg opp igjen, selv om utviklingen fortsatt er preget av ettervirkningene av finanskrisen. I euroområdet ligger verdiskapingen langt under nivået i 2008, og arbeidsledigheten er høy i mange land. Utviklingen i internasjonal økonomi er nærmere omtalt i avsnitt 2.1.
+
+Norsk økonomi er fremdeles preget av høy økonomisk aktivitet. Sysselsettingen stiger og arbeidsledigheten er på et lavt nivå både sett i et historisk perspektiv og sammenliknet med de fleste andre land. Det ligger an til vekst også i årene som kommer. Enkelte underliggende utviklingstrekk peker imidlertid i retning av at vi ikke kan forvente like høy vekst framover som det vi har sett de siste tiårene. Etterspørselen fra oljevirksomheten er trolig nær toppen og forventes å gå ned. Produktivitetsveksten har vært lav de siste åtte årene. Dersom den ikke tar seg opp kan også det bremse veksten i økonomien sammenliknet med hva vi har sett tidligere. Samtidig vil aldringen av befolkningen isolert sett trekke arbeidstilbudet ned. Utviklingen i norsk økonomi omtales i avsnitt 2.2 og utviklingen i arbeidsmarkedet og petroleumsnæringen er nærmere beskrevet i avsnitt 2.3 og 2.4.
+
+Det er usikkerhet om det økonomiske forløpet. Norsk økonomi er følsom for utviklingen i oljeprisen. Vi vet av erfaring at denne kan svinge kraftig. En oljepris som stabiliserer seg på et klart lavere nivå, vil stille store krav til omstillingsevnen til norske bedrifter og arbeidstakere. Ringvirkninger av en lavere oljepris vil også kunne gi et fall i boligprisene. Høye boligpriser og høy gjeld i husholdningssektoren er en kilde til ustabilitet. Usikkerheten i makroøkonomiske prognoser og i utsiktene for norsk økonomi er omtalt i avsnitt 2.5.
+
+Norge er blant landene som har klart å kombinere økonomisk vekst og et høyt inntektsnivå med en jevn fordeling av inntektene. Små økonomiske forskjeller må ses i sammenheng med høy sysselsetting, lav ledighet og en sammenpresset lønnsstruktur. Skatte- og avgiftssystemet har også betydning for fordeling, men offentlig finansiering av ulike velferdsgoder er langt viktigere. Fordeling og livskvalitet er nærmere omtalt i avsnitt 2.6.

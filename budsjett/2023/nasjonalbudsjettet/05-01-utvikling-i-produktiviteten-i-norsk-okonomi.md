@@ -1,0 +1,39 @@
+<!-- Kilde: stm202220230001000ddddocx.docx. Generert av verktoy/budsjett.py, skal ikke redigeres for hånd. -->
+
+# Utvikling i produktiviteten i norsk økonomi
+
+*Del av: Tiltak for å bedre bruken av samfunnets ressurser*
+
+Det høye velstandsnivået i Norge skyldes i stor grad høy sysselsetting og effektiv ressursbruk. Et vanlig mål på effektivitet i økonomien er arbeidsproduktivitet, som måler hvor mye produksjonen øker for hver arbeidstime som blir lagt inn. Økt produktivitet innebærer at vi får flere og bedre varer og tjenester ut av ressursene vi bruker, og det er over tid den klart viktigste årsaken til velstandsøkning. Bidraget fra andre faktorer, som økte petroleumspriser, har historisk hatt langt mindre betydning.
+
+Det er mange forhold som påvirker arbeidsproduktiviteten, herunder utdanning, kompetanseutvikling, evnen til å ta i bruk nye produksjonsmetoder og teknologi, samt hvor lett ressurser flyter fra sektorer med lav produktivitet til sektorer med høyere produktivitet. Åpne markeder med effektiv konkurranse kan bidra til god ressursallokering. En effektiv offentlig sektor, solide samfunnsinstitusjoner og et velutviklet rettssystem er også viktig, særlig når vi sammenligner hvilke land som gjør det bra og hvilke som henger etter.
+
+Ettersom verdiskapingen falt mer enn timeverkene under pandemien, gikk produktiviteten i fastlandsøkonomien litt tilbake i 2020. Dette er naturlig ved kraftige økonomiske tilbakeslag. I slike perioder holder gjerne bedriftene på arbeidskraften i påvente av bedre tider, noe som under pandemien kan ha blitt forsterket av midlertidige endringer i permitteringsreglene og lønnsstøtteordningene. I tillegg bidro smitteverntiltak til mindre effektiv produksjon i flere næringer. I takt med gjenåpningen av samfunnet har arbeidsproduktiviteten tatt seg opp igjen, og den økte med 4,1 pst. i Fastlands-Norge i 2021.
+
+I denne meldingen anslås en reduksjon i arbeidsproduktiviteten i fastlandsnæringene på 0,5 pst. i 2022. Historisk har produktiviteten gjerne økt når arbeidsmarkedet har vært stramt, men denne sammenhengen ser vi ikke nå. Tross sterk etterspørsel og svært lav arbeidsledighet etter pandemien har ikke det høye presset i økonomien vist seg merkbart i produktivitetstallene. En mulig årsak er at det særlig er de tjenesteytende næringene som ble hardt rammet av nedstengingene under pandemien, som også har vist sterk vekst etter at smitteverntiltakene er avviklet. Dette er næringer som typisk har lav produktivitet og som derfor bidrar til å trekke ned gjennomsnittstallene når de nå vokser markert igjen. Samtidig pekte utvalget Norge mot 2025 (NOU 2021: 4 Norge mot 2025 — Om grunnlaget for verdiskaping, produksjon, sysselsetting og velferd etter pandemien) på at støttetiltakene overfor bedriftene under pandemien kan ha hemmet økonomiens virkemåte, ved at de låste kapital og arbeidskraft til eksisterende strukturer. I så fall kan dette ha trukket ned produktivitetsveksten ved å bremse dynamikken i næringslivet og dermed bidra til å holde mindre levedyktige bedrifter flytende.
+
+For å understøtte produktivitetsforbedringer er det viktig at arbeidskraft og kapital kan bevege seg til de delene av økonomien der de kaster mest av seg. Økonomiske nedgangstider er perioder der mye av denne typen forflytninger mellom næringer og bedrifter typisk finner sted. Under koronapandemien gikk antallet konkurser markert ned, se figur 5.1. Dette hadde blant annet sammenheng med at skattemyndighetene utviste varsomhet med innkrevingen, blant annet ved i mindre grad å begjære konkurs. Nedgangen i antall konkurser står i sterk kontrast til blant annet finanskrisen, da antallet konkurser økte kraftig og BNP falt. I tiden fremover er det naturlig å forvente en økning i antall konkurser når statlige støtteordninger er faset ut, og skattemyndighetene vender tilbake til normal skatteinnkreving. Dette kan isolert sett trekke opp produktiviteten, dersom mindre produktive bedrifter går konkurs, og erstattes av nye, mer produktive arbeidsplasser. Fallet i produktivitet kan i så fall være midlertidig.
+
+
+**Konkurser og bruttonasjonalprodukt. Prosentvis endring fra samme periode året før. 1. kvartal 2000- 2. kvartal 2022**
+
+SSB.
+
+Lav produktivitetsvekst kan også være en mer langvarig trend, som flere OECD-land har sett i årene etter den internasjonale finanskrisen, se figur 5.2. Det gjelder også for Norge. Hos oss falt veksten i arbeidsproduktiviteten i fastlandsøkonomien fra rundt 2,6 pst. i perioden 1998–2007 til 0,7 pst. i årene fra 2008 til 2019.
+
+
+**Utvikling i timeverksproduktivitet i Norge og utvalgte OECD-land fra 2000 til 2021. Indeks. 2000=100**
+
+OECD og SSB.
+
+Lave renter kan over tid også være en faktor bak den lave produktivitetsveksten i OECD-området etter finanskrisen, ved at bedrifter som ikke hadde klart seg med et høyere rentenivå, har overlevd. På samme måte som statlige støtteordninger kan ha holdt noen bedrifter kunstig i live under pandemien, kan arbeidskraft og kapital ha blitt låst inne i virksomheter som er lite produktive.
+
+Den lave produktivitetsveksten i OECD-området kan også skyldes strukturelle endringer i næringslivet. Et særtrekk etter den globale finanskrisen er at veksten i produktiviteten er blitt mindre jevnt fordelt mellom bedrifter. Ifølge OECD har gapet mellom høyproduktive og lavproduktive bedrifter i OECD- området økt over tid. Dette kan tyde på at kostnaden ved å ta i bruk den mest avanserte teknologien har økt, blant annet fordi det krever store investeringer og tilgang til spesialisert kompetanse. IMF viser til at det digitale skillet mellom bedrifter kan føre til at de mest effektive bedriftene, som ofte er svært store i sine markedssegmenter, forsterker sin markedsposisjon. Dersom markedsmakten blir for stor, får vi såkalte «vinneren tar alt»-markeder. Det vil svekke konkurransen og dempe insentivene til å investere i produktivitetsfremmende teknologi for bedriftene som er igjen i markedet. Flere empiriske analyser tyder på at markedskonsentrasjonen har økt i de fleste av de tradisjonelle industrilandene de siste tiårene, og mest markert i USA. Digitaliseringen, som har skjedd under koronapandemien, kan tenkes å ytterligere forsterke produktivitetsforskjellene mellom bedrifter og øke markedskonsentrasjonen i noen næringer.
+
+Det kan også tenkes at produktiviteten har økt mer enn den offisielle statistikken viser. Tradisjonelle mål for produktivitet vil i begrenset grad fange opp effekter av gratis tilgang til teknologi som eksempelvis søkemotorer, GPS-tjenester og andre applikasjoner, som sannsynligvis har fremmet effektiviteten i mange sektorer. Måleproblemer kan også innebære at kvalitetsforbedringer i varer og tjenester ikke fanges opp i statistikken.
+
+Demografiske endringer vil gi lavere sysselsettingsvekst og økte utgifter til helse og omsorg de kommende årene. For å kunne videreføre den offentlige velferden på dagens nivå, vil produktivitetsveksten måtte økes både i privat og offentlig sektor, slik at skattegrunnlaget opprettholdes og kostnadene ved å tilby tjenestene begrenses.
+
+Mulighetene for økt digitalisering av næringslivet og det offentlige tjenestetilbudet vil være viktig fremover. Et lite land som Norge kan i beste fall drive teknologifronten fremover på et begrenset antall områder. Derfor er produktivitetsveksten i Norge i stor grad avhengig av hvor gode vi er til å ta til oss teknologi som er utviklet i andre land.
+
+Det er viktig å minne om at økt produktivitet ikke alltid er det samme som samfunnsøkonomisk effektivitet. Ikke alt som øker produktiviteten, vil øke den samfunnsøkonomiske effektiviteten, selv om det ofte vil være sammenfall. For eksempel kan det å få flere trygdede ut i aktivt arbeid være svært lønnsomt både for samfunnet, for den økonomiske bærekraften og for den enkelte, selv om det kan trekke ned produktiviteten slik den måles.

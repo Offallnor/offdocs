@@ -2,7 +2,7 @@
 
 Legg budsjettdokumenter her, så legges de inn i `budsjett/` automatisk i løpet av et par minutter.
 
-Prop. 1 S (for departementene i `budsjett.json`), Gul bok og Nasjonalbudsjettet hentes automatisk fra regjeringen.no når de mangler for siste budsjettår (jobben `budsjett-hent.yml`, hver dag i oktober og ellers hver mandag). Dem trenger du bare laste opp her når det kommer en ny versjon, eller for år før 2025. Tillegg til Prop. 1 S, datagrunnlaget og statsregnskapet lastes fortsatt opp her.
+Prop. 1 S (for departementene i `budsjett.json`), Gul bok, Nasjonalbudsjettet, tilleggene til Prop. 1 S (fra Finansdepartementet og departementene i `budsjett.json`) og Meld. St. 3 Statsrekneskapen hentes automatisk fra regjeringen.no når de mangler for de tre siste budsjettårene (jobben `budsjett-hent.yml`, hver dag i oktober og ellers hver mandag). Dem trenger du bare laste opp her når det kommer en ny versjon. Datagrunnlaget og DFØs rådata for statsregnskapet lastes fortsatt opp her.
 
 ## Slik gjør du
 
@@ -13,15 +13,16 @@ Prop. 1 S (for departementene i `budsjett.json`), Gul bok og Nasjonalbudsjettet 
 | Filnavn | Dokument | Havner i |
 |---|---|---|
 | `prop-1-s-ÅR-aid.docx` | Prop. 1 S for AID | `budsjett/ÅR/prop-1-s-aid/` |
-| `prop-1-s-ÅR-tillegg-N.docx` | Prop. 1 S Tillegg N (endring av forslaget, alle departementer) | `budsjett/ÅR/prop-1-s-tillegg-N/` |
+| `prop-1-s-ÅR-tillegg-N.docx` | Prop. 1 S Tillegg N (endring av forslaget) | `budsjett/ÅR/prop-1-s-tillegg-N/` |
 | `gul-bok-ÅR.docx` | Prop. 1 S Gul bok | `budsjett/ÅR/gul-bok/` |
 | `nasjonalbudsjettet-ÅR.docx` | Meld. St. 1 Nasjonalbudsjettet | `budsjett/ÅR/nasjonalbudsjettet/` |
+| `meld-st-3-ÅR.docx` | Meld. St. 3 Statsrekneskapen (ÅR er regnskapsåret) | `budsjett/ÅR/meld-st-3/` |
 | `gul-bok-bevilgninger-ÅR.xlsx` | Datagrunnlag til Gul bok (alle departementer, kroner) | `budsjett/ÅR/gul-bok-bevilgninger.tsv` |
 | `statsregnskapet….zip` eller `.csv` | Statsregnskapet fra DFØ (statsregnskapet.dfo.no/last-ned), alle departementer | `budsjett/ÅR/statsregnskap/` for hvert år i filen |
 
 Statsregnskapet lastes ned fra DFØ som zip med rådata. Filnavnet må begynne på `statsregnskapet`, og årene leses fra filen. Hele historikken er for stor til å lastes opp i nettleseren (over 25 MB), så velg bare de årene som er nye eller endret, oftest inneværende og forrige år. Et år som allerede ligger inne, skrives på nytt.
 
-Word-filer fra regjeringen.no (Prop. 1 S, Gul bok, Tillegg og Nasjonalbudsjettet) kjennes igjen på forsiden, så de kan lastes opp med navnet de har når de lastes ned, f.eks. `prp202520260001aidddddocx.docx`. Budsjettåret og dokumenttypen leses da fra forsiden. Sier filnavnet og forsiden ulike ting, stoppes filen. Eldre proposisjoner som bare finnes som RTF (i zip-filen fra regjeringen.no) eller EPUB, kan lastes opp som de er. De gjøres om til Word automatisk. Excel-filer og statsregnskapet må fortsatt døpes om.
+Word-filer fra regjeringen.no (Prop. 1 S, Gul bok, Tillegg, Nasjonalbudsjettet og Meld. St. 3) kjennes igjen på forsiden, så de kan lastes opp med navnet de har når de lastes ned, f.eks. `prp202520260001aidddddocx.docx`. Budsjettåret og dokumenttypen leses da fra forsiden. Sier filnavnet og forsiden ulike ting, stoppes filen. Eldre proposisjoner som bare finnes som RTF (i zip-filen fra regjeringen.no) eller EPUB, kan lastes opp som de er. De gjøres om til Word automatisk. Excel-filer og statsregnskapet må fortsatt døpes om.
 
 **Last aldri opp samledokumenter med svar på budsjettspørsmål.** De kan ha svar som ikke er publisert, og alt som lastes opp her, er åpent med en gang. Svarene legges inn fra regjeringen.no.
 
