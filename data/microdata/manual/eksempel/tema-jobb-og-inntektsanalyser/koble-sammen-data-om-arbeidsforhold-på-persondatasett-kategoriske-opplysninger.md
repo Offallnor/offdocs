@@ -13,7 +13,11 @@ Variabelen `ARBEIDSFORHOLD_PERSON` brukes til å lenke/aggregere fra jobb til pe
 
 Fremgangsmåten under passer fint på kategoriske jobbopplysninger som f.eks. heltid/deltid. Dersom man vil koble på numeriske jobbopplysninger som f.eks. arbeidstid og stillingsprosent, anbefales løsningen i eksempelet Koble sammen data om arbeidsforhold på persondatasett - numeriske opplysninger.
 
-Som skriptet under viser, er det mulig å kombinere kategoriske og numeriske opplysninger når man bruker denne aktuelle fremgangsmåten.
+Som skriptet under viser, er det mulig å kombinere kategoriske og numeriske opplysninger når man bruker denne aktuelle fremgangsmåten.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  require no.ssb.fdb:30 as db

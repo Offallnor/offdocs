@@ -3,7 +3,11 @@
 
 # Flytdiagram - sankey med flere overganger
 
-Skriptet under demonstrerer hvordan man kan lage flytdiagrammer som viser overganger mellom mer enn to tilstander. Dette gjør deg i stand til å følge individuelle bevegelser over lengre tidsperioder og med hyppigere målinger.
+Skriptet under demonstrerer hvordan man kan lage flytdiagrammer som viser overganger mellom mer enn to tilstander. Dette gjør deg i stand til å følge individuelle bevegelser over lengre tidsperioder og med hyppigere målinger.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  require no.ssb.fdb:30 as db

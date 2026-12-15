@@ -7,7 +7,11 @@ Analyseverktøyet i microdata.no baserer seg på left-join-prinsippet. Det betyr
 
 Begynner du med å importere en variabel som bare gjelder et begrenset antall individer som f.eks. uføretrygd, vil datasettet ditt kun bestå av personer i Norge som mottok uføretrygd på det aktuelle tidspunktet du måler for.
 
-En kan ikke gjøre populasjonen større enn det variabel nr. 1 gir mulighet for (med mindre man bruker opsjonen `outer_join`). Så en må tenke over hvilken variabel en begynner å importere, slik at en får med seg alle personene en ønsker å analysere. En kan imidlertid gjøre populasjoner mindre om en ønsker. Dette gjøres ved å bruke kommandoen `drop if` eller `keep if`.
+En kan ikke gjøre populasjonen større enn det variabel nr. 1 gir mulighet for (med mindre man bruker opsjonen `outer_join`). Så en må tenke over hvilken variabel en begynner å importere, slik at en får med seg alle personene en ønsker å analysere. En kan imidlertid gjøre populasjoner mindre om en ønsker. Dette gjøres ved å bruke kommandoen `drop if` eller `keep if`.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  // Kobler til databank

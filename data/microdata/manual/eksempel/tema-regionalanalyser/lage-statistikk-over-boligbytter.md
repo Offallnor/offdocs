@@ -9,7 +9,11 @@ Vi benytter tre utvalgte egenskaper ved en bolig målt for de to årene man mål
 
 Merk at det er en liten andel personer som har missing på en eller flere av disse boligopplysningene. Disse fjernes fra analysen.
 
-Statistikken viser blant annet totalt antall personer som bytter bolig, oppslittede tall for flytting mellom fylker, antall som bytter bolig innen samme kommune eller fylke, og topp 10 kommuner rangert etter andel som bytter bolig.
+Statistikken viser blant annet totalt antall personer som bytter bolig, oppslittede tall for flytting mellom fylker, antall som bytter bolig innen samme kommune eller fylke, og topp 10 kommuner rangert etter andel som bytter bolig.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  require no.ssb.fdb:42 as db

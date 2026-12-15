@@ -9,7 +9,11 @@ Dette konkrete eksempelet demonstrerer hvordan man kobler persondata sammen med 
 
 Variabelen `ARBEIDSFORHOLD_PERSON` brukes til å lenke personopplysningene på riktig arbeidsforhold/jobb (variabelen inneholder personidentifikatoren tilknyttet det aktuelle arbeidsforholdet/jobben).
 
-Om du heller vil gjøre det motsatt og lenke jobbopplysninger på et persondatasett (bruke person som analyseenhet), kan du bruke fremgangsmåten som demonstreres i eksempelet Koble sammen data om arbeidsforhold på persondatasett - numeriske opplysninger eller Koble sammen data om arbeidsforhold på persondatasett - kategoriske opplysninger.
+Om du heller vil gjøre det motsatt og lenke jobbopplysninger på et persondatasett (bruke person som analyseenhet), kan du bruke fremgangsmåten som demonstreres i eksempelet Koble sammen data om arbeidsforhold på persondatasett - numeriske opplysninger eller Koble sammen data om arbeidsforhold på persondatasett - kategoriske opplysninger.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  require no.ssb.fdb:30 as db

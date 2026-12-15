@@ -5,7 +5,11 @@
 
 Eksempelet under viser hvordan man kan telle opp antall personbiler per individ ved hjelp av kommandoen `collapse(count)` når man står i et kjøretøydatasett, og videre hvordan man kan fordele tallene på diverse demografiske opplysninger gjennom å koble det aggregerte kjøretøydatasettet på et persondatasett med personopplysninger.
 
-For å finne tall for individer som ikke eier et kjøretøy, er det viktig at man bruker et persondatasett (totalpopulasjon) som basis, dvs. at man kobler antallet kjøretøy inn i et persondatasett (og ikke motsatt). Personer som det ikke finnes en link til fra kjøretøydatasettet vil per definisjon være individer som ikke eier et kjøretøy.
+For å finne tall for individer som ikke eier et kjøretøy, er det viktig at man bruker et persondatasett (totalpopulasjon) som basis, dvs. at man kobler antallet kjøretøy inn i et persondatasett (og ikke motsatt). Personer som det ikke finnes en link til fra kjøretøydatasettet vil per definisjon være individer som ikke eier et kjøretøy.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  require no.ssb.fdb:32 as db

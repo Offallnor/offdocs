@@ -15,7 +15,11 @@ Man lager et datasett bestående av opplysninger om foreldre og besteforeldre
 
 Opplysningene i foreldre- og besteforeldredatasettet kobles sammen med persondatasettet via identifikatorer for foreldre og besteforeldre til populasjonen
 
-PS! Skriptet er oppdatert per august 2025: Nye identifikatorer for besteforeldre gjør det enklere å koble på opplysninger for disse (man slipper å koble sammen opplysningene i to operasjoner, dvs. gjennom å koble på opplysninger om foreldres foreldre)
+PS! Skriptet er oppdatert per august 2025: Nye identifikatorer for besteforeldre gjør det enklere å koble på opplysninger for disse (man slipper å koble sammen opplysningene i to operasjoner, dvs. gjennom å koble på opplysninger om foreldres foreldre)  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  require no.ssb.fdb:43 as db

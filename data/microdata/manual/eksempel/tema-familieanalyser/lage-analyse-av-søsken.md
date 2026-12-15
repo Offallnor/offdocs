@@ -7,7 +7,11 @@ Skriptet under demonstrerer hvordan man bruker søskenidentifikatorvariabelen BE
 
 Søskenidentifikatorvariabelen BEFOLKNING_SOESKEN_FNR fungerer på samme måte som familieidentifikatoren BEFOLKNING_REGSTAT_FAMNR, ved at alle som tilhører samme søskenflokk har samme identifikatornummer (= personidentifikatoren til eldste person i søskenflokken).
 
-NB! Dette skriptet er en oppdatert versjon som tar i bruk nye søskenidentifikatorer (gjort tilgjengelig i 2025). Disse gjør det mye enklere enn tidligere å lage søskendatasett.
+NB! Dette skriptet er en oppdatert versjon som tar i bruk nye søskenidentifikatorer (gjort tilgjengelig i 2025). Disse gjør det mye enklere enn tidligere å lage søskendatasett.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  require no.ssb.fdb:43 as db

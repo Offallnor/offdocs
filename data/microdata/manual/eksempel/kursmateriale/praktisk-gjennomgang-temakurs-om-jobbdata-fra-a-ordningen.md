@@ -5,7 +5,11 @@
 
 Skriptet nedenfor viser hvordan man kan jobbe med jobbdata fra A-ordningen. Dette ble gjennomgått i vårt temakurs som ble kjørt to ganger i 2022. Temakurset demonstrerer også hvordan man jobber med data om pågående studier. Se egne eksempler for dette: Eksempel 1 og eksempel 2.
 
- Klikk her for mer om våre kurs.
+ Klikk her for mer om våre kurs.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  textblock

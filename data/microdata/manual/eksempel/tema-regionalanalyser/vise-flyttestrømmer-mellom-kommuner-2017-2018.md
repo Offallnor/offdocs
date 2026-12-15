@@ -9,7 +9,11 @@ Om du ønsker å følge flyttebevegelser med kortere tidsintervaller, kan du ben
 
 Det konkrete eksempelet under viser alle flyttinger som skjer mellom 1/1 2017 og 1/1 2018. Trøndelag-sammenslåingen og fusjoneringen av noen Vestfold-kommuner per 1/1 2018, gjør at kommunekodene må justeres for 2017 slik at de blir sammenliknbare med 2018. Alle kommuner i det nye fylket Trøndelag fikk nye koder.
 
-Siden statistikkvisninger av bevegelser mellom kommuner fører til store og uoversiktlige tabeller/grafer, viser vi flyttinger mellom kommuner på fylkesnivå. Personer som flytter mellom to kommuner innen samme fylke, vises da med samme fylke før og etter flytting. Personer som ikke flytter holdes utenfor statistikken.
+Siden statistikkvisninger av bevegelser mellom kommuner fører til store og uoversiktlige tabeller/grafer, viser vi flyttinger mellom kommuner på fylkesnivå. Personer som flytter mellom to kommuner innen samme fylke, vises da med samme fylke før og etter flytting. Personer som ikke flytter holdes utenfor statistikken.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  require no.ssb.fdb:41 as db

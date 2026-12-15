@@ -5,7 +5,11 @@
 
 Nedenfor vises det hvordan en enkelt kan lage variabler som inneholder resultatet av ulike beregninger på rekkenivå. Rekkefunksjoner gjør i praksis beregninger på individnivå, på tvers av utvalgte variabler.
 
-Dette er bare et lite knippe av alle tilgjengelige rekkefunksjoner. Bruk kommandoen `help-function` for å få en oversikt over øvrige funksjoner.
+Dette er bare et lite knippe av alle tilgjengelige rekkefunksjoner. Bruk kommandoen `help-function` for å få en oversikt over øvrige funksjoner.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  require no.ssb.fdb:23 as db

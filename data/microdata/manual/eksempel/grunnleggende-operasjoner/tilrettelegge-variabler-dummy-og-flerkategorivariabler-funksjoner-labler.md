@@ -5,7 +5,11 @@
 
 Eksempelet under viser ulike måter å tilrettelegge variabler på, inkludert bruk av labler.
 
-Variabler som benyttes slik de er, uten noen form for bearbeiding, har allerede labler som vises når man lager statistikk. Men når man tilrettelegger og lager nye variabler og kategoriinndelinger, er det nyttig å opprette labler for å få bedre oversikt over betydningen av de ulike kodene. Labler lages gjennom kommandoen `define-labels` og kobles til de relevante variabler ved kommandoen `assign-labels`. Om du lager flere variabler med identisk kodeliste, holder det å benytte `assign-labels` der du refererer til allerede opprettet labelsett-navn.
+Variabler som benyttes slik de er, uten noen form for bearbeiding, har allerede labler som vises når man lager statistikk. Men når man tilrettelegger og lager nye variabler og kategoriinndelinger, er det nyttig å opprette labler for å få bedre oversikt over betydningen av de ulike kodene. Labler lages gjennom kommandoen `define-labels` og kobles til de relevante variabler ved kommandoen `assign-labels`. Om du lager flere variabler med identisk kodeliste, holder det å benytte `assign-labels` der du refererer til allerede opprettet labelsett-navn.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  // Kobler til databank

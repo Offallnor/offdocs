@@ -11,7 +11,11 @@ Metoden for å aggregere er å bruke kommandoen `collapse()`, der en bruker opsj
 
 Husk å døpe om navn på de aggregerte variablene før de kobles på persondatasettet.
 
-Skriptet ble gjennomgått som en del av temakurset om kontekstuelle data, der også jobbing med familiedata ble demonstrert. Klikk her for mer om våre kurs.
+Skriptet ble gjennomgått som en del av temakurset om kontekstuelle data, der også jobbing med familiedata ble demonstrert. Klikk her for mer om våre kurs.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  textblock

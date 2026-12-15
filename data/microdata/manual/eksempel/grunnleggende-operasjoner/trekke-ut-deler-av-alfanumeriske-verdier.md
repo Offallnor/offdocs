@@ -3,7 +3,11 @@
 
 # Trekke ut deler av alfanumeriske verdier
 
-For variabler med alfanumeriske verdier kan en trekke ut deler av verdiene/strengene ved hjelp av funksjonen `substr()`. Første parameter angir variabelnavn, den neste startposisjon, mens den siste parameteren angir antall posisjoner som skal leses inn. F.eks. vil `substr(bosted, 1, 2)` lese inn to karakterer fra og med første tegn.
+For variabler med alfanumeriske verdier kan en trekke ut deler av verdiene/strengene ved hjelp av funksjonen `substr()`. Første parameter angir variabelnavn, den neste startposisjon, mens den siste parameteren angir antall posisjoner som skal leses inn. F.eks. vil `substr(bosted, 1, 2)` lese inn to karakterer fra og med første tegn.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  // Kobler til databank

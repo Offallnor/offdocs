@@ -7,7 +7,11 @@ Skriptet under demonstrerer hvordan kommandoen `rdd` kan brukes til RDD-analyser
 
 Ideelt sett så passer en RDD-modell best på tilfeller der man kan observere et tydelig hopp i en variabel dersom en annen kontinuerlig variabel beveger seg over en terskelverdi. Naturlige data som passer perfekt til en RDD-analyse er ikke så lette å finne. Derfor har vi i eksempelet under manipulert en lønnsvariabel (lønn) ved å multiplisere med en faktor på 1.5 dersom lønnsverdien for året før overstiger 600000. Vi gjør også en manipulering for å tilpasse dataene en Fuzzy-modell (gjør hoppet ved terskelverdien mindre deterministisk).
 
-Kommandoen `hexbin` benyttes for å visualisere plottene for lønn vs lønn_1.
+Kommandoen `hexbin` benyttes for å visualisere plottene for lønn vs lønn_1.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  require no.ssb.fdb:30 as db

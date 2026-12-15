@@ -5,7 +5,11 @@
 
 Kommandoen `histogram` brukes til å vise frekvensfordelinger/verdidistribusjoner for numeriske variabler på en grafisk måte der verdiene grupperes i passende intervaller og tilegnes søyler som viser graden av forekomst for hvert intervall. Det er mulig å styre hvor mange søyler (maks 30) eller hvor brede søyleintervallene skal være, gjennom opsjoner. Ved begrensede antall verdier, anbefales det å bruke opsjonen `discrete`. Dette gir en graf som viser en søyle per verdi (i stedet for intervaller).
 
-Kommandoen `barchart` brukes til å lage søylediagrammer for numeriske variabler, altså grafisk visning av verdiene man får ut gjennom kommandoen `summarize`. Det er mulig å gruppere søylene etter kategoriske verdier.
+Kommandoen `barchart` brukes til å lage søylediagrammer for numeriske variabler, altså grafisk visning av verdiene man får ut gjennom kommandoen `summarize`. Det er mulig å gruppere søylene etter kategoriske verdier.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  // Histogram og barchart

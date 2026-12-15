@@ -3,7 +3,11 @@
 
 # Analyse av prediksjons- og residualverdier
 
-Nedenfor vises det hvordan en henter ut prediksjons- og residualverdier for de ulike typene regresjonsanalyser. Det demonstreres bruk av `histogram` og `hexbin` for analyser av resultatene. Særlig `histogram` er en veldig nyttig kommando som kan brukes til å studere visuelt i hvilken grad residualene er normalfordelte. Men en kan i prinsippet benytte seg av alle tilgjengelige og relevante kommandoer for videre analyser.
+Nedenfor vises det hvordan en henter ut prediksjons- og residualverdier for de ulike typene regresjonsanalyser. Det demonstreres bruk av `histogram` og `hexbin` for analyser av resultatene. Særlig `histogram` er en veldig nyttig kommando som kan brukes til å studere visuelt i hvilken grad residualene er normalfordelte. Men en kan i prinsippet benytte seg av alle tilgjengelige og relevante kommandoer for videre analyser.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  require no.ssb.fdb:23 as db

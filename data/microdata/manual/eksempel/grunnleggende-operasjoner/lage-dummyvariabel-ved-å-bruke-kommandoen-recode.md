@@ -9,7 +9,11 @@ En alternativ måte å lage dummyvariabler er gjennom bruk av `destring` og `rec
 
 Dette demonstreres i eksempelet nedenfor. Variabelen kjønn har først verdiene "1" og "2" for hhv. “Mann” og “Kvinne”. Etter at kommandoene er kjørt, er verdiene endret til 1 og 0 for hhv. mann og kvinne (= ikke mann).
 
-Siden variabelen kjønn har alfanumerisk format, må en først konvertere til numerisk format gjennom `destring`.
+Siden variabelen kjønn har alfanumerisk format, må en først konvertere til numerisk format gjennom `destring`.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  // Kobler til databank

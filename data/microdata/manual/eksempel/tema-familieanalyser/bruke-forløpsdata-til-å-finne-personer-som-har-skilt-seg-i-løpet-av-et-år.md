@@ -5,7 +5,11 @@
 
 Eksempelet under demonstrerer hvordan man kan bruke kommandoen `import-event` til å lage et forløpsdatasett, som kan brukes til å finne individer som har skilt seg (observasjoner/records med sivilstatus = "4") i løpet av et gitt år.
 
-Fremgangsmåten kan brukes i alle tilfeller der en ønsker å finne personer med en bestemt verdi i løpet av et tidsspenn.
+Fremgangsmåten kan brukes i alle tilfeller der en ønsker å finne personer med en bestemt verdi i løpet av et tidsspenn.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  // Koble til databasen

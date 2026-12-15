@@ -9,7 +9,11 @@ Vi sammenlikner to tidskohorter og ser hvordan det går med dem senere i livet: 
 
 Merk at ikke alle i populasjonen for tidsperioden 2009-2018 nødvendigvis har deltatt i introduksjonsprogrammet. Per dags dato har vi ikke data som kan belyse dette. Men vi introduserer snart data også for dette formålet, og vil presentere et nytt analyseeksempel som demonstrerer bruken av dataene for introduksjonsprogrammet.
 
-Bakgrunn: Introduksjonsprogrammet ble innført i 2003, men ble obligatorisk for alle kommuner fra 2004. Norskopplæring og samfunnskunnskap inngår i opplæringen. Ordningen gjelder alle som fikk opphold frem til 2020. De som fikk opphold senere ble tilbudt en ny og utvidet ordning (Integreringsloven). Fra 2022 deltok mange fra Ukraina.
+Bakgrunn: Introduksjonsprogrammet ble innført i 2003, men ble obligatorisk for alle kommuner fra 2004. Norskopplæring og samfunnskunnskap inngår i opplæringen. Ordningen gjelder alle som fikk opphold frem til 2020. De som fikk opphold senere ble tilbudt en ny og utvidet ordning (Integreringsloven). Fra 2022 deltok mange fra Ukraina.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  require no.ssb.fdb:40 as db

@@ -9,7 +9,11 @@ I eksempelet opprettes først et persondatasett der en filtrerer ned på person 
 
 Familieinntekt er en opplysning på familienivå, dvs. familie = enhet. Derfor må en opprette et nytt datasett for dette formålet (datasett kan ikke bestå av variabler med ulike enhetstyper). En importerer da yrkesinntekt på personnivå, og bruker så kommandoen `collapse(sum)` til å summere inntektene på familienivå (`by(famnr)`). Resultatet blir et datasett med familie som enhet.
 
-Til slutt kobles familieinntekt på persondatasettet vha. kommandoen `merge`.
+Til slutt kobles familieinntekt på persondatasettet vha. kommandoen `merge`.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  // Kobler til databank

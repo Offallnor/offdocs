@@ -9,7 +9,11 @@ Denne varianten viser hvordan man kan skille ut sekundærboliger, slik at man ba
 
 Dette eksempelet viser hvordan man summerer strømforbruket over alle boliger per individ, uavhengig om det er primær- eller sekundærbolig: Analysere sammenheng mellom strømforbruk og boligtyper
 
-Merk at resultatene som skriptet genererer ikke kan regnes som offisiell statistikk uten videre kvalitetssjekk og bearbeiding av dataene.
+Merk at resultatene som skriptet genererer ikke kan regnes som offisiell statistikk uten videre kvalitetssjekk og bearbeiding av dataene.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  textblock

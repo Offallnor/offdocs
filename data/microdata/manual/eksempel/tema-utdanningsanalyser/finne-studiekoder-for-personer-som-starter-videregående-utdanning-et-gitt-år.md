@@ -7,7 +7,11 @@ Skriptet under viser hvordan man kan lage en populasjon av personer som starter 
 
 Skriptet demonstrerer også hvordan man kan sjekke andelen elever som tar ett vs flere studier samtidig ved slutten av året.
 
-Det er mulig å justere på skriptet og spesifisere nærmere når man begynner på videregående utdanning, f.eks. en gitt måned, vårsemester, høstsemester etc. Og man kan også velge andre datoer for måling av studium.
+Det er mulig å justere på skriptet og spesifisere nærmere når man begynner på videregående utdanning, f.eks. en gitt måned, vårsemester, høstsemester etc. Og man kan også velge andre datoer for måling av studium.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  require no.ssb.fdb:40 as db

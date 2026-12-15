@@ -7,7 +7,11 @@ Paneldata-analyse er en mer avansert form for lineær regresjonsanalyse der en t
 
 Hovedforskjellen fra vanlig regresjonsanalyse (jfr. kommandoen `regress`) er at dataene må være organisert på et panelformat der samtlige variabler måles flere ganger avhengig av hvor mange måletidspunkter som oppgis gjennom kommandoen `import-panel`. Et paneldatasett vil da bestå av *T x N* observasjoner, der *T* står for antall måletidspunkt og *N* står for antall enheter i populasjonen.
 
-NB! Paneldatasett kan ofte bli veldig store ettersom hver enhet måles mer enn én gang: Om en analyserer hele befolkningen og bruker 2 måletidspunkter, vil datasettet typisk bestå av ca. 10 mill observasjoner (5 mill x 2). ALTSÅ: Bruk helst så små populasjoner som mulig, og helst under 1 mill enheter. Hvis ikke vil systemet bli belastet slik at kjøringer blir veldig tidkrevende.
+NB! Paneldatasett kan ofte bli veldig store ettersom hver enhet måles mer enn én gang: Om en analyserer hele befolkningen og bruker 2 måletidspunkter, vil datasettet typisk bestå av ca. 10 mill observasjoner (5 mill x 2). ALTSÅ: Bruk helst så små populasjoner som mulig, og helst under 1 mill enheter. Hvis ikke vil systemet bli belastet slik at kjøringer blir veldig tidkrevende.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  // Kobler til databank

@@ -5,7 +5,11 @@
 
 Skriptet nedenfor kan benyttes som et utgangspunkt for å lage statistikk over strømforbruk og strømproduksjon som fremgår av strømavlesninger fra hele landets strømmålere. Det genererer først månedlige nasjonale tall for forbruk og produksjon, samt gjennomsnittstall over hele året (2023). I del 2 lages det detaljert regional statistikk over strømproduksjon, strømforbruk og nettoproduksjon i juni 2023 for husholdninger som produserer strøm, f.eks. gjennom solceller eller vindmøller.
 
-Merk at resultatene som skriptet genererer ikke kan regnes som offisiell statistikk uten videre kvalitetssjekk og bearbeiding av dataene.
+Merk at resultatene som skriptet genererer ikke kan regnes som offisiell statistikk uten videre kvalitetssjekk og bearbeiding av dataene.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  require no.ssb.fdb:34 as db

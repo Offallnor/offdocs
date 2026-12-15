@@ -5,7 +5,11 @@
 
 Opsjonen `values()` brukes etter en `import` når du ønsker å importere observasjoner som kun har bestemte verdier i variabelen du importerer. Filtreringen skjer under import, slik at bare de valgte observasjonene blir en del av datasettet.
 
-I eksempelet nedenfor opprettes et datasett som kun inneholder personer registrert bosatt i Oslo (kommunenummer 0301), Bergen (kommunenummer 4601) eller Trondheim (kommunenummer 5001) per 1. januar 2025.
+I eksempelet nedenfor opprettes et datasett som kun inneholder personer registrert bosatt i Oslo (kommunenummer 0301), Bergen (kommunenummer 4601) eller Trondheim (kommunenummer 5001) per 1. januar 2025.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  //Kobler til databank

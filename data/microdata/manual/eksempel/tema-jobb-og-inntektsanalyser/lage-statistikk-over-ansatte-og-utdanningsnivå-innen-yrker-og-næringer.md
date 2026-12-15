@@ -5,7 +5,11 @@
 
 Dette eksempelet viser hvordan man kan lage en deskriptiv oversikt over utdanningsnivå fordelt på næringsgrupper og yrkeskategorier, i tillegg til å finne andel IT-utdannede innen næringsgrupper.
 
-Merk at næringsdata foreligger kun frem til 2019 og oppdateres ikke lenger i microdata.no av hensyn til datasikkerhet. 2019 er derfor siste tilgjengelige årgangen for akkurat disse dataene.
+Merk at næringsdata foreligger kun frem til 2019 og oppdateres ikke lenger i microdata.no av hensyn til datasikkerhet. 2019 er derfor siste tilgjengelige årgangen for akkurat disse dataene.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  require no.ssb.fdb:40 as db

@@ -7,7 +7,11 @@ Variabler med prefiksene `ARBLONN_ARB_` og `ARBLONN_LONN_` inneholder opplysning
 
 Når man vil lage statistikk eller analyser av jobber på individnivå, er man ofte interessert i opplysninger knyttet til et utvalgt type arbeidsforhold per individ, f.eks. hovedarbeidsforholdet, jobben med høyeste stillingsprosent, jobben med høyeste avtalte arbeidstid eller jobben med høyeste månedslønn.
 
-Eksempelet under viser hvordan man går frem for å analysere jobber definert som hovedarbeidsforhold.
+Eksempelet under viser hvordan man går frem for å analysere jobber definert som hovedarbeidsforhold.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  require no.ssb.fdb:31 as db

@@ -3,7 +3,11 @@
 
 # Lage dummyvariabel
 
-Dummyvariabler blir mye brukt i forbindelse med blant annet regresjonsanalyser. Disse må være numeriske og dessuten ta verdiene 0 og 1.
+Dummyvariabler blir mye brukt i forbindelse med blant annet regresjonsanalyser. Disse må være numeriske og dessuten ta verdiene 0 og 1.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  // Kobler til databank

@@ -7,7 +7,11 @@ Eksempelet under demonstrerer hvordan en kan trekke ut tilfeldige utvalg fra en 
 
 Første inputparameter angir størrelsen på uttrekket. Om dette er et desimaltall (0.0-1.0), trekkes det ut en andel. Ønsker en et tilfeldig uttrekk av et spesifikt antall individer, oppgis et heltall > 1000.
 
-Siste inputparameter er et egendefinert positivt heltall som en står fritt til å velge selv, dvs. et seed-nummer. Dette sikrer at individene i utvalget en trekker ut blir identisk ved påfølgende kjøringer. Om en ønsker å trekke flere utvalg bestående av nye personer for hvert uttrekk, velges et nytt seed-nummer for hver gang kommandoen kjøres.
+Siste inputparameter er et egendefinert positivt heltall som en står fritt til å velge selv, dvs. et seed-nummer. Dette sikrer at individene i utvalget en trekker ut blir identisk ved påfølgende kjøringer. Om en ønsker å trekke flere utvalg bestående av nye personer for hvert uttrekk, velges et nytt seed-nummer for hver gang kommandoen kjøres.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  //Kobler til databank

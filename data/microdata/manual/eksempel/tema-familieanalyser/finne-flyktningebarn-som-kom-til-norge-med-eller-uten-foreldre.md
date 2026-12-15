@@ -9,7 +9,11 @@ Man bruker oppholdsdato og sammenlikner med foreldres oppholdsdato. Om man har s
 
 Videre brukes opplysninger om innvandringsgrunn til å finne flyktningestatus, fødeland til å finne ut hvor man kommer fra, og alder ved første opphold til å avgrense til aldersgruppen 0-17 år.
 
-I dette konkrete eksempelet ser man på flyktningebarn som kommer fra Bosnia.
+I dette konkrete eksempelet ser man på flyktningebarn som kommer fra Bosnia.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  textblock

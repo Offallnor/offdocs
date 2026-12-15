@@ -3,7 +3,11 @@
 
 # Kakediagram og spredningsdiagram - piechart og hexbin
 
-Kommandoen `piechart` brukes til å lage kakediagram for diskrete variabler. Kommandoen `hexbin` lager et anonymiserende plotdiagram der plotarealet er delt inn i sekskanter som fargelegges ut i fra hvor mange plot det er i hvert areal.
+Kommandoen `piechart` brukes til å lage kakediagram for diskrete variabler. Kommandoen `hexbin` lager et anonymiserende plotdiagram der plotarealet er delt inn i sekskanter som fargelegges ut i fra hvor mange plot det er i hvert areal.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  require no.ssb.fdb:30 as db

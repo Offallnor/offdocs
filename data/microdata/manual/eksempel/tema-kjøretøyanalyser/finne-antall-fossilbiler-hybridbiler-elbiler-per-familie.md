@@ -7,7 +7,11 @@ Eksempelet under viser hvordan man kan telle opp antall fossil-, hybrid-, og elb
 
 Først teller man opp antall personbiler per individ av hhv. typene fossil-, hybrid-, og elbil i separate datasett ved hjelp av kommandoen `collapse(count)`, for så å koble opplysningene inn i et persondatasett som blant annet inneholder en variabel med familieidentifikatorer. Deretter aggregerer man opp til familienivå ved kommandoen `collapse` der man nå bruker familie som aggregeringsmål.
 
-For å finne tall for familier som ikke eier en personbil, er det viktig at man bruker et persondatasett (totalpopulasjon) som basis, dvs. at man kobler antallet personbiler inn i et persondatasett (og ikke motsatt), og deretter aggregerer til familienivå. Personer som det ikke finnes en link til fra noen av de respektive personbildatasettene vil per definisjon være individer som ikke eier en personbil.
+For å finne tall for familier som ikke eier en personbil, er det viktig at man bruker et persondatasett (totalpopulasjon) som basis, dvs. at man kobler antallet personbiler inn i et persondatasett (og ikke motsatt), og deretter aggregerer til familienivå. Personer som det ikke finnes en link til fra noen av de respektive personbildatasettene vil per definisjon være individer som ikke eier en personbil.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  require no.ssb.fdb:32 as db

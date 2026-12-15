@@ -3,7 +3,11 @@
 
 # Praktisk gjennomgang – temakurs om inntekt - skatt - trygd
 
-Skriptet nedenfor demonstrerer hvilke muligheter man har til å benytte ulike typer inntektsdata og trygdedata til å kartlegge personers status på arbeidsmarkedet. Dette ble gjennomgått i vårt temakurs som ble kjørt to ganger i 2022. Klikk her for mer om våre kurs.
+Skriptet nedenfor demonstrerer hvilke muligheter man har til å benytte ulike typer inntektsdata og trygdedata til å kartlegge personers status på arbeidsmarkedet. Dette ble gjennomgått i vårt temakurs som ble kjørt to ganger i 2022. Klikk her for mer om våre kurs.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  require no.ssb.fdb:23 as db

@@ -5,7 +5,11 @@
 
 Kommandoen `sankey` kan brukes på kategoriske variabler til å lage overgangs-/flytdiagrammer for visning av bevegelser mellom verdier på enhetsnivå. Det vanligste er å lage diagrammer som viser statusendringer målt over tid, f.eks. bosted i 2016 vs. bosted i 2019. Bevegelser mellom statuser representeres med piler som er bredere jo flere enheter som befinner seg i den aktuelle overgangen.
 
-Det er også mulig å se på overganger mellom ulike typer tilstander, f.eks. arbeidssøkerstatus i 2016 vs. sysselsettingsstatus i 2021.
+Det er også mulig å se på overganger mellom ulike typer tilstander, f.eks. arbeidssøkerstatus i 2016 vs. sysselsettingsstatus i 2021.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  // Overgangs-/flytdiagram (Sankey)

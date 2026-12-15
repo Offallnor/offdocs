@@ -9,7 +9,11 @@ Først trekkes et tilfeldig utvalg på 100000 individer. Dette er valgfritt, det
 
 Deretter kodes gruppevariabelen der man bruker kvinner som behandlingsgruppe og menn som kontrollgruppe. Behandlingstidspunkt settes til 2020.
 
-Til slutt kjøres kommandoen `regress-panel-diff`, og man får ut diff-in-diff-verdien (ATET) -1991.77 når man kontrollerer for sivilstand = gift, bosted = Oslo, og utdanningsnivå lik mastergrad eller høyere. ATET-verdien er ikke signifikant i dette tilfellet.
+Til slutt kjøres kommandoen `regress-panel-diff`, og man får ut diff-in-diff-verdien (ATET) -1991.77 når man kontrollerer for sivilstand = gift, bosted = Oslo, og utdanningsnivå lik mastergrad eller høyere. ATET-verdien er ikke signifikant i dette tilfellet.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  require no.ssb.fdb:23 as db

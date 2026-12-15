@@ -9,7 +9,11 @@ Først lages det et vanlig datasett av typen wide, bestående av et 1% tilfeldig
 
 Deretter brukes `reshape-from-panel` til å gjøre datasettet om til wide-format igjen. Dette vil da gi oss det samme datasettet som vi startet med. Merk at man ikke spesifiserer variabler eller prefiks ved bruk av denne kommandoen, og at alle variabler konverteres til wide-format med suffiks basert på tilhørende undernivå. Dette gjelder også kjønn, selv om dette er en fast opplysning. Man kan som i eksempelet under fjerne de overflødige kjønn-variablene og døpe om til «kjønn».
 
-Siste del av eksempelet lager et klassisk paneldatasett ved bruk av kommandoen `import-panel`, og bruker så `reshape-from-panel` til å konvertere dataene til wide-format. Legg merke til at her blir suffiksene annerledes. Ved bruk av `tabulate-panel` eller `summarize-panel` vil det se ut som at undernivået har verdier av typen «YYYY-MM-DD», men dette gjelder bare som visningsformat. De faktiske verdiene for date@panel bruker i dette tilfellet referansedatoer som verdiformat (antall dager målt fra 1/1 1970). Dette løser man ved å døpe om variabelnavnene med kommandoen `rename`. Legg merke til at det konverterte datasettet blir identisk med resultatet fra konverteringen av datasettet laget ved hjelp av `reshape-to-panel`.
+Siste del av eksempelet lager et klassisk paneldatasett ved bruk av kommandoen `import-panel`, og bruker så `reshape-from-panel` til å konvertere dataene til wide-format. Legg merke til at her blir suffiksene annerledes. Ved bruk av `tabulate-panel` eller `summarize-panel` vil det se ut som at undernivået har verdier av typen «YYYY-MM-DD», men dette gjelder bare som visningsformat. De faktiske verdiene for date@panel bruker i dette tilfellet referansedatoer som verdiformat (antall dager målt fra 1/1 1970). Dette løser man ved å døpe om variabelnavnene med kommandoen `rename`. Legg merke til at det konverterte datasettet blir identisk med resultatet fra konverteringen av datasettet laget ved hjelp av `reshape-to-panel`.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  require no.ssb.fdb:23 as db

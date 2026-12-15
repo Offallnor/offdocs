@@ -5,7 +5,11 @@
 
 Skriptet under viser hvordan man kan bruke KOSTRA-data i microdata.no til å lage statistikk over lønnsutgifter til barnehager, grunnskolen og SFO i hver enkelt kommune.
 
-Siden KOSTRA-dataene har kommuner som enhetstype, må man koble de sammen med et persondatasett som inneholder bostedskommune, slik at man kan gruppere og lage kommunefordelte tall.
+Siden KOSTRA-dataene har kommuner som enhetstype, må man koble de sammen med et persondatasett som inneholder bostedskommune, slik at man kan gruppere og lage kommunefordelte tall.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  textblock

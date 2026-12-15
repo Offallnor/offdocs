@@ -5,7 +5,11 @@
 
 Dette eksempelet viser hvordan man kan analysere effekter av covid-utbruddet på arbeidstilbudet gjennom å koble sammen demografiske og jobbrelaterte data fra SSB på pasientregisterdata fra Norsk pasientregister.
 
-Siden antallet pasienter til behandling for covid ikke er så stort, inkluderer analysen også pasienter med hoveddiagnosen ME. Dette er en tilstand med liknende symptomer som "Long Covid". Disse fungerer også som en sammenlikningsgruppe.
+Siden antallet pasienter til behandling for covid ikke er så stort, inkluderer analysen også pasienter med hoveddiagnosen ME. Dette er en tilstand med liknende symptomer som "Long Covid". Disse fungerer også som en sammenlikningsgruppe.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  textblock

@@ -5,7 +5,11 @@
 
 Skriptet nedenfor kan benyttes som et utgangspunkt for å lage statistikk og analyser over sammenhengen mellom boligtyper og strømforbruk målt i januar 2023 samt gjennomsnittet for 2023. Strømforbruksdata hentes fra strømavlesninger fra hele landets strømmålere på månedlig basis via Elhub-databasen. Vi ser blant annet på faktorer som boligtype, boligstørrelse, byggeår, antall personer og inntekt, og lager tall både for faktisk og relativt strømforbruk per bolig. Med relativt forbruk menes forbruk per m2 bruksareal.
 
-Merk at resultatene som skriptet genererer ikke kan regnes som offisiell statistikk uten videre kvalitetssjekk og bearbeiding av dataene.
+Merk at resultatene som skriptet genererer ikke kan regnes som offisiell statistikk uten videre kvalitetssjekk og bearbeiding av dataene.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  textblock

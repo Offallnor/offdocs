@@ -3,7 +3,11 @@
 
 # Finne predikert verdi for responsvariabel
 
-Skriptet under viser hvordan man kan bruke opsjonen `margins()` til å automatisk hente ut predikert verdi for responsvariabelen i en lineær eller binær regresjonsmodell. Den beregnes etter tradisjonell metode, ved å putte inn gjennomsnittsverdier for de respektive forklaringsvariablene i modellen. Disse multipliseres med de respektive koeffisientestimatene og summeres til slutt sammen med konstantleddet. For binære modeller som genereres via `logit` og `probit` foretas det en transformering slik at den predikerte verdien kan tolkes på samme måte som for `regress`. Skriptet viser også hvordan man kan beregne den predikerte verdien for responsvariabelen på manuell måte slik som beskrevet.
+Skriptet under viser hvordan man kan bruke opsjonen `margins()` til å automatisk hente ut predikert verdi for responsvariabelen i en lineær eller binær regresjonsmodell. Den beregnes etter tradisjonell metode, ved å putte inn gjennomsnittsverdier for de respektive forklaringsvariablene i modellen. Disse multipliseres med de respektive koeffisientestimatene og summeres til slutt sammen med konstantleddet. For binære modeller som genereres via `logit` og `probit` foretas det en transformering slik at den predikerte verdien kan tolkes på samme måte som for `regress`. Skriptet viser også hvordan man kan beregne den predikerte verdien for responsvariabelen på manuell måte slik som beskrevet.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  require no.ssb.fdb:34 as db

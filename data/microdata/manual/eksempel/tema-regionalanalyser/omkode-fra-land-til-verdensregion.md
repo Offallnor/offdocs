@@ -5,7 +5,11 @@
 
 Eksempelet under demonstrerer hvordan man koder om en variabel som inneholder verdier på land-nivå til verdensregion-nivå. Landnivå blir i mange tilfeller for detaljert, og det kan da være nyttig å gruppere land etter SSBs standard for verdensregioner (https://www.ssb.no/klass/klassifikasjoner/91/varianter/1466).
 
-Ved å bruke kommandoen `destring` til å gjøre verdiene numeriske, kan en deretter benytte kommandoen `recode` til å kode om verdiene. Recode gjør det blant annet mulig å kode om alle verdier i et intervall til en gitt verdi. Omkodingen foregår i sekvensielt fra venstre mot høyre i recode-uttrykket, noe som kan utnyttes til å forenkle om kodingen. I eksempelet nedenfor, vil f.eks. verdien 1 tilegnes alle land med koder i intervallene 101 – 141 og 144 – 158, bortsett fra dem som allerede er blitt gitt koden 2 i parentesen foran.
+Ved å bruke kommandoen `destring` til å gjøre verdiene numeriske, kan en deretter benytte kommandoen `recode` til å kode om verdiene. Recode gjør det blant annet mulig å kode om alle verdier i et intervall til en gitt verdi. Omkodingen foregår i sekvensielt fra venstre mot høyre i recode-uttrykket, noe som kan utnyttes til å forenkle om kodingen. I eksempelet nedenfor, vil f.eks. verdien 1 tilegnes alle land med koder i intervallene 101 – 141 og 144 – 158, bortsett fra dem som allerede er blitt gitt koden 2 i parentesen foran.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  // Kobler til databank

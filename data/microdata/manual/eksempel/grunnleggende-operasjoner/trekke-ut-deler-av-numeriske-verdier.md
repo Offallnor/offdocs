@@ -5,7 +5,11 @@
 
 For variabler med numeriske verdier kan en trekke ut deler av verdiene ved hjelp av funksjonen `int()`. Denne avrunder nedover til nærmeste heltall. Alternativt kan også funksjonen `floor()` brukes.
 
-I eksempelet nedenfor genereres alder per 2021 ut i fra variabelen faarmnd som bruker det numeriske formatet *YYYYMM*.
+I eksempelet nedenfor genereres alder per 2021 ut i fra variabelen faarmnd som bruker det numeriske formatet *YYYYMM*.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  // Kobler til databank

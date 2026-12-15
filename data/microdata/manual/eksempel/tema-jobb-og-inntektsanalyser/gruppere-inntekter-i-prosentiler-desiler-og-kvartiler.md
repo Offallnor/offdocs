@@ -3,7 +3,11 @@
 
 # Gruppere inntekter i prosentiler, desiler og kvartiler
 
-Eksempelet under demonstrerer hvordan man konverterer fra inntektsverdier målt i beløp til ulike typer inndelinger som prosentiler, desiler og kvartiler, og hvordan en kan kontrollere at inndelingen har gått riktig for seg.
+Eksempelet under demonstrerer hvordan man konverterer fra inntektsverdier målt i beløp til ulike typer inndelinger som prosentiler, desiler og kvartiler, og hvordan en kan kontrollere at inndelingen har gått riktig for seg.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  // Kobler til databank

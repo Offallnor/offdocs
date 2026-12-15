@@ -9,7 +9,11 @@ Vi importerer fødselsdata for å inkludere 18-25 åringer, lønnsdata for å vu
 
 Også kursdata for 2022 importeres for å se hvem som tok en utdanning i løpet av dette året. Disse dataene kobles det fødselsnumre på, slik at man kan aggregere dem til personnivå og slå dem sammen med NEET-datasettet.
 
-Til slutt genererer vi variabelen «neet» basert på studiedeltakelse = 0, tiltaksdeltakelse = 0 og lønnsinntekt under en gitt grense (ikke i jobb).
+Til slutt genererer vi variabelen «neet» basert på studiedeltakelse = 0, tiltaksdeltakelse = 0 og lønnsinntekt under en gitt grense (ikke i jobb).  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  // Kobler til databank

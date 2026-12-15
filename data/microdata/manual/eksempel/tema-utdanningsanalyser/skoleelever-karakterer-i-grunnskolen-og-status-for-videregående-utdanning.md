@@ -7,7 +7,11 @@ Skriptet under demonstrerer hvordan man kan følge elevkohorter gjennom utdannin
 
 I dette konkrete eksempelet ser man på skoleelever som fullførte grunnskolen i 2018 og som var bosatt i Trøndelag. Man lager statistikk over karakterer i grunnskolen på ulike trinn og i utvalgte fag, og undersøker hvordan man så gjennomfører videregående utdanning. Blant annet lages en tabell til slutt som oppsummerer sammenheng mellom samlet karakterpoeng fra grunnskolen og antall semestre man har brukt før første gang fullført videregående utdanning.
 
-Microdata.no har også mye data på høyskole- og universitetsnivå, men det blir vanskelig å følge elevkohorter over hele utdanningsforløpet pga. at historikken strekker seg lenger enn det man har data tilgjengelig for. Men det er fullt mulig å kjøre analyser av kohorter fra f.eks. videregående og frem til fullført utdanning, eller slik som her - fra grunnskole til videregående.
+Microdata.no har også mye data på høyskole- og universitetsnivå, men det blir vanskelig å følge elevkohorter over hele utdanningsforløpet pga. at historikken strekker seg lenger enn det man har data tilgjengelig for. Men det er fullt mulig å kjøre analyser av kohorter fra f.eks. videregående og frem til fullført utdanning, eller slik som her - fra grunnskole til videregående.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  textblock

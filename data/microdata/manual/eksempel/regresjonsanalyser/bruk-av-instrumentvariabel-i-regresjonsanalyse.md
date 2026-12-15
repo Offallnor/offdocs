@@ -3,7 +3,11 @@
 
 # Bruk av instrumentvariabel i regresjonsanalyse
 
-Kommandoen `ivregress` kan brukes til å spesifisere instrumentvariabler. Dette er aktuelt dersom en har en hypotese om at det eksisterer multikollinearitet (korrelasjon mellom minst to av de uavhengige variablene). En definerer instrumentvariabler inne i parentesuttrykket. I eksempelet nedenfor brukes instrumentvariabelen formuehøy, og instrumentet alder. Men en kan bruke som mange instrumenter en ønsker. F.eks. om en tror at også bosted (= Oslo) påvirker formuehøy, kan en bruke parentesuttrykket `(formuehøy = alder oslo)`. Men i prinsippet behandler `ivregress` alle uavhengige variabler som instrumenter, bortsett fra instrumentvariabelen.
+Kommandoen `ivregress` kan brukes til å spesifisere instrumentvariabler. Dette er aktuelt dersom en har en hypotese om at det eksisterer multikollinearitet (korrelasjon mellom minst to av de uavhengige variablene). En definerer instrumentvariabler inne i parentesuttrykket. I eksempelet nedenfor brukes instrumentvariabelen formuehøy, og instrumentet alder. Men en kan bruke som mange instrumenter en ønsker. F.eks. om en tror at også bosted (= Oslo) påvirker formuehøy, kan en bruke parentesuttrykket `(formuehøy = alder oslo)`. Men i prinsippet behandler `ivregress` alle uavhengige variabler som instrumenter, bortsett fra instrumentvariabelen.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  require no.ssb.fdb:33 as db

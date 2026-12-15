@@ -27,4 +27,8 @@ Søsken: BEFOLKNING_SOESKEN_FNR. Variabelen fungerer på samme måte som familie
 
 Alle typer familiekonstellasjoner er ikke like enkle å finne direkte, f.eks. familier med barn som ikke bor hjemme.
 
-I denne eksempelsamlingen vises metoder for å finne ulike typer familiekonstellasjoner, både de enkle variantene og de man ikke nødvendigvis klarer å finne direkte via eksisterende variabler.
+I denne eksempelsamlingen vises metoder for å finne ulike typer familiekonstellasjoner, både de enkle variantene og de man ikke nødvendigvis klarer å finne direkte via eksisterende variabler.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.

@@ -11,7 +11,11 @@ Data fra den såkalte A-ordningen med prefikset `ARBLONN_ARB_` har arbeidsforhol
 
 Variabelen `ARBEIDSFORHOLD_PERSON` brukes til å lenke/aggregere fra jobb til personnivå (variabelen inneholder personidentifikatoren tilknyttet det aktuelle arbeidsforholdet/jobben).
 
-Fremgangsmåten under passer fint på numeriske jobbopplysninger som f.eks. arbeidstid og stillingsprosent. Dersom man vil koble på kategoriske jobbopplysninger, anbefales løsningen i eksempelet Koble sammen data om arbeidsforhold på persondatasett - kategoriske opplysninger.
+Fremgangsmåten under passer fint på numeriske jobbopplysninger som f.eks. arbeidstid og stillingsprosent. Dersom man vil koble på kategoriske jobbopplysninger, anbefales løsningen i eksempelet Koble sammen data om arbeidsforhold på persondatasett - kategoriske opplysninger.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  require no.ssb.fdb:30 as db

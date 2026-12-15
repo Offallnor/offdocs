@@ -5,7 +5,11 @@
 
 Skriptet nedenfor viser hvordan man kan jobbe med familiedata. Dette ble gjennomgått i vårt temakurs som ble kjørt to ganger i 2022. Temakurset demonstrerer også hvordan man jobber med kontekstuelle kommunedata. Se eget eksempel for dette.
 
- Klikk her for mer om våre kurs.
+ Klikk her for mer om våre kurs.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  // Kobler til databank

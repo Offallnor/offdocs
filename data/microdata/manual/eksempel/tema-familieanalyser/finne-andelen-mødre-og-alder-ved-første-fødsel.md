@@ -3,7 +3,11 @@
 
 # Finne andelen mødre og alder ved første fødsel
 
-Skriptet under viser hvordan man kan finne andelen mødre og alder ved første fødsel blant kvinner 16 år eller eldre, og som er bosatt i Norge per 1/1 2023.
+Skriptet under viser hvordan man kan finne andelen mødre og alder ved første fødsel blant kvinner 16 år eller eldre, og som er bosatt i Norge per 1/1 2023.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  // Kobler til database

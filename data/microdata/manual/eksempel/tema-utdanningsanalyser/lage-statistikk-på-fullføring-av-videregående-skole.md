@@ -27,7 +27,11 @@ Enkelte programområder har en læretid på to og et halvt år og i noen tilfell
 
 I skriptet under gjør vi noen forenklinger knyttet til "normert tid". Dermed blir ikke tallene fullt ut sammenliknbare med de offisielle tallene til SSB. For å få det mer sammenliknbart, bør man foreta mer detaljerte vurderinger av hva som er normert tid knyttet til de ulike yrkesfaglige utdanningene.
 
-En annen utfordring er å gjenskape alle tallene i gruppen som ikke fullfører på normert tid. Skriptet kommer ikke helt i mål med dette, men lager likevel andre interessante tall som kan være av relevans. Blant annet benyttes det kursdata for å kontrollere for om elever som ikke fullfører på normert tid fortsatt studerer etter endt måleperiode. Dette gir en indikasjon på om man har droppet ut av videregående eller tatt et pauseår, eller ikke.
+En annen utfordring er å gjenskape alle tallene i gruppen som ikke fullfører på normert tid. Skriptet kommer ikke helt i mål med dette, men lager likevel andre interessante tall som kan være av relevans. Blant annet benyttes det kursdata for å kontrollere for om elever som ikke fullfører på normert tid fortsatt studerer etter endt måleperiode. Dette gir en indikasjon på om man har droppet ut av videregående eller tatt et pauseår, eller ikke.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
 

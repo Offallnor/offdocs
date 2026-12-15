@@ -3,7 +3,11 @@
 
 # Følge personer innen utdanningsforløpet og status etter endt utdanning
 
-Dette analyseeksempelet viser hvordan man kan plukke ut personer som fullførte og avsluttet sin utdanning på ulike nivåer i 2012, og lage detaljert statistikk over hvordan det går med disse hhv. 5 og 10 år etterpå. Vi studerer både jobbstatus, trygdestatuser, videreutdanning m.m.
+Dette analyseeksempelet viser hvordan man kan plukke ut personer som fullførte og avsluttet sin utdanning på ulike nivåer i 2012, og lage detaljert statistikk over hvordan det går med disse hhv. 5 og 10 år etterpå. Vi studerer både jobbstatus, trygdestatuser, videreutdanning m.m.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  require no.ssb.fdb:40 as db

@@ -5,7 +5,11 @@
 
 Skriptet nedenfor demonstrerer de ulike typene datasett man kan lage, og hvordan man konverterer fra en datastruktur til en annen. Videre vises det hvordan man aggregerer data opp til høyere enhetsnivå, hvordan lage tilfeldige utvalg, og til slutt forskjellige måter å omkode variabler på.
 
-Dette ble gjennomgått i vårt temakurs som ble kjørt to ganger i 2022. Klikk her for mer om våre kurs.
+Dette ble gjennomgått i vårt temakurs som ble kjørt to ganger i 2022. Klikk her for mer om våre kurs.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  textblock

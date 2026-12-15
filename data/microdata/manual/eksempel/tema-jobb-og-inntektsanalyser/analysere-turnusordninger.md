@@ -5,7 +5,11 @@
 
 Skriptet nedenfor viser hvordan man kan jobbe med jobbdata fra A-ordningen. Dette ble gjennomgått i vårt temakurs som ble kjørt to ganger i 2022.
 
-Dette konkrete eksempelet demonstrerer hvordan man kan foreta en analyse av turnusordninger.
+Dette konkrete eksempelet demonstrerer hvordan man kan foreta en analyse av turnusordninger.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  require no.ssb.fdb:30 as db

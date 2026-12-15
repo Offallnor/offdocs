@@ -3,7 +3,11 @@
 
 # Trekke ut deler av en hierarkisk kode og lage verdilabler
 
-Skriptet under demonstrerer hvordan man kan trekke ut deler av en hierarkisk kode og legge til verdilabler på de aggregerte kodene. For mer info om dette, sjekk kapittel 3.9 i brukermanualen.
+Skriptet under demonstrerer hvordan man kan trekke ut deler av en hierarkisk kode og legge til verdilabler på de aggregerte kodene. For mer info om dette, sjekk kapittel 3.9 i brukermanualen.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  require no.ssb.fdb:45 as db

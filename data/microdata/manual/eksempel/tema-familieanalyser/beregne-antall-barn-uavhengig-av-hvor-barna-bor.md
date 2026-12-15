@@ -7,7 +7,11 @@ I microdata.no finnes det ferdige variabler som viser antall barn i familien ell
 
 I noen tilfeller kan det være nyttig å også inkludere barn som bor andre steder enn hos foreldrene. Dette inkluderer barn som bor hos kun en av foreldrene der hvor foreldrene ikke bor sammen, eller der barnet ikke bor hos noen av foreldrene.
 
-Skriptet under viser hvordan man finner foreldre med barn under 18 uavhengig om barnet bor hos mor og/eller far eller andre steder. Videre beregner vi antall barn per forelder, og avgrenser dessuten til foreldre bosatt i Oslo.
+Skriptet under viser hvordan man finner foreldre med barn under 18 uavhengig om barnet bor hos mor og/eller far eller andre steder. Videre beregner vi antall barn per forelder, og avgrenser dessuten til foreldre bosatt i Oslo.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  require no.ssb.fdb:30 as db

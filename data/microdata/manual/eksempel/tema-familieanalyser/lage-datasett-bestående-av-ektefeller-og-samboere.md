@@ -9,7 +9,11 @@ Sammenkoblinger av par gjør det mulig å analysere statistiske sammenhenger inn
 
 Merk at identifikator for samboere også inkluderer ektefeller (men ikke motsatt). Derfor er det viktig å spesifikt definere ektefeller og samboere gjennom variabelen parstatus når man skal lage analyser og statistikk.
 
-Dette er en helt ny versjon av det opprinnelige analyseeksempelet om ektefeller og samboere, oppdatert per august 2025. De nye familieidentifikatorene gjør prosessen med å koble sammen ulike typer familiemedlemmer mye enklere enn tidligere, og vi har derfor fornyet alle eksemplene der disse nå er tilgjengelig.
+Dette er en helt ny versjon av det opprinnelige analyseeksempelet om ektefeller og samboere, oppdatert per august 2025. De nye familieidentifikatorene gjør prosessen med å koble sammen ulike typer familiemedlemmer mye enklere enn tidligere, og vi har derfor fornyet alle eksemplene der disse nå er tilgjengelig.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  // Kobler til databasen

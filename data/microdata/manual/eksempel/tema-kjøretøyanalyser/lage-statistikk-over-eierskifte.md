@@ -7,7 +7,11 @@ Skriptet under viser hvordan man kan lage statistikk på antall eierskifter av k
 
 Siden det ikke er tillatt å kjøre analyser på pseudonymiserte identifikatorvariabler som KJORETOY_KJORETOYID_FNR, kan man i stedet lage en pseudo-personidentifikator som består av produktet av et sett med relativt unike personopplysninger. Vi har i dette tilfellet valgt variablene fødselsdato, beregnet bruttoformue, seksifret utdanningskode for høyeste fullførte utdanning, og bostedskommune. Ved å multiplisere disse fire variablene (alle må være numeriske) får man i prinsippet et tall som skal være unikt for så og si alle individer.
 
-Siste trinn består i å koble pseudo-personidentifikatorene på kjøretøydatasettet via eieropplysningen for de respektive kjøretøy (KJORETOY_KJORETOYID_FNR) for de to årene man måler fra-til. Dersom eieridentifikatoren for et kjøretøy er lik for de to årene, er altså eier den samme. Dersom eieridentifikatoren derimot har missingverdi for det siste året (2023), kan man konkludere med at kjøretøyet har skiftet eier. Kjøretøyidentifikatoren, altså enhetstypen til kjøretøydatasettet, er nemlig en kompositt av kjøretøyets registreringsnummer og eiers fødselsnummer, slik at dersom eier endres, vil også kjøretøyidentifikator endre seg, og den eksisterende identifikatorverdien blir dermed ugyldig i det kjøretøyet får ny eier.
+Siste trinn består i å koble pseudo-personidentifikatorene på kjøretøydatasettet via eieropplysningen for de respektive kjøretøy (KJORETOY_KJORETOYID_FNR) for de to årene man måler fra-til. Dersom eieridentifikatoren for et kjøretøy er lik for de to årene, er altså eier den samme. Dersom eieridentifikatoren derimot har missingverdi for det siste året (2023), kan man konkludere med at kjøretøyet har skiftet eier. Kjøretøyidentifikatoren, altså enhetstypen til kjøretøydatasettet, er nemlig en kompositt av kjøretøyets registreringsnummer og eiers fødselsnummer, slik at dersom eier endres, vil også kjøretøyidentifikator endre seg, og den eksisterende identifikatorverdien blir dermed ugyldig i det kjøretøyet får ny eier.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  require no.ssb.fdb:41 as ds

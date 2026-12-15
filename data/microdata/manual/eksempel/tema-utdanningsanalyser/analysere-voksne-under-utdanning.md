@@ -19,7 +19,11 @@ Aktuelle opplysninger: Alder, stillingsandel, opphold fra utdanning i x år
 
 Usikker på om det er nødvendig og mulig å skille mellom formell utdanning og formell videreutdanning.
 
-Vi velger å operasjonalisere i skriptet under ved å se på voksne som personer i alderen 40 og oppover som er under utdanning per 1. september 2023. Vi benytter videre litt ulike kursvariabler som kan gi relevant informasjon om utdanningen som voksne tar.
+Vi velger å operasjonalisere i skriptet under ved å se på voksne som personer i alderen 40 og oppover som er under utdanning per 1. september 2023. Vi benytter videre litt ulike kursvariabler som kan gi relevant informasjon om utdanningen som voksne tar.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
 

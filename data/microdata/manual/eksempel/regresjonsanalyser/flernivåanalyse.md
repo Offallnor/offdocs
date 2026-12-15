@@ -13,7 +13,11 @@ Merk at variansestimatene for gruppevariablene landsdel og fylke blir like i eks
 
 Kommandoene `boxplot` og `histogram` er gode verktøy for å studere gruppevise fordelinger mht. responsvariabelen. Du benytter i praksis responsvariabelen (lønn) som input til kommandoen, og grupperer på aktuelle gruppevariabler i tråd med syntakskonvensjonene for den aktuelle kommandoen. I skriptet under brukes `boxplot` for å studere gruppevariablene.
 
-Om du bruker kommandoen `tabulate fylke, summarize(lønn) std`, vises konkrete tall for standardavvik fordelt på hver gruppe i gruppevariabelen fylke, jfr. eksemplene under (overordnet standardavvik for lønn finner du nederst i samme tabell). Det samme kan gjøres for øvrige gruppevariabler, som landsdel. Ved å sammenlikne standardavvikene for fylke og landsdel ser man tydelig at forskjellene i standardavvik ikke er store verken innad for hver gruppevariabel, eller mellom de to gruppevariablene. Dette er ikke tilfelle for gruppevariablene utdanningsnivå og yrkesgruppe.
+Om du bruker kommandoen `tabulate fylke, summarize(lønn) std`, vises konkrete tall for standardavvik fordelt på hver gruppe i gruppevariabelen fylke, jfr. eksemplene under (overordnet standardavvik for lønn finner du nederst i samme tabell). Det samme kan gjøres for øvrige gruppevariabler, som landsdel. Ved å sammenlikne standardavvikene for fylke og landsdel ser man tydelig at forskjellene i standardavvik ikke er store verken innad for hver gruppevariabel, eller mellom de to gruppevariablene. Dette er ikke tilfelle for gruppevariablene utdanningsnivå og yrkesgruppe.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  require no.ssb.fdb:30 as db

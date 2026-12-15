@@ -9,7 +9,11 @@ Gjennom kommandoen `merge` kan en koble sammen datasett. Hovedidentifikatorvaria
 
 I eksempelet lages det et eget datasett for foreldre, som kobles sammen med et persondatasett via koblingsnøklene fnr_far og fnr_mor.
 
-PS! Skriptet er blitt oppdatert per august 2025: I datasettet foreldredata benyttes `outer_join`-opsjonen ved import av NUDB_BU. Dette for å sikre at vi får importert utdanningsdata også for dem med missing på yrkesinntekt.
+PS! Skriptet er blitt oppdatert per august 2025: I datasettet foreldredata benyttes `outer_join`-opsjonen ved import av NUDB_BU. Dette for å sikre at vi får importert utdanningsdata også for dem med missing på yrkesinntekt.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  // Kobler til databank

@@ -5,7 +5,11 @@
 
 Logistiske regresjonsanalyser (logit/probit) brukes til å estimere hvilken effekt et sett med forklaringsvariabler har på sannsynligheten for et gitt utfall gitt ved en dikotom responsvariabel (jobb/ikke-jobb, tiltak/ikke-tiltak etc). Gjennom opsjoner kan en tilpasse outputen (ikke vise fastleddet, endre på signifikansnivået m.m.).
 
-Eksempelet under demonstrerer en logit-analyse. Alternativt kan også probit brukes. Multinomiske analyser (flere enn 2 utfall) kan også gjøres ved hjelp av kommandoen `mlogit`.
+Eksempelet under demonstrerer en logit-analyse. Alternativt kan også probit brukes. Multinomiske analyser (flere enn 2 utfall) kan også gjøres ved hjelp av kommandoen `mlogit`.  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  // Kobler til databank

@@ -11,7 +11,11 @@ Først må en legge til en lenke mellom kurs-id og person-id på kursdataene. De
 
 I eksempelet opprettes det først et persondatasett bestående av personer bosatt i Norge (`regstatus == '1'`) per 2020-01-01. Deretter hentes det ut historikk over pågående utdanning for hele året 2020, der en tar vare på utdanning på høyere nivå (master eller høyere, nivå 7 og 8). Kommandoen `collapse(count)` brukes til å telle opp antall observasjoner med pågående utdanning per individ over året 2020, og resultatet kobles så på persondatasettet for videre analyse.
 
-NB! Merk at variabelen kurstype etter bruk av `collapse` vil bestå av verdier for den aktuelle statistikken som blir kjørt, i dette tilfellet antall observasjoner (`count`).
+NB! Merk at variabelen kurstype etter bruk av `collapse` vil bestå av verdier for den aktuelle statistikken som blir kjørt, i dette tilfellet antall observasjoner (`count`).  note
+
+Resultater produsert i microdata.no er ikke offisiell statistikk.
+
+Analyseeksemplene i brukermanualen er laget for å demonstrere hvordan analyseverktøyet fungerer, og kan ikke regnes som fasit eller som offisiell statistikk på noen måte.
 
 ```
  // Kobler til databank
