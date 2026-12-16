@@ -1,6 +1,6 @@
 # Veiledere – veiviser
 
-Denne mappen har veiledere og retningslinjer for arbeidet i departementene. Statsministerens kontor har gitt ut retningslinjene for saker til statsrådet og regjeringskonferansen, og Finansdepartementet har gitt ut veilederen i statlig budsjettarbeid. Veilederne er verken lov eller forskrift. Heftene er offentlige og ligger på regjeringen.no. De legges inn for hånd, fordi regjeringen.no ikke slipper til automatisk henting. Digitaliseringsveilederne fra Digitaliseringsdirektoratet (Digdir) og digitaliseringsrundskrivet ligger i `veiledere/digitalisering/` og hentes automatisk hver uke, se eget avsnitt.
+Denne mappen har veiledere og retningslinjer for arbeidet i departementene. Statsministerens kontor har gitt ut retningslinjene for saker til statsrådet og regjeringskonferansen, og Finansdepartementet har gitt ut veilederen i statlig budsjettarbeid. Veilederne er verken lov eller forskrift. Heftene er offentlige og ligger på regjeringen.no. De legges inn for hånd. For veilederen i statlig budsjettarbeid leser nattbygget dokumentsiden på regjeringen.no og åpner en sak når siden oppgir en ny utgave. Digitaliseringsveilederne fra Digitaliseringsdirektoratet (Digdir) og digitaliseringsrundskrivet ligger i `veiledere/digitalisering/` og hentes automatisk hver uke, se eget avsnitt.
 
 ## Dokumenter
 

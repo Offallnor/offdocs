@@ -6,12 +6,19 @@ henting. Dette skriptet åpner bare en sak i GitHub når en ny utgave ventes: fo
 revideres årlig, fra den 1. i måneden `ventes_i` året etter utgivelsen. Datoene står i
 politikk/dokumenter.json og veiledere/dokumenter.json og oppdateres når en ny utgave legges inn.
 
+Har et dokument `utgave_paa_siden` (et regulært uttrykk med én gruppe), leses dokumentsiden
+(`nettside`) hver gang, og det åpnes en sak når utgaven siden oppgir, ikke står i `utgave`.
+Slik fanges nye utgaver av dokumenter som bare revideres ved behov.
+
 Bruk:
     python3 verktoy/politikk.py            # viser hvilke saker som ville blitt åpnet i dag
     python3 verktoy/politikk.py --varsle   # åpner sakene i GitHub (én gang per sak)
 """
+import html
 import json
+import re
 import subprocess
+import urllib.request
 import sys
 from datetime import date
 from pathlib import Path
@@ -54,11 +61,49 @@ def varsler(config: dict, idag: date, del_: str = "politikk") -> list:
     return ut
 
 
+def utgave_paa_siden(d: dict):
+    """Utgaven slik dokumentsiden oppgir den, eller None når siden ikke kan leses."""
+    req = urllib.request.Request(d["nettside"], headers={"User-Agent": "Offallnor (+https://github.com/Offallnor)"})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            tekst = html.unescape(re.sub(r"<[^>]+>", " ", r.read().decode("utf-8", "replace")))
+    except Exception as e:
+        print(f"Kunne ikke lese {d['nettside']}: {e}", file=sys.stderr)
+        return None
+    m = re.search(d["utgave_paa_siden"], tekst, re.I)
+    return " ".join(m.group(1).split()) if m else None
+
+
+def nye_utgaver(config: dict) -> list:
+    """Saker for dokumenter der dokumentsiden oppgir en annen utgave enn den i basen."""
+    ut = []
+    for d in config.get("dokumenter", []):
+        if not d.get("utgave_paa_siden") or not d.get("nettside"):
+            continue
+        paa_siden = utgave_paa_siden(d)
+        if paa_siden is None:
+            print(f"Fant ikke utgaven på siden for {d['navn']}", file=sys.stderr)
+            continue
+        if paa_siden.lower() in d["utgave"].lower():
+            continue
+        fil = f" Word-fila ligger på {d['word']}." if d.get("word") else ""
+        ut.append((
+            f"Ny utgave av {d['navn']} ({paa_siden})",
+            f"Dokumentsiden ({d['nettside']}) oppgir nå «{paa_siden}», mens utgaven i basen er {d['utgave']}.{fil}\n\n"
+            f"Last ned den nye utgaven og del den opp i `{d['mappe']}/` på samme måte som i dag, med samme filnavn der "
+            "kapitlene er de samme, så lenker i veiviseren fortsatt virker. Oppdater `utgitt` og `utgave` i "
+            "`veiledere/dokumenter.json` og utgaven i `veiledere/VEIVISER.md`. Lukk saken når det er gjort."
+        ))
+    return ut
+
+
 def main() -> int:
     saker = []
     for fil in FILER:
         if fil.exists():
-            saker += varsler(json.loads(fil.read_text(encoding="utf-8")), date.today(), fil.parent.name)
+            config = json.loads(fil.read_text(encoding="utf-8"))
+            saker += varsler(config, date.today(), fil.parent.name)
+            saker += nye_utgaver(config)
     if sys.argv[1:] != ["--varsle"]:
         for tittel, _ in saker:
             print(tittel)
