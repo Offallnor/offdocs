@@ -28,6 +28,8 @@ Tabellene er kontrollert mot SSB 2026-10-17 (utdanning og forskning 2026-11-11) 
 
 | Spørsmål | Tabell | Periode |
 |---|---|---|
+| Årslønn, påløpt, nominelt og reelt (lønnsvekst og reallønnsvekst) | 14858 | 1970–2025 |
+| Årslønn, utbetalt, etter sektor og etter næring | 11536, 11417 | 2015–2025 |
 | Lønn og sysselsetting etter næring, årlig, lang serie | 09174 | 1970–2025 |
 | Lønn og sysselsetting etter næring, kvartalsvis | 09175 | 1995K1–2026K2 |
 | Lønnstakere, jobber og lønn etter næring (88 grupper) | 12314 | 2016K1–2026K2 |
@@ -54,8 +56,10 @@ Kvartalstall for lønnstakere. Tittelen sier om tabellen viser «egen- og/eller 
 |---|---|---|
 | KPI etter vare- og tjenestegruppe, månedlig | 14700 | 2000M01–2026M09. Basisår 2025=100. |
 | KPI sesongjustert og KPI-JAE | 14708 | 1985M01–2026M09 |
-| KPI, lang historisk serie | 14710 (månedlig), 14709 (årlig) | Fra 1920. |
+| KPI, lang historisk serie | 14710 (månedlig), 14709 (årsgjennomsnitt med `Maaned` = `90`), 14711 (årlig) | 14710 og 14709 fra 1920, 14711 fra 1865. |
 | KPI, årlig | 14701 | 2000–2025 |
+
+Skal beløp regnes om til faste kroner (for eksempel 2027-kroner), følg «Omregning til faste kroner» i `data/ssb-bruk.md`. Hva som brukes for år uten endelige tall, står i avsnittet før.
 
 Basisåret er endret til 2025=100. Eldre tall som er oppgitt med annet basisår, kan ikke sammenlignes uten omregning.
 
