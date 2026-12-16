@@ -12,22 +12,52 @@ Gjelder når du bruker SSB-tilkoblingen med verktøyene `ssb_search`, `ssb_table
 
 Gjør aldri: bland ikke koder fra ulike kodelister, anta ikke at kommunekoder er stabile over tid (sammenslåinger), og presenter ikke tall uten å forklare enheten.
 
+## År uten endelige tall: bruk Finansdepartementets anslag
+
+Gjelder KPI, lønnsvekst, G og andre makrostørrelser når en serie eller omregning går lenger fram enn de endelige tallene. Dette er standardvalget. Ber brukeren om noe annet, følg det og si hva som er brukt.
+
+1. **År med endelige tall:** bruk eieren av tallet, se tabellen under.
+2. **År uten endelige tall, også inneværende år:** bruk det nyeste anslaget fra Finansdepartementet, og kjed årsveksten videre fra siste endelige år. Bruk ikke prognoser fra SSB eller Norges Bank når Finansdepartementet har et anslag.
+3. **Hent alle anslag i samme beregning fra samme dokument.** Reallønn, for eksempel, krever lønn og KPI fra samme kilde.
+4. **Oppgi i svaret** hvilke år som bygger på anslag, vekstratene og hvilket dokument de er hentet fra. Har SSB eller andre publisert et nyere anslag som avviker så mye at det betyr noe for konklusjonen, si det i én setning.
+
+| Størrelse | Endelige tall | Anslag |
+|---|---|---|
+| KPI | SSB 14709 med `Maaned` = `90` (årsgjennomsnitt, fra 1920). Før 1920: 14711 | Raden `KPI` |
+| Årslønn | SSB 14858, påløpt årslønn (kroner og vekst, fra 1970). Ikke bland med utbetalt årslønn (11536 og 11417) | Raden `Årslønn` |
+| G | `data/grunnbelop.tsv` (Nav) | Se «G framover» under |
+| Andre størrelser, for eksempel sysselsetting, arbeidsledighet og BNP | Tabellen i `data/ssb.md` eller `data/nav.md`. Sjekk at definisjonen er den samme som i anslaget (registrert ledighet er Nav, AKU-ledighet er SSB) | Raden med samme navn |
+
+**Her står anslagene.** Bruk det nyeste av disse:
+
+- Nasjonalbudsjettet (Meld. St. 1, oktober), i `budsjett/`. Se tabellen «Hovedtall for norsk økonomi» eller vedlegget «Historiske tabeller og detaljerte anslagstall». Filnavnene varierer mellom årene.
+- Revidert nasjonalbudsjett (Meld. St. 2, mai). Meldingen er ikke i basen. Hent den fra regjeringen.no. Fra mai til oktober er den nyere enn Nasjonalbudsjettet.
+- Andre dokumenter fra Finansdepartementet, hvis de har et nyere anslag. Sjekk nysalderingen, men regn ikke med å finne det der: Prop. 28 S (2026–2027) er kontrollert og har ingen KPI-anslag. «Prisendring» i tabellene over utgiftsvekst der er prisveksten på statens utgifter, ikke KPI.
+
+Går beregningen lenger fram enn anslagene, si det, og spør brukeren hva som skal legges til grunn.
+
+### G framover
+
+Nasjonalbudsjettet har ikke anslag for G. Bruk anslaget i svarene på budsjettspørsmål for samme budsjettår (`budsjett/ÅR/sporsmal/`, søk etter «gjennomsnittlig grunnbeløp» og «gjennomsnittlig G»), og oppgi svaret som kilde. Finnes det ikke noe anslag der, kan du regne med anslått årslønnsvekst, men si at det er en forutsetning og ikke et anslag på G.
+
+Skill mellom gjennomsnittlig G i året og G fra 1. mai. Anslagene for 2027 er 140 078 kroner i gjennomsnitt (svar på spørsmål nr. 78 fra Høyre) og 141 843 kroner fra 1. mai (svar på spørsmål nr. 473 fra FrP). Veksten er 4,2 prosent i gjennomsnittet og 3,9 prosent fra 1. mai til 1. mai. Bruk ikke den ene vekstraten på det andre nivået.
+
 ## Omregning til faste kroner
 
-Gjelder når beløp regnes om til kroneverdien i ett bestemt år (prisåret), for eksempel 2027-kroner. Dette er standardvalget. Ber brukeren om noe annet, følg det og si hva som er brukt.
+Gjelder når beløp regnes om til kroneverdien i ett bestemt år (prisåret), for eksempel 2027-kroner. Følg reglene for år uten endelige tall over.
 
-1. **År med endelig KPI:** bruk SSBs årsgjennomsnitt, tabell 14709 med `Maaned` = `90` (fra 1920). For år før 1920, bruk 14711.
-2. **År uten årsgjennomsnitt, også inneværende år:** bruk Finansdepartementets nyeste anslag for årsveksten i KPI, og kjed det videre fra siste endelige årsgjennomsnitt. Bruk ikke prognoser fra SSB eller Norges Bank når Finansdepartementet har et anslag.
-3. **Finn det nyeste anslaget** blant disse:
-   - Nasjonalbudsjettet (Meld. St. 1, oktober), i `budsjett/`. Søk etter raden `KPI` i tabellen «Hovedtall for norsk økonomi» eller i vedlegget «Historiske tabeller og detaljerte anslagstall». Filnavnene varierer mellom årene.
-   - Revidert nasjonalbudsjett (Meld. St. 2, mai). Meldingen er ikke i basen. Hent den fra regjeringen.no. Fra mai til oktober er den nyere enn Nasjonalbudsjettet.
-   - Andre dokumenter fra Finansdepartementet, hvis de har et nyere KPI-anslag. Sjekk nysalderingen, men regn ikke med å finne det der: Prop. 28 S (2026–2027) er kontrollert og har ingen KPI-anslag. «Prisendring» i tabellene over utgiftsvekst der er prisveksten på statens utgifter, ikke KPI.
-4. **Formel:** beløp × KPI i prisåret / KPI i beløpsåret. Bruk KPI, ikke KPI-JAE.
-5. **Oppgi i svaret** hvilke år som bygger på anslag, vekstratene og hvilket dokument de er hentet fra.
+- **Formel:** beløp × indeks i prisåret / indeks i beløpsåret.
+- **Faste kroner betyr KPI,** ikke KPI-JAE. Det viser kjøpekraft.
+- **Lønnsjustering** (årslønn, 14858) og **G-justering** viser utviklingen i forhold til lønningene. Bruk dem når brukeren ber om det, og skriv da «lønnsjustert» eller «i fast G», ikke «faste kroner» alene.
 
-Er prisåret senere enn det siste året med anslag, si det, og spør brukeren hva som skal legges til grunn.
+Kontrollregning med Nasjonalbudsjettet 2027:
 
-Kontrollregning med Nasjonalbudsjettet 2027 (KPI-vekst 3,3 prosent i 2026 og 2,7 prosent i 2027): KPI 2027 = 100 × 1,033 × 1,027 = 106,09. 970 kroner i 2018 (KPI 78,7) tilsvarer 1 308 kroner i 2027-kroner.
+| Størrelse | 2025 | Vekst 2026 | Vekst 2027 | 2027 |
+|---|---|---|---|---|
+| KPI | 100 | 3,3 prosent | 2,7 prosent | 106,09 |
+| Årslønn, påløpt | 746 700 kroner | 4,6 prosent | 4,0 prosent | 812 290 kroner |
+
+970 kroner i 2018 (KPI 78,7) tilsvarer 1 308 kroner i 2027-kroner.
 
 ## Filtersyntaks i `valueCodes`
 

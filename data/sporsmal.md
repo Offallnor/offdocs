@@ -51,13 +51,14 @@ Hvem som eier kvaliteten: Nav, SSB, Eurostat og OECD eier tallene. Svaret skal a
 | Hvor mange får kontantstøtte? | Nav `kontantstotte-fylke-kommune/` | |
 | Hvor mye betaler Nav ut? | Nav `utbetalinger-*` | |
 | Hva er barnetrygd, foreldrepenger, grunnstønad, hjelpestønad? | Ikke dekket som tall | Nav publiserer ikke disse som xlsx. Vis til Navs statistikkside. Satser kan stå i budsjettvedtaket (`budsjett/VEIVISER.md`). |
-| Hva er grunnbeløpet? Hva var G i et bestemt år? | `data/grunnbelop.tsv` (alle år fra 1967) og grunnbeløpsforskriften i `regelverk/folketrygdloven/` | Bruk gjennomsnittlig G per år for inntekt over et helt år, og G på en bestemt dato for regler som gjelder fra en dato. |
+| Hva er grunnbeløpet? Hva var G i et bestemt år? | `data/grunnbelop.tsv` (alle år fra 1967) og grunnbeløpsforskriften i `regelverk/folketrygdloven/` | Anslag for G framover: se «G framover» i `data/ssb-bruk.md`. Bruk gjennomsnittlig G per år for inntekt over et helt år, og G på en bestemt dato for regler som gjelder fra en dato. |
 
 ## Lønn, priser og befolkning
 
 | Spørsmål | Kilde og tabell | Merknad |
 |---|---|---|
 | Hva tjener folk? | SSB 09174, 09175, 11652 | |
+| Hvor høy er lønnsveksten? Reallønnsveksten? | SSB 14858 (påløpt årslønn) | Anslag for år uten endelige tall: se «År uten endelige tall» i `data/ssb-bruk.md`. |
 | Hvor høy er prisveksten? | SSB 14700 (KPI) | Basisår 2025=100. |
 | Hva tilsvarer beløpet i dagens kroner, 2027-kroner eller faste priser? | SSB 14709 (KPI) og Finansdepartementets nyeste KPI-anslag | Følg «Omregning til faste kroner» i `data/ssb-bruk.md`. |
 | Hvor mange bor i Norge/kommunen? | SSB 05803, 10211, 05810 | |

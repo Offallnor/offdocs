@@ -12,7 +12,7 @@ Spørsmål om hvordan budsjettet lages og gjennomføres, og om reglene for bevil
 - **Ulike enheter.** Tabellene i proposisjonen er i 1 000 kroner. `gul-bok-bevilgninger.tsv` er i kroner.
 - **Tall for alle departementer finner du raskest i `gul-bok-bevilgninger.tsv`.** `gul-bok/forslag-til-vedtak.md` er stor (alle departementers vedtaksforslag), så les den bare når du trenger vedtaksteksten.
 - **Anslag er anslag.** Tall for 2026 og 2027 i Nasjonalbudsjettet er Finansdepartementets anslag fra oktober 2026. Si det når du bruker dem.
-- **Beløp fra ulike år må prisjusteres før de sammenlignes i faste kroner.** Følg «Omregning til faste kroner» i `data/ssb-bruk.md`. Den bruker SSBs KPI for år med endelige tall og Finansdepartementets nyeste anslag for resten.
+- **Beløp fra ulike år må prisjusteres før de sammenlignes i faste kroner.** Følg «Omregning til faste kroner» i `data/ssb-bruk.md`. Endelige tall brukes der de finnes, og ellers Finansdepartementets nyeste anslag. Det gjelder også lønnsvekst og G.
 - **Nynorsk.** Prop. 1 S for AID er skrevet på nynorsk. Siter på nynorsk, men svar på brukerens språk.
 - **Overslagsløyvingar.** Poster merket «overslagsløyving» (f.eks. dagpenger) er anslag. Utgiftene følger regelverket, ikke beløpet.
 - **«Spørsmål» er ikke alltid budsjettspørsmål.** Svar på budsjettspørsmål (under) er spørsmål fra partienes fraksjoner i finanskomiteen om statsbudsjettet eller revidert nasjonalbudsjett. Skriftlige spørsmål, interpellasjoner og spørretimespørsmål til statsrådene er noe annet og ligger i `stortinget/VEIVISER.md`. Sier brukeren bare «spørsmål», uten «budsjett», «RNB», «finanskomiteen» eller et partinummer, gjelder det oftest skriftlige spørsmål. Er det uklart, søk i begge og si hvilken samling treffet kommer fra.
