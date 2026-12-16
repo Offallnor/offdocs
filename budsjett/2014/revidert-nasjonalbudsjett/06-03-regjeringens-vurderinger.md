@@ -1,0 +1,48 @@
+<!-- Kilde: revidert-nasjonalbudsjett-2014.docx. Generert av verktoy/budsjett.py, skal ikke redigeres for hånd. -->
+
+# Regjeringens vurderinger
+
+*Del av: Det inntektspolitiske samarbeidet og Holden III – utvalgets innstilling*
+
+#### NOU 13: 2013 Lønnsdannelse og utfordringer for norsk økonomi
+
+Holden III-utvalget har drøftet utviklingstrekk som kan skape utfordringer for norsk økonomi og lønnsdannelsen framover. Flere av utfordringene ble på liknende måte omtalt i Regjeringens tilleggsproposisjon i fjor høst, og de er ellers omtalt andre steder i denne meldingen. Dette gjelder bl.a. utvalgets drøfting av at høyere lønnsvekst enn i andre land har gitt et høyt kostnadsnivå i Norge, jf. figur 6.1. Ifølge oppdaterte tall fra TBU var timelønnen i industrien 55 pst. høyere i Norge enn hos våre handelspartnere i EU i 2013. Lønnskostnadene i industrien var 25 pst. høyere enn i Sverige og 34 pst. høyere enn i Tyskland. Det gjør norske bedrifter sårbare for et fall i bytteforholdet eller en sterkere krone. Et høyt kostnadsnivå er særlig krevende i lys av at inntektene fra petroleumsvirksomheten etter hvert vil avta. Regjeringen legger også stor vekt på tiltak som kan motvirke nedgangen i produktivitetsveksten de senere årene.
+
+[:figur:figX-X.jpg]
+
+
+**Timelønnskostnader i industrien**
+
+Det tekniske beregningsutvalget for inntektsoppgjørene
+
+Utgangspunktet for utvalgets arbeid har vært at det inntektspolitiske samarbeidet skal støtte opp under en balansert utvikling over tid, med lav ledighet og høy samlet sysselsetting. Utvalget slutter opp om frontfagsmodellen, og skriver at konkurranseevnen ikke bør forverres ytterligere. På noe lenger sikt bør den forbedres. Innenfor modellen må det vises fleksibilitet, bl.a. ved at profil og prioriteringer må tilpasses behovene innenfor de enkelte forhandlingsområdene. Departementet merker seg videre utvalgets vurdering av at lønnsdannelsen må bidra til økt produktivitet i alle sektorer, og utvalgets drøfting av lønnsdannelsen i lys av den betydelige arbeidsinnvandringen til Norge etter EU-utvidelsen i 2004.
+
+Utvalgets rapport bidrar etter Finansdepartementets mening med grundige analyser og vurderinger som vil være nyttig for politiske myndigheter og partene i arbeidslivet framover. Departementet har merket seg at de fleste høringsinstansene støtter utvalgets hovedkonklusjoner, samtidig som de peker på hensyn ved lønnsdannelsen som er viktige for dem. Noen kommer også med andre forslag enn utvalget på enkelte områder.
+
+Lønnsoppgjørene er partenes ansvar. Gjennom regelmessige samtaler mellom Regjeringen og partene legges grunnlaget for en felles forståelse av de utfordringer norsk økonomi og arbeidsliv står overfor. Det tekniske beregningsutvalget for inntektsoppgjørene (TBU) og Regjeringens kontaktutvalg er viktige møteplasser for slik dialog.
+
+Regjeringen er opptatt av at norsk arbeidsliv skal kjennetegnes av bred deltakelse, høy produktivitet og av høy trivsel blant arbeidstakerne. Slike resultater oppnår vi lettest når Regjeringen og partene i arbeidslivet jobber sammen.
+
+Departementet merker seg utvalgets omtale av petroleumsvirksomheten og at den nedtrappingen som før eller senere vil komme, vil kunne utfordre stabiliteten i norsk økonomi. Slik tallene nå står er etterspørselen fra petroleumsvirksomheten trolig nær en topp sett i forhold til størrelsen på verdiskapingen i fastlandsøkonomien. Samtidig vil bruken av oljeinntekter over statsbudsjettet kunne øke en del år til, gitt anslagene for petroleumsproduksjon, petroleumspriser og avkastning i internasjonale finansmarkeder. Det bidraget til vekst som oppbyggingen av oljevirksomheten og innfasingen av oljeinntekter har gitt, vil dermed gradvis avta i årene framover, og etter hvert bli snudd til nedgang. Dette er utviklingstrekk som må tillegges stor vekt i utformingen av den økonomiske politikken framover. Betydningen av en omstillingsdyktig fastlandsøkonomi vil øke ytterligere, og det blir spesielt viktig å holde trykket oppe for vekst i produktivitet i alle deler av norsk økonomi.
+
+Holden III- utvalget understreker videre at de ulike politikkområdene må virke sammen for å bidra til en stabil utvikling i norsk økonomi. Finansdepartementet støtter utvalgets vurderinger. Utvalget legger særlig vekt på betydningen av handlingsregelen og Statens pensjonsfond utland i denne sammenhengen. Departementet vil i tillegg understreke betydningen av strukturpolitiske tiltak som understøtter en mest mulig velfungerende økonomi. Det vises i denne sammenhengen til Finansmarknadsmeldinga 2013, som ble lagt fram tidligere i vår, der bl.a. tiltak fra Regjeringens side for å fremme økt konkurranse i finansnæringen er omtalt. Det vises også til omtalen av de ulike delene av den økonomiske politikken i kapittel 3 i denne meldingen.
+
+Regjeringen arbeider for tiden med en stortingsmelding om livslang læring og utenforskap. Meldingen vil blant annet se på dagens systemer og regelverk med tanke på å gjøre opplæring mer tilgjengelig og tilrettelagt for brukerne, slik at flere får en varig tilknytning til arbeidslivet. Det må tas hensyn til de utfordringene folk møter, enten de trenger voksenopplæring, utvidet rett til videregående opplæring eller andre tiltak. Regjeringens mål er å bidra til at den enkelte skal ha kompetanse og ferdigheter som kan gi grunnlag for en stabil og varig tilknytning til arbeidslivet.
+
+Norge var det første landet som undertegnet avtale med OECD om arbeid med en såkalt Skills Strategy. Slikt arbeid skal bistå det enkelte OECD-land med å utvikle kompetansepolitiske strategier for bedre å møte en usikker økonomisk utvikling. Arbeidet skal resultere i en OECD-rapport med råd og innspill til hvordan landet kan lage en plan for utvikling og bruk av kompetanse fremover. OECDs rapport med anbefalinger om veien videre for Norge kommer til høsten.
+
+Under forhandlingene i frontfaget sendte partene brev til Kunnskapsministeren om tiltak for å styrke opplæring i norsk språk og sikre flere mulighet for fagutdanning for arbeidsinnvandrere. Kunnskapsministeren svarte bl.a. at språkopplæring er viktig for å styrke arbeidsinnvandreres tilknytning til arbeidslivet. Dette ble også trukket fram i tilleggsproposisjonen til statsbudsjettet for 2014 der Regjeringen foreslo å bevilge 25 mill. kroner til å utvide programmet for basiskompetanse i arbeidslivet (BKA) til også å omfatte grunnleggende ferdigheter i muntlig norsk. Som det framgår av Sundvolden-plattformen vil regjeringen også arbeide for at det skal kunne stilles krav om deltakelse på norskopplæring ved utbetaling av arbeidsledighetstrygd. Når det gjelder godkjenning av utenlandsk yrkesfaglig utdanning arbeider Kunnskapsdepartementet, i dialog med blant annet partene i arbeidslivet, for å komme fram til klare retningslinjer for vurdering og godkjenning av utenlandsk yrkesfaglig utdanning.
+
+Holden III-utvalget skriver i sin innstilling at allmenngjøring av tariffavtaler spiller en viktig rolle ved å motvirke svært lave lønninger innen de bransjer der dette er blitt vedtatt. Allmenngjøring er i utgangspunktet midlertidig, og utvalget mener at det på områder med betydelig innvandring vil være nødvendig med tiltak i lang tid framover. De tiltakene som hittil er satt i verk mot uakseptable lønns- og arbeidsvilkår skal evalueres. Regjeringen vil også vurdere nye tiltak. Regjeringen vil videre fortsette arbeidet mot sosial dumping ved å styrke Arbeidstilsynet.
+
+Det er mye som tyder på at sektorovergripende kriminalitet er et økende problem i norsk arbeidsliv. For å bekjempe kriminalitetsutviklingen er det viktig med styrket samarbeid mellom politi og offentlige kontrolletater. Dette følges bl.a. opp gjennom arbeidet med forslag til ny handlingsplan mot økonomisk kriminalitet. Regjeringen tar sikte på å presentere denne i løpet av høsten 2014.
+
+#### Inntektsoppgjøret i 2014
+
+Ifølge TBU økte den gjennomsnittlige årslønnen med 3,9 pst. i 2013. Dette var høyere enn lagt til grunn i tilleggsproposisjonen i fjor høst, der årslønnsveksten ble anslått til 3,5 pst. Lønnsveksten var 3,5 pst. for arbeidere i industrien i 2013 og 4,3 pst. for funksjonærer. For industribedrifter i NHO-området samlet var lønnsveksten 3,9 pst. Lønnsveksten var 3,5 pst. i staten i fjor og 3,7 pst. for kommuneansatte. Med en vekst i konsumprisene på 2,1 pst. i 2013 økte reallønnen i gjennomsnitt med om lag 1¾ pst. i fjor.
+
+Årets lønnsoppgjør er et hovedoppgjør. Fellesforbundet og NHO kom i april til enighet i årets frontfagoppgjør innenfor en ramme for vekst i årslønnen på 3,3 pst. I forståelse med LO anslår NHO en årslønnsvekst på 3,3 pst. også for industrien samlet i 2014. Andre oppgjør i privat sektor som har forhandlet ferdig har gjennomgående kommet til enighet innenfor dette. I offentlig sektor er både oppgjøret i staten og kommunene i mekling, med frist 25. mai.
+
+På bakgrunn av de foreløpige resultatene fra årets lønnsoppgjør og utsiktene for den økonomiske utviklingen framover anslås den gjennomsnittlige årslønnsveksten i inneværende år til 3,3 pst., 0,2 prosentenheter lavere enn lagt til grunn i tilleggsproposisjonen 2014.
+
+Lønnsveksten i Norge har i mange år vært høyere enn lønnsveksten hos våre handelspartnere. Det vil trolig også være tilfellet i år. De senere årene har veksten i reallønningene i Norge vært høyere enn veksten i produktiviteten. En balansert utvikling i norsk økonomi stiller krav om en tilstrekkelig størrelse på konkurranseutsatt sektor over tid. Det vil det være vanskelig å oppnå uten at det over tid også er en rimelig balanse mellom kostnadsnivå og produktivitetsnivå målt mot relevante handelspartnere. Gjennomføringen av lønnsoppgjørene er partenes ansvar.

@@ -1,0 +1,45 @@
+<!-- Kilde: revidert-nasjonalbudsjett-2017.docx. Generert av verktoy/budsjett.py, skal ikke redigeres for hånd. -->
+
+# Materialavgift
+
+*Del av: Skatte- og avgiftspolitikken*
+
+Ved behandlingen av Statsbudsjettet 2017 fattet Stortinget følgende anmodningsvedtak (vedtak 108 nr. 19):
+
+> «Stortinget ber regjeringen om å utrede en materialavgift, differensiert på fossil og resirkulert, som en mulig erstatning for dagens emballasjeavgift, og komme tilbake i forbindelse med revidert nasjonalbudsjett 2017.»
+
+Det legges til grunn at anmodningsvedtaket gjelder grunnavgiften på engangsemballasje for drikkevarer.
+
+Det er to særavgifter på drikkevareemballasje: grunnavgift på engangsemballasje og miljøavgift. Grunnavgift på engangsemballasje ilegges drikkevareemballasje som ikke kan brukes på nytt i sin opprinnelige form. For 2017 skal det betales grunnavgift med 1,17 kroner per enhet engangsemballasje.
+
+Miljøavgiften på drikkevareemballasje skal prise kostnadene ved at drikkevareemballasje havner som søppel i naturen. Avgiften motiverer til innsamling av brukt drikkevareemballasje. Emballasje av glass/metall, plast og kartong/papp har ulike avgiftssatser. Differensieringen er begrunnet med at ulik emballasje gir ulik miljøskade. Miljøavgiften er også gradert slik at emballasje som inngår i godkjente retursystemer får redusert miljøavgift avhengig av returandelen. Ved returandel på 95 pst. eller høyere faller avgiften bort. Det er Miljødirektoratet som godkjenner retursystemer og fastsetter returandelen. For nærmere omtale av avgiften se Prop. 1 LS (2016–2017) Skatter, avgifter og toll 2017 punkt 10.17.
+
+Avgiftsdifferensiering av grunnavgiften etter innhold av biomasse ble vurdert i Prop. 1 LS (2015–2016) Skatter, avgifter og toll 2016. Forslaget ble forkastet fordi miljøeffekten er usikker, det vil komplisere avgiften og være krevende å kontrollere.
+
+Omlegging i tråd med anmodningsvedtaket innebærer at dagens grunnavgift erstattes med en avgift på drikkevareemballasje av glass, plast, metall og papp/kartong der avgiftssatsen er differensiert etter andel biomasse og resirkulert materiale i emballasjen.
+
+Departementet forstår resirkulert materiale som materiale framstilt av avfallsmaterialer som er materialgjenvunnet. Med avfallsmaterialer som er materialgjenvunnet menes materialer som har opphørt å være avfall etter materialgjenvinningsoperasjon. Med ikke-fossilt materiale menes materiale framstilt fra biomasse. Departementet forstår biomasse som materiale av biologisk og ikke-fossil opprinnelse.
+
+Det legges til grunn at produsenter og importører av drikkevarer må være medlem i et godkjent retursystem for å få en redusert materialavgift. Av administrative hensyn bør alle medlemmer i det enkelte retursystem ha lik avgiftssats for samme type emballasje. På bakgrunn av søknad fra retursystemene kan Miljødirektoratet fatte vedtak om materialandel, slik det i dag gjøres for returandel for drikkevareemballasje. Disse vedtakene kan ligge til grunn for Skattedirektoratets reduksjon av materialavgift for medlemmene i hvert retursystem.
+
+På oppdrag fra Klima- og miljødepartementet har Miljødirektoratet vurdert klima- og miljøeffektene av en eventuell materialavgift på drikkevareemballasje. Finansdepartementet har videre bedt Skattedirektoratet vurdere rettslige og administrative konsekvenser av en slik avgift.
+
+Miljødirektoratet påpeker at det finnes en begrenset mengde biomasse, samtidig som denne biomassen kan brukes til en rekke ulike formål. For å sikre størst mulig klima- og miljøeffekter er det viktig å prioritere bruken. Miljødirektoratet mener det ikke er grunnlag for å si at det gir positive klima- og miljøeffekter å øke bruken av biomasse til produksjon av drikkevareemballasje.
+
+Drikkevareemballasje framstilt fra biomasse er i dag kun aktuelt for plastflasker og drikkekartong. Redusert avgift for biobasert plastemballasje og drikkekartong vil kunne dreie emballasjebruken fra glass og metall til plast og drikkekartong. Miljødirektoratet har ikke faglig grunnlag til å si noe om klima- og miljøeffekter av en slik overgang. Avgiftsreduksjon ut fra innhold av biobasert materiale vil dessuten bli administrativt komplisert, blant annet fordi det kan kreve en omfattende sertifiseringsordning for å sikre at biomassen som benyttes til å framstille plast oppfyller tilfredsstillende miljøkrav. På grunn av manglende kunnskap om miljøeffekten anbefaler ikke Miljødirektoratet at det innføres avgiftsdifferensiering etter innhold av biomasse i emballasjen. Finansdepartementet er enig i disse vurderingene.
+
+Ifølge Miljødirektoratet viser livsløpsanalyser at økt bruk av resirkulert råvare til produksjon av drikkevareemballasje har store positive effekter for klimagassutslipp og energibruk for metall og plast sammenlignet med bruk av jomfruelig råvare. Analysene tyder på at bruk av resirkulert råvare i drikkevareemballasje av glass og drikkekartong også kan gi positive effekter, sammenlignet med bruk av jomfruelig råvare. Miljødirektoratet mener en materialavgift som reduseres ut fra innhold av sekundær råvare i drikkevareemballasje kan styrke markedet for bruk av resirkulert råvare.
+
+Selv om en livsløpsanalyse viser at økt bruk av resirkulert materiale kan ha positive effekter, vil departementet påpeke at det er tvilsomt om en materialavgift etter innhold av resirkulert materiale vil ha klima– eller miljøeffekter av betydning. For det første er det grunn til å tro at en materialavgift vil gi begrensede insentiver for den enkelte produsent til å øke sin andel resirkulert materiale. Det skyldes at en eventuell avgift bør utformes med lik avgiftssats for samme type emballasje innenfor hvert enkelt retursystem, det vil si at det er gjennomsnittlig andel resirkulert materiale som avgjør avgiftens størrelse for alle medlemmene i returselskapet. Dersom et enkeltmedlem øker sin andel resirkulert materiale, vil dette i de aller fleste tilfeller ha liten betydning for gjennomsnittlig resirkulert andel (og dermed avgiftssatsen) for retursystemet som helhet. Den enkelte produsent vil dermed spare lite avgiftsmessig ved å øke sin egen bruk av resirkulert materiale. De øvrige medlemmer vil oppnå redusert avgift uten at det har kostet dem noe.
+
+For det andre viser departementet til at det meste av klimagassutslipp og annen miljøbelastning over livsløpet for drikkevareemballasjen er knyttet til uttak av råvarer og produksjon av emballasjen. Miljøskadene på dette området er i dag i stor grad priset gjennom eksisterende virkemidler som blant annet EUs kvotesystem. For produksjon som omfattes av EUs kvotesystem, vil eventuelle utslippsreduksjoner på ett område motsvares av økte utslipp på et annet område innenfor kvotesystemet. Dersom økt andel resirkulert materiale i drikkevareemballasje gir utslippskutt innenfor kvotesystemet, vil det ikke ha betydning for totale klimagassutslipp.
+
+For det tredje viste Grønn skattekommisjon (NOU 2015: 15 Sett pris på miljøet) til at for at en miljøavgift skal virke etter hensikten, bør den rettes mest mulig mot miljøproblemet, det vil si direkte mot den miljøskadelige aktiviteten eller utslippet. Departementet viser til at hvis det er klimagassutslipp ved avfallsbehandling av emballasjen som er problemet, vil en avgift eller kvoteplikt ved avfallsbehandlingen være i tråd med prinsippet om å prise utslipp der de oppstår. En avgift etter innhold av resirkulert materiale i drikkevareemballasje vil dermed være et lite effektivt virkemiddel for å redusere klimagassutslipp fra avfallsbehandlingen.
+
+Skattedirektoratet anser en materialavgift med differensierte satser etter andel resirkulert materiale i emballasjen som mulig å gjennomføre. Dette forutsetter at Miljødirektoratet kan etablere sikre og tilfredsstillende dokumentasjons- og kontrollrutiner slik at Skattedirektoratet får et korrekt avgiftsgrunnlag som skal ligge til grunn for avgiftsberegningen.
+
+Innføring av en materialavgift basert på innhold av resirkulert materiale vil kreve nye definisjoner og bestemmelser om fastsettelse av materialandel i avfallsforskriften. Det må vurderes om det er behov for nye eller reviderte krav i retursystemenes godkjenninger. I tillegg må det utarbeides prosedyrer for søknad og fastsettelse av materialandel.
+
+En omlegging fra dagens grunnavgift til en materialavgift med differensierte satser etter andelen resirkulert materiale, vil øke de administrative kostnadene både for avgifts- og miljømyndighetene. Omleggingen vil også innebære økte administrative kostnader for næringslivet, blant annet til å innhente og administrere dokumentasjon, samt revisors kontroll av rapporteringen av andel resirkulert materiale.
+
+Etter departementets syn er det tvilsomt om en materialavgift på drikkevareemballasje basert på fossilt og resirkulert materiale vil ha klima– eller miljøeffekter av betydning. En slik avgift vil i tillegg medføre økte administrative kostnader. Regjeringen mener derfor at det ikke bør innføres en differensiert materialavgift som erstatning for dagens grunnavgift på engangsemballasje.

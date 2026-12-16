@@ -9,6 +9,9 @@ Filnavn bestemmer hva dokumentet er (ÅR er budsjettåret, f.eks. 2027 for Prop.
     nasjonalbudsjettet-ÅR.docx           Meld. St. 1            -> budsjett/ÅR/nasjonalbudsjettet/
     prop-1-s-ÅR-tillegg-N.docx           Prop. 1 S Tillegg N    -> budsjett/ÅR/prop-1-s-tillegg-N/
     meld-st-3-ÅR.docx                    Meld. St. 3 Statsrekneskapen for regnskapsåret ÅR -> budsjett/ÅR/meld-st-3/
+    revidert-nasjonalbudsjett-ÅR.docx    Meld. St. 2 Revidert nasjonalbudsjett -> budsjett/ÅR/revidert-nasjonalbudsjett/
+    rnb-prop-ÅR.docx                     Tilleggsbevilgninger og omprioriteringer (RNB) -> budsjett/ÅR/rnb-prop/
+    nysaldering-ÅR-aid.docx              Endringar i statsbudsjettet ÅR (nysaldering) -> budsjett/ÅR/nysaldering-aid/
     samledokument….docx                  stoppes og slettes: kan ha svar som ikke er publisert
                                          (svarene legges inn med verktoy/budsjett_sporsmal_json.py)
     gul-bok-bevilgninger-ÅR.xlsx|csv|tsv Datagrunnlag til Gul bok -> budsjett/ÅR/gul-bok-bevilgninger.tsv
@@ -60,6 +63,9 @@ MONSTRE = [
     ("tillegg", re.compile(r"^(?:prop-1-s|gul-bok)-(\d{4})-tillegg[- _]?(\d{1,2})\.docx$", re.I)),
     ("nb", re.compile(r"^nasjonalbudsjettet-(\d{4})\.docx$", re.I)),
     ("meld3", re.compile(r"^meld-st-3-(\d{4})\.docx$", re.I)),
+    ("rnb", re.compile(r"^revidert-nasjonalbudsjett-(\d{4})\.docx$", re.I)),
+    ("rnbprop", re.compile(r"^rnb-prop-(\d{4})\.docx$", re.I)),
+    ("nysald", re.compile(r"^nysaldering-(\d{4})-([a-zæøå]+)\.docx$", re.I)),
     ("data", re.compile(r"^gul-bok-bevilgninger-(\d{4})\.(xlsx|csv|tsv)$", re.I)),
 ]
 # Samledokument med svar på budsjettspørsmål fra Finansdepartementets system. År og runde står i dokumentet.
@@ -124,11 +130,13 @@ def klassifiser(navn):
     for type_, m in MONSTRE:
         r = m.match(navn)
         if r:
-            if type_ == "prop":
+            if type_ in ("prop", "nysald"):
                 o = prop_fra_kode(r.group(2))
                 if o is None:
                     raise ValueError(f"filnavnet sier departementskoden «{r.group(2)}». Denne basen tar bare imot "
                                      f"{KJENTE_NAVN} ({KJENTE_FILNAVN})")
+                if type_ == "nysald":
+                    return type_, sjekk_aar(int(r.group(1))), f"nysaldering-{o['kode']}"
                 return type_, sjekk_aar(int(r.group(1))), o["mappe"]
             return type_, sjekk_aar(int(r.group(1))), (int(r.group(2)) if type_ == "tillegg" else None)
     r = ORIGINAL.match(navn)
@@ -263,9 +271,10 @@ def del_opp_word(sti: Path, type_, aar, tillegg=None):
         erstatt_mappe(ut, BUDSJETT / str(aar) / tillegg)  # for prop er tillegg mappen til proposisjonen
         return f"{len(filer)} filer, {len(poster)} poster"
     filer, _ = budsjett.del_opp_generell(str(sti), ut, sti.name)
-    if len(filer) < (2 if type_ == "tillegg" else 3):  # et tillegg kan være svært kort
+    if len(filer) < (2 if type_ in ("tillegg", "nysald") else 3):  # tillegg og nysalderinger kan være svært korte
         raise ValueError(f"fant bare {len(filer)} deler. Stilnavnene i Word-filen svarer ikke til dem verktoy/budsjett.py forventer")
-    mappe = {"gul": "gul-bok", "nb": "nasjonalbudsjettet", "meld3": "meld-st-3", "tillegg": f"prop-1-s-tillegg-{tillegg}"}[type_]
+    mappe = {"gul": "gul-bok", "nb": "nasjonalbudsjettet", "meld3": "meld-st-3", "rnb": "revidert-nasjonalbudsjett",
+             "rnbprop": "rnb-prop", "nysald": tillegg, "tillegg": f"prop-1-s-tillegg-{tillegg}"}[type_]
     erstatt_mappe(ut, BUDSJETT / str(aar) / mappe)
     return f"{len(filer)} filer"
 
@@ -312,10 +321,13 @@ def oppdater_veiviser():
     for mappe in sorted((p for p in BUDSJETT.iterdir() if p.is_dir() and p.name.isdigit()), reverse=True):
         funn = []
         kjente = [(o["mappe"], o["navn"]) for o in PROPOSISJONER]
+        kjente += [(f"nysaldering-{o['kode']}", f"nysaldering for {o['navn'].removeprefix('Prop. 1 S for ')}") for o in PROPOSISJONER]
         kjente += [(p.name, f"Prop. 1 S Tillegg {p.name.rsplit('-', 1)[1]}")
                    for p in sorted(mappe.glob("prop-1-s-tillegg-*")) if p.is_dir()]
         kjente += [("gul-bok", "Gul bok"), ("nasjonalbudsjettet", "Nasjonalbudsjettet"), ("stortinget", "Stortingets vedtak"),
                    ("meld-st-3", "Statsrekneskapen (Meld. St. 3)"),
+                   ("revidert-nasjonalbudsjett", "Revidert nasjonalbudsjett (Meld. St. 2)"),
+                   ("rnb-prop", "tilleggsbevilgninger og omprioriteringer (RNB)"),
                    ("alternative-budsjett", "partienes alternative budsjetter"),
                    ("budsjettavtale", "budsjettavtalen")]
         for navn, tekst in kjente:

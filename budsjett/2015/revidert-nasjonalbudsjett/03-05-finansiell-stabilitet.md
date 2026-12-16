@@ -1,0 +1,17 @@
+<!-- Kilde: revidert-nasjonalbudsjett-2015.docx. Generert av verktoy/budsjett.py, skal ikke redigeres for hånd. -->
+
+# Finansiell stabilitet
+
+*Del av: Den økonomiske politikken*
+
+Stabil tilgang til finansielle tjenester er viktig for at moderne økonomier skal fungere godt. Erfaringer viser at de samfunnsmessige kostnadene ved finansiell ustabilitet kan være store og langvarige, og at de særlig rammer eget lands økonomi og statsfinanser. Kapitalkrav og andre reguleringer er således et vern av skattebetalerne og av samfunnsøkonomien mer generelt. Et godt og robust regelverk for finansinstitusjonene er også et konkurransefortrinn for finansnæringen, særlig i nedgangstider, jf. nærmere omtale i kapittel 3 i Finansmarknadsmeldinga 2014. De senere årene har EU gjennomført en rekke tiltak for å styrke det finansielle systemet og redusere faren for tilbakeslag. Også i Norge har det vært behov for å styrke finanssektoren.
+
+Norske husholdningers gjeld utgjør nå drøyt 200 pst. av deres disponible inntekt, noe som er høyt både i historisk sammenheng og sammenlignet med andre land. Egne og andre lands erfaringer er at høye boligpriser og høy gjeld kan være en utfordring for det finansielle systemet. Den høye gjelden i norske husholdninger kan utløse og forsterke et tilbakeslag i norsk økonomi, og gi økte tap i bankene.
+
+I mars 2015 ba Finansdepartementet Finanstilsynet vurdere om det er behov for tiltak som på et aggregert nivå kan dempe veksten i boligpriser og husholdningenes gjeldsopptak. I sitt svar foreslo Finanstilsynet forskriftsregler basert på tilsynets boliglånsretningslinjer. Departementet sendte 17. mars forslaget fra Finanstilsynet på høring med høringsfrist 4. mai.
+
+Norsk økonomi er avhengig av en robust banksektor som kan yte lån også i økonomiske nedgangstider. Erfaringer fra Europa etter finanskrisen viser at en svakt kapitalisert banksektor i liten grad kan bidra til å skape ny økonomisk vekst etter et økonomisk tilbakeslag. Økte kapitalkrav for banker er blitt innført gradvis og noe raskere i Norge enn det som følger av fristene i det internasjonale regelverket. 1. juli 2014 ble kravet til ren kjernekapital i bankene økt til 10 pst. Fra 30. juni 2015 stilles det i tillegg krav til en motsyklisk kapitalbuffer, slik at det samlede kravet til ren kjernekapital vil være på 11 pst. En særskilt kapitalbuffer for systemviktige institusjoner trer i kraft 1. juli 2015. Institusjoner som defineres som systemviktige, får et krav til ren kjernekapital som er én prosentenhet høyere enn andre institusjoner, og dette kravet øker til to prosentenheter 1. juli 2016. Den motsykliske bufferen skal vurderes hvert kvartal.
+
+Resultatutviklingen de siste årene har gitt bankene gode muligheter til å styrke soliditeten, jf. omtale i Finansmarknadsmeldinga 2014. Siden 2008 har den rene kjernekapitaldekningen økt med til sammen 5,7 prosentpoeng. Vektet etter størrelsen på bankene lå den gjennomsnittlige rene kjernekapitaldekningen til norske banker på 12,9 pst. ved utgangen av 2014.
+
+For livsforsikringsselskaper er kombinasjonen av garanterte ytelser, økt levealder og vedvarende lave renter utfordrende. Utkast til forskrift om nye soliditetsregler for forsikringsselskaper basert på EU-direktiver (Solvens II) har vært på høring, og Finansdepartementet arbeider nå med sikte på at forskriftene kan fastsettes med virkning fra årsskiftet. Innføring av nye soliditetsregler gjør at selskapene over tid blir underlagt kapitalkrav som bedre reflekterer den risikoen de står overfor.

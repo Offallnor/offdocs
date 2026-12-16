@@ -1,0 +1,19 @@
+<!-- Kilde: revidert-nasjonalbudsjett-2013.docx. Generert av verktoy/budsjett.py, skal ikke redigeres for hånd. -->
+
+# 4.4 IMFs overvåkningsvirksomhet
+
+*Del av: Virksomheten til Det internasjonale valutafondet (IMF)*
+
+IMF driver omfattende overvåking av den økonomiske utviklingen, både globalt og i de enkelte medlemsland. Overvåkingsvirksomheten er betydelig styrket etter finanskrisen, og mange av de svakhetene som ble påpekt i rapporten fra det uavhengige evalueringskontoret (Independent Evaluation Office, IEO) i februar 2011 om IMFs overvåking i årene 2004–2007, er rettet opp.
+
+I 2012 ble overvåkingsvirksomheten ytterligere styrket ved at IMFs styre i juli besluttet en samordnet overvåking («Integrated Surveillance Decision») og i september vedtok en strategi for finansiell overvåking («Financial Surveillance Strategy»).
+
+Beslutningen om samordnet overvåking klargjør det juridiske grunnlaget for IMFs utvidede overvåking og fastlegger hvordan IMF kan gjennomføre overvåkning og konsultasjoner med grupper av land (multilateral overvåkning). Ifølge IMFs statutter skal overvåkingen særlig ta for seg hvert enkelt medlemslands valutakurspolitikk. Beslutningen innebærer en formalisering av at overvåkningen skal ha et videre perspektiv og inkludere økonomisk og finansiell stabilitet både i det enkelte medlemsland og på verdensbasis. I artikkel IV-rapportene, om utviklingen i de enkelte medlemslandene, skal IMF nå også vurdere mulige virkninger på andre land av det enkelte lands økonomiske politikk. Den nordisk-baltiske valgkretsen støttet beslutningen og legger vekt på at den må følges opp i praksis. Valgkretsen mener også at det juridiske grunnlaget for IMFs overvåking på lengre sikt bør styrkes gjennom en endring av IMFs statutter.
+
+Som ledd i denne utvidede overvåkningen utarbeidet IMF i april i år en regional rapport om det økonomiske samspillet mellom de fire største nordiske landene, jf. avsnitt 4.6.3. Det er første gang IMF har laget en slik regional rapport.
+
+Strategien for finansiell overvåking har som mål å styrke IMFs risikovurderinger og anbefalinger om den finansielle sektor i hvert enkelt medlemsland og vurderingene av ringvirkninger i de globale finansmarkedene. Medlemslandene har gitt IMF et bredt mandat for å fremme global finansiell stabilitet og utviklingen av en politikk for makrotilsyn. Nordisk-baltisk valgkrets støtter at IMF har en aktiv rolle på dette feltet.
+
+IMFs analyser og anbefalinger i tilknytning til overvåkingsvirksomheten offentliggjøres i regelmessige publikasjoner. Fra 2012 publiseres hovedkonklusjonene og anbefalingene fra de øvrige publikasjonene i Managing Director’s Global Policy Agenda. Denne publikasjonen er et viktig grunnlag for diskusjonene på IMFs ministermøter (IMFC), som holdes vår og høst. I 2012 publiserte IMF for første gang også External Stability Report, som inneholder en bred analyse av den utenriksøkonomiske balansen i de 28 største medlemslandene, samt euroområdet. IMF rapporterer også regelmessig om utviklingen i de enkelte medlemslandene (artikkel IV-rapporter). For de landene som tillater det, deriblant Norge, publiseres artikkel IV-rapporten og en oppsummering av konklusjonene fra styrebehandlingen.
+
+IMF bidrar med teknisk arbeid, analyser og vurderinger i forbindelse med G20s arbeid for en stabil og velfungerende global økonomi, bl.a. gjennom utviklingen av en såkalt «Mutual Assessment Process» (MAP), som ble startet høsten 2009. MAP skal utvikle felles mål for verdensøkonomien og gjennomgå og samordne G20-landenes økonomiske politikk. IMF bidrar med analyser og bakgrunnsmateriale. Materialet er tilgjengelig på IMFs hjemmeside. Bidrag til G20 er i utgangspunktet ikke en del av IMFs virksomhet, men kan likevel sies å være i tråd med IMFs mandat siden arbeidet bidrar til å styrke overvåkingen av systemviktige land. Norge og den nordisk-baltiske valgkretsen har derfor støttet at IMF bidrar i dette arbeidet.

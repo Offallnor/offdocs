@@ -1,0 +1,19 @@
+<!-- Kilde: revidert-nasjonalbudsjett-2014.docx. Generert av verktoy/budsjett.py, skal ikke redigeres for hånd. -->
+
+# IMFs overvåkningsvirksomhet
+
+*Del av: Virksomheten til det internasjonale valutafondet (IMF)*
+
+IMF driver omfattende overvåkning av den økonomiske utviklingen, både globalt og i de enkelte medlemslandene. Overvåkningsvirksomheten er betydelig styrket og utvidet etter finanskrisen. Blant annet har regionale perspektiver fått større plass, sammen med tema som ukonvensjonell pengepolitikk og makroovervåkning av finanssektoren. Det legges også større vekt på å se multilateral, bilateral og finansiell overvåkning i sammenheng.
+
+Hovedresultatene presenteres halvårlig i IMFs såkalte flaggskipsrapporter. De viktigste er World Economic Outlook, Global Financial Stability Report og Fiscal Monitor. Dessuten har IMF siden 2011 årlig publisert en Spillover Report om virkningene den økonomiske politikken i de fem største økonomiene har på andre land, og siden i fjor en External Stability Report, som inneholder en bred analyse av den eksterne balansen i de 28 største medlemslandene samt euroområdet. I forbindelse med IMFC-møtene vår og høst trekkes hovedkonklusjonene og anbefalingene fra de forskjellige publikasjonene sammen i Managing Director’s Global Policy Agenda. Alle disse dokumentene og publikasjonene er tilgjengelige på IMFs hjemmeside.
+
+Som ledd i den utvidede overvåkningen og den økte oppmerksomheten om det regionale perspektivet, utarbeidet IMF i april 2013 en rapport om det økonomiske og finansielle samspillet mellom de fire største nordiske landene, jf. avsnitt 7.8.2. Denne ble diskutert i IMFs styre i august 2013 og deretter publisert. IMF utarbeidet i fjor også en rapport som tok for seg produksjonssamarbeid mellom Tyskland og sentraleuropeiske land (German-Central European Supply Chain-Cluster). I 2014 ble den nordiske regionalrapporten fulgt opp med en tilsvarende rapport for de baltiske landene. Denne ble diskutert av IMFs styre i begynnelsen av mai.
+
+En viktig del av IMFs finansielle overvåkning er vurderinger av finanssektorene i medlemslandene. IMFs Financial Sector Assessment Program (FSAP) ble innført i 1999 og skal bidra til å avdekke eventuelle svakheter i finanssektoren i medlemslandene. I september 2010 ble det innført obligatoriske gjennomganger hvert femte år av finanssektoren i de landene som har størst betydning for det globale finansielle systemet. Metoden som ble brukt i 2010, identifiserte 25 land som systemviktige. I januar i år ble metoden endret og listen utvidet til 29 land, herunder Norge.
+
+Den bilaterale overvåkningen av utviklingen i de enkelte medlemslandene skjer i henhold til artikkel IV i IMFs Articles of Agreements. De fleste medlemslandene, deriblant Norge, tillater publisering av artikkel IV-rapporter og oppsummering av konklusjonene fra styrebehandlingen.
+
+Hvert tredje år evaluerer IMF sin egen overvåkningsvirksomhet («Triennial Surveillance Review, TSR»). En slik evaluering blir gjennomført i 2014. Årets evaluering skal konsentrere seg om hvorvidt IMF har lykkes med å se de ulike delene av overvåkningen bedre i sammenheng, og om rådene om økonomisk politikk er tilpasset medlemslandenes nye utfordringer. Videre skal man vurdere IMFs politiske gjennomslagskraft og om medlemslandene behandles likt.
+
+IMF bidrar til G20s arbeid for en stabil og velfungerende global økonomi, bl.a. gjennom utviklingen av en såkalt «Mutual Assessment Process» (MAP), som ble startet høsten 2009. MAP skal utvikle felles mål for verdensøkonomien og gjennomgå og samordne G20-landenes økonomiske politikk. Materialet er tilgjengelig på IMFs hjemmeside. Bidrag til G20 er i utgangspunktet ikke en del av IMFs overvåkningsvirksomhet, men kan likevel sies å være i tråd med IMFs mandat siden arbeidet bidrar til å styrke overvåkningen av systemviktige land.

@@ -1,7 +1,7 @@
 name: Hent budsjettdokumenter fra regjeringen.no
 
-# Henter Prop. 1 S (departementene i budsjett.json), Gul bok, Nasjonalbudsjettet, tilleggene og
-# Meld. St. 3 når de mangler for de tre siste budsjettårene, og legger dem inn med budsjett_innboks.py.
+# Henter Prop. 1 S (departementene i budsjett.json), Gul bok med datagrunnlaget, Nasjonalbudsjettet,
+# tilleggene, revidert nasjonalbudsjett, nysalderingen og Meld. St. 3 når de mangler for de tre siste budsjettårene, og legger dem inn med budsjett_innboks.py.
 # Filene lagres aldri i repoet. Hver dag i oktober (budsjettet legges fram), ellers hver mandag.
 on:
   schedule:
@@ -49,7 +49,7 @@ jobs:
           [ -s budsjett-hentet.txt ] || exit 0
           pip install -q python-docx==1.1.2 openpyxl==3.1.5
           # Eldre dokumenter finnes bare som RTF eller EPUB og gjøres om til Word med LibreOffice
-          if grep -qv 'docx$' budsjett-hentet.txt; then
+          if grep -qE '\.(zip|epub)$' budsjett-hentet.txt; then
             sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends libreoffice-writer-nogui
           fi
           python3 verktoy/budsjett_innboks.py
