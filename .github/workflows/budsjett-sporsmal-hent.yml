@@ -44,7 +44,11 @@ jobs:
         run: |
           git add budsjett
           git diff --cached --quiet && exit 0
-          { echo "Svar på budsjettspørsmål fra regjeringen.no"; echo; grep -E 'lagt inn|Ny svarside' "$RUNNER_TEMP/logg.txt" | sed 's/^ *//'; } > "$RUNNER_TEMP/melding.txt"
+          nye=$(git diff --cached --name-only --diff-filter=A -- 'budsjett/*/sporsmal/*/*.md' | wc -l)
+          endret=$(git diff --cached --name-only --diff-filter=M -- 'budsjett/*/sporsmal/*/*.md' | wc -l)
+          { echo "Svar på budsjettspørsmål: $nye nye, $endret endret"; echo
+            git diff --cached --name-only --diff-filter=A -- 'budsjett/*/sporsmal/*/*.md' | sed 's#^budsjett/#- #'
+            grep -E '^Ny svarside' "$RUNNER_TEMP/logg.txt" || true; } > "$RUNNER_TEMP/melding.txt"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -q -F "$RUNNER_TEMP/melding.txt"
