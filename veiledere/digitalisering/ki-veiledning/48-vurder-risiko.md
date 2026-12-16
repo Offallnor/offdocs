@@ -2,7 +2,7 @@
 veileder: "KI Norges veiledning om kunstig intelligens i offentlig sektor"
 utgiver: "KI Norge (Digitaliseringsdirektoratet)"
 kilde: "https://ki.norge.no/veiledning/kom-i-gang-med-ki/vurder-risiko"
-hentet: "2026-11-24"
+hentet: "2026-12-16"
 ---
 
 # 1. Kartlegge behovene, dataene og rammevilkårene

@@ -2,7 +2,7 @@
 veileder: "KI Norges veiledning om kunstig intelligens i offentlig sektor"
 utgiver: "KI Norge (Digitaliseringsdirektoratet)"
 kilde: "https://ki.norge.no/veiledning/kom-i-gang-med-ki/om-drift-og-forvaltning"
-hentet: "2026-11-24"
+hentet: "2026-12-16"
 ---
 
 # 5. Drifte og forvalte

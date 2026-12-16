@@ -2,7 +2,7 @@
 veileder: "KI Norges veiledning om kunstig intelligens i offentlig sektor"
 utgiver: "KI Norge (Digitaliseringsdirektoratet)"
 kilde: "https://ki.norge.no/veiledning/gjor-dataene-ki-klare/teknisk-dokumentasjon/dokumentasjon-av-datasett"
-hentet: "2026-11-24"
+hentet: "2026-12-16"
 ---
 
 # Dokumentasjon av datasett for ansvarlig KI

@@ -2,7 +2,7 @@
 veileder: "Veiledning Styring og organisering av samarbeid"
 utgiver: "Digitaliseringsdirektoratet (Digdir)"
 kilde: "https://www.digdir.no/sammenhengende-tjenester/hva-er-samarbeidets-egenart-og-kompleksitet/5372"
-hentet: "2026-12-08"
+hentet: "2026-12-16"
 ---
 
 # Hva er samarbeidets egenart og kompleksitet?

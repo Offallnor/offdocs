@@ -2,7 +2,7 @@
 veileder: "Hvordan bruke skytjenester etter Schrems II"
 utgiver: "Direktoratet for forvaltning og økonomistyring (DFØ)"
 kilde: "https://markedsplassen.anskaffelser.no/alle-skytjenesteleverandorer-er-underlagt-etterretning"
-hentet: "2026-12-08"
+hentet: "2026-12-16"
 ---
 
 # Alle skytjenesteleverandører er underlagt etterretning

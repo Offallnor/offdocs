@@ -2,7 +2,7 @@
 veileder: "Veiledning Styring og organisering av samarbeid"
 utgiver: "Digitaliseringsdirektoratet (Digdir)"
 kilde: "https://www.digdir.no/sammenhengende-tjenester/samarbeid-dere-kan-laere-av/5379"
-hentet: "2026-12-08"
+hentet: "2026-12-16"
 ---
 
 # Samarbeid dere kan lære av

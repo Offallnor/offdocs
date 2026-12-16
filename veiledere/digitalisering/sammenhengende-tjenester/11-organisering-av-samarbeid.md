@@ -2,7 +2,7 @@
 veileder: "Veiledning Styring og organisering av samarbeid"
 utgiver: "Digitaliseringsdirektoratet (Digdir)"
 kilde: "https://www.digdir.no/sammenhengende-tjenester/organisering-av-samarbeid/8432"
-hentet: "2026-12-08"
+hentet: "2026-12-16"
 ---
 
 # Organisering av samarbeid
@@ -10,6 +10,8 @@ hentet: "2026-12-08"
 Hvordan dere organiserer samarbeidet, påvirker hvordan dere tar beslutninger, prioriterer ressurser og arbeider mot felles mål. På denne siden får dere hjelp til å vurdere hvilken form for organisering som kan passe best for deres samarbeid og det dere skal oppnå. Dere får mer informasjon om organiseringsformene prosjekt, produkt, program og nettverk.
 
 Opprettet: 02. oktober 2026
+
+Sist endret: 14. desember 2026
 
 ### Refleksjonsspørsmål dere bør stille før dere velger form for organisering:
 
@@ -90,6 +92,8 @@ Prosjekter er midlertidige, men brukerbehovene og løsningene fortsetter å utvi
 Sørg for god kontakt og kommunikasjon mellom prosjektet, brukerne og virksomhetene som skal ta over leveransene. En fallgruve kan være at prosjektet jobber for isolert, noe som kan føre til at det blir vanskelig å ta løsningene i bruk og realisere den forventede nytten.  
 Prosjektformen kan bli krevende hvis det er mange aktører, mange gjensidige avhengigheter eller stor usikkerhet om hva som faktisk vil løse eller dekke brukerbehovet. Da kan programorganisering, produktorganisering eller en kombinasjon være mer hensiktsmessig.
 
+Les mer i Prosjektveiviseren
+
 ## Produktorganisering
 
 Produktorganisering innebærer at arbeidet organiseres rundt et produkt, deler av en tjeneste, en plattform eller en sammenhengende brukerreise. Et produkt kan være en digital løsning, deler av en tjeneste, kunnskap som inngår i en tjeneste eller en kombinasjon.  
@@ -132,6 +136,8 @@ Produktorganisering krever langsiktige eller varige ressursbidrag, tydelige full
 Produktteam eller produktområder (bestående av flere produktteam) kan danne nye siloer slik at teamene jobber adskilt fra hverandre i ulike retninger. Sørg derfor for klare felles retningslinjer, effektmål og definert styringsinformasjon som teamene må jobbe etter. Teamene skal vite hvor de skal, samtidig som de har handlingsrom til å finne ut hvordan de kommer dit.. Følg også opp avhengigheter til andre tjenester, produkter eller initiativer som påvirker produktene.
 
 Det kan være vanskelig å avgjøre når et produkt eller produktteam skal avvikles. Sett derfor tydelig og definerte effektmål og kriterier som dere kan bruke til å vurdere dette. Dette er mål produktteamet må levere på, for eksempel mål på etterspørsel eller rammer for driftskostnader. Bli enige om hvilke effektmål, kriterier og forhold som kan føre til at produktet skal avvikles.
+
+Les mer i Anbefaling for produktorganisering i offentlig sektor
 
 ## Programorganisering
 

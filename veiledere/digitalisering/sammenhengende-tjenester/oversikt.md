@@ -2,18 +2,18 @@
 veileder: "Veiledning Styring og organisering av samarbeid"
 utgiver: "Digitaliseringsdirektoratet (Digdir)"
 kilde: "https://www.digdir.no/sammenhengende-tjenester/styring-og-organisering-av-samarbeid/2978"
-hentet: "2026-12-08"
+hentet: "2026-12-16"
 ---
 
 # Veiledning Styring og organisering av samarbeid
 
-Tekst fra Digitaliseringsdirektoratet, hentet fra [digdir.no](https://www.digdir.no/sammenhengende-tjenester/styring-og-organisering-av-samarbeid/2978) 2026-12-08. Den er veiledning, ikke lov eller forskrift. Hvilke krav som er pålagt statlige virksomheter, står i digitaliseringsrundskrivet.
+Tekst fra Digitaliseringsdirektoratet, hentet fra [digdir.no](https://www.digdir.no/sammenhengende-tjenester/styring-og-organisering-av-samarbeid/2978) 2026-12-16. Den er veiledning, ikke lov eller forskrift. Hvilke krav som er pålagt statlige virksomheter, står i digitaliseringsrundskrivet.
 
 Å utvikle sammenhengende tjenester krever at dere styrer og organiserer på tvers av virksomheter, sektorer og forvaltningsnivåer. Veilederen er for dere som er involvert i slike samarbeid.
 
 ## Å samarbeide om tjenester er nødvendig
 
-Selv om virksomhetene har forskjellige mål og prioriteringer, må dere styre samarbeidet i fellesskap. I hvert enkelt samarbeid må dere finne en egen form, med utgangspunkt i hvilke behov dere skal løse. Det finnes ikke én etablert praksis - men mange gode erfaringer.
+Selv om virksomhetene har forskjellige mål og prioriteringer, må dere styre samarbeidet i fellesskap. Det finnes ikke én etablert praksis - men mange gode erfaringer.
 
 ## Åtte temaer for styring og organisering av samarbeidet
 

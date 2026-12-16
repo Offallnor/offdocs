@@ -2,7 +2,7 @@
 veileder: "KI Norges veiledning om kunstig intelligens i offentlig sektor"
 utgiver: "KI Norge (Digitaliseringsdirektoratet)"
 kilde: "https://ki.norge.no/veiledning/gjor-dataene-ki-klare/merke-data"
-hentet: "2026-11-24"
+hentet: "2026-12-16"
 ---
 
 # 3. Forberede data til bruk
@@ -49,7 +49,7 @@ Ofte er en kombinasjon av menneske og maskin best, for da får du både effektiv
 Tips til hvordan du kan kvalitetssikre automatisk merking:
 
 - Kontroller et utvalg av de merkede dataene manuelt. Hvis det er store forskjeller mellom hvordan mennesker og systemet merker må du justere reglene eller vurdere om metoden fungerer godt nok.
-- Følg opp automatisk merking med Modenhetstrappen kan hjelpe dere å forstå hvor dere er i dag kvalitetssikring. Da unngår du feil og at modellen gradvis blir dårligere.
+- Følg opp automatisk merking med kvalitetssikring. Da unngår du feil og at modellen gradvis blir dårligere.
 
 Bruk av KI og automatisering i datastyring kan effektivisere arbeidet, men krever tydelig styring.
 

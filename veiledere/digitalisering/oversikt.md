@@ -24,7 +24,7 @@ Veiledning om digitalisering i offentlig sektor fra Digitaliseringsdirektoratet 
 | Veileder | Sider | Hentet | Sti |
 |---|---|---|---|
 | Internkontroll i praksis – informasjonssikkerhet (versjon 2.0) | 66 | 2026-12-08 | `veiledere/digitalisering/internkontroll-informasjonssikkerhet/oversikt.md` |
-| Hvordan bruke skytjenester etter Schrems II | 19 | 2026-12-08 | `veiledere/digitalisering/skytjenester-schrems-ii/oversikt.md` |
+| Hvordan bruke skytjenester etter Schrems II | 19 | 2026-12-16 | `veiledere/digitalisering/skytjenester-schrems-ii/oversikt.md` |
 
 ## Deling av data
 
@@ -44,7 +44,7 @@ Veiledning om digitalisering i offentlig sektor fra Digitaliseringsdirektoratet 
 
 | Veileder | Sider | Hentet | Sti |
 |---|---|---|---|
-| Veiledning Styring og organisering av samarbeid | 13 | 2026-12-08 | `veiledere/digitalisering/sammenhengende-tjenester/oversikt.md` |
+| Veiledning Styring og organisering av samarbeid | 13 | 2026-12-16 | `veiledere/digitalisering/sammenhengende-tjenester/oversikt.md` |
 
 ## Åpen kildekode og EU-regelverk
 
@@ -57,4 +57,4 @@ Veiledning om digitalisering i offentlig sektor fra Digitaliseringsdirektoratet 
 
 | Veileder | Sider | Hentet | Sti |
 |---|---|---|---|
-| KI Norges veiledning om kunstig intelligens i offentlig sektor | 51 | 2026-11-24 | `veiledere/digitalisering/ki-veiledning/oversikt.md` |
+| KI Norges veiledning om kunstig intelligens i offentlig sektor | 51 | 2026-12-16 | `veiledere/digitalisering/ki-veiledning/oversikt.md` |

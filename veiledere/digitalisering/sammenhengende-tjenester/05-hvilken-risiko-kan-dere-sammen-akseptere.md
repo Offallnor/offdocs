@@ -2,7 +2,7 @@
 veileder: "Veiledning Styring og organisering av samarbeid"
 utgiver: "Digitaliseringsdirektoratet (Digdir)"
 kilde: "https://www.digdir.no/sammenhengende-tjenester/hvilken-risiko-kan-dere-sammen-akseptere/5373"
-hentet: "2026-12-08"
+hentet: "2026-12-16"
 ---
 
 # Hvilken risiko kan dere sammen akseptere?
