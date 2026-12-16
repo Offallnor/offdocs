@@ -12,6 +12,23 @@ Gjelder når du bruker SSB-tilkoblingen med verktøyene `ssb_search`, `ssb_table
 
 Gjør aldri: bland ikke koder fra ulike kodelister, anta ikke at kommunekoder er stabile over tid (sammenslåinger), og presenter ikke tall uten å forklare enheten.
 
+## Omregning til faste kroner
+
+Gjelder når beløp regnes om til kroneverdien i ett bestemt år (prisåret), for eksempel 2027-kroner. Dette er standardvalget. Ber brukeren om noe annet, følg det og si hva som er brukt.
+
+1. **År med endelig KPI:** bruk SSBs årsgjennomsnitt, tabell 14709 med `Maaned` = `90` (fra 1920). For år før 1920, bruk 14711.
+2. **År uten årsgjennomsnitt, også inneværende år:** bruk Finansdepartementets nyeste anslag for årsveksten i KPI, og kjed det videre fra siste endelige årsgjennomsnitt. Bruk ikke prognoser fra SSB eller Norges Bank når Finansdepartementet har et anslag.
+3. **Finn det nyeste anslaget** blant disse:
+   - Nasjonalbudsjettet (Meld. St. 1, oktober), i `budsjett/`. Søk etter raden `KPI` i tabellen «Hovedtall for norsk økonomi» eller i vedlegget «Historiske tabeller og detaljerte anslagstall». Filnavnene varierer mellom årene.
+   - Revidert nasjonalbudsjett (Meld. St. 2, mai). Meldingen er ikke i basen. Hent den fra regjeringen.no. Fra mai til oktober er den nyere enn Nasjonalbudsjettet.
+   - Andre dokumenter fra Finansdepartementet, hvis de har et nyere KPI-anslag. Sjekk nysalderingen, men regn ikke med å finne det der: Prop. 28 S (2026–2027) er kontrollert og har ingen KPI-anslag. «Prisendring» i tabellene over utgiftsvekst der er prisveksten på statens utgifter, ikke KPI.
+4. **Formel:** beløp × KPI i prisåret / KPI i beløpsåret. Bruk KPI, ikke KPI-JAE.
+5. **Oppgi i svaret** hvilke år som bygger på anslag, vekstratene og hvilket dokument de er hentet fra.
+
+Er prisåret senere enn det siste året med anslag, si det, og spør brukeren hva som skal legges til grunn.
+
+Kontrollregning med Nasjonalbudsjettet 2027 (KPI-vekst 3,3 prosent i 2026 og 2,7 prosent i 2027): KPI 2027 = 100 × 1,033 × 1,027 = 106,09. 970 kroner i 2018 (KPI 78,7) tilsvarer 1 308 kroner i 2027-kroner.
+
 ## Filtersyntaks i `valueCodes`
 
 | Uttrykk | Eksempel | Betydning |

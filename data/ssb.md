@@ -54,8 +54,10 @@ Kvartalstall for lønnstakere. Tittelen sier om tabellen viser «egen- og/eller 
 |---|---|---|
 | KPI etter vare- og tjenestegruppe, månedlig | 14700 | 2000M01–2026M09. Basisår 2025=100. |
 | KPI sesongjustert og KPI-JAE | 14708 | 1985M01–2026M09 |
-| KPI, lang historisk serie | 14710 (månedlig), 14709 (årlig) | Fra 1920. |
+| KPI, lang historisk serie | 14710 (månedlig), 14709 (årsgjennomsnitt med `Maaned` = `90`), 14711 (årlig) | 14710 og 14709 fra 1920, 14711 fra 1865. |
 | KPI, årlig | 14701 | 2000–2025 |
+
+Skal beløp regnes om til faste kroner (for eksempel 2027-kroner), følg «Omregning til faste kroner» i `data/ssb-bruk.md`. Der står også hva som brukes for år uten endelig KPI.
 
 Basisåret er endret til 2025=100. Eldre tall som er oppgitt med annet basisår, kan ikke sammenlignes uten omregning.
 

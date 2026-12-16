@@ -59,6 +59,7 @@ Hvem som eier kvaliteten: Nav, SSB, Eurostat og OECD eier tallene. Svaret skal a
 |---|---|---|
 | Hva tjener folk? | SSB 09174, 09175, 11652 | |
 | Hvor høy er prisveksten? | SSB 14700 (KPI) | Basisår 2025=100. |
+| Hva tilsvarer beløpet i dagens kroner, 2027-kroner eller faste priser? | SSB 14709 (KPI) og Finansdepartementets nyeste KPI-anslag | Følg «Omregning til faste kroner» i `data/ssb-bruk.md`. |
 | Hvor mange bor i Norge/kommunen? | SSB 05803, 10211, 05810 | |
 | Hvor mange innvandrere? | SSB 05184 | |
 
