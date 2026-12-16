@@ -87,8 +87,8 @@ Budsjettdokumentene lastes opp for hånd. Stortingets vedtak hentes hver uke.
 Fra sesjon 2013-2014 til 2026-2027, oppdatert 2026-12-16:
 
 - **4 239 anmodningsvedtak**
-- **40 833 spørsmål** (skriftlige spørsmål, spørretime og interpellasjoner)
-- **2 873 representantforslag** med utfall
+- **40 848 spørsmål** (skriftlige spørsmål, spørretime og interpellasjoner)
+- **2 878 representantforslag** med utfall
 
 ### Politiske grunnlagsdokumenter
 
