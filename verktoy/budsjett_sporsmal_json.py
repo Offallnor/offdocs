@@ -201,6 +201,23 @@ def forelagte(publisert, departement):
             if any(moenster.search(v.get("Response") or "") for v in versjoner)]
 
 
+FRA_FIL = {"Kategori": "SfsSpmKategori", "Kapittel og post": "SfsKapittelOgPost", "Departement": "SfsDepartement"}
+
+
+def fra_eksisterende(sti, intern):
+    """Fyller tomme felt i intern med kategori, kapittel og post og departement fra en fil som finnes.
+
+    Svar som er lagt inn fra den interne listen, har felt som --forelagt ikke kjenner. De skal ikke
+    forsvinne når svaret skrives på nytt, for eksempel når det kommer en rettet versjon."""
+    if not sti.exists():
+        return intern
+    intern = dict(intern)
+    for navn, verdi in re.findall(r"^- \*\*(.+?):\*\* (.*)$", sti.read_text(encoding="utf-8"), re.M):
+        if navn in FRA_FIL and verdi:  # lista er bedre enn det --forelagt kan gi
+            intern[FRA_FIL[navn]] = verdi
+    return intern
+
+
 def legg_inn(aar, runde, liste, sider, budsjett=BUDSJETT, forelagt=None):
     runde = runde.lower()
     publisert = {}
@@ -213,6 +230,8 @@ def legg_inn(aar, runde, liste, sider, budsjett=BUDSJETT, forelagt=None):
         interne = [r for r in les_liste(liste) if r.get("SfsBudsjettar") == str(aar)
                    and RUNDER.get(r.get("SfsSpmRunde", "").lower()) == runde]
     if not interne:
+        if forelagt:
+            return f"{runde.upper()} {aar}: ingen publiserte svar forelagt {forelagt}"
         raise ValueError(f"fant ingen svar for {runde.upper()} {aar} i listen")
     mappe = budsjett / str(aar) / "sporsmal" / runde
     mappe.mkdir(parents=True, exist_ok=True)
@@ -226,7 +245,8 @@ def legg_inn(aar, runde, liste, sider, budsjett=BUDSJETT, forelagt=None):
             ikke_publisert.append(navn)
             continue
         svar = max(versjoner, key=lambda s: s["SortByPublished"])
-        (mappe / f"{navn}.md").write_text(markdown(aar, runde, r, svar), encoding="utf-8")
+        fil = mappe / f"{navn}.md"
+        fil.write_text(markdown(aar, runde, fra_eksisterende(fil, r), svar), encoding="utf-8")
         per_parti[r["SfsParti"]] += 1
         id_ = svar["ID"].removeprefix("ID")
         felt[f"{navn}.md"] = {"publisert": svar["Published"], "versjoner": str(len({s["ID"] for s in versjoner})),

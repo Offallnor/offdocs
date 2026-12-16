@@ -36,7 +36,7 @@ Feller:
 
 ## Svar på budsjettspørsmål fra Stortinget (`budsjett/ÅR/sporsmal/RUNDE/`)
 
-Spørsmål fra partienes fraksjoner i finanskomiteen og svarene fra departementene, sendt via Finansdepartementet. `RUNDE` er `stb` (statsbudsjettet, Prop. 1 S) eller `rnb` (revidert nasjonalbudsjett). Et utvalg av svarene fra og med 2021 er lagt inn. Tekst og tabeller er hentet fra regjeringen.no (`verktoy/budsjett_sporsmal_json.py`). Kapittel og post, kategori og departement kommer fra en egen oversikt som ikke ligger i basen. Bare svar som er publisert på regjeringen.no, legges inn. Svarsiden for hver runde står i `budsjett/sporsmal-sider.tsv` og brukes til lenkene.
+Spørsmål fra partienes fraksjoner i finanskomiteen og svarene fra departementene, sendt via Finansdepartementet. `RUNDE` er `stb` (statsbudsjettet, Prop. 1 S) eller `rnb` (revidert nasjonalbudsjett). Et utvalg av svarene fra og med 2021 er lagt inn. Tekst og tabeller er hentet fra regjeringen.no (`verktoy/budsjett_sporsmal_json.py`). Nye svar hentes automatisk (`verktoy/budsjett_sporsmal_hent.py`, daglig i oktober–desember og mai–juni). Da velges svarene der spørsmålet er «forelagt» departementet, og for dem er kategori og kapittel og post tomme til de fylles inn for hånd. Kapittel og post, kategori og departement kommer fra en egen oversikt som ikke ligger i basen. Bare svar som er publisert på regjeringen.no, legges inn. Svarsiden for hver runde står i `budsjett/sporsmal-sider.tsv` og brukes til lenkene.
 
 | Fil | Innhold |
 |---|---|
