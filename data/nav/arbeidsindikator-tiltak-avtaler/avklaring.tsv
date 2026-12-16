@@ -1,1142 +1,1300 @@
 # Kilde: Nav
 # Tabell: Arbeidsindikator, tidsserie tiltak, avtaler (tabell 6)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/arbeidsindikator
-# Lagt inn: 2026-10-17
+# Lagt inn: 2026-12-16
 # Ark: Avklaring
-# Arbeidsindikator for personer registrert hos Nav. Tidsserie. Gjennomsnittlig antall timer per uke neste tolv måneder. Avklaring.
-Regioner der avtalen gjelder	Tiltaksavtale	Måletidspunkt	Faktisk antall arbeidstimer	Forventet antall arbeidstimer	Indikator	Antall personer	Feilmargin
-Agder	Avklaringstiltaket v/ lokasjon Arendal - IFRONT KARRIERE ARENDAL, IFRONT KARRIERE AS	aug. 23	5.435	5.578	-0.143	53	2.22
-Agder	Avklaringstiltaket v/ lokasjon Arendal - IFRONT KARRIERE ARENDAL, IFRONT KARRIERE AS	sep. 23	4.39	5.837	-1.447	95	1.582
-Agder	Avklaringstiltaket v/ lokasjon Arendal - IFRONT KARRIERE ARENDAL, IFRONT KARRIERE AS	okt. 23	5.612	5.821	-0.209	102	1.48
-Agder	Avklaringstiltaket v/ lokasjon Arendal - IFRONT KARRIERE ARENDAL, IFRONT KARRIERE AS	nov. 23	6.381	7.662	-1.281	111	1.387
-Agder	Avklaringstiltaket v/ lokasjon Arendal - IFRONT KARRIERE ARENDAL, IFRONT KARRIERE AS	des. 23	6.147	7.802	-1.655	93	1.616
-Agder	Avklaringstiltaket v/ lokasjon Arendal - IFRONT KARRIERE ARENDAL, IFRONT KARRIERE AS	jan. 24	5.641	7.39	-1.749	100	1.561
-Agder	Avklaringstiltaket v/ lokasjon Arendal - IFRONT KARRIERE ARENDAL, IFRONT KARRIERE AS	feb. 24	4.883	5.98	-1.097	99	1.25
-Agder	Avklaringstiltaket v/ lokasjon Arendal - IFRONT KARRIERE ARENDAL, IFRONT KARRIERE AS	mar. 24	4.905	6.261	-1.356	114	1.251
-Agder	Avklaringstiltaket v/ lokasjon Arendal - IFRONT KARRIERE ARENDAL, IFRONT KARRIERE AS	apr. 24	6.489	6.937	-0.448	133	1.167
-Agder	Avklaringstiltaket v/ lokasjon Arendal - IFRONT KARRIERE ARENDAL, IFRONT KARRIERE AS	mai. 24	7.557	7.969	-0.412	139	1.173
-Agder	Avklaringstiltaket v/ lokasjon Arendal - IFRONT KARRIERE ARENDAL, IFRONT KARRIERE AS	jun. 24	6.963	8.235	-1.272	158	1.114
-Agder	Avklaringstiltaket v/ lokasjon Arendal - IFRONT KARRIERE ARENDAL, IFRONT KARRIERE AS	jul. 24	6.24	7.052	-0.812	112	1.194
-Agder	Avklaringstiltaket v/ lokasjon Arendal - IFRONT KARRIERE ARENDAL, IFRONT KARRIERE AS	aug. 24	5.218	6.384	-1.166	144	1.002
-Agder	Avklaringstiltaket v/ lokasjon Arendal - IFRONT KARRIERE ARENDAL, IFRONT KARRIERE AS	sep. 24	6.378	6.832	-0.454	135	1.069
-Agder	Avklaringstiltaket v/ lokasjon Arendal - IFRONT KARRIERE ARENDAL, IFRONT KARRIERE AS	okt. 24	6.348	7.264	-0.916	145	1.091
-Agder	Avklaringstiltaket v/ lokasjon Arendal - IFRONT KARRIERE ARENDAL, IFRONT KARRIERE AS	nov. 24	7.46	8.415	-0.955	146	1.003
-Agder	Avklaringstiltaket v/ lokasjon Arendal - IFRONT KARRIERE ARENDAL, IFRONT KARRIERE AS	des. 24	7.578	8.433	-0.855	130	1.249
-Agder	Avklaringstiltaket v/ lokasjon Arendal - IFRONT KARRIERE ARENDAL, IFRONT KARRIERE AS	jan. 25	7.399	8.462	-1.063	142	1.324
-Agder	Avklaringstiltaket v/ lokasjon Arendal - IFRONT KARRIERE ARENDAL, IFRONT KARRIERE AS	feb. 25	7.391	8.025	-0.634	141	1.316
-Agder	Avklaringstiltaket v/ lokasjon Arendal - IFRONT KARRIERE ARENDAL, IFRONT KARRIERE AS	mar. 25	6.993	8.323	-1.33	134	1.008
-Agder	Avklaringstiltaket v/ lokasjon Arendal - IFRONT KARRIERE ARENDAL, IFRONT KARRIERE AS	apr. 25	7.329	8.882	-1.553	136	1.129
-Agder	Avklaringstiltaket v/ lokasjon Arendal - IFRONT KARRIERE ARENDAL, IFRONT KARRIERE AS	mai. 25	6.311	7.554	-1.243	145	0.994
-Agder	Avklaringstiltaket v/ lokasjon Arendal - IFRONT KARRIERE ARENDAL, IFRONT KARRIERE AS	jun. 25	5.456	6.86	-1.404	133	1.084
-Agder	Avklaringstiltaket v/ lokasjon Kristiansand - IFRONT KARRIERE AS, IFRONT KARRIERE KRISTIANSAND	aug. 23	4.179	6.177	-1.998	75	1.312
-Agder	Avklaringstiltaket v/ lokasjon Kristiansand - IFRONT KARRIERE AS, IFRONT KARRIERE KRISTIANSAND	sep. 23	4.071	6.386	-2.315	127	1.068
-Agder	Avklaringstiltaket v/ lokasjon Kristiansand - IFRONT KARRIERE AS, IFRONT KARRIERE KRISTIANSAND	okt. 23	3.901	6.306	-2.405	143	1.049
-Agder	Avklaringstiltaket v/ lokasjon Kristiansand - IFRONT KARRIERE AS, IFRONT KARRIERE KRISTIANSAND	nov. 23	3.927	5.778	-1.851	190	0.81
-Agder	Avklaringstiltaket v/ lokasjon Kristiansand - IFRONT KARRIERE AS, IFRONT KARRIERE KRISTIANSAND	des. 23	4.724	6.065	-1.341	150	1.021
-Agder	Avklaringstiltaket v/ lokasjon Kristiansand - IFRONT KARRIERE AS, IFRONT KARRIERE KRISTIANSAND	jan. 24	5.201	6.361	-1.16	155	1.199
-Agder	Avklaringstiltaket v/ lokasjon Kristiansand - IFRONT KARRIERE AS, IFRONT KARRIERE KRISTIANSAND	feb. 24	6.245	6.421	-0.176	173	1.21
-Agder	Avklaringstiltaket v/ lokasjon Kristiansand - IFRONT KARRIERE AS, IFRONT KARRIERE KRISTIANSAND	mar. 24	6.838	6.504	0.334	146	1.35
-Agder	Avklaringstiltaket v/ lokasjon Kristiansand - IFRONT KARRIERE AS, IFRONT KARRIERE KRISTIANSAND	apr. 24	6.261	6.919	-0.658	179	1.107
-Agder	Avklaringstiltaket v/ lokasjon Kristiansand - IFRONT KARRIERE AS, IFRONT KARRIERE KRISTIANSAND	mai. 24	5.158	5.639	-0.481	185	0.998
-Agder	Avklaringstiltaket v/ lokasjon Kristiansand - IFRONT KARRIERE AS, IFRONT KARRIERE KRISTIANSAND	jun. 24	4.288	6.159	-1.871	196	0.972
-Agder	Avklaringstiltaket v/ lokasjon Kristiansand - IFRONT KARRIERE AS, IFRONT KARRIERE KRISTIANSAND	jul. 24	3.922	5.627	-1.705	151	1.177
-Agder	Avklaringstiltaket v/ lokasjon Kristiansand - IFRONT KARRIERE AS, IFRONT KARRIERE KRISTIANSAND	aug. 24	3.987	5.807	-1.82	195	0.837
-Agder	Avklaringstiltaket v/ lokasjon Kristiansand - IFRONT KARRIERE AS, IFRONT KARRIERE KRISTIANSAND	sep. 24	4.337	5.688	-1.351	204	0.665
-Agder	Avklaringstiltaket v/ lokasjon Kristiansand - IFRONT KARRIERE AS, IFRONT KARRIERE KRISTIANSAND	okt. 24	4.67	6.546	-1.876	196	0.776
-Agder	Avklaringstiltaket v/ lokasjon Kristiansand - IFRONT KARRIERE AS, IFRONT KARRIERE KRISTIANSAND	nov. 24	5.305	7.512	-2.207	221	0.958
-Agder	Avklaringstiltaket v/ lokasjon Kristiansand - IFRONT KARRIERE AS, IFRONT KARRIERE KRISTIANSAND	des. 24	5.817	7.869	-2.052	174	1.092
-Agder	Avklaringstiltaket v/ lokasjon Kristiansand - IFRONT KARRIERE AS, IFRONT KARRIERE KRISTIANSAND	jan. 25	5.448	7.219	-1.771	188	0.859
-Agder	Avklaringstiltaket v/ lokasjon Kristiansand - IFRONT KARRIERE AS, IFRONT KARRIERE KRISTIANSAND	feb. 25	5.333	7.121	-1.788	184	0.932
-Agder	Avklaringstiltaket v/ lokasjon Kristiansand - IFRONT KARRIERE AS, IFRONT KARRIERE KRISTIANSAND	mar. 25	5.1	6.572	-1.472	178	1.001
-Agder	Avklaringstiltaket v/ lokasjon Kristiansand - IFRONT KARRIERE AS, IFRONT KARRIERE KRISTIANSAND	apr. 25	5.728	6.398	-0.67	176	1.076
-Agder	Avklaringstiltaket v/ lokasjon Kristiansand - IFRONT KARRIERE AS, IFRONT KARRIERE KRISTIANSAND	mai. 25	4.321	6.494	-2.173	182	0.947
-Agder	Avklaringstiltaket v/ lokasjon Kristiansand - IFRONT KARRIERE AS, IFRONT KARRIERE KRISTIANSAND	jun. 25	4.617	6.681	-2.064	176	0.848
-Agder	Avklaringstiltaket v/ lokasjon Lyngdal - IFRONT KARRIERE AS, IFRONT KARRIERE LYNGDAL	sep. 23	3.944	5.444	-1.5	27	2.3
-Agder	Avklaringstiltaket v/ lokasjon Lyngdal - IFRONT KARRIERE AS, IFRONT KARRIERE LYNGDAL	okt. 23	3.339	6.434	-3.095	36	1.908
-Agder	Avklaringstiltaket v/ lokasjon Lyngdal - IFRONT KARRIERE AS, IFRONT KARRIERE LYNGDAL	nov. 23	4.221	6.806	-2.585	37	2.327
-Agder	Avklaringstiltaket v/ lokasjon Lyngdal - IFRONT KARRIERE AS, IFRONT KARRIERE LYNGDAL	des. 23	4.13	5.945	-1.815	34	1.355
-Agder	Avklaringstiltaket v/ lokasjon Lyngdal - IFRONT KARRIERE AS, IFRONT KARRIERE LYNGDAL	jan. 24	4.709	7.368	-2.659	40	1.892
-Agder	Avklaringstiltaket v/ lokasjon Lyngdal - IFRONT KARRIERE AS, IFRONT KARRIERE LYNGDAL	feb. 24	3.825	5.887	-2.062	42	1.411
-Agder	Avklaringstiltaket v/ lokasjon Lyngdal - IFRONT KARRIERE AS, IFRONT KARRIERE LYNGDAL	mar. 24	3.804	6.351	-2.547	43	1.081
-Agder	Avklaringstiltaket v/ lokasjon Lyngdal - IFRONT KARRIERE AS, IFRONT KARRIERE LYNGDAL	apr. 24	4.255	5.859	-1.604	49	1.229
-Agder	Avklaringstiltaket v/ lokasjon Lyngdal - IFRONT KARRIERE AS, IFRONT KARRIERE LYNGDAL	mai. 24	5.068	7.472	-2.404	45	1.027
-Agder	Avklaringstiltaket v/ lokasjon Lyngdal - IFRONT KARRIERE AS, IFRONT KARRIERE LYNGDAL	jun. 24	4.909	7.121	-2.212	50	1.566
-Agder	Avklaringstiltaket v/ lokasjon Lyngdal - IFRONT KARRIERE AS, IFRONT KARRIERE LYNGDAL	jul. 24	4.445	6.635	-2.19	32	2.18
-Agder	Avklaringstiltaket v/ lokasjon Lyngdal - IFRONT KARRIERE AS, IFRONT KARRIERE LYNGDAL	aug. 24	3.292	6.082	-2.79	47	1.384
-Agder	Avklaringstiltaket v/ lokasjon Lyngdal - IFRONT KARRIERE AS, IFRONT KARRIERE LYNGDAL	sep. 24	2.946	4.947	-2.001	47	1.186
-Agder	Avklaringstiltaket v/ lokasjon Lyngdal - IFRONT KARRIERE AS, IFRONT KARRIERE LYNGDAL	okt. 24	4.064	5.386	-1.322	45	1.864
-Agder	Avklaringstiltaket v/ lokasjon Lyngdal - IFRONT KARRIERE AS, IFRONT KARRIERE LYNGDAL	nov. 24	4.438	6.066	-1.628	56	1.639
-Agder	Avklaringstiltaket v/ lokasjon Lyngdal - IFRONT KARRIERE AS, IFRONT KARRIERE LYNGDAL	des. 24	6.087	8.053	-1.966	57	1.753
-Agder	Avklaringstiltaket v/ lokasjon Lyngdal - IFRONT KARRIERE AS, IFRONT KARRIERE LYNGDAL	jan. 25	6.343	9.651	-3.308	50	2.099
-Agder	Avklaringstiltaket v/ lokasjon Lyngdal - IFRONT KARRIERE AS, IFRONT KARRIERE LYNGDAL	feb. 25	5.348	7.711	-2.363	47	1.584
-Agder	Avklaringstiltaket v/ lokasjon Lyngdal - IFRONT KARRIERE AS, IFRONT KARRIERE LYNGDAL	mar. 25	6.41	8.018	-1.608	42	1.766
-Agder	Avklaringstiltaket v/ lokasjon Lyngdal - IFRONT KARRIERE AS, IFRONT KARRIERE LYNGDAL	apr. 25	4.292	5.869	-1.577	46	1.573
-Agder	Avklaringstiltaket v/ lokasjon Lyngdal - IFRONT KARRIERE AS, IFRONT KARRIERE LYNGDAL	mai. 25	4.198	6.284	-2.086	48	2.058
-Agder	Avklaringstiltaket v/ lokasjon Lyngdal - IFRONT KARRIERE AS, IFRONT KARRIERE LYNGDAL	jun. 25	3.802	7.094	-3.292	54	1.719
-Innlandet	Avklaring | T1 | Hamarregionen - BEDRIFTSAKADEMIET AS, BEDRIFTSAKADEMIET AS AVD LYSAKER	jul. 24	4.993	7.154	-2.161	25	3.451
-Innlandet	Avklaring | T1 | Hamarregionen - BEDRIFTSAKADEMIET AS, BEDRIFTSAKADEMIET AS AVD LYSAKER	aug. 24	4.021	6.452	-2.431	85	1.592
-Innlandet	Avklaring | T1 | Hamarregionen - BEDRIFTSAKADEMIET AS, BEDRIFTSAKADEMIET AS AVD LYSAKER	sep. 24	3.909	5.974	-2.065	97	1.283
-Innlandet	Avklaring | T1 | Hamarregionen - BEDRIFTSAKADEMIET AS, BEDRIFTSAKADEMIET AS AVD LYSAKER	okt. 24	4.615	6.887	-2.272	125	1.284
-Innlandet	Avklaring | T1 | Hamarregionen - BEDRIFTSAKADEMIET AS, BEDRIFTSAKADEMIET AS AVD LYSAKER	nov. 24	5.558	5.944	-0.386	123	1.276
-Innlandet	Avklaring | T1 | Hamarregionen - BEDRIFTSAKADEMIET AS, BEDRIFTSAKADEMIET AS AVD LYSAKER	des. 24	4.51	6.268	-1.758	117	1.096
-Innlandet	Avklaring | T1 | Hamarregionen - BEDRIFTSAKADEMIET AS, BEDRIFTSAKADEMIET AS AVD LYSAKER	jan. 25	5.031	6.739	-1.708	149	1.132
-Innlandet	Avklaring | T1 | Hamarregionen - BEDRIFTSAKADEMIET AS, BEDRIFTSAKADEMIET AS AVD LYSAKER	feb. 25	5.429	6.912	-1.483	142	1.264
-Innlandet	Avklaring | T1 | Hamarregionen - BEDRIFTSAKADEMIET AS, BEDRIFTSAKADEMIET AS AVD LYSAKER	mar. 25	4.747	6.321	-1.574	130	1.393
-Innlandet	Avklaring | T1 | Hamarregionen - BEDRIFTSAKADEMIET AS, BEDRIFTSAKADEMIET AS AVD LYSAKER	apr. 25	5.305	6.929	-1.624	142	1.19
-Innlandet	Avklaring | T1 | Hamarregionen - BEDRIFTSAKADEMIET AS, BEDRIFTSAKADEMIET AS AVD LYSAKER	mai. 25	4.229	7.643	-3.414	140	1.145
-Innlandet	Avklaring | T1 | Hamarregionen - BEDRIFTSAKADEMIET AS, BEDRIFTSAKADEMIET AS AVD LYSAKER	jun. 25	4.863	7.944	-3.081	119	1.325
-Innlandet	Avklaring | T2 | Østerdalen - ARBEIDSLIVSRESSURS AS, ARBEIDSLIVSRESSURS AS AVD ELVERUM	aug. 24	4.611	8.235	-3.624	63	1.731
-Innlandet	Avklaring | T2 | Østerdalen - ARBEIDSLIVSRESSURS AS, ARBEIDSLIVSRESSURS AS AVD ELVERUM	sep. 24	5.832	8.404	-2.572	62	1.928
-Innlandet	Avklaring | T2 | Østerdalen - ARBEIDSLIVSRESSURS AS, ARBEIDSLIVSRESSURS AS AVD ELVERUM	okt. 24	7.016	8.438	-1.422	79	1.754
-Innlandet	Avklaring | T2 | Østerdalen - ARBEIDSLIVSRESSURS AS, ARBEIDSLIVSRESSURS AS AVD ELVERUM	nov. 24	9.544	10.459	-0.915	89	1.687
-Innlandet	Avklaring | T2 | Østerdalen - ARBEIDSLIVSRESSURS AS, ARBEIDSLIVSRESSURS AS AVD ELVERUM	des. 24	8.314	10.493	-2.179	90	1.522
-Innlandet	Avklaring | T2 | Østerdalen - ARBEIDSLIVSRESSURS AS, ARBEIDSLIVSRESSURS AS AVD ELVERUM	jan. 25	8.094	10.285	-2.191	76	1.588
-Innlandet	Avklaring | T2 | Østerdalen - ARBEIDSLIVSRESSURS AS, ARBEIDSLIVSRESSURS AS AVD ELVERUM	feb. 25	8.085	10.596	-2.511	93	1.611
-Innlandet	Avklaring | T2 | Østerdalen - ARBEIDSLIVSRESSURS AS, ARBEIDSLIVSRESSURS AS AVD ELVERUM	mar. 25	8.736	11.643	-2.907	82	1.833
-Innlandet	Avklaring | T2 | Østerdalen - ARBEIDSLIVSRESSURS AS, ARBEIDSLIVSRESSURS AS AVD ELVERUM	apr. 25	8.604	10.874	-2.27	77	1.877
-Innlandet	Avklaring | T2 | Østerdalen - ARBEIDSLIVSRESSURS AS, ARBEIDSLIVSRESSURS AS AVD ELVERUM	mai. 25	8.092	9.809	-1.717	93	1.524
-Innlandet	Avklaring | T2 | Østerdalen - ARBEIDSLIVSRESSURS AS, ARBEIDSLIVSRESSURS AS AVD ELVERUM	jun. 25	8.784	10.756	-1.972	72	1.633
-Innlandet	Avklaring | T3 | Kongsvingerregionen - FRETEX PLUSS AS, FRETEX PLUSS AS AVD KONGSVINGER, FRETEX PLUSS AS AVD SANDNES, Ukjent	jul. 24	2.981	4.865	-1.884	27	1.831
-Innlandet	Avklaring | T3 | Kongsvingerregionen - FRETEX PLUSS AS, FRETEX PLUSS AS AVD KONGSVINGER, FRETEX PLUSS AS AVD SANDNES, Ukjent	aug. 24	5.094	6.182	-1.088	61	1.494
-Innlandet	Avklaring | T3 | Kongsvingerregionen - FRETEX PLUSS AS, FRETEX PLUSS AS AVD KONGSVINGER, FRETEX PLUSS AS AVD SANDNES, Ukjent	sep. 24	5.386	6.577	-1.191	67	1.763
-Innlandet	Avklaring | T3 | Kongsvingerregionen - FRETEX PLUSS AS, FRETEX PLUSS AS AVD KONGSVINGER, FRETEX PLUSS AS AVD SANDNES, Ukjent	okt. 24	5.075	7.306	-2.231	68	1.581
-Innlandet	Avklaring | T3 | Kongsvingerregionen - FRETEX PLUSS AS, FRETEX PLUSS AS AVD KONGSVINGER, FRETEX PLUSS AS AVD SANDNES, Ukjent	nov. 24	4.882	7.525	-2.643	72	1.196
-Innlandet	Avklaring | T3 | Kongsvingerregionen - FRETEX PLUSS AS, FRETEX PLUSS AS AVD KONGSVINGER, FRETEX PLUSS AS AVD SANDNES, Ukjent	des. 24	5.196	7.982	-2.786	60	1.45
-Innlandet	Avklaring | T3 | Kongsvingerregionen - FRETEX PLUSS AS, FRETEX PLUSS AS AVD KONGSVINGER, FRETEX PLUSS AS AVD SANDNES, Ukjent	jan. 25	5.842	8.009	-2.167	68	1.688
-Innlandet	Avklaring | T3 | Kongsvingerregionen - FRETEX PLUSS AS, FRETEX PLUSS AS AVD KONGSVINGER, FRETEX PLUSS AS AVD SANDNES, Ukjent	feb. 25	5.156	6.64	-1.484	74	1.435
-Innlandet	Avklaring | T3 | Kongsvingerregionen - FRETEX PLUSS AS, FRETEX PLUSS AS AVD KONGSVINGER, FRETEX PLUSS AS AVD SANDNES, Ukjent	mar. 25	4.525	6.486	-1.961	70	1.566
-Innlandet	Avklaring | T3 | Kongsvingerregionen - FRETEX PLUSS AS, FRETEX PLUSS AS AVD KONGSVINGER, FRETEX PLUSS AS AVD SANDNES, Ukjent	apr. 25	5.189	6.982	-1.793	70	1.524
-Innlandet	Avklaring | T3 | Kongsvingerregionen - FRETEX PLUSS AS, FRETEX PLUSS AS AVD KONGSVINGER, FRETEX PLUSS AS AVD SANDNES, Ukjent	mai. 25	5.038	6.694	-1.656	66	1.397
-Innlandet	Avklaring | T3 | Kongsvingerregionen - FRETEX PLUSS AS, FRETEX PLUSS AS AVD KONGSVINGER, FRETEX PLUSS AS AVD SANDNES, Ukjent	jun. 25	6.306	7.813	-1.507	48	1.841
-Innlandet	Avklaring | T4 | Gjøvikregionen, Hadeland og Valdres - BEDRIFTSAKADEMIET AS, BEDRIFTSAKADEMIET AS AVD LYSAKER	jul. 24	7.451	9.455	-2.004	23	2.418
-Innlandet	Avklaring | T4 | Gjøvikregionen, Hadeland og Valdres - BEDRIFTSAKADEMIET AS, BEDRIFTSAKADEMIET AS AVD LYSAKER	aug. 24	6.933	8.601	-1.668	68	1.313
-Innlandet	Avklaring | T4 | Gjøvikregionen, Hadeland og Valdres - BEDRIFTSAKADEMIET AS, BEDRIFTSAKADEMIET AS AVD LYSAKER	sep. 24	7.003	8.802	-1.799	100	1.395
-Innlandet	Avklaring | T4 | Gjøvikregionen, Hadeland og Valdres - BEDRIFTSAKADEMIET AS, BEDRIFTSAKADEMIET AS AVD LYSAKER	okt. 24	6.983	8.51	-1.527	117	1.459
-Innlandet	Avklaring | T4 | Gjøvikregionen, Hadeland og Valdres - BEDRIFTSAKADEMIET AS, BEDRIFTSAKADEMIET AS AVD LYSAKER	nov. 24	8.824	10.042	-1.218	117	1.561
-Innlandet	Avklaring | T4 | Gjøvikregionen, Hadeland og Valdres - BEDRIFTSAKADEMIET AS, BEDRIFTSAKADEMIET AS AVD LYSAKER	des. 24	10.401	10.66	-0.259	117	1.687
-Innlandet	Avklaring | T4 | Gjøvikregionen, Hadeland og Valdres - BEDRIFTSAKADEMIET AS, BEDRIFTSAKADEMIET AS AVD LYSAKER	jan. 25	10.061	9.643	0.418	124	1.534
-Innlandet	Avklaring | T4 | Gjøvikregionen, Hadeland og Valdres - BEDRIFTSAKADEMIET AS, BEDRIFTSAKADEMIET AS AVD LYSAKER	feb. 25	7.974	9.264	-1.29	129	1.319
-Innlandet	Avklaring | T4 | Gjøvikregionen, Hadeland og Valdres - BEDRIFTSAKADEMIET AS, BEDRIFTSAKADEMIET AS AVD LYSAKER	mar. 25	8.138	10.105	-1.967	130	1.281
-Innlandet	Avklaring | T4 | Gjøvikregionen, Hadeland og Valdres - BEDRIFTSAKADEMIET AS, BEDRIFTSAKADEMIET AS AVD LYSAKER	apr. 25	8.663	10.469	-1.806	133	1.263
-Innlandet	Avklaring | T4 | Gjøvikregionen, Hadeland og Valdres - BEDRIFTSAKADEMIET AS, BEDRIFTSAKADEMIET AS AVD LYSAKER	mai. 25	8.591	10.77	-2.179	133	1.319
-Innlandet	Avklaring | T4 | Gjøvikregionen, Hadeland og Valdres - BEDRIFTSAKADEMIET AS, BEDRIFTSAKADEMIET AS AVD LYSAKER	jun. 25	9.269	11.982	-2.713	138	1.508
-Innlandet	Avklaring | T5 | Lillehammerregionen og Gudbrandsdalen - BEDRIFTSAKADEMIET AS, BEDRIFTSAKADEMIET AS AVD LYSAKER	aug. 24	7.252	10.009	-2.757	42	2.598
-Innlandet	Avklaring | T5 | Lillehammerregionen og Gudbrandsdalen - BEDRIFTSAKADEMIET AS, BEDRIFTSAKADEMIET AS AVD LYSAKER	sep. 24	6.854	10.413	-3.559	62	1.895
-Innlandet	Avklaring | T5 | Lillehammerregionen og Gudbrandsdalen - BEDRIFTSAKADEMIET AS, BEDRIFTSAKADEMIET AS AVD LYSAKER	okt. 24	6.536	9.306	-2.77	70	1.952
-Innlandet	Avklaring | T5 | Lillehammerregionen og Gudbrandsdalen - BEDRIFTSAKADEMIET AS, BEDRIFTSAKADEMIET AS AVD LYSAKER	nov. 24	6.852	9.053	-2.201	64	2.074
-Innlandet	Avklaring | T5 | Lillehammerregionen og Gudbrandsdalen - BEDRIFTSAKADEMIET AS, BEDRIFTSAKADEMIET AS AVD LYSAKER	des. 24	5.99	9.074	-3.084	54	1.501
-Innlandet	Avklaring | T5 | Lillehammerregionen og Gudbrandsdalen - BEDRIFTSAKADEMIET AS, BEDRIFTSAKADEMIET AS AVD LYSAKER	jan. 25	8.335	9.828	-1.493	70	1.627
-Innlandet	Avklaring | T5 | Lillehammerregionen og Gudbrandsdalen - BEDRIFTSAKADEMIET AS, BEDRIFTSAKADEMIET AS AVD LYSAKER	feb. 25	9.436	10.301	-0.865	64	1.566
-Innlandet	Avklaring | T5 | Lillehammerregionen og Gudbrandsdalen - BEDRIFTSAKADEMIET AS, BEDRIFTSAKADEMIET AS AVD LYSAKER	mar. 25	9.785	10.777	-0.992	68	1.664
-Innlandet	Avklaring | T5 | Lillehammerregionen og Gudbrandsdalen - BEDRIFTSAKADEMIET AS, BEDRIFTSAKADEMIET AS AVD LYSAKER	apr. 25	8.751	11.379	-2.628	60	1.901
-Innlandet	Avklaring | T5 | Lillehammerregionen og Gudbrandsdalen - BEDRIFTSAKADEMIET AS, BEDRIFTSAKADEMIET AS AVD LYSAKER	mai. 25	8.068	11.249	-3.181	55	2.033
-Innlandet	Avklaring | T5 | Lillehammerregionen og Gudbrandsdalen - BEDRIFTSAKADEMIET AS, BEDRIFTSAKADEMIET AS AVD LYSAKER	jun. 25	6.13	11.842	-5.712	37	2.254
-Innlandet, Oslo, Vest-Viken, Vestfold og Telemark, Øst-Viken	Avklaring for døve og personer med hørselshemming - SIGNO ARBEID OG DELTAGELSE, STIFTELSEN SIGNO	feb. 25	9.456	10.247	-0.791	21	3.175
-Innlandet, Oslo, Vest-Viken, Vestfold og Telemark, Øst-Viken	Avklaring for døve og personer med hørselshemming - SIGNO ARBEID OG DELTAGELSE, STIFTELSEN SIGNO	apr. 25	10.988	11.09	-0.102	20	4.535
-Møre og Romsdal	Avklaring - Nordmøre - INKLUDIA UTVIKLING AS, VARDE KOMPETANSE AS	des. 23	4.466	5.89	-1.424	23	1.813
-Møre og Romsdal	Avklaring - Nordmøre - INKLUDIA UTVIKLING AS, VARDE KOMPETANSE AS	jan. 24	5.079	5.828	-0.749	32	2.647
-Møre og Romsdal	Avklaring - Nordmøre - INKLUDIA UTVIKLING AS, VARDE KOMPETANSE AS	feb. 24	5.812	6.056	-0.244	53	1.911
-Møre og Romsdal	Avklaring - Nordmøre - INKLUDIA UTVIKLING AS, VARDE KOMPETANSE AS	mar. 24	8.461	7.267	1.194	33	2.191
-Møre og Romsdal	Avklaring - Nordmøre - INKLUDIA UTVIKLING AS, VARDE KOMPETANSE AS	apr. 24	7.13	7.112	0.018	43	2.272
-Møre og Romsdal	Avklaring - Nordmøre - INKLUDIA UTVIKLING AS, VARDE KOMPETANSE AS	mai. 24	5.393	6.955	-1.562	44	2.244
-Møre og Romsdal	Avklaring - Nordmøre - INKLUDIA UTVIKLING AS, VARDE KOMPETANSE AS	jun. 24	3.91	7.485	-3.575	30	3.06
-Møre og Romsdal	Avklaring - Nordmøre - INKLUDIA UTVIKLING AS, VARDE KOMPETANSE AS	aug. 24	3.324	5.818	-2.494	30	1.758
-Møre og Romsdal	Avklaring - Nordmøre - INKLUDIA UTVIKLING AS, VARDE KOMPETANSE AS	sep. 24	5.197	7.37	-2.173	51	1.51
-Møre og Romsdal	Avklaring - Nordmøre - INKLUDIA UTVIKLING AS, VARDE KOMPETANSE AS	okt. 24	4.507	6.727	-2.22	50	1.517
-Møre og Romsdal	Avklaring - Nordmøre - INKLUDIA UTVIKLING AS, VARDE KOMPETANSE AS	nov. 24	5.628	7.534	-1.906	43	1.521
-Møre og Romsdal	Avklaring - Nordmøre - INKLUDIA UTVIKLING AS, VARDE KOMPETANSE AS	des. 24	5.983	7.758	-1.775	36	2.007
-Møre og Romsdal	Avklaring - Nordmøre - INKLUDIA UTVIKLING AS, VARDE KOMPETANSE AS	jan. 25	4.937	5.845	-0.908	27	2.323
-Møre og Romsdal	Avklaring - Nordmøre - INKLUDIA UTVIKLING AS, VARDE KOMPETANSE AS	feb. 25	7.105	8.857	-1.752	36	1.961
-Møre og Romsdal	Avklaring - Nordmøre - INKLUDIA UTVIKLING AS, VARDE KOMPETANSE AS	mar. 25	7.395	8.886	-1.491	41	2.141
-Møre og Romsdal	Avklaring - Nordmøre - INKLUDIA UTVIKLING AS, VARDE KOMPETANSE AS	apr. 25	7.986	8.955	-0.969	47	2.257
-Møre og Romsdal	Avklaring - Nordmøre - INKLUDIA UTVIKLING AS, VARDE KOMPETANSE AS	mai. 25	6.71	8.474	-1.764	39	1.963
-Møre og Romsdal	Avklaring - Nordmøre - INKLUDIA UTVIKLING AS, VARDE KOMPETANSE AS	jun. 25	7.369	9.863	-2.494	37	2.5
-Møre og Romsdal	Avklaring - Romsdal - ASTERO KOMPETANSE ARBEDSMARKEDSKURS, ASTERO KOMPETANSE AS	sep. 23	7.592	6.796	0.796	37	2.777
-Møre og Romsdal	Avklaring - Romsdal - ASTERO KOMPETANSE ARBEDSMARKEDSKURS, ASTERO KOMPETANSE AS	okt. 23	5.673	5.985	-0.312	38	2.082
-Møre og Romsdal	Avklaring - Romsdal - ASTERO KOMPETANSE ARBEDSMARKEDSKURS, ASTERO KOMPETANSE AS	nov. 23	4.491	4.857	-0.366	41	1.376
-Møre og Romsdal	Avklaring - Romsdal - ASTERO KOMPETANSE ARBEDSMARKEDSKURS, ASTERO KOMPETANSE AS	des. 23	5.616	6.103	-0.487	44	1.598
-Møre og Romsdal	Avklaring - Romsdal - ASTERO KOMPETANSE ARBEDSMARKEDSKURS, ASTERO KOMPETANSE AS	jan. 24	5.955	6.23	-0.275	63	1.764
-Møre og Romsdal	Avklaring - Romsdal - ASTERO KOMPETANSE ARBEDSMARKEDSKURS, ASTERO KOMPETANSE AS	feb. 24	7.457	7.633	-0.176	64	1.52
-Møre og Romsdal	Avklaring - Romsdal - ASTERO KOMPETANSE ARBEDSMARKEDSKURS, ASTERO KOMPETANSE AS	mar. 24	8.516	8.394	0.122	58	1.801
-Møre og Romsdal	Avklaring - Romsdal - ASTERO KOMPETANSE ARBEDSMARKEDSKURS, ASTERO KOMPETANSE AS	apr. 24	6.836	7.311	-0.475	54	1.921
-Møre og Romsdal	Avklaring - Romsdal - ASTERO KOMPETANSE ARBEDSMARKEDSKURS, ASTERO KOMPETANSE AS	mai. 24	7.042	6.606	0.436	64	1.846
-Møre og Romsdal	Avklaring - Romsdal - ASTERO KOMPETANSE ARBEDSMARKEDSKURS, ASTERO KOMPETANSE AS	jun. 24	6.932	7.05	-0.118	60	2.075
-Møre og Romsdal	Avklaring - Romsdal - ASTERO KOMPETANSE ARBEDSMARKEDSKURS, ASTERO KOMPETANSE AS	jul. 24	5.226	7.092	-1.866	44	2.168
-Møre og Romsdal	Avklaring - Romsdal - ASTERO KOMPETANSE ARBEDSMARKEDSKURS, ASTERO KOMPETANSE AS	aug. 24	6.912	8.279	-1.367	51	1.739
-Møre og Romsdal	Avklaring - Romsdal - ASTERO KOMPETANSE ARBEDSMARKEDSKURS, ASTERO KOMPETANSE AS	sep. 24	8.323	8.659	-0.336	55	1.508
-Møre og Romsdal	Avklaring - Romsdal - ASTERO KOMPETANSE ARBEDSMARKEDSKURS, ASTERO KOMPETANSE AS	okt. 24	9.631	8.64	0.991	56	1.734
-Møre og Romsdal	Avklaring - Romsdal - ASTERO KOMPETANSE ARBEDSMARKEDSKURS, ASTERO KOMPETANSE AS	nov. 24	7.874	7.859	0.015	61	1.775
-Møre og Romsdal	Avklaring - Romsdal - ASTERO KOMPETANSE ARBEDSMARKEDSKURS, ASTERO KOMPETANSE AS	des. 24	7.216	8.274	-1.058	41	2.123
-Møre og Romsdal	Avklaring - Romsdal - ASTERO KOMPETANSE ARBEDSMARKEDSKURS, ASTERO KOMPETANSE AS	jan. 25	5.263	7.644	-2.381	28	2.853
-Møre og Romsdal	Avklaring - Romsdal - ASTERO KOMPETANSE ARBEDSMARKEDSKURS, ASTERO KOMPETANSE AS	feb. 25	4.114	7.301	-3.187	32	3.108
-Møre og Romsdal	Avklaring - Romsdal - ASTERO KOMPETANSE ARBEDSMARKEDSKURS, ASTERO KOMPETANSE AS	mar. 25	3.848	7.129	-3.281	38	2.645
-Møre og Romsdal	Avklaring - Romsdal - ASTERO KOMPETANSE ARBEDSMARKEDSKURS, ASTERO KOMPETANSE AS	apr. 25	2.186	5.938	-3.752	40	1.701
-Møre og Romsdal	Avklaring - Romsdal - ASTERO KOMPETANSE ARBEDSMARKEDSKURS, ASTERO KOMPETANSE AS	mai. 25	4.103	6.191	-2.088	39	1.884
-Møre og Romsdal	Avklaring - Romsdal - ASTERO KOMPETANSE ARBEDSMARKEDSKURS, ASTERO KOMPETANSE AS	jun. 25	7.534	8.836	-1.302	33	2.14
-Møre og Romsdal	Avklaring - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	okt. 23	5.735	7.094	-1.359	27	3.751
-Møre og Romsdal	Avklaring - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	nov. 23	7.278	8.146	-0.868	39	2.67
-Møre og Romsdal	Avklaring - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	des. 23	7.302	8	-0.698	37	2.547
-Møre og Romsdal	Avklaring - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	jan. 24	4.716	7.086	-2.37	30	2.815
-Møre og Romsdal	Avklaring - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	feb. 24	4.766	7.339	-2.573	54	2.113
-Møre og Romsdal	Avklaring - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	mar. 24	4.209	6.88	-2.671	61	2.025
-Møre og Romsdal	Avklaring - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	apr. 24	3.317	5.574	-2.257	60	1.64
-Møre og Romsdal	Avklaring - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	mai. 24	5.188	6.178	-0.99	58	1.995
-Møre og Romsdal	Avklaring - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	jun. 24	5.45	7.367	-1.917	48	1.971
-Møre og Romsdal	Avklaring - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	jul. 24	3.408	5.571	-2.163	34	0.954
-Møre og Romsdal	Avklaring - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	aug. 24	3.921	5.82	-1.899	59	1.878
-Møre og Romsdal	Avklaring - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	sep. 24	4.725	5.557	-0.832	66	1.909
-Møre og Romsdal	Avklaring - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	okt. 24	5.199	7.065	-1.866	68	1.808
-Møre og Romsdal	Avklaring - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	nov. 24	4.449	6.981	-2.532	58	1.21
-Møre og Romsdal	Avklaring - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	des. 24	4.93	7.6	-2.67	40	1.635
-Møre og Romsdal	Avklaring - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	jan. 25	5.65	6.959	-1.309	45	1.59
-Møre og Romsdal	Avklaring - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	feb. 25	5.86	6.249	-0.389	57	1.81
-Møre og Romsdal	Avklaring - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	mar. 25	4.6	5.022	-0.422	58	1.829
-Møre og Romsdal	Avklaring - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	apr. 25	4.278	5.476	-1.198	59	1.382
-Møre og Romsdal	Avklaring - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	mai. 25	3.085	4.67	-1.585	69	1.295
-Møre og Romsdal	Avklaring - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	jun. 25	3.117	5.01	-1.893	52	1.434
-Møre og Romsdal	Avklaring Søre Sunnmøre - Furene Utvikling AS - FURENE UTVIKLING AS	nov. 23	2.065	2.61	-0.545	30	1.877
-Møre og Romsdal	Avklaring Søre Sunnmøre - Furene Utvikling AS - FURENE UTVIKLING AS	des. 23	2.89	2.689	0.201	24	2.922
-Møre og Romsdal	Avklaring Søre Sunnmøre - Furene Utvikling AS - FURENE UTVIKLING AS	jan. 24	3.748	3.099	0.649	32	2.721
-Møre og Romsdal	Avklaring Søre Sunnmøre - Furene Utvikling AS - FURENE UTVIKLING AS	feb. 24	2.624	3.445	-0.821	39	2.465
-Møre og Romsdal	Avklaring Søre Sunnmøre - Furene Utvikling AS - FURENE UTVIKLING AS	mar. 24	4.391	3.796	0.595	46	2.431
-Møre og Romsdal	Avklaring Søre Sunnmøre - Furene Utvikling AS - FURENE UTVIKLING AS	apr. 24	4.236	4.348	-0.112	49	2.116
-Møre og Romsdal	Avklaring Søre Sunnmøre - Furene Utvikling AS - FURENE UTVIKLING AS	mai. 24	4.775	5.646	-0.871	64	1.969
-Møre og Romsdal	Avklaring Søre Sunnmøre - Furene Utvikling AS - FURENE UTVIKLING AS	jun. 24	5.167	6.808	-1.641	59	1.619
-Møre og Romsdal	Avklaring Søre Sunnmøre - Furene Utvikling AS - FURENE UTVIKLING AS	jul. 24	6.487	6.883	-0.396	34	3.109
-Møre og Romsdal	Avklaring Søre Sunnmøre - Furene Utvikling AS - FURENE UTVIKLING AS	aug. 24	5.839	7.571	-1.732	37	2.885
-Møre og Romsdal	Avklaring Søre Sunnmøre - Furene Utvikling AS - FURENE UTVIKLING AS	sep. 24	4.39	6.224	-1.834	56	2.235
-Møre og Romsdal	Avklaring Søre Sunnmøre - Furene Utvikling AS - FURENE UTVIKLING AS	okt. 24	3.925	5.963	-2.038	55	1.862
-Møre og Romsdal	Avklaring Søre Sunnmøre - Furene Utvikling AS - FURENE UTVIKLING AS	nov. 24	5.207	6.112	-0.905	42	1.976
-Møre og Romsdal	Avklaring Søre Sunnmøre - Furene Utvikling AS - FURENE UTVIKLING AS	des. 24	5.286	5.729	-0.443	30	1.865
-Møre og Romsdal	Avklaring Søre Sunnmøre - Furene Utvikling AS - FURENE UTVIKLING AS	jan. 25	5.547	7.084	-1.537	38	1.849
-Møre og Romsdal	Avklaring Søre Sunnmøre - Furene Utvikling AS - FURENE UTVIKLING AS	feb. 25	7.473	7.323	0.15	35	2.298
-Møre og Romsdal	Avklaring Søre Sunnmøre - Furene Utvikling AS - FURENE UTVIKLING AS	mar. 25	7.35	9.09	-1.74	32	2.478
-Møre og Romsdal	Avklaring Søre Sunnmøre - Furene Utvikling AS - FURENE UTVIKLING AS	apr. 25	6.241	8.062	-1.821	28	2.616
-Møre og Romsdal	Avklaring Søre Sunnmøre - Furene Utvikling AS - FURENE UTVIKLING AS	mai. 25	7.303	8.502	-1.199	28	2.647
-Møre og Romsdal	Avklaring Søre Sunnmøre - Furene Utvikling AS - FURENE UTVIKLING AS	jun. 25	5.09	8.957	-3.867	29	3.161
-Nordland	1840 NAV Indre Salten Avklaringstiltak - MOMENT SALTEN AS	sep. 23	8.134	9.041	-0.907	20	2.619
-Nordland	1840 NAV Indre Salten Avklaringstiltak - MOMENT SALTEN AS	nov. 23	6.484	7.352	-0.868	27	2.391
-Nordland	1840 NAV Indre Salten Avklaringstiltak - MOMENT SALTEN AS	des. 23	6.815	8.18	-1.365	30	2.57
-Nordland	1840 NAV Indre Salten Avklaringstiltak - MOMENT SALTEN AS	jan. 24	7.824	9.185	-1.361	35	2.447
-Nordland	1840 NAV Indre Salten Avklaringstiltak - MOMENT SALTEN AS	feb. 24	7.272	8.144	-0.872	29	2.411
-Nordland	1840 NAV Indre Salten Avklaringstiltak - MOMENT SALTEN AS	mar. 24	8.291	8.679	-0.388	38	2.539
-Nordland	1840 NAV Indre Salten Avklaringstiltak - MOMENT SALTEN AS	apr. 24	8.345	9.754	-1.409	34	2.085
-Nordland	1840 NAV Indre Salten Avklaringstiltak - MOMENT SALTEN AS	mai. 24	11.031	10.594	0.437	25	3.026
-Nordland	1840 NAV Indre Salten Avklaringstiltak - MOMENT SALTEN AS	jun. 24	7.858	9.857	-1.999	24	3.811
-Nordland	1840 NAV Indre Salten Avklaringstiltak - MOMENT SALTEN AS	jul. 24	8.313	6.987	1.326	24	3.032
-Nordland	1840 NAV Indre Salten Avklaringstiltak - MOMENT SALTEN AS	aug. 24	6.383	8.054	-1.671	27	4.036
-Nordland	1840 NAV Indre Salten Avklaringstiltak - MOMENT SALTEN AS	sep. 24	7.521	9.779	-2.258	29	3.156
-Nordland	1840 NAV Indre Salten Avklaringstiltak - MOMENT SALTEN AS	okt. 24	4.393	6.849	-2.456	32	1.92
-Nordland	1840 NAV Indre Salten Avklaringstiltak - MOMENT SALTEN AS	nov. 24	3.427	5.808	-2.381	31	1.615
-Nordland	1840 NAV Indre Salten Avklaringstiltak - MOMENT SALTEN AS	des. 24	6.47	7.632	-1.162	30	2.325
-Nordland	1840 NAV Indre Salten Avklaringstiltak - MOMENT SALTEN AS	jan. 25	7.271	10.26	-2.989	31	2.708
-Nordland	1840 NAV Indre Salten Avklaringstiltak - MOMENT SALTEN AS	feb. 25	7.939	12.098	-4.159	30	3.093
-Nordland	1840 NAV Indre Salten Avklaringstiltak - MOMENT SALTEN AS	mar. 25	9.713	11.744	-2.031	37	2.869
-Nordland	1840 NAV Indre Salten Avklaringstiltak - MOMENT SALTEN AS	apr. 25	8.336	9.55	-1.214	27	2.665
-Nordland	1840 NAV Indre Salten Avklaringstiltak - MOMENT SALTEN AS	mai. 25	6.216	8.369	-2.153	22	2.686
-Nordland	1850 NAV Narvik Avklaringstiltak 25 plasser - AS3 NORGE AS, AS3 NORGE AS AVD NORDLAND	okt. 23	11.745	11.369	0.376	23	4.764
-Nordland	1850 NAV Narvik Avklaringstiltak 25 plasser - AS3 NORGE AS, AS3 NORGE AS AVD NORDLAND	nov. 23	9.12	10.475	-1.355	21	5.159
-Nordland	1850 NAV Narvik Avklaringstiltak 25 plasser - AS3 NORGE AS, AS3 NORGE AS AVD NORDLAND	des. 23	11.318	9.352	1.966	20	5.862
-Nordland	1850 NAV Narvik Avklaringstiltak 25 plasser - AS3 NORGE AS, AS3 NORGE AS AVD NORDLAND	nov. 24	9.239	10.334	-1.095	21	4.497
-Nordland	1850 NAV Narvik Avklaringstiltak 25 plasser - AS3 NORGE AS, AS3 NORGE AS AVD NORDLAND	des. 24	11.962	13.242	-1.28	21	4.673
-Nordland	1860 NAV Lofoten - Avklaringstiltak - LIAS AS AVD SVOLVÆR, LOFOTEN INDUSTRI AS AVD SVOLVÆR	nov. 24	10.879	12.014	-1.135	22	4.778
-Nordland	1860 NAV Lofoten - Avklaringstiltak - LIAS AS AVD SVOLVÆR, LOFOTEN INDUSTRI AS AVD SVOLVÆR	feb. 25	8.33	8.471	-0.141	27	3.218
-Nordland	1870 TO Vesterålen Avklaringstiltak - Axello Marked As - AXELLO MARKED AS	sep. 23	7.454	10.06	-2.606	29	2.654
-Nordland	1870 TO Vesterålen Avklaringstiltak - Axello Marked As - AXELLO MARKED AS	okt. 23	8.158	9.499	-1.341	37	2.983
-Nordland	1870 TO Vesterålen Avklaringstiltak - Axello Marked As - AXELLO MARKED AS	nov. 23	6.786	8.765	-1.979	38	2.709
-Nordland	1870 TO Vesterålen Avklaringstiltak - Axello Marked As - AXELLO MARKED AS	des. 23	3.716	6.675	-2.959	35	2.368
-Nordland	1870 TO Vesterålen Avklaringstiltak - Axello Marked As - AXELLO MARKED AS	jan. 24	3.62	6.279	-2.659	32	1.993
-Nordland	1870 TO Vesterålen Avklaringstiltak - Axello Marked As - AXELLO MARKED AS	feb. 24	8.525	7.568	0.957	33	2.977
-Nordland	1870 TO Vesterålen Avklaringstiltak - Axello Marked As - AXELLO MARKED AS	mar. 24	7.125	7.789	-0.664	29	3.345
-Nordland	1870 TO Vesterålen Avklaringstiltak - Axello Marked As - AXELLO MARKED AS	apr. 24	7.089	7.678	-0.589	26	3.356
-Nordland	1870 TO Vesterålen Avklaringstiltak - Axello Marked As - AXELLO MARKED AS	mai. 24	9.924	10.469	-0.545	32	2.402
-Nordland	1870 TO Vesterålen Avklaringstiltak - Axello Marked As - AXELLO MARKED AS	jun. 24	9.087	10.309	-1.222	21	3.921
-Nordland	1870 TO Vesterålen Avklaringstiltak - Axello Marked As - AXELLO MARKED AS	sep. 24	8.469	9.06	-0.591	26	2.584
-Nordland	1870 TO Vesterålen Avklaringstiltak - Axello Marked As - AXELLO MARKED AS	okt. 24	5.545	7.284	-1.739	37	2.552
-Nordland	1870 TO Vesterålen Avklaringstiltak - Axello Marked As - AXELLO MARKED AS	nov. 24	6.866	9.092	-2.226	32	3.499
-Nordland	1870 TO Vesterålen Avklaringstiltak - Axello Marked As - AXELLO MARKED AS	des. 24	9.486	12.472	-2.986	21	5.054
-Nordland	1870 TO Vesterålen Avklaringstiltak - Axello Marked As - AXELLO MARKED AS	jan. 25	6.928	10.42	-3.492	33	2.78
-Nordland	1870 TO Vesterålen Avklaringstiltak - Axello Marked As - AXELLO MARKED AS	feb. 25	4.552	7.765	-3.213	42	2.087
-Nordland	1870 TO Vesterålen Avklaringstiltak - Axello Marked As - AXELLO MARKED AS	mar. 25	5.046	8.339	-3.293	45	2.432
-Nordland	1870 TO Vesterålen Avklaringstiltak - Axello Marked As - AXELLO MARKED AS	apr. 25	5.614	8.094	-2.48	40	2.056
-Nordland	Avklaring Mo i Rana 30 plasser - DRIVHUSET HELGELAND AS	feb. 24	4.539	7.655	-3.116	39	2.308
-Nordland	Avklaring Mo i Rana 30 plasser - DRIVHUSET HELGELAND AS	mar. 24	3.649	5.173	-1.524	35	2.079
-Nordland	Avklaring Mo i Rana 30 plasser - DRIVHUSET HELGELAND AS	apr. 24	5.022	6.616	-1.594	39	2.396
-Nordland	Avklaring Mo i Rana 30 plasser - DRIVHUSET HELGELAND AS	mai. 24	5.583	6.805	-1.222	42	2.536
-Nordland	Avklaring Mo i Rana 30 plasser - DRIVHUSET HELGELAND AS	jun. 24	4.423	8.537	-4.114	35	2.919
-Nordland	Avklaring Mo i Rana 30 plasser - DRIVHUSET HELGELAND AS	jul. 24	5.821	8.345	-2.524	30	2.624
-Nordland	Avklaring Mo i Rana 30 plasser - DRIVHUSET HELGELAND AS	aug. 24	7.332	10.492	-3.16	33	2.697
-Nordland	Avklaring Mo i Rana 30 plasser - DRIVHUSET HELGELAND AS	sep. 24	7.255	10.651	-3.396	37	2.288
-Nordland	Avklaring Mo i Rana 30 plasser - DRIVHUSET HELGELAND AS	okt. 24	5.899	11.807	-5.908	34	2.511
-Nordland	Avklaring Mo i Rana 30 plasser - DRIVHUSET HELGELAND AS	nov. 24	8.021	11.464	-3.443	43	2.953
-Nordland	Avklaring Mo i Rana 30 plasser - DRIVHUSET HELGELAND AS	des. 24	8.733	10.993	-2.26	34	3.737
-Nordland	Avklaring Mo i Rana 30 plasser - DRIVHUSET HELGELAND AS	jan. 25	10.479	13.464	-2.985	37	3.781
-Nordland	Avklaring Mo i Rana 30 plasser - DRIVHUSET HELGELAND AS	feb. 25	11.856	12.984	-1.128	41	3.391
-Nordland	Avklaring Mo i Rana 30 plasser - DRIVHUSET HELGELAND AS	mar. 25	9.846	10.695	-0.849	43	2.59
-Nordland	Avklaring Mo i Rana 30 plasser - DRIVHUSET HELGELAND AS	apr. 25	12.145	12.705	-0.56	37	2.188
-Nordland	Avklaring Mo i Rana 30 plasser - DRIVHUSET HELGELAND AS	mai. 25	10.027	9.654	0.373	28	2.976
-Nordland	Avklaring Nordland - Helgeland - HELGELAND INDUSTRIER AS, HELGELAND INDUSTRIER AS AVD BRØNNØYSUND, HELGELAND INDUSTRIER AS AVD MOSJØEN, HELGELAND INDUSTRIER AS AVD SANDNESSJØEN	jun. 25	9.583	7.741	1.842	27	3.67
-Nordland	Avklaring Nordland - Indre Salten - MOMENT SALTEN AS	jun. 25	5.304	7.036	-1.732	21	2.789
-Nordland	Avklaring Nordland - Lofoten (fra 2023 - ) - LIAS AS	nov. 24	10.879	12.014	-1.135	22	4.778
-Nordland	Avklaring Nordland - Lofoten (fra 2023 - ) - LIAS AS	feb. 25	8.33	8.471	-0.141	27	3.218
-Nordland	Avklaring Nordland - Rana - FALCK NORGE AS, FALCK NORGE AS AVD MO I RANA SØDERLUNDMYRA 18	jun. 25	4.913	9.377	-4.464	25	4.12
-Oslo	Avklaring - Tjenesteområde Nord - Oslo - IFRONT KARRIERE AS, IFRONT KARRIERE OSLO NORD AVKLARING, Ukjent	okt. 24	5.11	6.755	-1.645	49	2.267
-Oslo	Avklaring - Tjenesteområde Nord - Oslo - IFRONT KARRIERE AS, IFRONT KARRIERE OSLO NORD AVKLARING, Ukjent	nov. 24	4.664	6.333	-1.669	84	1.357
-Oslo	Avklaring - Tjenesteområde Nord - Oslo - IFRONT KARRIERE AS, IFRONT KARRIERE OSLO NORD AVKLARING, Ukjent	des. 24	4.894	6.31	-1.416	110	1.062
-Oslo	Avklaring - Tjenesteområde Nord - Oslo - IFRONT KARRIERE AS, IFRONT KARRIERE OSLO NORD AVKLARING, Ukjent	jan. 25	4.994	6.73	-1.736	98	1.062
-Oslo	Avklaring - Tjenesteområde Nord - Oslo - IFRONT KARRIERE AS, IFRONT KARRIERE OSLO NORD AVKLARING, Ukjent	feb. 25	4.398	6.478	-2.08	112	1.208
-Oslo	Avklaring - Tjenesteområde Nord - Oslo - IFRONT KARRIERE AS, IFRONT KARRIERE OSLO NORD AVKLARING, Ukjent	mar. 25	4.744	5.76	-1.016	112	1.348
-Oslo	Avklaring - Tjenesteområde Nord - Oslo - IFRONT KARRIERE AS, IFRONT KARRIERE OSLO NORD AVKLARING, Ukjent	apr. 25	5.991	6.386	-0.395	114	1.148
-Oslo	Avklaring - Tjenesteområde Nord - Oslo - IFRONT KARRIERE AS, IFRONT KARRIERE OSLO NORD AVKLARING, Ukjent	mai. 25	5.458	6.054	-0.596	96	1.281
-Oslo	Avklaring - Tjenesteområde Nord - Oslo - IFRONT KARRIERE AS, IFRONT KARRIERE OSLO NORD AVKLARING, Ukjent	jun. 25	6.497	7.071	-0.574	85	1.597
-Oslo	Avklaring - Tjenesteområde Sentrum - Oslo - IFRONT KARRIERE AS, IFRONT KARRIERE OSLO SENTRUM AVKLARING, Ukjent	okt. 24	4.508	7.035	-2.527	93	1.097
-Oslo	Avklaring - Tjenesteområde Sentrum - Oslo - IFRONT KARRIERE AS, IFRONT KARRIERE OSLO SENTRUM AVKLARING, Ukjent	nov. 24	4.715	6.915	-2.2	152	1.068
-Oslo	Avklaring - Tjenesteområde Sentrum - Oslo - IFRONT KARRIERE AS, IFRONT KARRIERE OSLO SENTRUM AVKLARING, Ukjent	des. 24	4.857	6.385	-1.528	164	1.084
-Oslo	Avklaring - Tjenesteområde Sentrum - Oslo - IFRONT KARRIERE AS, IFRONT KARRIERE OSLO SENTRUM AVKLARING, Ukjent	jan. 25	5.216	5.989	-0.773	183	0.976
-Oslo	Avklaring - Tjenesteområde Sentrum - Oslo - IFRONT KARRIERE AS, IFRONT KARRIERE OSLO SENTRUM AVKLARING, Ukjent	feb. 25	5.655	6.97	-1.315	191	0.964
-Oslo	Avklaring - Tjenesteområde Sentrum - Oslo - IFRONT KARRIERE AS, IFRONT KARRIERE OSLO SENTRUM AVKLARING, Ukjent	mar. 25	5.285	6.847	-1.562	192	1.111
-Oslo	Avklaring - Tjenesteområde Sentrum - Oslo - IFRONT KARRIERE AS, IFRONT KARRIERE OSLO SENTRUM AVKLARING, Ukjent	apr. 25	5.987	7.645	-1.658	197	1.017
-Oslo	Avklaring - Tjenesteområde Sentrum - Oslo - IFRONT KARRIERE AS, IFRONT KARRIERE OSLO SENTRUM AVKLARING, Ukjent	mai. 25	5.923	8.346	-2.423	204	1.084
-Oslo	Avklaring - Tjenesteområde Sentrum - Oslo - IFRONT KARRIERE AS, IFRONT KARRIERE OSLO SENTRUM AVKLARING, Ukjent	jun. 25	4.695	8.54	-3.845	179	1.027
-Oslo	Avklaring - Tjenesteområde Sør - Oslo - HAPRO JOBB OG KARRIERE AS	okt. 24	4.429	6.599	-2.17	102	1.257
-Oslo	Avklaring - Tjenesteområde Sør - Oslo - HAPRO JOBB OG KARRIERE AS	nov. 24	5.331	7.264	-1.933	163	1.013
-Oslo	Avklaring - Tjenesteområde Sør - Oslo - HAPRO JOBB OG KARRIERE AS	des. 24	4.856	7.177	-2.321	176	1.003
-Oslo	Avklaring - Tjenesteområde Sør - Oslo - HAPRO JOBB OG KARRIERE AS	jan. 25	5.75	7.655	-1.905	175	1.055
-Oslo	Avklaring - Tjenesteområde Sør - Oslo - HAPRO JOBB OG KARRIERE AS	feb. 25	5	7.113	-2.113	174	1.122
-Oslo	Avklaring - Tjenesteområde Sør - Oslo - HAPRO JOBB OG KARRIERE AS	mar. 25	5.54	7.089	-1.549	183	1.101
-Oslo	Avklaring - Tjenesteområde Sør - Oslo - HAPRO JOBB OG KARRIERE AS	apr. 25	5.619	7.583	-1.964	154	1.152
-Oslo	Avklaring - Tjenesteområde Sør - Oslo - HAPRO JOBB OG KARRIERE AS	mai. 25	5.839	7.611	-1.772	163	1.187
-Oslo	Avklaring - Tjenesteområde Sør - Oslo - HAPRO JOBB OG KARRIERE AS	jun. 25	6.426	8.741	-2.315	160	1.204
-Oslo	Avklaring - Tjenesteområde Vest - Oslo - HAPRO JOBB OG KARRIERE AS	okt. 24	5.248	5.687	-0.439	68	1.737
-Oslo	Avklaring - Tjenesteområde Vest - Oslo - HAPRO JOBB OG KARRIERE AS	nov. 24	5.949	6.685	-0.736	87	1.268
-Oslo	Avklaring - Tjenesteområde Vest - Oslo - HAPRO JOBB OG KARRIERE AS	des. 24	7.409	8.826	-1.417	76	1.567
-Oslo	Avklaring - Tjenesteområde Vest - Oslo - HAPRO JOBB OG KARRIERE AS	jan. 25	7.543	8.422	-0.879	100	1.338
-Oslo	Avklaring - Tjenesteområde Vest - Oslo - HAPRO JOBB OG KARRIERE AS	feb. 25	7.155	7.155	0	111	1.363
-Oslo	Avklaring - Tjenesteområde Vest - Oslo - HAPRO JOBB OG KARRIERE AS	mar. 25	5.265	5.828	-0.563	122	1.157
-Oslo	Avklaring - Tjenesteområde Vest - Oslo - HAPRO JOBB OG KARRIERE AS	apr. 25	4.42	6.059	-1.639	100	1.327
-Oslo	Avklaring - Tjenesteområde Vest - Oslo - HAPRO JOBB OG KARRIERE AS	mai. 25	5.605	7.866	-2.261	90	1.788
-Oslo	Avklaring - Tjenesteområde Vest - Oslo - HAPRO JOBB OG KARRIERE AS	jun. 25	5.941	7.122	-1.181	90	1.559
-Oslo	Avklaring Oslo - Tjenesteområde Nord - HAPRO JOBB OG KARRIERE AS	jul. 23	4.285	5.01	-0.725	58	1.506
-Oslo	Avklaring Oslo - Tjenesteområde Nord - HAPRO JOBB OG KARRIERE AS	aug. 23	4.746	6.457	-1.711	90	1.654
-Oslo	Avklaring Oslo - Tjenesteområde Nord - HAPRO JOBB OG KARRIERE AS	sep. 23	6.41	6.735	-0.325	129	1.487
-Oslo	Avklaring Oslo - Tjenesteområde Nord - HAPRO JOBB OG KARRIERE AS	okt. 23	5.698	7.401	-1.703	125	1.151
-Oslo	Avklaring Oslo - Tjenesteområde Nord - HAPRO JOBB OG KARRIERE AS	nov. 23	5.374	6.652	-1.278	131	1.209
-Oslo	Avklaring Oslo - Tjenesteområde Nord - HAPRO JOBB OG KARRIERE AS	des. 23	4.316	5.465	-1.149	123	1.177
-Oslo	Avklaring Oslo - Tjenesteområde Nord - HAPRO JOBB OG KARRIERE AS	jan. 24	3.76	5.363	-1.603	119	1.236
-Oslo	Avklaring Oslo - Tjenesteområde Nord - HAPRO JOBB OG KARRIERE AS	feb. 24	3.031	5.355	-2.324	135	1.037
-Oslo	Avklaring Oslo - Tjenesteområde Nord - HAPRO JOBB OG KARRIERE AS	mar. 24	2.903	5.488	-2.585	116	0.902
-Oslo	Avklaring Oslo - Tjenesteområde Nord - HAPRO JOBB OG KARRIERE AS	apr. 24	3.947	5.939	-1.992	126	1.075
-Oslo	Avklaring Oslo - Tjenesteområde Nord - HAPRO JOBB OG KARRIERE AS	mai. 24	5.06	7.084	-2.024	131	1.032
-Oslo	Avklaring Oslo - Tjenesteområde Nord - HAPRO JOBB OG KARRIERE AS	jun. 24	6.126	8.354	-2.228	112	1.432
-Oslo	Avklaring Oslo - Tjenesteområde Nord - HAPRO JOBB OG KARRIERE AS	jul. 24	4.303	6.684	-2.381	54	1.913
-Oslo	Avklaring Oslo - Tjenesteområde Nord - HAPRO JOBB OG KARRIERE AS	aug. 24	5.224	5.655	-0.431	83	1.954
-Oslo	Avklaring Oslo - Tjenesteområde Nord - HAPRO JOBB OG KARRIERE AS	sep. 24	5.313	5.093	0.22	70	2.182
-Oslo	Avklaring Oslo - Tjenesteområde Sentrum - HAPRO JOBB OG KARRIERE AS	jul. 23	5.378	5.906	-0.528	70	1.913
-Oslo	Avklaring Oslo - Tjenesteområde Sentrum - HAPRO JOBB OG KARRIERE AS	aug. 23	5.27	6.461	-1.191	84	1.296
-Oslo	Avklaring Oslo - Tjenesteområde Sentrum - HAPRO JOBB OG KARRIERE AS	sep. 23	5.414	6.081	-0.667	114	1.224
-Oslo	Avklaring Oslo - Tjenesteområde Sentrum - HAPRO JOBB OG KARRIERE AS	okt. 23	5.19	6.103	-0.913	120	1.423
-Oslo	Avklaring Oslo - Tjenesteområde Sentrum - HAPRO JOBB OG KARRIERE AS	nov. 23	3.408	6.021	-2.613	132	1.344
-Oslo	Avklaring Oslo - Tjenesteområde Sentrum - HAPRO JOBB OG KARRIERE AS	des. 23	4.422	6.885	-2.463	130	1.092
-Oslo	Avklaring Oslo - Tjenesteområde Sentrum - HAPRO JOBB OG KARRIERE AS	jan. 24	5.555	6.954	-1.399	122	1.115
-Oslo	Avklaring Oslo - Tjenesteområde Sentrum - HAPRO JOBB OG KARRIERE AS	feb. 24	6.332	8.464	-2.132	120	1.294
-Oslo	Avklaring Oslo - Tjenesteområde Sentrum - HAPRO JOBB OG KARRIERE AS	mar. 24	6.835	8.345	-1.51	106	1.283
-Oslo	Avklaring Oslo - Tjenesteområde Sentrum - HAPRO JOBB OG KARRIERE AS	apr. 24	6.177	6.844	-0.667	132	1.26
-Oslo	Avklaring Oslo - Tjenesteområde Sentrum - HAPRO JOBB OG KARRIERE AS	mai. 24	6.543	7.071	-0.528	144	1.281
-Oslo	Avklaring Oslo - Tjenesteområde Sentrum - HAPRO JOBB OG KARRIERE AS	jun. 24	6.023	7.763	-1.74	141	1.248
-Oslo	Avklaring Oslo - Tjenesteområde Sentrum - HAPRO JOBB OG KARRIERE AS	jul. 24	4.658	6.334	-1.676	97	1.486
-Oslo	Avklaring Oslo - Tjenesteområde Sentrum - HAPRO JOBB OG KARRIERE AS	aug. 24	7.003	8.577	-1.574	115	1.599
-Oslo	Avklaring Oslo - Tjenesteområde Sentrum - HAPRO JOBB OG KARRIERE AS	sep. 24	7.423	8.058	-0.635	92	1.488
-Oslo	Avklaring Oslo - Tjenesteområde Sør - FALCK NORGE AS AVD OSLO SANDSTUVEIEN 70	jul. 23	5.475	6.861	-1.386	134	1.382
-Oslo	Avklaring Oslo - Tjenesteområde Sør - FALCK NORGE AS AVD OSLO SANDSTUVEIEN 70	aug. 23	5.06	6.139	-1.079	165	1.001
-Oslo	Avklaring Oslo - Tjenesteområde Sør - FALCK NORGE AS AVD OSLO SANDSTUVEIEN 70	sep. 23	5.305	5.721	-0.416	155	0.984
-Oslo	Avklaring Oslo - Tjenesteområde Sør - FALCK NORGE AS AVD OSLO SANDSTUVEIEN 70	okt. 23	6.054	6.824	-0.77	171	0.964
-Oslo	Avklaring Oslo - Tjenesteområde Sør - FALCK NORGE AS AVD OSLO SANDSTUVEIEN 70	nov. 23	5.614	6.98	-1.366	188	0.937
-Oslo	Avklaring Oslo - Tjenesteområde Sør - FALCK NORGE AS AVD OSLO SANDSTUVEIEN 70	des. 23	5.56	6.791	-1.231	176	0.969
-Oslo	Avklaring Oslo - Tjenesteområde Sør - FALCK NORGE AS AVD OSLO SANDSTUVEIEN 70	jan. 24	6.148	7.516	-1.368	177	1.152
-Oslo	Avklaring Oslo - Tjenesteområde Sør - FALCK NORGE AS AVD OSLO SANDSTUVEIEN 70	feb. 24	6.213	7.815	-1.602	177	1.207
-Oslo	Avklaring Oslo - Tjenesteområde Sør - FALCK NORGE AS AVD OSLO SANDSTUVEIEN 70	mar. 24	6.141	7.669	-1.528	165	1.18
-Oslo	Avklaring Oslo - Tjenesteområde Sør - FALCK NORGE AS AVD OSLO SANDSTUVEIEN 70	apr. 24	6.482	7.422	-0.94	153	1.239
-Oslo	Avklaring Oslo - Tjenesteområde Sør - FALCK NORGE AS AVD OSLO SANDSTUVEIEN 70	mai. 24	4.396	6.686	-2.29	169	1.044
-Oslo	Avklaring Oslo - Tjenesteområde Sør - FALCK NORGE AS AVD OSLO SANDSTUVEIEN 70	jun. 24	4.834	7.211	-2.377	132	1.256
-Oslo	Avklaring Oslo - Tjenesteområde Sør - FALCK NORGE AS AVD OSLO SANDSTUVEIEN 70	jul. 24	4.945	6.952	-2.007	80	1.462
-Oslo	Avklaring Oslo - Tjenesteområde Sør - FALCK NORGE AS AVD OSLO SANDSTUVEIEN 70	aug. 24	4.549	7.489	-2.94	53	2.043
-Oslo	Avklaring Oslo - Tjenesteområde Sør - FALCK NORGE AS AVD OSLO SANDSTUVEIEN 70	sep. 24	3.795	5.626	-1.831	33	2.453
-Oslo	Avklaring Oslo - Tjenesteområde Vest - FALCK NORGE AS AVD OSLO HUSEBYBAKKEN 28B	jul. 23	5.895	6.186	-0.291	113	1.358
-Oslo	Avklaring Oslo - Tjenesteområde Vest - FALCK NORGE AS AVD OSLO HUSEBYBAKKEN 28B	aug. 23	6.351	6.746	-0.395	98	1.576
-Oslo	Avklaring Oslo - Tjenesteområde Vest - FALCK NORGE AS AVD OSLO HUSEBYBAKKEN 28B	sep. 23	8.286	8.076	0.21	105	1.687
-Oslo	Avklaring Oslo - Tjenesteområde Vest - FALCK NORGE AS AVD OSLO HUSEBYBAKKEN 28B	okt. 23	7.661	7.749	-0.088	101	1.554
-Oslo	Avklaring Oslo - Tjenesteområde Vest - FALCK NORGE AS AVD OSLO HUSEBYBAKKEN 28B	nov. 23	7.051	8.297	-1.246	109	1.393
-Oslo	Avklaring Oslo - Tjenesteområde Vest - FALCK NORGE AS AVD OSLO HUSEBYBAKKEN 28B	des. 23	5.386	8.372	-2.986	80	1.475
-Oslo	Avklaring Oslo - Tjenesteområde Vest - FALCK NORGE AS AVD OSLO HUSEBYBAKKEN 28B	jan. 24	5.554	7.414	-1.86	101	1.309
-Oslo	Avklaring Oslo - Tjenesteområde Vest - FALCK NORGE AS AVD OSLO HUSEBYBAKKEN 28B	feb. 24	6.063	7.109	-1.046	116	1.148
-Oslo	Avklaring Oslo - Tjenesteområde Vest - FALCK NORGE AS AVD OSLO HUSEBYBAKKEN 28B	mar. 24	6.242	6.071	0.171	110	1.384
-Oslo	Avklaring Oslo - Tjenesteområde Vest - FALCK NORGE AS AVD OSLO HUSEBYBAKKEN 28B	apr. 24	6.265	5.911	0.354	124	1.439
-Oslo	Avklaring Oslo - Tjenesteområde Vest - FALCK NORGE AS AVD OSLO HUSEBYBAKKEN 28B	mai. 24	6.841	6.641	0.2	131	1.52
-Oslo	Avklaring Oslo - Tjenesteområde Vest - FALCK NORGE AS AVD OSLO HUSEBYBAKKEN 28B	jun. 24	6.047	6.729	-0.682	115	1.612
-Oslo	Avklaring Oslo - Tjenesteområde Vest - FALCK NORGE AS AVD OSLO HUSEBYBAKKEN 28B	jul. 24	4.841	7.668	-2.827	119	1.434
-Oslo	Avklaring Oslo - Tjenesteområde Vest - FALCK NORGE AS AVD OSLO HUSEBYBAKKEN 28B	aug. 24	3.689	6.861	-3.172	106	1.27
-Oslo	Avklaring Oslo - Tjenesteområde Vest - FALCK NORGE AS AVD OSLO HUSEBYBAKKEN 28B	sep. 24	3.86	7.998	-4.138	50	1.703
-Oslo	Avklaring for minoritetsspråklige - Oslo - BLÅ KORS ARBEIDSKOMPETANSE AS, BLÅ KORS ARBEIDSKOMPETANSE AS AVD OSLO	feb. 24	3.118	4.191	-1.073	53	1.696
-Oslo	Avklaring for minoritetsspråklige - Oslo - BLÅ KORS ARBEIDSKOMPETANSE AS, BLÅ KORS ARBEIDSKOMPETANSE AS AVD OSLO	mar. 24	2.865	4.035	-1.17	130	0.947
-Oslo	Avklaring for minoritetsspråklige - Oslo - BLÅ KORS ARBEIDSKOMPETANSE AS, BLÅ KORS ARBEIDSKOMPETANSE AS AVD OSLO	apr. 24	2.587	3.763	-1.176	135	0.893
-Oslo	Avklaring for minoritetsspråklige - Oslo - BLÅ KORS ARBEIDSKOMPETANSE AS, BLÅ KORS ARBEIDSKOMPETANSE AS AVD OSLO	mai. 24	1.909	4.007	-2.098	132	0.793
-Oslo	Avklaring for minoritetsspråklige - Oslo - BLÅ KORS ARBEIDSKOMPETANSE AS, BLÅ KORS ARBEIDSKOMPETANSE AS AVD OSLO	jun. 24	2.098	3.889	-1.791	137	0.968
-Oslo	Avklaring for minoritetsspråklige - Oslo - BLÅ KORS ARBEIDSKOMPETANSE AS, BLÅ KORS ARBEIDSKOMPETANSE AS AVD OSLO	jul. 24	2.978	4.659	-1.681	111	1.195
-Oslo	Avklaring for minoritetsspråklige - Oslo - BLÅ KORS ARBEIDSKOMPETANSE AS, BLÅ KORS ARBEIDSKOMPETANSE AS AVD OSLO	aug. 24	3.598	4.748	-1.15	126	1.174
-Oslo	Avklaring for minoritetsspråklige - Oslo - BLÅ KORS ARBEIDSKOMPETANSE AS, BLÅ KORS ARBEIDSKOMPETANSE AS AVD OSLO	sep. 24	2.937	4.499	-1.562	126	1.074
-Oslo	Avklaring for minoritetsspråklige - Oslo - BLÅ KORS ARBEIDSKOMPETANSE AS, BLÅ KORS ARBEIDSKOMPETANSE AS AVD OSLO	okt. 24	2.377	3.553	-1.176	117	1.109
-Oslo	Avklaring for minoritetsspråklige - Oslo - BLÅ KORS ARBEIDSKOMPETANSE AS, BLÅ KORS ARBEIDSKOMPETANSE AS AVD OSLO	nov. 24	3.336	4.498	-1.162	140	0.971
-Oslo	Avklaring for minoritetsspråklige - Oslo - BLÅ KORS ARBEIDSKOMPETANSE AS, BLÅ KORS ARBEIDSKOMPETANSE AS AVD OSLO	des. 24	3.382	4.81	-1.428	132	1.166
-Oslo	Avklaring for minoritetsspråklige - Oslo - BLÅ KORS ARBEIDSKOMPETANSE AS, BLÅ KORS ARBEIDSKOMPETANSE AS AVD OSLO	jan. 25	3.207	4.654	-1.447	121	1.276
-Oslo	Avklaring for minoritetsspråklige - Oslo - BLÅ KORS ARBEIDSKOMPETANSE AS, BLÅ KORS ARBEIDSKOMPETANSE AS AVD OSLO	feb. 25	2.214	3.882	-1.668	128	1.002
-Oslo	Avklaring for minoritetsspråklige - Oslo - BLÅ KORS ARBEIDSKOMPETANSE AS, BLÅ KORS ARBEIDSKOMPETANSE AS AVD OSLO	mar. 25	2.168	3.797	-1.629	122	0.898
-Oslo	Avklaring for minoritetsspråklige - Oslo - BLÅ KORS ARBEIDSKOMPETANSE AS, BLÅ KORS ARBEIDSKOMPETANSE AS AVD OSLO	apr. 25	2.866	3.8	-0.934	115	1.167
-Oslo	Avklaring for minoritetsspråklige - Oslo - BLÅ KORS ARBEIDSKOMPETANSE AS, BLÅ KORS ARBEIDSKOMPETANSE AS AVD OSLO	mai. 25	2.391	4.025	-1.634	112	0.96
-Oslo	Avklaring for minoritetsspråklige - Oslo - BLÅ KORS ARBEIDSKOMPETANSE AS, BLÅ KORS ARBEIDSKOMPETANSE AS AVD OSLO	jun. 25	2.714	3.841	-1.127	141	0.888
-Rogaland	12028 - Avklaring Rogaland tjenesteområde 3 - FALCK NORGE AS AVD MOELV STORGATA 111	jul. 23	2.919	6.683	-3.764	49	1.494
-Rogaland	12028 - Avklaring Rogaland tjenesteområde 3 - FALCK NORGE AS AVD MOELV STORGATA 111	aug. 23	3.901	5.845	-1.944	62	1.214
-Rogaland	12028 - Avklaring Rogaland tjenesteområde 3 - FALCK NORGE AS AVD MOELV STORGATA 111	sep. 23	4.582	5.949	-1.367	79	1.618
-Rogaland	12028 - Avklaring Rogaland tjenesteområde 3 - FALCK NORGE AS AVD MOELV STORGATA 111	okt. 23	5.413	5.336	0.077	72	1.803
-Rogaland	12028 - Avklaring Rogaland tjenesteområde 3 - FALCK NORGE AS AVD MOELV STORGATA 111	nov. 23	5.168	5.319	-0.151	50	2.09
-Rogaland	12028 - Avklaring Rogaland tjenesteområde 3 - FALCK NORGE AS AVD MOELV STORGATA 111	des. 23	3.915	5.883	-1.968	57	1.559
-Rogaland	12028 - Avklaring Rogaland tjenesteområde 3 - FALCK NORGE AS AVD MOELV STORGATA 111	jan. 24	2.587	5.154	-2.567	83	1.05
-Rogaland	12028 - Avklaring Rogaland tjenesteområde 3 - FALCK NORGE AS AVD MOELV STORGATA 111	feb. 24	2.405	4.591	-2.186	89	1
-Rogaland	12028 - Avklaring Rogaland tjenesteområde 3 - FALCK NORGE AS AVD MOELV STORGATA 111	mar. 24	2.536	4.976	-2.44	82	1.23
-Rogaland	12028 - Avklaring Rogaland tjenesteområde 3 - FALCK NORGE AS AVD MOELV STORGATA 111	apr. 24	2.831	4.858	-2.027	95	1.025
-Rogaland	12028 - Avklaring Rogaland tjenesteområde 3 - FALCK NORGE AS AVD MOELV STORGATA 111	mai. 24	3.514	5.72	-2.206	85	1.378
-Rogaland	12028 - Avklaring Rogaland tjenesteområde 3 - FALCK NORGE AS AVD MOELV STORGATA 111	jun. 24	4.077	6.752	-2.675	70	1.876
-Rogaland	12028 - Avklaring Rogaland tjenesteområde 3 - FALCK NORGE AS AVD MOELV STORGATA 111	jul. 24	2.697	4.53	-1.833	82	1.494
-Rogaland	12028 - Avklaring Rogaland tjenesteområde 3 - FALCK NORGE AS AVD MOELV STORGATA 111	aug. 24	2.428	4.168	-1.74	71	1.48
-Rogaland	12028 - Avklaring Rogaland tjenesteområde 3 - FALCK NORGE AS AVD MOELV STORGATA 111	sep. 24	1.719	3.286	-1.567	53	1.484
-Rogaland	12028 - Avklaring Rogaland tjenesteområde 3 - FALCK NORGE AS AVD MOELV STORGATA 111	okt. 24	1.63	3.748	-2.118	36	1.019
-Rogaland	12098 Avklaring Rogaland - tjenesteområde 1 - AS3 NORGE AS AVD HAUGESUND	jul. 23	4.131	6.113	-1.982	46	1.663
-Rogaland	12098 Avklaring Rogaland - tjenesteområde 1 - AS3 NORGE AS AVD HAUGESUND	aug. 23	3.776	5.122	-1.346	41	1.266
-Rogaland	12098 Avklaring Rogaland - tjenesteområde 1 - AS3 NORGE AS AVD HAUGESUND	sep. 23	3.784	5.41	-1.626	54	1.627
-Rogaland	12098 Avklaring Rogaland - tjenesteområde 1 - AS3 NORGE AS AVD HAUGESUND	okt. 23	3.509	6.298	-2.789	68	1.254
-Rogaland	12098 Avklaring Rogaland - tjenesteområde 1 - AS3 NORGE AS AVD HAUGESUND	nov. 23	3.423	7.503	-4.08	54	1.367
-Rogaland	12098 Avklaring Rogaland - tjenesteområde 1 - AS3 NORGE AS AVD HAUGESUND	des. 23	4.623	7.98	-3.357	58	1.493
-Rogaland	12098 Avklaring Rogaland - tjenesteområde 1 - AS3 NORGE AS AVD HAUGESUND	jan. 24	5.985	7.732	-1.747	48	1.746
-Rogaland	12098 Avklaring Rogaland - tjenesteområde 1 - AS3 NORGE AS AVD HAUGESUND	feb. 24	5.502	7.607	-2.105	44	1.928
-Rogaland	12098 Avklaring Rogaland - tjenesteområde 1 - AS3 NORGE AS AVD HAUGESUND	mar. 24	4.626	6.616	-1.99	48	1.76
-Rogaland	12098 Avklaring Rogaland - tjenesteområde 1 - AS3 NORGE AS AVD HAUGESUND	apr. 24	4.175	6.967	-2.792	50	2.181
-Rogaland	12098 Avklaring Rogaland - tjenesteområde 1 - AS3 NORGE AS AVD HAUGESUND	mai. 24	4.515	8.094	-3.579	50	1.29
-Rogaland	12098 Avklaring Rogaland - tjenesteområde 1 - AS3 NORGE AS AVD HAUGESUND	jun. 24	4.587	7.223	-2.636	50	1.255
-Rogaland	12098 Avklaring Rogaland - tjenesteområde 1 - AS3 NORGE AS AVD HAUGESUND	jul. 24	5.266	7.557	-2.291	50	1.593
-Rogaland	12098 Avklaring Rogaland - tjenesteområde 1 - AS3 NORGE AS AVD HAUGESUND	aug. 24	3.879	6.444	-2.565	40	1.725
-Rogaland	12098 Avklaring Rogaland - tjenesteområde 1 - AS3 NORGE AS AVD HAUGESUND	sep. 24	4.103	6.386	-2.283	26	2.128
-Rogaland	14148 - Avklaring T5 - ARBEIDSLIVSRESSURS AS AVD ROGALAND - BRYNE	jul. 23	4.34	7.022	-2.682	53	1.544
-Rogaland	14148 - Avklaring T5 - ARBEIDSLIVSRESSURS AS AVD ROGALAND - BRYNE	aug. 23	4.692	6.963	-2.271	60	1.492
-Rogaland	14148 - Avklaring T5 - ARBEIDSLIVSRESSURS AS AVD ROGALAND - BRYNE	sep. 23	5.75	7.802	-2.052	50	1.846
-Rogaland	14148 - Avklaring T5 - ARBEIDSLIVSRESSURS AS AVD ROGALAND - BRYNE	okt. 23	6.805	8.434	-1.629	61	2
-Rogaland	14148 - Avklaring T5 - ARBEIDSLIVSRESSURS AS AVD ROGALAND - BRYNE	nov. 23	5.817	8.362	-2.545	62	1.419
-Rogaland	14148 - Avklaring T5 - ARBEIDSLIVSRESSURS AS AVD ROGALAND - BRYNE	des. 23	6.71	8.51	-1.8	55	1.504
-Rogaland	14148 - Avklaring T5 - ARBEIDSLIVSRESSURS AS AVD ROGALAND - BRYNE	jan. 24	6.383	7.121	-0.738	57	1.467
-Rogaland	14148 - Avklaring T5 - ARBEIDSLIVSRESSURS AS AVD ROGALAND - BRYNE	feb. 24	7.375	7.485	-0.11	52	1.798
-Rogaland	14148 - Avklaring T5 - ARBEIDSLIVSRESSURS AS AVD ROGALAND - BRYNE	mar. 24	8.428	8.235	0.193	60	1.893
-Rogaland	14148 - Avklaring T5 - ARBEIDSLIVSRESSURS AS AVD ROGALAND - BRYNE	apr. 24	6.623	7.823	-1.2	51	1.791
-Rogaland	14148 - Avklaring T5 - ARBEIDSLIVSRESSURS AS AVD ROGALAND - BRYNE	mai. 24	8.258	9.767	-1.509	65	1.671
-Rogaland	14148 - Avklaring T5 - ARBEIDSLIVSRESSURS AS AVD ROGALAND - BRYNE	jun. 24	7.093	8.928	-1.835	58	1.763
-Rogaland	14148 - Avklaring T5 - ARBEIDSLIVSRESSURS AS AVD ROGALAND - BRYNE	jul. 24	6.452	8.47	-2.018	63	1.629
-Rogaland	14148 - Avklaring T5 - ARBEIDSLIVSRESSURS AS AVD ROGALAND - BRYNE	aug. 24	5.722	7.784	-2.062	57	2.014
-Rogaland	14148 - Avklaring T5 - ARBEIDSLIVSRESSURS AS AVD ROGALAND - BRYNE	sep. 24	8.123	8.822	-0.699	61	2.045
-Rogaland	14148 - Avklaring T5 - ARBEIDSLIVSRESSURS AS AVD ROGALAND - BRYNE	okt. 24	8.772	9.289	-0.517	42	2.107
-Rogaland	15766 - Avklaring for minoritetsspråklige - T1 - Nord-Rogaland - AS3 NORGE AS, AS3 NORGE AS AVD HAUGESUND	jan. 25	2.975	4.755	-1.78	20	3.399
-Rogaland	15766 - Avklaring for minoritetsspråklige - T1 - Nord-Rogaland - AS3 NORGE AS, AS3 NORGE AS AVD HAUGESUND	feb. 25	3.885	6.387	-2.502	20	2.867
-Rogaland	15766 - Avklaring for minoritetsspråklige - T1 - Nord-Rogaland - AS3 NORGE AS, AS3 NORGE AS AVD HAUGESUND	jun. 25	2.726	4.876	-2.15	20	3.777
-Rogaland	16077 - Avklaring minoritetsspråklige T2 - ALLSERVICE KOMPETANSE AS, ATTENDE KOMPETANSE AS	jul. 23	0.838	2.667	-1.829	22	1.132
-Rogaland	16077 - Avklaring minoritetsspråklige T2 - ALLSERVICE KOMPETANSE AS, ATTENDE KOMPETANSE AS	aug. 23	3.014	5.105	-2.091	29	1.946
-Rogaland	16077 - Avklaring minoritetsspråklige T2 - ALLSERVICE KOMPETANSE AS, ATTENDE KOMPETANSE AS	sep. 23	2.991	3.744	-0.753	30	1.95
-Rogaland	16077 - Avklaring minoritetsspråklige T2 - ALLSERVICE KOMPETANSE AS, ATTENDE KOMPETANSE AS	okt. 23	0.743	2.652	-1.909	29	1.497
-Rogaland	16077 - Avklaring minoritetsspråklige T2 - ALLSERVICE KOMPETANSE AS, ATTENDE KOMPETANSE AS	nov. 23	0.202	1.456	-1.254	29	0.994
-Rogaland	16077 - Avklaring minoritetsspråklige T2 - ALLSERVICE KOMPETANSE AS, ATTENDE KOMPETANSE AS	des. 23	0.573	2.727	-2.154	26	1.691
-Rogaland	16077 - Avklaring minoritetsspråklige T2 - ALLSERVICE KOMPETANSE AS, ATTENDE KOMPETANSE AS	jan. 24	0.742	2.309	-1.567	26	1.104
-Rogaland	16077 - Avklaring minoritetsspråklige T2 - ALLSERVICE KOMPETANSE AS, ATTENDE KOMPETANSE AS	feb. 24	1.637	3.988	-2.351	27	2.932
-Rogaland	16077 - Avklaring minoritetsspråklige T2 - ALLSERVICE KOMPETANSE AS, ATTENDE KOMPETANSE AS	mar. 24	0.87	1.932	-1.062	22	1.369
-Rogaland	16077 - Avklaring minoritetsspråklige T2 - ALLSERVICE KOMPETANSE AS, ATTENDE KOMPETANSE AS	apr. 24	1.686	3.653	-1.967	22	1.631
-Rogaland	16077 - Avklaring minoritetsspråklige T2 - ALLSERVICE KOMPETANSE AS, ATTENDE KOMPETANSE AS	mai. 24	1.932	4.169	-2.237	20	1.966
-Rogaland	16077 - Avklaring minoritetsspråklige T2 - ALLSERVICE KOMPETANSE AS, ATTENDE KOMPETANSE AS	aug. 24	2.246	1.576	0.67	30	2.531
-Rogaland	16077 - Avklaring minoritetsspråklige T2 - ALLSERVICE KOMPETANSE AS, ATTENDE KOMPETANSE AS	sep. 24	1.996	1.574	0.422	32	2.593
-Rogaland	16077 - Avklaring minoritetsspråklige T2 - ALLSERVICE KOMPETANSE AS, ATTENDE KOMPETANSE AS	okt. 24	1.499	2.491	-0.992	45	1.303
-Rogaland	16077 - Avklaring minoritetsspråklige T2 - ALLSERVICE KOMPETANSE AS, ATTENDE KOMPETANSE AS	nov. 24	2.071	2.775	-0.704	45	1.344
-Rogaland	16077 - Avklaring minoritetsspråklige T2 - ALLSERVICE KOMPETANSE AS, ATTENDE KOMPETANSE AS	des. 24	1.809	2.841	-1.032	45	1.19
-Rogaland	16077 - Avklaring minoritetsspråklige T2 - ALLSERVICE KOMPETANSE AS, ATTENDE KOMPETANSE AS	jan. 25	1.701	2.875	-1.174	54	1.274
-Rogaland	16077 - Avklaring minoritetsspråklige T2 - ALLSERVICE KOMPETANSE AS, ATTENDE KOMPETANSE AS	feb. 25	1.059	3.001	-1.942	62	1.124
-Rogaland	16077 - Avklaring minoritetsspråklige T2 - ALLSERVICE KOMPETANSE AS, ATTENDE KOMPETANSE AS	mar. 25	0.863	2.486	-1.623	59	0.917
-Rogaland	16077 - Avklaring minoritetsspråklige T2 - ALLSERVICE KOMPETANSE AS, ATTENDE KOMPETANSE AS	apr. 25	0.687	2.207	-1.52	59	0.735
-Rogaland	16077 - Avklaring minoritetsspråklige T2 - ALLSERVICE KOMPETANSE AS, ATTENDE KOMPETANSE AS	mai. 25	1.049	3.024	-1.975	59	0.801
-Rogaland	16077 - Avklaring minoritetsspråklige T2 - ALLSERVICE KOMPETANSE AS, ATTENDE KOMPETANSE AS	jun. 25	1.137	3.785	-2.648	46	1.208
-Rogaland	Avklaring - T1 - Rogaland - AKTIO AS	nov. 24	3.172	5.915	-2.743	37	1.874
-Rogaland	Avklaring - T1 - Rogaland - AKTIO AS	des. 24	4.556	6.729	-2.173	52	1.57
-Rogaland	Avklaring - T1 - Rogaland - AKTIO AS	jan. 25	5.459	7.305	-1.846	55	1.635
-Rogaland	Avklaring - T1 - Rogaland - AKTIO AS	feb. 25	4.63	6.635	-2.005	58	1.296
-Rogaland	Avklaring - T1 - Rogaland - AKTIO AS	mar. 25	4.329	7.528	-3.199	46	2.165
-Rogaland	Avklaring - T1 - Rogaland - AKTIO AS	apr. 25	2.893	5.118	-2.225	38	1.248
-Rogaland	Avklaring - T1 - Rogaland - AKTIO AS	mai. 25	4.711	6.67	-1.959	43	1.688
-Rogaland	Avklaring - T1 - Rogaland - AKTIO AS	jun. 25	4.704	7.692	-2.988	33	2.614
-Rogaland	Avklaring - T2 - Rogaland - JOBLEARN AS, JOBLEARN AS AVD 813512 VEST, Ukjent	nov. 24	5.454	6.98	-1.526	37	2.235
-Rogaland	Avklaring - T2 - Rogaland - JOBLEARN AS, JOBLEARN AS AVD 813512 VEST, Ukjent	des. 24	5.319	7.109	-1.79	50	2.082
-Rogaland	Avklaring - T2 - Rogaland - JOBLEARN AS, JOBLEARN AS AVD 813512 VEST, Ukjent	jan. 25	5.391	6.72	-1.329	66	1.758
-Rogaland	Avklaring - T2 - Rogaland - JOBLEARN AS, JOBLEARN AS AVD 813512 VEST, Ukjent	feb. 25	4.461	6.19	-1.729	64	1.944
-Rogaland	Avklaring - T2 - Rogaland - JOBLEARN AS, JOBLEARN AS AVD 813512 VEST, Ukjent	mar. 25	4.017	7.432	-3.415	64	1.623
-Rogaland	Avklaring - T2 - Rogaland - JOBLEARN AS, JOBLEARN AS AVD 813512 VEST, Ukjent	apr. 25	3.578	6.703	-3.125	62	1.616
-Rogaland	Avklaring - T2 - Rogaland - JOBLEARN AS, JOBLEARN AS AVD 813512 VEST, Ukjent	mai. 25	7.307	8.636	-1.329	59	1.387
-Rogaland	Avklaring - T2 - Rogaland - JOBLEARN AS, JOBLEARN AS AVD 813512 VEST, Ukjent	jun. 25	7.399	9.809	-2.41	49	1.881
-Rogaland	Avklaring - T3 - Rogaland - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	nov. 24	4.483	6.047	-1.564	88	1.192
-Rogaland	Avklaring - T3 - Rogaland - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	des. 24	5.362	6.451	-1.089	93	1.377
-Rogaland	Avklaring - T3 - Rogaland - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	jan. 25	4.797	6.224	-1.427	104	1.403
-Rogaland	Avklaring - T3 - Rogaland - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	feb. 25	6.002	8.385	-2.383	103	1.399
-Rogaland	Avklaring - T3 - Rogaland - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	mar. 25	4.852	7.62	-2.768	91	1.333
-Rogaland	Avklaring - T3 - Rogaland - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	apr. 25	3.399	5.53	-2.131	103	1.02
-Rogaland	Avklaring - T3 - Rogaland - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	mai. 25	3.149	5.662	-2.513	100	1.01
-Rogaland	Avklaring - T3 - Rogaland - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	jun. 25	3.923	6.753	-2.83	97	1.09
-Rogaland	Avklaring - T4 - Rogaland - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	nov. 24	4.332	6.677	-2.345	62	1.129
-Rogaland	Avklaring - T4 - Rogaland - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	des. 24	4.84	7.354	-2.514	80	1.2
-Rogaland	Avklaring - T4 - Rogaland - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	jan. 25	5.371	8.051	-2.68	84	1.587
-Rogaland	Avklaring - T4 - Rogaland - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	feb. 25	6.219	8.039	-1.82	81	1.636
-Rogaland	Avklaring - T4 - Rogaland - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	mar. 25	6.222	9.348	-3.126	80	1.592
-Rogaland	Avklaring - T4 - Rogaland - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	apr. 25	5.449	8.663	-3.214	78	1.4
-Rogaland	Avklaring - T4 - Rogaland - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	mai. 25	5.788	8.476	-2.688	78	1.569
-Rogaland	Avklaring - T4 - Rogaland - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	jun. 25	4.764	7.608	-2.844	89	1.144
-Rogaland	Avklaring - T5 - Rogaland - JOBLEARN AS, JOBLEARN AS AVD 813512 VEST, Ukjent	nov. 24	6.837	11.289	-4.452	42	1.881
-Rogaland	Avklaring - T5 - Rogaland - JOBLEARN AS, JOBLEARN AS AVD 813512 VEST, Ukjent	des. 24	6.015	9.57	-3.555	47	1.742
-Rogaland	Avklaring - T5 - Rogaland - JOBLEARN AS, JOBLEARN AS AVD 813512 VEST, Ukjent	jan. 25	7.034	10.766	-3.732	68	1.696
-Rogaland	Avklaring - T5 - Rogaland - JOBLEARN AS, JOBLEARN AS AVD 813512 VEST, Ukjent	feb. 25	5.776	9.181	-3.405	69	1.545
-Rogaland	Avklaring - T5 - Rogaland - JOBLEARN AS, JOBLEARN AS AVD 813512 VEST, Ukjent	mar. 25	4.561	7.593	-3.032	81	1.223
-Rogaland	Avklaring - T5 - Rogaland - JOBLEARN AS, JOBLEARN AS AVD 813512 VEST, Ukjent	apr. 25	5.597	8.804	-3.207	76	1.476
-Rogaland	Avklaring - T5 - Rogaland - JOBLEARN AS, JOBLEARN AS AVD 813512 VEST, Ukjent	mai. 25	5.622	7.599	-1.977	79	1.304
-Rogaland	Avklaring - T5 - Rogaland - JOBLEARN AS, JOBLEARN AS AVD 813512 VEST, Ukjent	jun. 25	6.4	8.394	-1.994	75	1.271
-Rogaland	Avklaring Rogaland - ARBEIDSLIVSRESSURS AS AVD ROGALAND - KOPERVIK	des. 23	4.163	5.752	-1.589	60	1.667
-Rogaland	Avklaring Rogaland - ARBEIDSLIVSRESSURS AS AVD ROGALAND - KOPERVIK	jan. 24	3.618	5.657	-2.039	59	1.744
-Rogaland	Avklaring Rogaland - ARBEIDSLIVSRESSURS AS AVD ROGALAND - KOPERVIK	feb. 24	3.832	5.722	-1.89	53	1.669
-Rogaland	Avklaring Rogaland - ARBEIDSLIVSRESSURS AS AVD ROGALAND - KOPERVIK	mar. 24	4.795	6.825	-2.03	59	1.565
-Rogaland	Avklaring Rogaland - ARBEIDSLIVSRESSURS AS AVD ROGALAND - KOPERVIK	apr. 24	5.509	8.096	-2.587	61	1.327
-Rogaland	Avklaring Rogaland - ARBEIDSLIVSRESSURS AS AVD ROGALAND - KOPERVIK	mai. 24	5.496	7.507	-2.011	54	1.65
-Rogaland	Avklaring Rogaland - ARBEIDSLIVSRESSURS AS AVD ROGALAND - KOPERVIK	jun. 24	5.273	8.134	-2.861	61	1.881
-Rogaland	Avklaring Rogaland - ARBEIDSLIVSRESSURS AS AVD ROGALAND - KOPERVIK	jul. 24	3.856	7.138	-3.282	48	1.672
-Rogaland	Avklaring Rogaland - ARBEIDSLIVSRESSURS AS AVD ROGALAND - KOPERVIK	aug. 24	5.189	7.492	-2.303	63	1.402
-Rogaland	Avklaring Rogaland - ARBEIDSLIVSRESSURS AS AVD ROGALAND - KOPERVIK	sep. 24	4.627	7.11	-2.483	52	1.721
-Rogaland	Avklaring Rogaland - ARBEIDSLIVSRESSURS AS AVD ROGALAND - KOPERVIK	okt. 24	4.981	7.813	-2.832	40	1.822
-Rogaland	Avklaring Rogaland - ARBEIDSLIVSRESSURS AS AVD ROGALAND - KOPERVIK	nov. 24	3.625	6.433	-2.808	25	2.095
-Troms og Finnmark	Avklaring - GEO Midt-Troms - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	jul. 23	7.581	9.081	-1.5	43	2.596
-Troms og Finnmark	Avklaring - GEO Midt-Troms - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	aug. 23	9.944	9.255	0.689	50	2.367
-Troms og Finnmark	Avklaring - GEO Midt-Troms - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	sep. 23	10.067	10.692	-0.625	52	2.109
-Troms og Finnmark	Avklaring - GEO Midt-Troms - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	okt. 23	7.973	9.789	-1.816	61	1.972
-Troms og Finnmark	Avklaring - GEO Midt-Troms - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	nov. 23	7.369	9.046	-1.677	70	1.794
-Troms og Finnmark	Avklaring - GEO Midt-Troms - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	des. 23	9.512	11.868	-2.356	51	2.624
-Troms og Finnmark	Avklaring - GEO Midt-Troms - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	jan. 24	8.694	10.543	-1.849	53	2.234
-Troms og Finnmark	Avklaring - GEO Midt-Troms - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	feb. 24	7.62	8.998	-1.378	56	2.236
-Troms og Finnmark	Avklaring - GEO Midt-Troms - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	mar. 24	6.388	8.738	-2.35	63	1.864
-Troms og Finnmark	Avklaring - GEO Midt-Troms - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	apr. 24	6.695	10.733	-4.038	65	1.622
-Troms og Finnmark	Avklaring - GEO Midt-Troms - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	mai. 24	6.009	10.014	-4.005	63	1.73
-Troms og Finnmark	Avklaring - GEO Midt-Troms - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	jun. 24	7.205	10.353	-3.148	62	1.754
-Troms og Finnmark	Avklaring - GEO Midt-Troms - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	jul. 24	9.378	12.674	-3.296	38	2.089
-Troms og Finnmark	Avklaring - GEO Midt-Troms - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	aug. 24	10.936	11.9	-0.964	48	2.189
-Troms og Finnmark	Avklaring - GEO Midt-Troms - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	sep. 24	11.74	12.059	-0.319	48	2.514
-Troms og Finnmark	Avklaring - GEO Midt-Troms - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	okt. 24	10.478	9.98	0.498	56	2.189
-Troms og Finnmark	Avklaring - GEO Midt-Troms - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	nov. 24	12.004	12.573	-0.569	66	2.009
-Troms og Finnmark	Avklaring - GEO Midt-Troms - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	des. 24	10.716	11.776	-1.06	50	2.564
-Troms og Finnmark	Avklaring - GEO Midt-Troms - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	jan. 25	8.328	9.289	-0.961	60	2.446
-Troms og Finnmark	Avklaring - GEO Midt-Troms - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	feb. 25	8.48	9.35	-0.87	61	2.145
-Troms og Finnmark	Avklaring - GEO Midt-Troms - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	mar. 25	7.193	8.701	-1.508	60	2.182
-Troms og Finnmark	Avklaring - GEO Midt-Troms - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	apr. 25	8.483	9.497	-1.014	59	1.555
-Troms og Finnmark	Avklaring - GEO Midt-Troms - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	mai. 25	8.033	9.67	-1.637	64	1.552
-Troms og Finnmark	Avklaring - GEO Midt-Troms - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	jun. 25	9.012	10.799	-1.787	50	2.068
-Troms og Finnmark	Avklaring - GEO Nord - BUFAR KOMPETANSE AS AVD FAGERNES	jul. 23	1.572	7.041	-5.469	23	2.3
-Troms og Finnmark	Avklaring - GEO Nord - BUFAR KOMPETANSE AS AVD FAGERNES	jun. 24	5.703	12.573	-6.87	20	3.984
-Troms og Finnmark	Avklaring - GEO Nord - BUFAR KOMPETANSE AS AVD FAGERNES	jun. 25	3.85	8.108	-4.258	20	2.074
-Troms og Finnmark	Avklaring - GEO Sør - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SANDNES	aug. 23	7.086	9.646	-2.56	23	2.719
-Troms og Finnmark	Avklaring - GEO Sør - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SANDNES	sep. 23	6.403	8.599	-2.196	27	2.395
-Troms og Finnmark	Avklaring - GEO Sør - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SANDNES	okt. 23	5.071	9.246	-4.175	24	2.514
-Troms og Finnmark	Avklaring - GEO Sør - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SANDNES	des. 23	7.294	10.584	-3.29	22	3.151
-Troms og Finnmark	Avklaring - GEO Sør - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SANDNES	jan. 24	10.564	11.273	-0.709	22	5.25
-Troms og Finnmark	Avklaring - GEO Sør - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SANDNES	feb. 24	11.453	11.23	0.223	29	4.207
-Troms og Finnmark	Avklaring - GEO Sør - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SANDNES	mar. 24	8.326	8.246	0.08	30	2.737
-Troms og Finnmark	Avklaring - GEO Sør - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SANDNES	apr. 24	6.174	8.54	-2.366	27	2.551
-Troms og Finnmark	Avklaring - GEO Sør - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SANDNES	jun. 24	4.221	7.673	-3.452	23	2.639
-Troms og Finnmark	Avklaring - GEO Sør - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SANDNES	jul. 24	7.116	8.453	-1.337	31	3.005
-Troms og Finnmark	Avklaring - GEO Sør - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SANDNES	aug. 24	12.716	10.691	2.025	22	3.735
-Troms og Finnmark	Avklaring - GEO Sør - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SANDNES	sep. 24	13.623	11.606	2.017	21	5.298
-Troms og Finnmark	Avklaring - GEO Sør - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SANDNES	okt. 24	10.991	11.044	-0.053	32	3.923
-Troms og Finnmark	Avklaring - GEO Sør - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SANDNES	nov. 24	7.653	9.255	-1.602	37	3.387
-Troms og Finnmark	Avklaring - GEO Sør - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SANDNES	des. 24	9.362	10.376	-1.014	36	3.198
-Troms og Finnmark	Avklaring - GEO Sør - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SANDNES	jan. 25	8.193	10.996	-2.803	35	2.935
-Troms og Finnmark	Avklaring - GEO Sør - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SANDNES	feb. 25	9.591	11.809	-2.218	38	2.517
-Troms og Finnmark	Avklaring - GEO Sør - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SANDNES	mar. 25	9.638	10.991	-1.353	32	2.556
-Troms og Finnmark	Avklaring - GEO Sør - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SANDNES	apr. 25	10.994	13.03	-2.036	34	2.266
-Troms og Finnmark	Avklaring - TO Nord - BUFAR KOMPETANSE AS	jul. 23	1.572	7.041	-5.469	23	2.3
-Troms og Finnmark	Avklaring - TO Nord - BUFAR KOMPETANSE AS	jun. 24	5.703	12.573	-6.87	20	3.984
-Troms og Finnmark	Avklaring - TO Nord - BUFAR KOMPETANSE AS	jun. 25	3.85	8.108	-4.258	20	2.074
-Troms og Finnmark	Avklaring Finnmark - AKSIS KOMPETANSE AS	mai. 24	7.924	8.246	-0.322	34	2.357
-Troms og Finnmark	Avklaring Finnmark - AKSIS KOMPETANSE AS	jun. 24	6.775	8.858	-2.083	37	2.611
-Troms og Finnmark	Avklaring Finnmark - AKSIS KOMPETANSE AS	aug. 24	3.723	8.192	-4.469	42	2.064
-Troms og Finnmark	Avklaring Finnmark - AKSIS KOMPETANSE AS	sep. 24	4.878	7.744	-2.866	52	1.936
-Troms og Finnmark	Avklaring Finnmark - AKSIS KOMPETANSE AS	okt. 24	4.797	7.529	-2.732	55	1.717
-Troms og Finnmark	Avklaring Finnmark - AKSIS KOMPETANSE AS	nov. 24	6.945	9.256	-2.311	59	2.103
-Troms og Finnmark	Avklaring Finnmark - AKSIS KOMPETANSE AS	des. 24	6.387	7.695	-1.308	51	2.578
-Troms og Finnmark	Avklaring Finnmark - AKSIS KOMPETANSE AS	jan. 25	5.472	6.895	-1.423	53	2.115
-Troms og Finnmark	Avklaring Finnmark - AKSIS KOMPETANSE AS	feb. 25	3.726	5.632	-1.906	63	1.343
-Troms og Finnmark	Avklaring Finnmark - AKSIS KOMPETANSE AS	mar. 25	4.814	6.524	-1.71	67	1.342
-Troms og Finnmark	Avklaring Finnmark - AKSIS KOMPETANSE AS	apr. 25	5.46	6.936	-1.476	60	1.312
-Troms og Finnmark	Avklaring Finnmark - AKSIS KOMPETANSE AS	mai. 25	8.671	8.804	-0.133	65	2.143
-Troms og Finnmark	Avklaring Finnmark - AKSIS KOMPETANSE AS	jun. 25	6.4	8.984	-2.584	65	1.926
-Troms og Finnmark	Avklaring Sør-Troms - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	jun. 25	8.834	12.189	-3.355	43	2.424
-Troms og Finnmark	Avklaring- GEO Tromsøområdet - RESSURS KOMPETANSE AS	jul. 23	7.917	8.359	-0.442	55	1.96
-Troms og Finnmark	Avklaring- GEO Tromsøområdet - RESSURS KOMPETANSE AS	aug. 23	7.918	9.588	-1.67	88	1.691
-Troms og Finnmark	Avklaring- GEO Tromsøområdet - RESSURS KOMPETANSE AS	sep. 23	6.076	8.379	-2.303	101	1.41
-Troms og Finnmark	Avklaring- GEO Tromsøområdet - RESSURS KOMPETANSE AS	okt. 23	5.808	9.452	-3.644	73	1.96
-Troms og Finnmark	Avklaring- GEO Tromsøområdet - RESSURS KOMPETANSE AS	nov. 23	4.574	7.315	-2.741	102	1.261
-Troms og Finnmark	Avklaring- GEO Tromsøområdet - RESSURS KOMPETANSE AS	des. 23	4.752	7.165	-2.413	80	1.873
-Troms og Finnmark	Avklaring- GEO Tromsøområdet - RESSURS KOMPETANSE AS	jan. 24	6.619	8.344	-1.725	93	1.452
-Troms og Finnmark	Avklaring- GEO Tromsøområdet - RESSURS KOMPETANSE AS	feb. 24	6.68	8.596	-1.916	98	1.121
-Troms og Finnmark	Avklaring- GEO Tromsøområdet - RESSURS KOMPETANSE AS	mar. 24	7.278	8.408	-1.13	90	1.481
-Troms og Finnmark	Avklaring- GEO Tromsøområdet - RESSURS KOMPETANSE AS	apr. 24	5.839	7.797	-1.958	94	1.354
-Troms og Finnmark	Avklaring- GEO Tromsøområdet - RESSURS KOMPETANSE AS	mai. 24	5.644	8.394	-2.75	92	1.342
-Troms og Finnmark	Avklaring- GEO Tromsøområdet - RESSURS KOMPETANSE AS	jun. 24	5.958	9.222	-3.264	100	1.666
-Troms og Finnmark	Avklaring- GEO Tromsøområdet - RESSURS KOMPETANSE AS	jul. 24	4.346	8.136	-3.79	69	1.759
-Troms og Finnmark	Avklaring- GEO Tromsøområdet - RESSURS KOMPETANSE AS	aug. 24	4.825	9.193	-4.368	77	1.619
-Troms og Finnmark	Avklaring- GEO Tromsøområdet - RESSURS KOMPETANSE AS	sep. 24	4.899	7.204	-2.305	109	1.288
-Troms og Finnmark	Avklaring- GEO Tromsøområdet - RESSURS KOMPETANSE AS	okt. 24	4.846	7.889	-3.043	118	1.152
-Troms og Finnmark	Avklaring- GEO Tromsøområdet - RESSURS KOMPETANSE AS	nov. 24	6.648	8.13	-1.482	116	1.199
-Troms og Finnmark	Avklaring- GEO Tromsøområdet - RESSURS KOMPETANSE AS	des. 24	7.406	9.689	-2.283	98	1.42
-Troms og Finnmark	Avklaring- GEO Tromsøområdet - RESSURS KOMPETANSE AS	jan. 25	10.109	11.412	-1.303	93	1.572
-Troms og Finnmark	Avklaring- GEO Tromsøområdet - RESSURS KOMPETANSE AS	feb. 25	10.054	11.636	-1.582	98	1.674
-Troms og Finnmark	Avklaring- GEO Tromsøområdet - RESSURS KOMPETANSE AS	mar. 25	11.851	12.527	-0.676	96	1.705
-Troms og Finnmark	Avklaring- GEO Tromsøområdet - RESSURS KOMPETANSE AS	apr. 25	10.788	10.875	-0.087	78	1.899
-Troms og Finnmark	Avklaring- GEO Tromsøområdet - RESSURS KOMPETANSE AS	mai. 25	8.044	9.228	-1.184	73	1.769
-Troms og Finnmark	Avklaring- GEO Tromsøområdet - RESSURS KOMPETANSE AS	jun. 25	8.253	10.7	-2.447	69	1.967
-Trøndelag	Avklaring Trøndelag - Tjenesteområde A: Trondheim - ESCALA, PRIMA ARENA AS	jan. 24	6.543	7.517	-0.974	59	1.739
-Trøndelag	Avklaring Trøndelag - Tjenesteområde A: Trondheim - ESCALA, PRIMA ARENA AS	feb. 24	5.475	7.587	-2.112	90	1.518
-Trøndelag	Avklaring Trøndelag - Tjenesteområde A: Trondheim - ESCALA, PRIMA ARENA AS	mar. 24	4.329	6.138	-1.809	121	1.336
-Trøndelag	Avklaring Trøndelag - Tjenesteområde A: Trondheim - ESCALA, PRIMA ARENA AS	apr. 24	5.546	7.289	-1.743	166	1.11
-Trøndelag	Avklaring Trøndelag - Tjenesteområde A: Trondheim - ESCALA, PRIMA ARENA AS	mai. 24	5.733	7.032	-1.299	157	1.194
-Trøndelag	Avklaring Trøndelag - Tjenesteområde A: Trondheim - ESCALA, PRIMA ARENA AS	jun. 24	6.114	7.423	-1.309	182	1.079
-Trøndelag	Avklaring Trøndelag - Tjenesteområde A: Trondheim - ESCALA, PRIMA ARENA AS	jul. 24	5.894	7.821	-1.927	148	1.18
-Trøndelag	Avklaring Trøndelag - Tjenesteområde A: Trondheim - ESCALA, PRIMA ARENA AS	aug. 24	5.827	7.429	-1.602	205	0.954
-Trøndelag	Avklaring Trøndelag - Tjenesteområde A: Trondheim - ESCALA, PRIMA ARENA AS	sep. 24	7.405	8.014	-0.609	234	0.922
-Trøndelag	Avklaring Trøndelag - Tjenesteområde A: Trondheim - ESCALA, PRIMA ARENA AS	okt. 24	7.372	7.643	-0.271	234	0.952
-Trøndelag	Avklaring Trøndelag - Tjenesteområde A: Trondheim - ESCALA, PRIMA ARENA AS	nov. 24	7.345	8.351	-1.006	234	0.914
-Trøndelag	Avklaring Trøndelag - Tjenesteområde A: Trondheim - ESCALA, PRIMA ARENA AS	des. 24	5.918	7.214	-1.296	207	0.894
-Trøndelag	Avklaring Trøndelag - Tjenesteområde A: Trondheim - ESCALA, PRIMA ARENA AS	jan. 25	5.483	6.881	-1.398	213	0.932
-Trøndelag	Avklaring Trøndelag - Tjenesteområde A: Trondheim - ESCALA, PRIMA ARENA AS	feb. 25	5.548	7.121	-1.573	219	0.863
-Trøndelag	Avklaring Trøndelag - Tjenesteområde A: Trondheim - ESCALA, PRIMA ARENA AS	mar. 25	5.637	6.67	-1.033	224	0.886
-Trøndelag	Avklaring Trøndelag - Tjenesteområde A: Trondheim - ESCALA, PRIMA ARENA AS	apr. 25	5.925	7.158	-1.233	215	0.832
-Trøndelag	Avklaring Trøndelag - Tjenesteområde A: Trondheim - ESCALA, PRIMA ARENA AS	mai. 25	6.08	7.414	-1.334	211	0.944
-Trøndelag	Avklaring Trøndelag - Tjenesteområde A: Trondheim - ESCALA, PRIMA ARENA AS	jun. 25	5.824	7.367	-1.543	190	1.007
-Trøndelag	Avklaring Trøndelag - Tjenesteområde B: Fosen - ESCALA, PRIMA ARENA AS	jan. 24	5.432	9.011	-3.579	25	2.785
-Trøndelag	Avklaring Trøndelag - Tjenesteområde B: Fosen - ESCALA, PRIMA ARENA AS	feb. 24	4.636	7.832	-3.196	39	1.82
-Trøndelag	Avklaring Trøndelag - Tjenesteområde B: Fosen - ESCALA, PRIMA ARENA AS	mar. 24	5.311	7.676	-2.365	52	2.363
-Trøndelag	Avklaring Trøndelag - Tjenesteområde B: Fosen - ESCALA, PRIMA ARENA AS	apr. 24	5.558	7.466	-1.908	59	2.202
-Trøndelag	Avklaring Trøndelag - Tjenesteområde B: Fosen - ESCALA, PRIMA ARENA AS	mai. 24	7.508	8.553	-1.045	54	2.496
-Trøndelag	Avklaring Trøndelag - Tjenesteområde B: Fosen - ESCALA, PRIMA ARENA AS	jun. 24	8.184	8.876	-0.692	45	3.202
-Trøndelag	Avklaring Trøndelag - Tjenesteområde B: Fosen - ESCALA, PRIMA ARENA AS	jul. 24	5.692	9.826	-4.134	38	2.889
-Trøndelag	Avklaring Trøndelag - Tjenesteområde B: Fosen - ESCALA, PRIMA ARENA AS	aug. 24	5.691	7.407	-1.716	53	2.53
-Trøndelag	Avklaring Trøndelag - Tjenesteområde B: Fosen - ESCALA, PRIMA ARENA AS	sep. 24	7.12	8.217	-1.097	67	2.445
-Trøndelag	Avklaring Trøndelag - Tjenesteområde B: Fosen - ESCALA, PRIMA ARENA AS	okt. 24	6.934	8.972	-2.038	55	2.116
-Trøndelag	Avklaring Trøndelag - Tjenesteområde B: Fosen - ESCALA, PRIMA ARENA AS	nov. 24	6.626	8.822	-2.196	60	1.928
-Trøndelag	Avklaring Trøndelag - Tjenesteområde B: Fosen - ESCALA, PRIMA ARENA AS	des. 24	7.901	8.801	-0.9	59	2.312
-Trøndelag	Avklaring Trøndelag - Tjenesteområde B: Fosen - ESCALA, PRIMA ARENA AS	jan. 25	7.507	9.143	-1.636	58	2.461
-Trøndelag	Avklaring Trøndelag - Tjenesteområde B: Fosen - ESCALA, PRIMA ARENA AS	feb. 25	9.224	10.8	-1.576	51	2.631
-Trøndelag	Avklaring Trøndelag - Tjenesteområde B: Fosen - ESCALA, PRIMA ARENA AS	mar. 25	8.553	10.331	-1.778	50	2.578
-Trøndelag	Avklaring Trøndelag - Tjenesteområde B: Fosen - ESCALA, PRIMA ARENA AS	apr. 25	8.894	10.167	-1.273	50	2.227
-Trøndelag	Avklaring Trøndelag - Tjenesteområde B: Fosen - ESCALA, PRIMA ARENA AS	mai. 25	9.474	12.253	-2.779	55	2.014
-Trøndelag	Avklaring Trøndelag - Tjenesteområde B: Fosen - ESCALA, PRIMA ARENA AS	jun. 25	9.359	11.992	-2.633	53	2.74
-Trøndelag	Avklaring Trøndelag - Tjenesteområde C: Værnes - JOBLEARN AS, JOBLEARN AS AVD 813604 TRØNDELAG AKL	feb. 24	8.629	8.24	0.389	34	2.223
-Trøndelag	Avklaring Trøndelag - Tjenesteområde C: Værnes - JOBLEARN AS, JOBLEARN AS AVD 813604 TRØNDELAG AKL	mar. 24	8.42	8.769	-0.349	50	2.426
-Trøndelag	Avklaring Trøndelag - Tjenesteområde C: Værnes - JOBLEARN AS, JOBLEARN AS AVD 813604 TRØNDELAG AKL	apr. 24	5.957	6.47	-0.513	53	1.987
-Trøndelag	Avklaring Trøndelag - Tjenesteområde C: Værnes - JOBLEARN AS, JOBLEARN AS AVD 813604 TRØNDELAG AKL	mai. 24	6.341	7.634	-1.293	62	1.862
-Trøndelag	Avklaring Trøndelag - Tjenesteområde C: Værnes - JOBLEARN AS, JOBLEARN AS AVD 813604 TRØNDELAG AKL	jun. 24	5.371	7.992	-2.621	51	1.596
-Trøndelag	Avklaring Trøndelag - Tjenesteområde C: Værnes - JOBLEARN AS, JOBLEARN AS AVD 813604 TRØNDELAG AKL	jul. 24	4.56	7.851	-3.291	36	1.969
-Trøndelag	Avklaring Trøndelag - Tjenesteområde C: Værnes - JOBLEARN AS, JOBLEARN AS AVD 813604 TRØNDELAG AKL	aug. 24	4.279	7.663	-3.384	53	1.634
-Trøndelag	Avklaring Trøndelag - Tjenesteområde C: Værnes - JOBLEARN AS, JOBLEARN AS AVD 813604 TRØNDELAG AKL	sep. 24	5.573	9.321	-3.748	58	1.86
-Trøndelag	Avklaring Trøndelag - Tjenesteområde C: Værnes - JOBLEARN AS, JOBLEARN AS AVD 813604 TRØNDELAG AKL	okt. 24	8.497	10.68	-2.183	65	1.89
-Trøndelag	Avklaring Trøndelag - Tjenesteområde C: Værnes - JOBLEARN AS, JOBLEARN AS AVD 813604 TRØNDELAG AKL	nov. 24	9.071	10.408	-1.337	64	1.754
-Trøndelag	Avklaring Trøndelag - Tjenesteområde C: Værnes - JOBLEARN AS, JOBLEARN AS AVD 813604 TRØNDELAG AKL	des. 24	8.183	10.83	-2.647	57	1.778
-Trøndelag	Avklaring Trøndelag - Tjenesteområde C: Værnes - JOBLEARN AS, JOBLEARN AS AVD 813604 TRØNDELAG AKL	jan. 25	10.7	12.622	-1.922	66	2.179
-Trøndelag	Avklaring Trøndelag - Tjenesteområde C: Værnes - JOBLEARN AS, JOBLEARN AS AVD 813604 TRØNDELAG AKL	feb. 25	9.926	11.553	-1.627	64	2.068
-Trøndelag	Avklaring Trøndelag - Tjenesteområde C: Værnes - JOBLEARN AS, JOBLEARN AS AVD 813604 TRØNDELAG AKL	mar. 25	7.796	10.604	-2.808	68	2.062
-Trøndelag	Avklaring Trøndelag - Tjenesteområde C: Værnes - JOBLEARN AS, JOBLEARN AS AVD 813604 TRØNDELAG AKL	apr. 25	9.082	10.412	-1.33	67	2.065
-Trøndelag	Avklaring Trøndelag - Tjenesteområde C: Værnes - JOBLEARN AS, JOBLEARN AS AVD 813604 TRØNDELAG AKL	mai. 25	7.912	9.132	-1.22	73	1.895
-Trøndelag	Avklaring Trøndelag - Tjenesteområde C: Værnes - JOBLEARN AS, JOBLEARN AS AVD 813604 TRØNDELAG AKL	jun. 25	7.967	10.549	-2.582	73	1.725
-Trøndelag	Avklaring Trøndelag - Tjenesteområde D: Inntrøndelag - VEKSTTORGET MARKED AS, VEKSTTORGET MARKED AS AVDELING VERDAL	jan. 24	8.365	8.718	-0.353	35	3.218
-Trøndelag	Avklaring Trøndelag - Tjenesteområde D: Inntrøndelag - VEKSTTORGET MARKED AS, VEKSTTORGET MARKED AS AVDELING VERDAL	feb. 24	7.846	9.098	-1.252	67	2.082
-Trøndelag	Avklaring Trøndelag - Tjenesteområde D: Inntrøndelag - VEKSTTORGET MARKED AS, VEKSTTORGET MARKED AS AVDELING VERDAL	mar. 24	8.698	10.196	-1.498	72	2.329
-Trøndelag	Avklaring Trøndelag - Tjenesteområde D: Inntrøndelag - VEKSTTORGET MARKED AS, VEKSTTORGET MARKED AS AVDELING VERDAL	apr. 24	8.713	9.101	-0.388	79	2.331
-Trøndelag	Avklaring Trøndelag - Tjenesteområde D: Inntrøndelag - VEKSTTORGET MARKED AS, VEKSTTORGET MARKED AS AVDELING VERDAL	mai. 24	7.106	9.605	-2.499	78	2.037
-Trøndelag	Avklaring Trøndelag - Tjenesteområde D: Inntrøndelag - VEKSTTORGET MARKED AS, VEKSTTORGET MARKED AS AVDELING VERDAL	jun. 24	8.299	11.17	-2.871	69	2.222
-Trøndelag	Avklaring Trøndelag - Tjenesteområde D: Inntrøndelag - VEKSTTORGET MARKED AS, VEKSTTORGET MARKED AS AVDELING VERDAL	jul. 24	6.671	9.537	-2.866	54	2.529
-Trøndelag	Avklaring Trøndelag - Tjenesteområde D: Inntrøndelag - VEKSTTORGET MARKED AS, VEKSTTORGET MARKED AS AVDELING VERDAL	aug. 24	6.106	7.82	-1.714	66	2.12
-Trøndelag	Avklaring Trøndelag - Tjenesteområde D: Inntrøndelag - VEKSTTORGET MARKED AS, VEKSTTORGET MARKED AS AVDELING VERDAL	sep. 24	5.342	8.484	-3.142	71	1.673
-Trøndelag	Avklaring Trøndelag - Tjenesteområde D: Inntrøndelag - VEKSTTORGET MARKED AS, VEKSTTORGET MARKED AS AVDELING VERDAL	okt. 24	4.624	7.668	-3.044	66	1.704
-Trøndelag	Avklaring Trøndelag - Tjenesteområde D: Inntrøndelag - VEKSTTORGET MARKED AS, VEKSTTORGET MARKED AS AVDELING VERDAL	nov. 24	7.159	9.029	-1.87	69	1.699
-Trøndelag	Avklaring Trøndelag - Tjenesteområde D: Inntrøndelag - VEKSTTORGET MARKED AS, VEKSTTORGET MARKED AS AVDELING VERDAL	des. 24	8.377	9.83	-1.453	58	2.115
-Trøndelag	Avklaring Trøndelag - Tjenesteområde D: Inntrøndelag - VEKSTTORGET MARKED AS, VEKSTTORGET MARKED AS AVDELING VERDAL	jan. 25	8.888	10.148	-1.26	64	1.907
-Trøndelag	Avklaring Trøndelag - Tjenesteområde D: Inntrøndelag - VEKSTTORGET MARKED AS, VEKSTTORGET MARKED AS AVDELING VERDAL	feb. 25	9.723	12.376	-2.653	68	2.027
-Trøndelag	Avklaring Trøndelag - Tjenesteområde D: Inntrøndelag - VEKSTTORGET MARKED AS, VEKSTTORGET MARKED AS AVDELING VERDAL	mar. 25	7.636	10.322	-2.686	68	1.989
-Trøndelag	Avklaring Trøndelag - Tjenesteområde D: Inntrøndelag - VEKSTTORGET MARKED AS, VEKSTTORGET MARKED AS AVDELING VERDAL	apr. 25	6.191	9.691	-3.5	70	1.911
-Trøndelag	Avklaring Trøndelag - Tjenesteområde D: Inntrøndelag - VEKSTTORGET MARKED AS, VEKSTTORGET MARKED AS AVDELING VERDAL	mai. 25	7.374	9.851	-2.477	70	1.779
-Trøndelag	Avklaring Trøndelag - Tjenesteområde D: Inntrøndelag - VEKSTTORGET MARKED AS, VEKSTTORGET MARKED AS AVDELING VERDAL	jun. 25	6.947	8.869	-1.922	71	1.621
-Trøndelag	Avklaring Trøndelag - Tjenesteområde E: Orkland og kysten - ROSENVIK KOMPETANSE AS, ROSENVIK KOMPETANSE AS AVD ORKLAND	feb. 24	5.525	8.183	-2.658	29	2.454
-Trøndelag	Avklaring Trøndelag - Tjenesteområde E: Orkland og kysten - ROSENVIK KOMPETANSE AS, ROSENVIK KOMPETANSE AS AVD ORKLAND	mar. 24	5.868	9.193	-3.325	30	2.104
-Trøndelag	Avklaring Trøndelag - Tjenesteområde E: Orkland og kysten - ROSENVIK KOMPETANSE AS, ROSENVIK KOMPETANSE AS AVD ORKLAND	apr. 24	4.086	7.466	-3.38	38	2.327
-Trøndelag	Avklaring Trøndelag - Tjenesteområde E: Orkland og kysten - ROSENVIK KOMPETANSE AS, ROSENVIK KOMPETANSE AS AVD ORKLAND	mai. 24	5.589	7.885	-2.296	35	1.856
-Trøndelag	Avklaring Trøndelag - Tjenesteområde E: Orkland og kysten - ROSENVIK KOMPETANSE AS, ROSENVIK KOMPETANSE AS AVD ORKLAND	jun. 24	5.719	6.392	-0.673	52	2.11
-Trøndelag	Avklaring Trøndelag - Tjenesteområde E: Orkland og kysten - ROSENVIK KOMPETANSE AS, ROSENVIK KOMPETANSE AS AVD ORKLAND	jul. 24	5.678	7.108	-1.43	37	2.606
-Trøndelag	Avklaring Trøndelag - Tjenesteområde E: Orkland og kysten - ROSENVIK KOMPETANSE AS, ROSENVIK KOMPETANSE AS AVD ORKLAND	aug. 24	6.03	6.781	-0.751	43	2.427
-Trøndelag	Avklaring Trøndelag - Tjenesteområde E: Orkland og kysten - ROSENVIK KOMPETANSE AS, ROSENVIK KOMPETANSE AS AVD ORKLAND	sep. 24	5.833	7.255	-1.422	57	1.859
-Trøndelag	Avklaring Trøndelag - Tjenesteområde E: Orkland og kysten - ROSENVIK KOMPETANSE AS, ROSENVIK KOMPETANSE AS AVD ORKLAND	okt. 24	6.85	8.264	-1.414	56	2.093
-Trøndelag	Avklaring Trøndelag - Tjenesteområde E: Orkland og kysten - ROSENVIK KOMPETANSE AS, ROSENVIK KOMPETANSE AS AVD ORKLAND	nov. 24	7.595	8.802	-1.207	70	2.174
-Trøndelag	Avklaring Trøndelag - Tjenesteområde E: Orkland og kysten - ROSENVIK KOMPETANSE AS, ROSENVIK KOMPETANSE AS AVD ORKLAND	des. 24	7.265	9.086	-1.821	67	1.814
-Trøndelag	Avklaring Trøndelag - Tjenesteområde E: Orkland og kysten - ROSENVIK KOMPETANSE AS, ROSENVIK KOMPETANSE AS AVD ORKLAND	jan. 25	6.972	7.938	-0.966	60	1.561
-Trøndelag	Avklaring Trøndelag - Tjenesteområde E: Orkland og kysten - ROSENVIK KOMPETANSE AS, ROSENVIK KOMPETANSE AS AVD ORKLAND	feb. 25	6.715	7.127	-0.412	65	1.514
-Trøndelag	Avklaring Trøndelag - Tjenesteområde E: Orkland og kysten - ROSENVIK KOMPETANSE AS, ROSENVIK KOMPETANSE AS AVD ORKLAND	mar. 25	6.783	8.884	-2.101	59	1.968
-Trøndelag	Avklaring Trøndelag - Tjenesteområde E: Orkland og kysten - ROSENVIK KOMPETANSE AS, ROSENVIK KOMPETANSE AS AVD ORKLAND	apr. 25	6.721	7.991	-1.27	57	2.284
-Trøndelag	Avklaring Trøndelag - Tjenesteområde E: Orkland og kysten - ROSENVIK KOMPETANSE AS, ROSENVIK KOMPETANSE AS AVD ORKLAND	mai. 25	6.088	8.392	-2.304	70	2.26
-Trøndelag	Avklaring Trøndelag - Tjenesteområde E: Orkland og kysten - ROSENVIK KOMPETANSE AS, ROSENVIK KOMPETANSE AS AVD ORKLAND	jun. 25	5.507	8.999	-3.492	65	1.93
-Trøndelag	Avklaring Trøndelag - Tjenesteområde F: Trøndelag sør - JOBLEARN AS, JOBLEARN AS AVD 813602 TRØNDELAG IOF	feb. 24	4.596	6.843	-2.247	22	2.391
-Trøndelag	Avklaring Trøndelag - Tjenesteområde F: Trøndelag sør - JOBLEARN AS, JOBLEARN AS AVD 813602 TRØNDELAG IOF	mar. 24	5.885	8.941	-3.056	26	2.706
-Trøndelag	Avklaring Trøndelag - Tjenesteområde F: Trøndelag sør - JOBLEARN AS, JOBLEARN AS AVD 813602 TRØNDELAG IOF	apr. 24	5.624	8.416	-2.792	28	1.785
-Trøndelag	Avklaring Trøndelag - Tjenesteområde F: Trøndelag sør - JOBLEARN AS, JOBLEARN AS AVD 813602 TRØNDELAG IOF	mai. 24	6.485	8.181	-1.696	32	3.314
-Trøndelag	Avklaring Trøndelag - Tjenesteområde F: Trøndelag sør - JOBLEARN AS, JOBLEARN AS AVD 813602 TRØNDELAG IOF	jun. 24	7.536	9.474	-1.938	25	4.999
-Trøndelag	Avklaring Trøndelag - Tjenesteområde F: Trøndelag sør - JOBLEARN AS, JOBLEARN AS AVD 813602 TRØNDELAG IOF	jul. 24	8.112	8.322	-0.21	22	5.405
-Trøndelag	Avklaring Trøndelag - Tjenesteområde F: Trøndelag sør - JOBLEARN AS, JOBLEARN AS AVD 813602 TRØNDELAG IOF	aug. 24	8.963	8.326	0.637	27	4.296
-Trøndelag	Avklaring Trøndelag - Tjenesteområde F: Trøndelag sør - JOBLEARN AS, JOBLEARN AS AVD 813602 TRØNDELAG IOF	sep. 24	7.237	7.325	-0.088	38	2.873
-Trøndelag	Avklaring Trøndelag - Tjenesteområde F: Trøndelag sør - JOBLEARN AS, JOBLEARN AS AVD 813602 TRØNDELAG IOF	okt. 24	6.411	8.558	-2.147	46	2.077
-Trøndelag	Avklaring Trøndelag - Tjenesteområde F: Trøndelag sør - JOBLEARN AS, JOBLEARN AS AVD 813602 TRØNDELAG IOF	nov. 24	5.777	8.314	-2.537	49	2.669
-Trøndelag	Avklaring Trøndelag - Tjenesteområde F: Trøndelag sør - JOBLEARN AS, JOBLEARN AS AVD 813602 TRØNDELAG IOF	des. 24	6.721	9.367	-2.646	51	2.359
-Trøndelag	Avklaring Trøndelag - Tjenesteområde F: Trøndelag sør - JOBLEARN AS, JOBLEARN AS AVD 813602 TRØNDELAG IOF	jan. 25	7.944	9.008	-1.064	52	2.659
-Trøndelag	Avklaring Trøndelag - Tjenesteområde F: Trøndelag sør - JOBLEARN AS, JOBLEARN AS AVD 813602 TRØNDELAG IOF	feb. 25	7.595	10.357	-2.762	54	2.024
-Trøndelag	Avklaring Trøndelag - Tjenesteområde F: Trøndelag sør - JOBLEARN AS, JOBLEARN AS AVD 813602 TRØNDELAG IOF	mar. 25	8.88	10.29	-1.41	50	2.677
-Trøndelag	Avklaring Trøndelag - Tjenesteområde F: Trøndelag sør - JOBLEARN AS, JOBLEARN AS AVD 813602 TRØNDELAG IOF	apr. 25	8.549	10.512	-1.963	48	1.757
-Trøndelag	Avklaring Trøndelag - Tjenesteområde F: Trøndelag sør - JOBLEARN AS, JOBLEARN AS AVD 813602 TRØNDELAG IOF	mai. 25	7.112	10.541	-3.429	46	2.275
-Trøndelag	Avklaring Trøndelag - Tjenesteområde F: Trøndelag sør - JOBLEARN AS, JOBLEARN AS AVD 813602 TRØNDELAG IOF	jun. 25	8.861	10.899	-2.038	46	2.093
-Trøndelag	Avklaring Trøndelag - Tjenesteområde G: Namdalen - VEKSTTORGET MARKED AS AVDELING VERDAL	feb. 24	6.402	9.184	-2.782	32	2.629
-Trøndelag	Avklaring Trøndelag - Tjenesteområde G: Namdalen - VEKSTTORGET MARKED AS AVDELING VERDAL	mar. 24	8.134	8.485	-0.351	33	2.583
-Trøndelag	Avklaring Trøndelag - Tjenesteområde G: Namdalen - VEKSTTORGET MARKED AS AVDELING VERDAL	apr. 24	8.781	10.919	-2.138	33	2.995
-Trøndelag	Avklaring Trøndelag - Tjenesteområde G: Namdalen - VEKSTTORGET MARKED AS AVDELING VERDAL	mai. 24	8.718	9.587	-0.869	33	2.298
-Trøndelag	Avklaring Trøndelag - Tjenesteområde G: Namdalen - VEKSTTORGET MARKED AS AVDELING VERDAL	jun. 24	8.352	10.308	-1.956	36	2.177
-Trøndelag	Avklaring Trøndelag - Tjenesteområde G: Namdalen - VEKSTTORGET MARKED AS AVDELING VERDAL	jul. 24	8.927	9.309	-0.382	29	2.417
-Trøndelag	Avklaring Trøndelag - Tjenesteområde G: Namdalen - VEKSTTORGET MARKED AS AVDELING VERDAL	aug. 24	8.736	8.736	0	39	2.404
-Trøndelag	Avklaring Trøndelag - Tjenesteområde G: Namdalen - VEKSTTORGET MARKED AS AVDELING VERDAL	sep. 24	7.445	8.59	-1.145	41	1.811
-Trøndelag	Avklaring Trøndelag - Tjenesteområde G: Namdalen - VEKSTTORGET MARKED AS AVDELING VERDAL	okt. 24	7.455	8.174	-0.719	37	3.198
-Trøndelag	Avklaring Trøndelag - Tjenesteområde G: Namdalen - VEKSTTORGET MARKED AS AVDELING VERDAL	nov. 24	8.929	10.207	-1.278	45	2.735
-Trøndelag	Avklaring Trøndelag - Tjenesteområde G: Namdalen - VEKSTTORGET MARKED AS AVDELING VERDAL	des. 24	8.108	10.681	-2.573	41	2.64
-Trøndelag	Avklaring Trøndelag - Tjenesteområde G: Namdalen - VEKSTTORGET MARKED AS AVDELING VERDAL	jan. 25	5.721	8.72	-2.999	43	2.401
-Trøndelag	Avklaring Trøndelag - Tjenesteområde G: Namdalen - VEKSTTORGET MARKED AS AVDELING VERDAL	feb. 25	4.767	7.436	-2.669	39	2.085
-Trøndelag	Avklaring Trøndelag - Tjenesteområde G: Namdalen - VEKSTTORGET MARKED AS AVDELING VERDAL	mar. 25	4.982	8.193	-3.211	38	1.797
-Trøndelag	Avklaring Trøndelag - Tjenesteområde G: Namdalen - VEKSTTORGET MARKED AS AVDELING VERDAL	apr. 25	5.933	10.291	-4.358	38	2.271
-Trøndelag	Avklaring Trøndelag - Tjenesteområde G: Namdalen - VEKSTTORGET MARKED AS AVDELING VERDAL	mai. 25	7.723	10.3	-2.577	36	3.017
-Trøndelag	Avklaring Trøndelag - Tjenesteområde G: Namdalen - VEKSTTORGET MARKED AS AVDELING VERDAL	jun. 25	7.176	10.018	-2.842	37	2.758
-Trøndelag	Avklaring Trøndelag - Tjenesteområde G: Namdalen (Indre Namdal, Midtre Namdal og Nærøysund) - VEKSTTORGET MARKED AS	feb. 24	6.402	9.184	-2.782	32	2.629
-Trøndelag	Avklaring Trøndelag - Tjenesteområde G: Namdalen (Indre Namdal, Midtre Namdal og Nærøysund) - VEKSTTORGET MARKED AS	mar. 24	8.134	8.485	-0.351	33	2.583
-Trøndelag	Avklaring Trøndelag - Tjenesteområde G: Namdalen (Indre Namdal, Midtre Namdal og Nærøysund) - VEKSTTORGET MARKED AS	apr. 24	8.781	10.919	-2.138	33	2.995
-Trøndelag	Avklaring Trøndelag - Tjenesteområde G: Namdalen (Indre Namdal, Midtre Namdal og Nærøysund) - VEKSTTORGET MARKED AS	mai. 24	8.718	9.587	-0.869	33	2.298
-Trøndelag	Avklaring Trøndelag - Tjenesteområde G: Namdalen (Indre Namdal, Midtre Namdal og Nærøysund) - VEKSTTORGET MARKED AS	jun. 24	8.352	10.308	-1.956	36	2.177
-Trøndelag	Avklaring Trøndelag - Tjenesteområde G: Namdalen (Indre Namdal, Midtre Namdal og Nærøysund) - VEKSTTORGET MARKED AS	jul. 24	8.927	9.309	-0.382	29	2.417
-Trøndelag	Avklaring Trøndelag - Tjenesteområde G: Namdalen (Indre Namdal, Midtre Namdal og Nærøysund) - VEKSTTORGET MARKED AS	aug. 24	8.736	8.736	0	39	2.404
-Trøndelag	Avklaring Trøndelag - Tjenesteområde G: Namdalen (Indre Namdal, Midtre Namdal og Nærøysund) - VEKSTTORGET MARKED AS	sep. 24	7.445	8.59	-1.145	41	1.811
-Trøndelag	Avklaring Trøndelag - Tjenesteområde G: Namdalen (Indre Namdal, Midtre Namdal og Nærøysund) - VEKSTTORGET MARKED AS	okt. 24	7.455	8.174	-0.719	37	3.198
-Trøndelag	Avklaring Trøndelag - Tjenesteområde G: Namdalen (Indre Namdal, Midtre Namdal og Nærøysund) - VEKSTTORGET MARKED AS	nov. 24	8.929	10.207	-1.278	45	2.735
-Trøndelag	Avklaring Trøndelag - Tjenesteområde G: Namdalen (Indre Namdal, Midtre Namdal og Nærøysund) - VEKSTTORGET MARKED AS	des. 24	8.108	10.681	-2.573	41	2.64
-Trøndelag	Avklaring Trøndelag - Tjenesteområde G: Namdalen (Indre Namdal, Midtre Namdal og Nærøysund) - VEKSTTORGET MARKED AS	jan. 25	5.721	8.72	-2.999	43	2.401
-Trøndelag	Avklaring Trøndelag - Tjenesteområde G: Namdalen (Indre Namdal, Midtre Namdal og Nærøysund) - VEKSTTORGET MARKED AS	feb. 25	4.767	7.436	-2.669	39	2.085
-Trøndelag	Avklaring Trøndelag - Tjenesteområde G: Namdalen (Indre Namdal, Midtre Namdal og Nærøysund) - VEKSTTORGET MARKED AS	mar. 25	4.982	8.193	-3.211	38	1.797
-Trøndelag	Avklaring Trøndelag - Tjenesteområde G: Namdalen (Indre Namdal, Midtre Namdal og Nærøysund) - VEKSTTORGET MARKED AS	apr. 25	5.933	10.291	-4.358	38	2.271
-Trøndelag	Avklaring Trøndelag - Tjenesteområde G: Namdalen (Indre Namdal, Midtre Namdal og Nærøysund) - VEKSTTORGET MARKED AS	mai. 25	7.723	10.3	-2.577	36	3.017
-Trøndelag	Avklaring Trøndelag - Tjenesteområde G: Namdalen (Indre Namdal, Midtre Namdal og Nærøysund) - VEKSTTORGET MARKED AS	jun. 25	7.176	10.018	-2.842	37	2.758
-Ukjent	8503-Avklaring Rogaland tjenesteområde 2 - ARBEIDSLIVSRESSURS AS AVD ROGALAND - KOPERVIK	jul. 23	3.877	6.581	-2.704	38	2.8
-Ukjent	8503-Avklaring Rogaland tjenesteområde 2 - ARBEIDSLIVSRESSURS AS AVD ROGALAND - KOPERVIK	aug. 23	4.079	6.15	-2.071	35	2.156
-Ukjent	8503-Avklaring Rogaland tjenesteområde 2 - ARBEIDSLIVSRESSURS AS AVD ROGALAND - KOPERVIK	sep. 23	4.155	6.094	-1.939	47	1.706
-Ukjent	8503-Avklaring Rogaland tjenesteområde 2 - ARBEIDSLIVSRESSURS AS AVD ROGALAND - KOPERVIK	okt. 23	3.345	6.098	-2.753	65	1.243
-Ukjent	8503-Avklaring Rogaland tjenesteområde 2 - ARBEIDSLIVSRESSURS AS AVD ROGALAND - KOPERVIK	nov. 23	3.948	6.344	-2.396	48	1.452
-Vest-Viken	Avklaring Bufar Kompetanse- E- Kongsberg, Øvre Eiker G- Modum - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	okt. 24	4.936	6.597	-1.661	33	1.868
-Vest-Viken	Avklaring Bufar Kompetanse- E- Kongsberg, Øvre Eiker G- Modum - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	nov. 24	7.938	10.575	-2.637	75	1.574
-Vest-Viken	Avklaring Bufar Kompetanse- E- Kongsberg, Øvre Eiker G- Modum - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	des. 24	8.152	11.334	-3.182	58	1.967
-Vest-Viken	Avklaring Bufar Kompetanse- E- Kongsberg, Øvre Eiker G- Modum - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	jan. 25	7.664	9.669	-2.005	71	1.814
-Vest-Viken	Avklaring Bufar Kompetanse- E- Kongsberg, Øvre Eiker G- Modum - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	feb. 25	9.059	10.833	-1.774	83	1.735
-Vest-Viken	Avklaring Bufar Kompetanse- E- Kongsberg, Øvre Eiker G- Modum - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	mar. 25	10.582	11.249	-0.667	75	1.859
-Vest-Viken	Avklaring Bufar Kompetanse- E- Kongsberg, Øvre Eiker G- Modum - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	apr. 25	9.551	11.645	-2.094	71	1.863
-Vest-Viken	Avklaring Bufar Kompetanse- E- Kongsberg, Øvre Eiker G- Modum - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	mai. 25	8.936	10.944	-2.008	78	1.501
-Vest-Viken	Avklaring Bufar Kompetanse- E- Kongsberg, Øvre Eiker G- Modum - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	jun. 25	7.612	9.477	-1.865	74	1.648
-Vest-Viken	Avklaring Bærum - IFRONT KARRIERE AS, IFRONT KARRIERE BÆRUM, IFRONT KARRIERE HØNEFOSS AVKLARING, Ukjent	aug. 24	6.096	8.353	-2.257	44	1.961
-Vest-Viken	Avklaring Bærum - IFRONT KARRIERE AS, IFRONT KARRIERE BÆRUM, IFRONT KARRIERE HØNEFOSS AVKLARING, Ukjent	sep. 24	6.474	7.842	-1.368	60	1.323
-Vest-Viken	Avklaring Bærum - IFRONT KARRIERE AS, IFRONT KARRIERE BÆRUM, IFRONT KARRIERE HØNEFOSS AVKLARING, Ukjent	okt. 24	6.187	6.897	-0.71	101	1.176
-Vest-Viken	Avklaring Bærum - IFRONT KARRIERE AS, IFRONT KARRIERE BÆRUM, IFRONT KARRIERE HØNEFOSS AVKLARING, Ukjent	nov. 24	7.985	7.925	0.06	130	1.395
-Vest-Viken	Avklaring Bærum - IFRONT KARRIERE AS, IFRONT KARRIERE BÆRUM, IFRONT KARRIERE HØNEFOSS AVKLARING, Ukjent	des. 24	8.895	8.468	0.427	117	1.584
-Vest-Viken	Avklaring Bærum - IFRONT KARRIERE AS, IFRONT KARRIERE BÆRUM, IFRONT KARRIERE HØNEFOSS AVKLARING, Ukjent	jan. 25	7.834	8.221	-0.387	128	1.691
-Vest-Viken	Avklaring Bærum - IFRONT KARRIERE AS, IFRONT KARRIERE BÆRUM, IFRONT KARRIERE HØNEFOSS AVKLARING, Ukjent	feb. 25	6.494	7.451	-0.957	135	1.623
-Vest-Viken	Avklaring Bærum - IFRONT KARRIERE AS, IFRONT KARRIERE BÆRUM, IFRONT KARRIERE HØNEFOSS AVKLARING, Ukjent	mar. 25	7.036	8.171	-1.135	147	1.377
-Vest-Viken	Avklaring Bærum - IFRONT KARRIERE AS, IFRONT KARRIERE BÆRUM, IFRONT KARRIERE HØNEFOSS AVKLARING, Ukjent	apr. 25	6.166	8.064	-1.898	145	1.177
-Vest-Viken	Avklaring Bærum - IFRONT KARRIERE AS, IFRONT KARRIERE BÆRUM, IFRONT KARRIERE HØNEFOSS AVKLARING, Ukjent	mai. 25	6.843	7.79	-0.947	141	1.163
-Vest-Viken	Avklaring Bærum - IFRONT KARRIERE AS, IFRONT KARRIERE BÆRUM, IFRONT KARRIERE HØNEFOSS AVKLARING, Ukjent	jun. 25	5.708	7.051	-1.343	149	1.166
-Vest-Viken	Avklaring Vinn Hallingdal - VINN HALLINGDAL AS	nov. 24	4.859	9.102	-4.243	24	2.779
-Vest-Viken	Avklaring Vinn Hallingdal - VINN HALLINGDAL AS	des. 24	5.521	7.391	-1.87	24	3.743
-Vest-Viken	Avklaring Vinn Hallingdal - VINN HALLINGDAL AS	jan. 25	4.806	8.476	-3.67	21	4.32
-Vest-Viken	Avklaring Vinn Hallingdal - VINN HALLINGDAL AS	mar. 25	9.288	10.463	-1.175	20	3.132
-Vest-Viken	Avklaring Vinn Hallingdal - VINN HALLINGDAL AS	mai. 25	6.855	9.825	-2.97	21	2.743
-Vest-Viken	Avklaring Vinn Hallingdal - VINN HALLINGDAL AS	jun. 25	8.156	8.695	-0.539	21	2.706
-Vest-Viken	Avklaring- A- Drammen/Lier og B- Asker - FRETEX PLUSS AS, FRETEX PLUSS AS AVD DRAMMEN, FRETEX PLUSS AS AVD SANDNES	jul. 24	6.672	10.034	-3.362	42	2.855
-Vest-Viken	Avklaring- A- Drammen/Lier og B- Asker - FRETEX PLUSS AS, FRETEX PLUSS AS AVD DRAMMEN, FRETEX PLUSS AS AVD SANDNES	aug. 24	6.216	8.531	-2.315	100	1.445
-Vest-Viken	Avklaring- A- Drammen/Lier og B- Asker - FRETEX PLUSS AS, FRETEX PLUSS AS AVD DRAMMEN, FRETEX PLUSS AS AVD SANDNES	sep. 24	6.265	8.784	-2.519	114	1.504
-Vest-Viken	Avklaring- A- Drammen/Lier og B- Asker - FRETEX PLUSS AS, FRETEX PLUSS AS AVD DRAMMEN, FRETEX PLUSS AS AVD SANDNES	okt. 24	6.279	8.283	-2.004	216	1.062
-Vest-Viken	Avklaring- A- Drammen/Lier og B- Asker - FRETEX PLUSS AS, FRETEX PLUSS AS AVD DRAMMEN, FRETEX PLUSS AS AVD SANDNES	nov. 24	6.946	9.023	-2.077	288	0.947
-Vest-Viken	Avklaring- A- Drammen/Lier og B- Asker - FRETEX PLUSS AS, FRETEX PLUSS AS AVD DRAMMEN, FRETEX PLUSS AS AVD SANDNES	des. 24	6.267	8.836	-2.569	288	0.908
-Vest-Viken	Avklaring- A- Drammen/Lier og B- Asker - FRETEX PLUSS AS, FRETEX PLUSS AS AVD DRAMMEN, FRETEX PLUSS AS AVD SANDNES	jan. 25	6.355	8.767	-2.412	311	0.84
-Vest-Viken	Avklaring- A- Drammen/Lier og B- Asker - FRETEX PLUSS AS, FRETEX PLUSS AS AVD DRAMMEN, FRETEX PLUSS AS AVD SANDNES	feb. 25	6.849	8.918	-2.069	367	0.789
-Vest-Viken	Avklaring- A- Drammen/Lier og B- Asker - FRETEX PLUSS AS, FRETEX PLUSS AS AVD DRAMMEN, FRETEX PLUSS AS AVD SANDNES	mar. 25	6.937	8.192	-1.255	362	0.837
-Vest-Viken	Avklaring- A- Drammen/Lier og B- Asker - FRETEX PLUSS AS, FRETEX PLUSS AS AVD DRAMMEN, FRETEX PLUSS AS AVD SANDNES	apr. 25	6.267	8.087	-1.82	334	0.799
-Vest-Viken	Avklaring- A- Drammen/Lier og B- Asker - FRETEX PLUSS AS, FRETEX PLUSS AS AVD DRAMMEN, FRETEX PLUSS AS AVD SANDNES	mai. 25	6.498	7.871	-1.373	385	0.731
-Vest-Viken	Avklaring- A- Drammen/Lier og B- Asker - FRETEX PLUSS AS, FRETEX PLUSS AS AVD DRAMMEN, FRETEX PLUSS AS AVD SANDNES	jun. 25	7.115	8.384	-1.269	382	0.802
-Vest-Viken	Individuell Avklaring NAV Vest Viken - FRETEX PLUSS AS AVD SANDNES	jul. 23	4.332	5.264	-0.932	94	1.562
-Vest-Viken	Individuell Avklaring NAV Vest Viken - FRETEX PLUSS AS AVD SANDNES	aug. 23	4.609	6.074	-1.465	152	1.12
-Vest-Viken	Individuell Avklaring NAV Vest Viken - FRETEX PLUSS AS AVD SANDNES	sep. 23	4.099	6.23	-2.131	169	1.036
-Vest-Viken	Individuell Avklaring NAV Vest Viken - FRETEX PLUSS AS AVD SANDNES	okt. 23	4.323	6.13	-1.807	173	0.91
-Vest-Viken	Individuell Avklaring NAV Vest Viken - FRETEX PLUSS AS AVD SANDNES	nov. 23	5.099	6.909	-1.81	158	1.115
-Vest-Viken	Individuell Avklaring NAV Vest Viken - FRETEX PLUSS AS AVD SANDNES	des. 23	4.629	5.745	-1.116	134	1.182
-Vest-Viken	Individuell Avklaring NAV Vest Viken - FRETEX PLUSS AS AVD SANDNES	jan. 24	5.404	6.241	-0.837	157	1.097
-Vest-Viken	Individuell Avklaring NAV Vest Viken - FRETEX PLUSS AS AVD SANDNES	feb. 24	5.06	5.776	-0.716	168	0.878
-Vest-Viken	Individuell Avklaring NAV Vest Viken - FRETEX PLUSS AS AVD SANDNES	mar. 24	4.484	5.54	-1.056	165	0.952
-Vest-Viken	Individuell Avklaring NAV Vest Viken - FRETEX PLUSS AS AVD SANDNES	apr. 24	4.359	5.342	-0.983	180	0.881
-Vest-Viken	Individuell Avklaring NAV Vest Viken - FRETEX PLUSS AS AVD SANDNES	mai. 24	4.416	5.274	-0.858	182	0.873
-Vest-Viken	Individuell Avklaring NAV Vest Viken - FRETEX PLUSS AS AVD SANDNES	jun. 24	5.627	6.369	-0.742	209	0.987
-Vest-Viken	Individuell Avklaring NAV Vest Viken - FRETEX PLUSS AS AVD SANDNES	jul. 24	5.072	6.056	-0.984	127	1.318
-Vest-Viken	Individuell Avklaring NAV Vest Viken - FRETEX PLUSS AS AVD SANDNES	aug. 24	5.207	6.155	-0.948	165	1.159
-Vest-Viken	Individuell Avklaring NAV Vest Viken - FRETEX PLUSS AS AVD SANDNES	sep. 24	6.294	7.771	-1.477	137	1.277
-Vest-Viken	Individuell Avklaring NAV Vest Viken - FRETEX PLUSS AS AVD SANDNES	okt. 24	9.536	11.028	-1.492	47	2.913
-Vest-Viken	Individuell Avklaring NAV Vest Viken - JOBLEARN AS AVD 813101 OSLO	jul. 23	5.333	7.317	-1.984	167	1.207
-Vest-Viken	Individuell Avklaring NAV Vest Viken - JOBLEARN AS AVD 813101 OSLO	aug. 23	6.591	7.898	-1.307	280	1.063
-Vest-Viken	Individuell Avklaring NAV Vest Viken - JOBLEARN AS AVD 813101 OSLO	sep. 23	6.524	7.342	-0.818	274	0.983
-Vest-Viken	Individuell Avklaring NAV Vest Viken - JOBLEARN AS AVD 813101 OSLO	okt. 23	6.518	7.705	-1.187	274	0.915
-Vest-Viken	Individuell Avklaring NAV Vest Viken - JOBLEARN AS AVD 813101 OSLO	nov. 23	6.563	7.534	-0.971	271	0.943
-Vest-Viken	Individuell Avklaring NAV Vest Viken - JOBLEARN AS AVD 813101 OSLO	des. 23	6.739	8.256	-1.517	259	1.049
-Vest-Viken	Individuell Avklaring NAV Vest Viken - JOBLEARN AS AVD 813101 OSLO	jan. 24	6.326	7.969	-1.643	244	0.985
-Vest-Viken	Individuell Avklaring NAV Vest Viken - JOBLEARN AS AVD 813101 OSLO	feb. 24	6.414	7.405	-0.991	276	0.983
-Vest-Viken	Individuell Avklaring NAV Vest Viken - JOBLEARN AS AVD 813101 OSLO	mar. 24	7.006	7.813	-0.807	267	1.021
-Vest-Viken	Individuell Avklaring NAV Vest Viken - JOBLEARN AS AVD 813101 OSLO	apr. 24	6.524	7.244	-0.72	276	0.878
-Vest-Viken	Individuell Avklaring NAV Vest Viken - JOBLEARN AS AVD 813101 OSLO	mai. 24	6.453	7.695	-1.242	261	0.942
-Vest-Viken	Individuell Avklaring NAV Vest Viken - JOBLEARN AS AVD 813101 OSLO	jun. 24	5.691	7.766	-2.075	221	0.978
-Vest-Viken	Individuell Avklaring NAV Vest Viken - JOBLEARN AS AVD 813101 OSLO	jul. 24	5.923	7.829	-1.906	109	1.471
-Vest-Viken	Individuell Avklaring NAV Vest Viken - JOBLEARN AS AVD 813101 OSLO	aug. 24	5.577	8.161	-2.584	91	1.586
-Vest-Viken	Individuell Avklaring NAV Vest Viken - JOBLEARN AS AVD 813101 OSLO	sep. 24	5.122	7.171	-2.049	98	1.506
-Vest-Viken	Individuell Avklaring NAV Vest Viken - JOBLEARN AS AVD 813101 OSLO	okt. 24	7.837	8.782	-0.945	79	1.912
-Vest-Viken	Individuell Avklaring NAV Vest Viken - JOBLEARN AS AVD 813101 OSLO	nov. 24	7.887	10.022	-2.135	49	2.199
-Vest-Viken	Individuell Avklaring NAV Vest-Viken - IDEA KOMPETANSE AS AVD HOVEDKONTOR	jul. 23	8.167	8.522	-0.355	26	2.501
-Vest-Viken	Individuell Avklaring NAV Vest-Viken - IDEA KOMPETANSE AS AVD HOVEDKONTOR	aug. 23	8.374	9.524	-1.15	42	2.298
-Vest-Viken	Individuell Avklaring NAV Vest-Viken - IDEA KOMPETANSE AS AVD HOVEDKONTOR	sep. 23	8.835	9.633	-0.798	43	2.25
-Vest-Viken	Individuell Avklaring NAV Vest-Viken - IDEA KOMPETANSE AS AVD HOVEDKONTOR	okt. 23	9.049	9.94	-0.891	50	2.416
-Vest-Viken	Individuell Avklaring NAV Vest-Viken - IDEA KOMPETANSE AS AVD HOVEDKONTOR	nov. 23	7.542	9.639	-2.097	54	2.528
-Vest-Viken	Individuell Avklaring NAV Vest-Viken - IDEA KOMPETANSE AS AVD HOVEDKONTOR	des. 23	6.683	9.367	-2.684	42	3.505
-Vest-Viken	Individuell Avklaring NAV Vest-Viken - IDEA KOMPETANSE AS AVD HOVEDKONTOR	jan. 24	7.477	8.229	-0.752	49	3.339
-Vest-Viken	Individuell Avklaring NAV Vest-Viken - IDEA KOMPETANSE AS AVD HOVEDKONTOR	feb. 24	8.979	9.044	-0.065	52	2.904
-Vest-Viken	Individuell Avklaring NAV Vest-Viken - IDEA KOMPETANSE AS AVD HOVEDKONTOR	mar. 24	7.468	8.634	-1.166	43	2.344
-Vest-Viken	Individuell Avklaring NAV Vest-Viken - IDEA KOMPETANSE AS AVD HOVEDKONTOR	apr. 24	7.659	9.215	-1.556	50	2.656
-Vest-Viken	Individuell Avklaring NAV Vest-Viken - IDEA KOMPETANSE AS AVD HOVEDKONTOR	mai. 24	9.553	9.369	0.184	44	2.736
-Vest-Viken	Individuell Avklaring NAV Vest-Viken - IDEA KOMPETANSE AS AVD HOVEDKONTOR	jun. 24	8.711	9.312	-0.601	40	2.934
-Vest-Viken	Individuell Avklaring NAV Vest-Viken - IDEA KOMPETANSE AS AVD HOVEDKONTOR	jul. 24	9.83	8.394	1.436	27	3.373
-Vest-Viken	Individuell Avklaring NAV Vest-Viken - IDEA KOMPETANSE AS AVD HOVEDKONTOR	aug. 24	10.133	8.54	1.593	35	2.99
-Vest-Viken	Individuell Avklaring NAV Vest-Viken - IDEA KOMPETANSE AS AVD HOVEDKONTOR	sep. 24	10.138	8.005	2.133	37	3.848
-Vestfold og Telemark	Avklaring - Tjenesteområde Telemark nord - IDEA KOMPETANSE JOBB OG UTVIKLING AS, IDEA KOMPETANSE JOBB OG UTVIKLING AVD BØ I TELEMARK, IDEA KOMPETANSE JOBB OG UTVIKLING AVD NOTODDEN, IDEA KOMPETANSE JOBB OG UTVIKLING AVD SELJORD	sep. 24	3.998	7.152	-3.154	29	1.633
-Vestfold og Telemark	Avklaring - Tjenesteområde Telemark nord - IDEA KOMPETANSE JOBB OG UTVIKLING AS, IDEA KOMPETANSE JOBB OG UTVIKLING AVD BØ I TELEMARK, IDEA KOMPETANSE JOBB OG UTVIKLING AVD NOTODDEN, IDEA KOMPETANSE JOBB OG UTVIKLING AVD SELJORD	okt. 24	4.628	7.977	-3.349	60	1.621
-Vestfold og Telemark	Avklaring - Tjenesteområde Telemark nord - IDEA KOMPETANSE JOBB OG UTVIKLING AS, IDEA KOMPETANSE JOBB OG UTVIKLING AVD BØ I TELEMARK, IDEA KOMPETANSE JOBB OG UTVIKLING AVD NOTODDEN, IDEA KOMPETANSE JOBB OG UTVIKLING AVD SELJORD	nov. 24	5.091	7.074	-1.983	68	1.695
-Vestfold og Telemark	Avklaring - Tjenesteområde Telemark nord - IDEA KOMPETANSE JOBB OG UTVIKLING AS, IDEA KOMPETANSE JOBB OG UTVIKLING AVD BØ I TELEMARK, IDEA KOMPETANSE JOBB OG UTVIKLING AVD NOTODDEN, IDEA KOMPETANSE JOBB OG UTVIKLING AVD SELJORD	des. 24	6.78	8.887	-2.107	44	2.29
-Vestfold og Telemark	Avklaring - Tjenesteområde Telemark nord - IDEA KOMPETANSE JOBB OG UTVIKLING AS, IDEA KOMPETANSE JOBB OG UTVIKLING AVD BØ I TELEMARK, IDEA KOMPETANSE JOBB OG UTVIKLING AVD NOTODDEN, IDEA KOMPETANSE JOBB OG UTVIKLING AVD SELJORD	jan. 25	5.172	6.855	-1.683	56	1.871
-Vestfold og Telemark	Avklaring - Tjenesteområde Telemark nord - IDEA KOMPETANSE JOBB OG UTVIKLING AS, IDEA KOMPETANSE JOBB OG UTVIKLING AVD BØ I TELEMARK, IDEA KOMPETANSE JOBB OG UTVIKLING AVD NOTODDEN, IDEA KOMPETANSE JOBB OG UTVIKLING AVD SELJORD	feb. 25	5.199	7.055	-1.856	70	1.681
-Vestfold og Telemark	Avklaring - Tjenesteområde Telemark nord - IDEA KOMPETANSE JOBB OG UTVIKLING AS, IDEA KOMPETANSE JOBB OG UTVIKLING AVD BØ I TELEMARK, IDEA KOMPETANSE JOBB OG UTVIKLING AVD NOTODDEN, IDEA KOMPETANSE JOBB OG UTVIKLING AVD SELJORD	mar. 25	6.498	7.997	-1.499	65	1.451
-Vestfold og Telemark	Avklaring - Tjenesteområde Telemark nord - IDEA KOMPETANSE JOBB OG UTVIKLING AS, IDEA KOMPETANSE JOBB OG UTVIKLING AVD BØ I TELEMARK, IDEA KOMPETANSE JOBB OG UTVIKLING AVD NOTODDEN, IDEA KOMPETANSE JOBB OG UTVIKLING AVD SELJORD	apr. 25	5.845	7.134	-1.289	63	1.433
-Vestfold og Telemark	Avklaring - Tjenesteområde Telemark nord - IDEA KOMPETANSE JOBB OG UTVIKLING AS, IDEA KOMPETANSE JOBB OG UTVIKLING AVD BØ I TELEMARK, IDEA KOMPETANSE JOBB OG UTVIKLING AVD NOTODDEN, IDEA KOMPETANSE JOBB OG UTVIKLING AVD SELJORD	mai. 25	5.714	7.574	-1.86	57	1.737
-Vestfold og Telemark	Avklaring - Tjenesteområde Telemark nord - IDEA KOMPETANSE JOBB OG UTVIKLING AS, IDEA KOMPETANSE JOBB OG UTVIKLING AVD BØ I TELEMARK, IDEA KOMPETANSE JOBB OG UTVIKLING AVD NOTODDEN, IDEA KOMPETANSE JOBB OG UTVIKLING AVD SELJORD	jun. 25	5.752	9.12	-3.368	47	1.949
-Vestfold og Telemark	Avklaring - Tjenesteområde Telemark sør - KEOPS UTVIKLING PORSGRUNN KF	sep. 24	4.173	5.409	-1.236	36	1.829
-Vestfold og Telemark	Avklaring - Tjenesteområde Telemark sør - KEOPS UTVIKLING PORSGRUNN KF	okt. 24	6.096	7.489	-1.393	69	1.537
-Vestfold og Telemark	Avklaring - Tjenesteområde Telemark sør - KEOPS UTVIKLING PORSGRUNN KF	nov. 24	5.935	7.99	-2.055	96	1.411
-Vestfold og Telemark	Avklaring - Tjenesteområde Telemark sør - KEOPS UTVIKLING PORSGRUNN KF	des. 24	6.199	7.456	-1.257	98	1.304
-Vestfold og Telemark	Avklaring - Tjenesteområde Telemark sør - KEOPS UTVIKLING PORSGRUNN KF	jan. 25	5.54	7.622	-2.082	99	1.457
-Vestfold og Telemark	Avklaring - Tjenesteområde Telemark sør - KEOPS UTVIKLING PORSGRUNN KF	feb. 25	5.094	6.746	-1.652	109	1.186
-Vestfold og Telemark	Avklaring - Tjenesteområde Telemark sør - KEOPS UTVIKLING PORSGRUNN KF	mar. 25	4.679	6.234	-1.555	99	1.393
-Vestfold og Telemark	Avklaring - Tjenesteområde Telemark sør - KEOPS UTVIKLING PORSGRUNN KF	apr. 25	5.722	7.98	-2.258	89	1.534
-Vestfold og Telemark	Avklaring - Tjenesteområde Telemark sør - KEOPS UTVIKLING PORSGRUNN KF	mai. 25	5.585	7.755	-2.17	88	1.531
-Vestfold og Telemark	Avklaring - Tjenesteområde Telemark sør - KEOPS UTVIKLING PORSGRUNN KF	jun. 25	4.061	6.35	-2.289	76	1.357
-Vestfold og Telemark	Avklaring Vestfold Nord - IFRONT KARRIERE AS, IFRONT KARRIERE VESTFOLD OG TELEMARK	jul. 23	3.97	4.58	-0.61	39	1.061
-Vestfold og Telemark	Avklaring Vestfold Nord - IFRONT KARRIERE AS, IFRONT KARRIERE VESTFOLD OG TELEMARK	aug. 23	3.767	5.224	-1.457	75	1.051
-Vestfold og Telemark	Avklaring Vestfold Nord - IFRONT KARRIERE AS, IFRONT KARRIERE VESTFOLD OG TELEMARK	sep. 23	5.89	7.644	-1.754	59	1.483
-Vestfold og Telemark	Avklaring Vestfold Nord - IFRONT KARRIERE AS, IFRONT KARRIERE VESTFOLD OG TELEMARK	okt. 23	5.254	9.557	-4.303	56	1.856
-Vestfold og Telemark	Avklaring Vestfold Nord - IFRONT KARRIERE AS, IFRONT KARRIERE VESTFOLD OG TELEMARK	nov. 23	3.964	5.629	-1.665	54	1.542
-Vestfold og Telemark	Avklaring Vestfold Nord - IFRONT KARRIERE AS, IFRONT KARRIERE VESTFOLD OG TELEMARK	des. 23	4.425	5.941	-1.516	44	1.785
-Vestfold og Telemark	Avklaring Vestfold Nord - IFRONT KARRIERE AS, IFRONT KARRIERE VESTFOLD OG TELEMARK	jan. 24	6.164	9.348	-3.184	46	2.087
-Vestfold og Telemark	Avklaring Vestfold Nord - IFRONT KARRIERE AS, IFRONT KARRIERE VESTFOLD OG TELEMARK	feb. 24	5.538	7.856	-2.318	47	1.777
-Vestfold og Telemark	Avklaring Vestfold Nord - IFRONT KARRIERE AS, IFRONT KARRIERE VESTFOLD OG TELEMARK	mar. 24	5.978	6.771	-0.793	40	1.646
-Vestfold og Telemark	Avklaring Vestfold Nord - IFRONT KARRIERE AS, IFRONT KARRIERE VESTFOLD OG TELEMARK	apr. 24	4.36	5.686	-1.326	43	1.662
-Vestfold og Telemark	Avklaring Vestfold Nord - IFRONT KARRIERE AS, IFRONT KARRIERE VESTFOLD OG TELEMARK	mai. 24	4.562	6.066	-1.504	49	1.638
-Vestfold og Telemark	Avklaring Vestfold Nord - IFRONT KARRIERE AS, IFRONT KARRIERE VESTFOLD OG TELEMARK	jun. 24	5.268	6.223	-0.955	47	1.423
-Vestfold og Telemark	Avklaring Vestfold Nord - IFRONT KARRIERE AS, IFRONT KARRIERE VESTFOLD OG TELEMARK	jul. 24	4.638	5.724	-1.086	29	1.796
-Vestfold og Telemark	Avklaring Vestfold Nord - IFRONT KARRIERE AS, IFRONT KARRIERE VESTFOLD OG TELEMARK	aug. 24	5.276	5.463	-0.187	45	1.762
-Vestfold og Telemark	Avklaring Vestfold Nord - IFRONT KARRIERE AS, IFRONT KARRIERE VESTFOLD OG TELEMARK	sep. 24	5.011	5.763	-0.752	52	2.088
-Vestfold og Telemark	Avklaring Vestfold Nord - IFRONT KARRIERE AS, IFRONT KARRIERE VESTFOLD OG TELEMARK	okt. 24	3.718	5.54	-1.822	52	1.823
-Vestfold og Telemark	Avklaring Vestfold Nord - IFRONT KARRIERE AS, IFRONT KARRIERE VESTFOLD OG TELEMARK	nov. 24	5.465	7.154	-1.689	57	1.602
-Vestfold og Telemark	Avklaring Vestfold Nord - IFRONT KARRIERE AS, IFRONT KARRIERE VESTFOLD OG TELEMARK	des. 24	4.958	6.824	-1.866	54	1.636
-Vestfold og Telemark	Avklaring Vestfold Nord - IFRONT KARRIERE AS, IFRONT KARRIERE VESTFOLD OG TELEMARK	jan. 25	3.586	5.069	-1.483	54	1.195
-Vestfold og Telemark	Avklaring Vestfold Nord - IFRONT KARRIERE AS, IFRONT KARRIERE VESTFOLD OG TELEMARK	feb. 25	5.462	6.286	-0.824	48	1.173
-Vestfold og Telemark	Avklaring Vestfold Nord - IFRONT KARRIERE AS, IFRONT KARRIERE VESTFOLD OG TELEMARK	mar. 25	6.73	8.201	-1.471	38	2
-Vestfold og Telemark	Avklaring Vestfold Nord - IFRONT KARRIERE AS, IFRONT KARRIERE VESTFOLD OG TELEMARK	apr. 25	5.195	6.955	-1.76	42	1.656
-Vestfold og Telemark	Avklaring Vestfold Nord - IFRONT KARRIERE AS, IFRONT KARRIERE VESTFOLD OG TELEMARK	mai. 25	5.357	7.79	-2.433	43	1.983
-Vestfold og Telemark	Avklaring Vestfold Nord - IFRONT KARRIERE AS, IFRONT KARRIERE VESTFOLD OG TELEMARK	jun. 25	6.085	7.856	-1.771	41	1.791
-Vestfold og Telemark	Avklaring Vestfold Sør - IFOKUS KOMPETANSE AS, IFOKUS KOMPETANSE AS AVD UNDERVISNING	sep. 23	6.3	7.146	-0.846	34	2.44
-Vestfold og Telemark	Avklaring Vestfold Sør - IFOKUS KOMPETANSE AS, IFOKUS KOMPETANSE AS AVD UNDERVISNING	okt. 23	6.848	6.917	-0.069	82	1.838
-Vestfold og Telemark	Avklaring Vestfold Sør - IFOKUS KOMPETANSE AS, IFOKUS KOMPETANSE AS AVD UNDERVISNING	nov. 23	6.69	6.853	-0.163	98	1.708
-Vestfold og Telemark	Avklaring Vestfold Sør - IFOKUS KOMPETANSE AS, IFOKUS KOMPETANSE AS AVD UNDERVISNING	des. 23	4.474	6.513	-2.039	83	1.63
-Vestfold og Telemark	Avklaring Vestfold Sør - IFOKUS KOMPETANSE AS, IFOKUS KOMPETANSE AS AVD UNDERVISNING	jan. 24	3.152	5.209	-2.057	107	1.088
-Vestfold og Telemark	Avklaring Vestfold Sør - IFOKUS KOMPETANSE AS, IFOKUS KOMPETANSE AS AVD UNDERVISNING	feb. 24	6.377	6.869	-0.492	93	1.697
-Vestfold og Telemark	Avklaring Vestfold Sør - IFOKUS KOMPETANSE AS, IFOKUS KOMPETANSE AS AVD UNDERVISNING	mar. 24	8.107	6.795	1.312	94	1.797
-Vestfold og Telemark	Avklaring Vestfold Sør - IFOKUS KOMPETANSE AS, IFOKUS KOMPETANSE AS AVD UNDERVISNING	apr. 24	8.521	8.083	0.438	118	1.342
-Vestfold og Telemark	Avklaring Vestfold Sør - IFOKUS KOMPETANSE AS, IFOKUS KOMPETANSE AS AVD UNDERVISNING	mai. 24	6.431	8.055	-1.624	107	1.059
-Vestfold og Telemark	Avklaring Vestfold Sør - IFOKUS KOMPETANSE AS, IFOKUS KOMPETANSE AS AVD UNDERVISNING	jun. 24	5.286	7.74	-2.454	110	1.107
-Vestfold og Telemark	Avklaring Vestfold Sør - IFOKUS KOMPETANSE AS, IFOKUS KOMPETANSE AS AVD UNDERVISNING	jul. 24	6.408	8.008	-1.6	84	1.49
-Vestfold og Telemark	Avklaring Vestfold Sør - IFOKUS KOMPETANSE AS, IFOKUS KOMPETANSE AS AVD UNDERVISNING	aug. 24	7.474	8.995	-1.521	113	1.667
-Vestfold og Telemark	Avklaring Vestfold Sør - IFOKUS KOMPETANSE AS, IFOKUS KOMPETANSE AS AVD UNDERVISNING	sep. 24	8.42	9.269	-0.849	121	1.636
-Vestfold og Telemark	Avklaring Vestfold Sør - IFOKUS KOMPETANSE AS, IFOKUS KOMPETANSE AS AVD UNDERVISNING	okt. 24	8.159	9.195	-1.036	129	1.452
-Vestfold og Telemark	Avklaring Vestfold Sør - IFOKUS KOMPETANSE AS, IFOKUS KOMPETANSE AS AVD UNDERVISNING	nov. 24	7.025	8.677	-1.652	122	1.397
-Vestfold og Telemark	Avklaring Vestfold Sør - IFOKUS KOMPETANSE AS, IFOKUS KOMPETANSE AS AVD UNDERVISNING	des. 24	7.851	9.711	-1.86	100	1.69
-Vestfold og Telemark	Avklaring Vestfold Sør - IFOKUS KOMPETANSE AS, IFOKUS KOMPETANSE AS AVD UNDERVISNING	jan. 25	7.56	9.364	-1.804	97	1.645
-Vestfold og Telemark	Avklaring Vestfold Sør - IFOKUS KOMPETANSE AS, IFOKUS KOMPETANSE AS AVD UNDERVISNING	feb. 25	9.625	10.686	-1.061	112	1.799
-Vestfold og Telemark	Avklaring Vestfold Sør - IFOKUS KOMPETANSE AS, IFOKUS KOMPETANSE AS AVD UNDERVISNING	mar. 25	10.549	10.965	-0.416	114	1.575
-Vestfold og Telemark	Avklaring Vestfold Sør - IFOKUS KOMPETANSE AS, IFOKUS KOMPETANSE AS AVD UNDERVISNING	apr. 25	8.778	8.8	-0.022	113	1.304
-Vestfold og Telemark	Avklaring Vestfold Sør - IFOKUS KOMPETANSE AS, IFOKUS KOMPETANSE AS AVD UNDERVISNING	mai. 25	8.111	9.583	-1.472	111	1.524
-Vestfold og Telemark	Avklaring Vestfold Sør - IFOKUS KOMPETANSE AS, IFOKUS KOMPETANSE AS AVD UNDERVISNING	jun. 25	8.01	11.172	-3.162	104	1.619
-Vestland	Avklaring - kontraktsområde A - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	aug. 24	4.691	7.177	-2.486	165	0.916
-Vestland	Avklaring - kontraktsområde A - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	sep. 24	5.329	7.24	-1.911	213	0.961
-Vestland	Avklaring - kontraktsområde A - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	okt. 24	5.863	7.261	-1.398	249	0.784
-Vestland	Avklaring - kontraktsområde A - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	nov. 24	6.817	8.205	-1.388	261	0.852
-Vestland	Avklaring - kontraktsområde A - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	des. 24	6.36	8.356	-1.996	262	0.8
-Vestland	Avklaring - kontraktsområde A - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	jan. 25	6.576	8.346	-1.77	289	0.835
-Vestland	Avklaring - kontraktsområde A - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	feb. 25	5.297	7.666	-2.369	280	0.756
-Vestland	Avklaring - kontraktsområde A - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	mar. 25	5.777	7.276	-1.499	279	0.817
-Vestland	Avklaring - kontraktsområde A - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	apr. 25	5.508	7.045	-1.537	286	0.706
-Vestland	Avklaring - kontraktsområde A - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	mai. 25	5.543	7.275	-1.732	285	0.821
-Vestland	Avklaring - kontraktsområde A - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	jun. 25	4.861	7.372	-2.511	278	0.776
-Vestland	Avklaring - kontraktsområde B - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	aug. 24	5.109	7.912	-2.803	35	1.896
-Vestland	Avklaring - kontraktsområde B - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	sep. 24	5.424	7.842	-2.418	49	1.566
-Vestland	Avklaring - kontraktsområde B - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	okt. 24	5.808	7.556	-1.748	66	1.521
-Vestland	Avklaring - kontraktsområde B - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	nov. 24	6.738	9.375	-2.637	79	1.405
-Vestland	Avklaring - kontraktsområde B - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	des. 24	7.123	10.028	-2.905	75	1.712
-Vestland	Avklaring - kontraktsområde B - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	jan. 25	4.373	8.231	-3.858	60	1.734
-Vestland	Avklaring - kontraktsområde B - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	feb. 25	5.574	7.336	-1.762	78	1.805
-Vestland	Avklaring - kontraktsområde B - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	mar. 25	6.833	7.674	-0.841	70	1.48
-Vestland	Avklaring - kontraktsområde B - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	apr. 25	6.954	8.029	-1.075	72	1.453
-Vestland	Avklaring - kontraktsområde B - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	mai. 25	8.085	9.289	-1.204	65	2.008
-Vestland	Avklaring - kontraktsområde B - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	jun. 25	6.918	8.853	-1.935	61	2.174
-Vestland	Avklaring - kontraktsområde C - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	aug. 24	6.589	8.373	-1.784	47	2.04
-Vestland	Avklaring - kontraktsområde C - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	sep. 24	6.16	8.12	-1.96	80	1.616
-Vestland	Avklaring - kontraktsområde C - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	okt. 24	8.196	9.424	-1.228	101	1.462
-Vestland	Avklaring - kontraktsområde C - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	nov. 24	8.07	10.578	-2.508	103	1.486
-Vestland	Avklaring - kontraktsområde C - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	des. 24	8.763	11.53	-2.767	110	1.375
-Vestland	Avklaring - kontraktsområde C - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	jan. 25	8.519	11.096	-2.577	92	1.761
-Vestland	Avklaring - kontraktsområde C - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	feb. 25	8.886	10.148	-1.262	107	1.49
-Vestland	Avklaring - kontraktsområde C - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	mar. 25	8.446	10.466	-2.02	93	1.765
-Vestland	Avklaring - kontraktsområde C - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	apr. 25	8.107	9.94	-1.833	102	1.599
-Vestland	Avklaring - kontraktsområde C - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	mai. 25	7.565	9.602	-2.037	105	1.33
-Vestland	Avklaring - kontraktsområde C - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	jun. 25	7.535	9.418	-1.883	93	1.732
-Vestland	Avklaring - kontraktsområde D - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	aug. 24	3.413	5.969	-2.556	60	2.181
-Vestland	Avklaring - kontraktsområde D - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	sep. 24	4.114	5.685	-1.571	76	1.654
-Vestland	Avklaring - kontraktsområde D - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	okt. 24	3.608	6.019	-2.411	96	1.452
-Vestland	Avklaring - kontraktsområde D - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	nov. 24	3.61	6.388	-2.778	90	1.205
-Vestland	Avklaring - kontraktsområde D - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	des. 24	4.504	6.635	-2.131	93	1.34
-Vestland	Avklaring - kontraktsområde D - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	jan. 25	5.942	7.119	-1.177	104	1.171
-Vestland	Avklaring - kontraktsområde D - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	feb. 25	5.363	7.451	-2.088	97	1.301
-Vestland	Avklaring - kontraktsområde D - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	mar. 25	5.629	7.73	-2.101	90	1.559
-Vestland	Avklaring - kontraktsområde D - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	apr. 25	6.239	8.605	-2.366	101	1.49
-Vestland	Avklaring - kontraktsområde D - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	mai. 25	5.905	7.957	-2.052	87	1.396
-Vestland	Avklaring - kontraktsområde D - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	jun. 25	3.717	6.738	-3.021	65	1.522
-Vestland	Avklaring - kontraktsområde E - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	aug. 24	10.123	11.411	-1.288	42	2.811
-Vestland	Avklaring - kontraktsområde E - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	sep. 24	8.658	10.538	-1.88	57	1.776
-Vestland	Avklaring - kontraktsområde E - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	okt. 24	7.188	10.525	-3.337	61	1.75
-Vestland	Avklaring - kontraktsområde E - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	nov. 24	8.604	10.516	-1.912	72	1.438
-Vestland	Avklaring - kontraktsområde E - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	des. 24	8.066	9.558	-1.492	66	1.339
-Vestland	Avklaring - kontraktsområde E - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	jan. 25	8.589	8.973	-0.384	60	1.533
-Vestland	Avklaring - kontraktsområde E - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	feb. 25	7.896	8.162	-0.266	66	1.368
-Vestland	Avklaring - kontraktsområde E - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	mar. 25	10.036	10.531	-0.495	62	1.614
-Vestland	Avklaring - kontraktsområde E - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	apr. 25	9.814	11.902	-2.088	64	1.874
-Vestland	Avklaring - kontraktsområde E - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	mai. 25	8.708	10.783	-2.075	83	1.709
-Vestland	Avklaring - kontraktsområde E - FALCK NORGE AS, FALCK NORGE AS AVD BERGEN BREDALSMARKEN 15, FALCK NORGE AS AVD BERGEN O.J.BROCHS GATE 16A	jun. 25	7.641	9.903	-2.262	78	1.711
-Øst-Viken	Avklaring - Follo - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SKI	jul. 23	5.3	8.167	-2.867	41	2.512
-Øst-Viken	Avklaring - Follo - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SKI	aug. 23	6.285	7.316	-1.031	85	1.78
-Øst-Viken	Avklaring - Follo - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SKI	sep. 23	6.542	7.206	-0.664	99	1.591
-Øst-Viken	Avklaring - Follo - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SKI	okt. 23	6.387	7.867	-1.48	112	1.323
-Øst-Viken	Avklaring - Follo - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SKI	nov. 23	5.482	6.723	-1.241	116	1.186
-Øst-Viken	Avklaring - Follo - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SKI	des. 23	6.817	7	-0.183	117	1.239
-Øst-Viken	Avklaring - Follo - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SKI	jan. 24	8.248	7.282	0.966	118	1.158
-Øst-Viken	Avklaring - Follo - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SKI	feb. 24	6.557	7.113	-0.556	115	1.202
-Øst-Viken	Avklaring - Follo - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SKI	mar. 24	6.651	7.124	-0.473	132	1.284
-Øst-Viken	Avklaring - Follo - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SKI	apr. 24	7.019	8.016	-0.997	142	1.127
-Øst-Viken	Avklaring - Follo - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SKI	mai. 24	6.493	7.966	-1.473	132	0.968
-Øst-Viken	Avklaring - Follo - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SKI	jun. 24	5.005	7.384	-2.379	135	1.17
-Øst-Viken	Avklaring - Follo - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SKI	jul. 24	4.146	6.614	-2.468	99	1.229
-Øst-Viken	Avklaring - Follo - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SKI	aug. 24	4.637	6.778	-2.141	133	1.065
-Øst-Viken	Avklaring - Follo - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SKI	sep. 24	5.332	6.893	-1.561	137	0.931
-Øst-Viken	Avklaring - Follo - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SKI	okt. 24	7.221	8.598	-1.377	143	1.169
-Øst-Viken	Avklaring - Follo - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SKI	nov. 24	8.076	9.95	-1.874	142	1.271
-Øst-Viken	Avklaring - Follo - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SKI	des. 24	7.567	9.389	-1.822	143	1.074
-Øst-Viken	Avklaring - Follo - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SKI	jan. 25	6.482	7.845	-1.363	121	1.017
-Øst-Viken	Avklaring - Follo - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SKI	feb. 25	5.989	7.268	-1.279	134	1.034
-Øst-Viken	Avklaring - Follo - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SKI	mar. 25	7.243	8.407	-1.164	129	1.11
-Øst-Viken	Avklaring - Follo - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SKI	apr. 25	7.028	8.801	-1.773	138	1.107
-Øst-Viken	Avklaring - Follo - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SKI	mai. 25	7.526	9.191	-1.665	126	1.357
-Øst-Viken	Avklaring - Follo - FRETEX PLUSS AS, FRETEX PLUSS AS AVD SKI	jun. 25	8.656	10.827	-2.171	124	1.685
-Øst-Viken	Avklaring - Fredrikstad - FALCK NORGE AS, FALCK NORGE AS AVD FREDRIKSTAD BORGARVEIEN 13	aug. 23	2.394	3.952	-1.558	38	1.248
-Øst-Viken	Avklaring - Fredrikstad - FALCK NORGE AS, FALCK NORGE AS AVD FREDRIKSTAD BORGARVEIEN 13	sep. 23	1.589	3.378	-1.789	97	0.829
-Øst-Viken	Avklaring - Fredrikstad - FALCK NORGE AS, FALCK NORGE AS AVD FREDRIKSTAD BORGARVEIEN 13	okt. 23	2.593	4.21	-1.617	150	0.858
-Øst-Viken	Avklaring - Fredrikstad - FALCK NORGE AS, FALCK NORGE AS AVD FREDRIKSTAD BORGARVEIEN 13	nov. 23	2.83	3.761	-0.931	169	0.772
-Øst-Viken	Avklaring - Fredrikstad - FALCK NORGE AS, FALCK NORGE AS AVD FREDRIKSTAD BORGARVEIEN 13	des. 23	2.716	4.475	-1.759	161	0.684
-Øst-Viken	Avklaring - Fredrikstad - FALCK NORGE AS, FALCK NORGE AS AVD FREDRIKSTAD BORGARVEIEN 13	jan. 24	3.308	4.562	-1.254	161	0.693
-Øst-Viken	Avklaring - Fredrikstad - FALCK NORGE AS, FALCK NORGE AS AVD FREDRIKSTAD BORGARVEIEN 13	feb. 24	3.501	4.545	-1.044	161	0.72
-Øst-Viken	Avklaring - Fredrikstad - FALCK NORGE AS, FALCK NORGE AS AVD FREDRIKSTAD BORGARVEIEN 13	mar. 24	3.904	4.676	-0.772	149	0.869
-Øst-Viken	Avklaring - Fredrikstad - FALCK NORGE AS, FALCK NORGE AS AVD FREDRIKSTAD BORGARVEIEN 13	apr. 24	3.025	3.625	-0.6	176	0.73
-Øst-Viken	Avklaring - Fredrikstad - FALCK NORGE AS, FALCK NORGE AS AVD FREDRIKSTAD BORGARVEIEN 13	mai. 24	2.322	3.826	-1.504	168	0.796
-Øst-Viken	Avklaring - Fredrikstad - FALCK NORGE AS, FALCK NORGE AS AVD FREDRIKSTAD BORGARVEIEN 13	jun. 24	3.196	4.131	-0.935	188	0.787
-Øst-Viken	Avklaring - Fredrikstad - FALCK NORGE AS, FALCK NORGE AS AVD FREDRIKSTAD BORGARVEIEN 13	jul. 24	3.235	3.717	-0.482	125	1.027
-Øst-Viken	Avklaring - Fredrikstad - FALCK NORGE AS, FALCK NORGE AS AVD FREDRIKSTAD BORGARVEIEN 13	aug. 24	3.276	4.023	-0.747	175	0.837
-Øst-Viken	Avklaring - Fredrikstad - FALCK NORGE AS, FALCK NORGE AS AVD FREDRIKSTAD BORGARVEIEN 13	sep. 24	2.792	4.53	-1.738	203	0.767
-Øst-Viken	Avklaring - Fredrikstad - FALCK NORGE AS, FALCK NORGE AS AVD FREDRIKSTAD BORGARVEIEN 13	okt. 24	2.998	4.985	-1.987	219	0.886
-Øst-Viken	Avklaring - Fredrikstad - FALCK NORGE AS, FALCK NORGE AS AVD FREDRIKSTAD BORGARVEIEN 13	nov. 24	3.364	5.073	-1.709	251	0.621
-Øst-Viken	Avklaring - Fredrikstad - FALCK NORGE AS, FALCK NORGE AS AVD FREDRIKSTAD BORGARVEIEN 13	des. 24	3.544	4.844	-1.3	231	0.757
-Øst-Viken	Avklaring - Fredrikstad - FALCK NORGE AS, FALCK NORGE AS AVD FREDRIKSTAD BORGARVEIEN 13	jan. 25	4.114	4.899	-0.785	208	0.684
-Øst-Viken	Avklaring - Fredrikstad - FALCK NORGE AS, FALCK NORGE AS AVD FREDRIKSTAD BORGARVEIEN 13	feb. 25	3.951	5.205	-1.254	224	0.717
-Øst-Viken	Avklaring - Fredrikstad - FALCK NORGE AS, FALCK NORGE AS AVD FREDRIKSTAD BORGARVEIEN 13	mar. 25	3.566	4.98	-1.414	224	0.79
-Øst-Viken	Avklaring - Fredrikstad - FALCK NORGE AS, FALCK NORGE AS AVD FREDRIKSTAD BORGARVEIEN 13	apr. 25	3.711	5.648	-1.937	235	0.732
-Øst-Viken	Avklaring - Fredrikstad - FALCK NORGE AS, FALCK NORGE AS AVD FREDRIKSTAD BORGARVEIEN 13	mai. 25	3.785	5.524	-1.739	234	0.758
-Øst-Viken	Avklaring - Fredrikstad - FALCK NORGE AS, FALCK NORGE AS AVD FREDRIKSTAD BORGARVEIEN 13	jun. 25	4.467	5.56	-1.093	217	0.796
-Øst-Viken	Avklaring - Halden - IFRONT KARRIERE AS, IFRONT KARRIERE HALDEN	aug. 23	4.617	5.605	-0.988	24	2.082
-Øst-Viken	Avklaring - Halden - IFRONT KARRIERE AS, IFRONT KARRIERE HALDEN	sep. 23	6.955	7.776	-0.821	35	2.633
-Øst-Viken	Avklaring - Halden - IFRONT KARRIERE AS, IFRONT KARRIERE HALDEN	okt. 23	6.736	9.492	-2.756	41	2.979
-Øst-Viken	Avklaring - Halden - IFRONT KARRIERE AS, IFRONT KARRIERE HALDEN	nov. 23	4.655	10.805	-6.15	43	2.376
-Øst-Viken	Avklaring - Halden - IFRONT KARRIERE AS, IFRONT KARRIERE HALDEN	des. 23	6.043	10.407	-4.364	41	2.515
-Øst-Viken	Avklaring - Halden - IFRONT KARRIERE AS, IFRONT KARRIERE HALDEN	jan. 24	7.734	10.319	-2.585	48	2.445
-Øst-Viken	Avklaring - Halden - IFRONT KARRIERE AS, IFRONT KARRIERE HALDEN	feb. 24	7.344	8.731	-1.387	45	2.211
-Øst-Viken	Avklaring - Halden - IFRONT KARRIERE AS, IFRONT KARRIERE HALDEN	mar. 24	8.075	8.341	-0.266	47	2.3
-Øst-Viken	Avklaring - Halden - IFRONT KARRIERE AS, IFRONT KARRIERE HALDEN	apr. 24	6.964	8.919	-1.955	60	1.758
-Øst-Viken	Avklaring - Halden - IFRONT KARRIERE AS, IFRONT KARRIERE HALDEN	mai. 24	7.164	10.032	-2.868	57	2.234
-Øst-Viken	Avklaring - Halden - IFRONT KARRIERE AS, IFRONT KARRIERE HALDEN	jun. 24	6.955	9.687	-2.732	66	2.154
-Øst-Viken	Avklaring - Halden - IFRONT KARRIERE AS, IFRONT KARRIERE HALDEN	jul. 24	6.099	8.189	-2.09	43	2.592
-Øst-Viken	Avklaring - Halden - IFRONT KARRIERE AS, IFRONT KARRIERE HALDEN	aug. 24	6.667	8.383	-1.716	67	1.922
-Øst-Viken	Avklaring - Halden - IFRONT KARRIERE AS, IFRONT KARRIERE HALDEN	sep. 24	5.707	7.968	-2.261	74	1.774
-Øst-Viken	Avklaring - Halden - IFRONT KARRIERE AS, IFRONT KARRIERE HALDEN	okt. 24	5.698	7.003	-1.305	88	1.605
-Øst-Viken	Avklaring - Halden - IFRONT KARRIERE AS, IFRONT KARRIERE HALDEN	nov. 24	6.881	6.738	0.143	79	1.428
-Øst-Viken	Avklaring - Halden - IFRONT KARRIERE AS, IFRONT KARRIERE HALDEN	des. 24	5.818	6.604	-0.786	69	1.652
-Øst-Viken	Avklaring - Halden - IFRONT KARRIERE AS, IFRONT KARRIERE HALDEN	jan. 25	8.069	8.378	-0.309	72	1.96
-Øst-Viken	Avklaring - Halden - IFRONT KARRIERE AS, IFRONT KARRIERE HALDEN	feb. 25	8.356	8.942	-0.586	78	1.696
-Øst-Viken	Avklaring - Halden - IFRONT KARRIERE AS, IFRONT KARRIERE HALDEN	mar. 25	8.462	8.867	-0.405	71	1.971
-Øst-Viken	Avklaring - Halden - IFRONT KARRIERE AS, IFRONT KARRIERE HALDEN	apr. 25	8.017	8.437	-0.42	78	1.808
-Øst-Viken	Avklaring - Halden - IFRONT KARRIERE AS, IFRONT KARRIERE HALDEN	mai. 25	7.624	9.004	-1.38	79	1.554
-Øst-Viken	Avklaring - Halden - IFRONT KARRIERE AS, IFRONT KARRIERE HALDEN	jun. 25	6.181	7.842	-1.661	82	1.222
-Øst-Viken	Avklaring - Indre Østfold - DELTA NÆRING AS, DELTA NÆRING AVD MYSEN	jul. 23	2.862	5.039	-2.177	27	1.593
-Øst-Viken	Avklaring - Indre Østfold - DELTA NÆRING AS, DELTA NÆRING AVD MYSEN	aug. 23	4.012	7.901	-3.889	62	1.571
-Øst-Viken	Avklaring - Indre Østfold - DELTA NÆRING AS, DELTA NÆRING AVD MYSEN	sep. 23	5.052	7.635	-2.583	83	1.72
-Øst-Viken	Avklaring - Indre Østfold - DELTA NÆRING AS, DELTA NÆRING AVD MYSEN	okt. 23	7.224	8.046	-0.822	65	2.234
-Øst-Viken	Avklaring - Indre Østfold - DELTA NÆRING AS, DELTA NÆRING AVD MYSEN	nov. 23	6.707	8.655	-1.948	76	1.863
-Øst-Viken	Avklaring - Indre Østfold - DELTA NÆRING AS, DELTA NÆRING AVD MYSEN	des. 23	5.36	8.069	-2.709	62	2.086
-Øst-Viken	Avklaring - Indre Østfold - DELTA NÆRING AS, DELTA NÆRING AVD MYSEN	jan. 24	4.973	6.374	-1.401	79	1.469
-Øst-Viken	Avklaring - Indre Østfold - DELTA NÆRING AS, DELTA NÆRING AVD MYSEN	feb. 24	4.54	7.285	-2.745	80	1.314
-Øst-Viken	Avklaring - Indre Østfold - DELTA NÆRING AS, DELTA NÆRING AVD MYSEN	mar. 24	5.45	7.654	-2.204	90	1.517
-Øst-Viken	Avklaring - Indre Østfold - DELTA NÆRING AS, DELTA NÆRING AVD MYSEN	apr. 24	5.895	7.28	-1.385	105	1.567
-Øst-Viken	Avklaring - Indre Østfold - DELTA NÆRING AS, DELTA NÆRING AVD MYSEN	mai. 24	7.607	7.595	0.012	89	1.779
-Øst-Viken	Avklaring - Indre Østfold - DELTA NÆRING AS, DELTA NÆRING AVD MYSEN	jun. 24	8.622	8.356	0.266	105	1.876
-Øst-Viken	Avklaring - Indre Østfold - DELTA NÆRING AS, DELTA NÆRING AVD MYSEN	jul. 24	7.319	8.249	-0.93	69	2.135
-Øst-Viken	Avklaring - Indre Østfold - DELTA NÆRING AS, DELTA NÆRING AVD MYSEN	aug. 24	5.937	7.318	-1.381	86	1.767
-Øst-Viken	Avklaring - Indre Østfold - DELTA NÆRING AS, DELTA NÆRING AVD MYSEN	sep. 24	6.15	8.108	-1.958	98	1.73
-Øst-Viken	Avklaring - Indre Østfold - DELTA NÆRING AS, DELTA NÆRING AVD MYSEN	okt. 24	4.755	6.733	-1.978	90	1.289
-Øst-Viken	Avklaring - Indre Østfold - DELTA NÆRING AS, DELTA NÆRING AVD MYSEN	nov. 24	5.465	8.55	-3.085	120	1.456
-Øst-Viken	Avklaring - Indre Østfold - DELTA NÆRING AS, DELTA NÆRING AVD MYSEN	des. 24	6.388	8.376	-1.988	102	1.476
-Øst-Viken	Avklaring - Indre Østfold - DELTA NÆRING AS, DELTA NÆRING AVD MYSEN	jan. 25	6.685	7.881	-1.196	113	1.465
-Øst-Viken	Avklaring - Indre Østfold - DELTA NÆRING AS, DELTA NÆRING AVD MYSEN	feb. 25	7.442	8.888	-1.446	115	1.502
-Øst-Viken	Avklaring - Indre Østfold - DELTA NÆRING AS, DELTA NÆRING AVD MYSEN	mar. 25	7.283	9.627	-2.344	114	1.555
-Øst-Viken	Avklaring - Indre Østfold - DELTA NÆRING AS, DELTA NÆRING AVD MYSEN	apr. 25	7.677	9.794	-2.117	122	1.315
-Øst-Viken	Avklaring - Indre Østfold - DELTA NÆRING AS, DELTA NÆRING AVD MYSEN	mai. 25	8.034	9.705	-1.671	119	1.408
-Øst-Viken	Avklaring - Indre Østfold - DELTA NÆRING AS, DELTA NÆRING AVD MYSEN	jun. 25	8.446	10.408	-1.962	120	1.559
-Øst-Viken	Avklaring - Moss - FRETEX PLUSS AS, FRETEX PLUSS AS AVD MOSS	jul. 23	6.1	5.971	0.129	28	2.548
-Øst-Viken	Avklaring - Moss - FRETEX PLUSS AS, FRETEX PLUSS AS AVD MOSS	aug. 23	5.783	6.082	-0.299	59	1.476
-Øst-Viken	Avklaring - Moss - FRETEX PLUSS AS, FRETEX PLUSS AS AVD MOSS	sep. 23	5.818	6.181	-0.363	88	1.378
-Øst-Viken	Avklaring - Moss - FRETEX PLUSS AS, FRETEX PLUSS AS AVD MOSS	okt. 23	6.993	7.662	-0.669	95	1.491
-Øst-Viken	Avklaring - Moss - FRETEX PLUSS AS, FRETEX PLUSS AS AVD MOSS	nov. 23	6.735	8.324	-1.589	98	1.488
-Øst-Viken	Avklaring - Moss - FRETEX PLUSS AS, FRETEX PLUSS AS AVD MOSS	des. 23	5.237	8.193	-2.956	106	1.346
-Øst-Viken	Avklaring - Moss - FRETEX PLUSS AS, FRETEX PLUSS AS AVD MOSS	jan. 24	6.244	8.619	-2.375	98	1.36
-Øst-Viken	Avklaring - Moss - FRETEX PLUSS AS, FRETEX PLUSS AS AVD MOSS	feb. 24	6.383	7.778	-1.395	99	1.467
-Øst-Viken	Avklaring - Moss - FRETEX PLUSS AS, FRETEX PLUSS AS AVD MOSS	mar. 24	7.249	8.309	-1.06	95	1.499
-Øst-Viken	Avklaring - Moss - FRETEX PLUSS AS, FRETEX PLUSS AS AVD MOSS	apr. 24	6.399	7.702	-1.303	79	1.771
-Øst-Viken	Avklaring - Moss - FRETEX PLUSS AS, FRETEX PLUSS AS AVD MOSS	mai. 24	6.141	7.568	-1.427	81	1.616
-Øst-Viken	Avklaring - Moss - FRETEX PLUSS AS, FRETEX PLUSS AS AVD MOSS	jun. 24	4.136	7.438	-3.302	87	1.155
-Øst-Viken	Avklaring - Moss - FRETEX PLUSS AS, FRETEX PLUSS AS AVD MOSS	jul. 24	4.003	7.753	-3.75	79	1.366
-Øst-Viken	Avklaring - Moss - FRETEX PLUSS AS, FRETEX PLUSS AS AVD MOSS	aug. 24	3.394	6.862	-3.468	92	1.276
-Øst-Viken	Avklaring - Moss - FRETEX PLUSS AS, FRETEX PLUSS AS AVD MOSS	sep. 24	5.848	8.104	-2.256	114	1.333
-Øst-Viken	Avklaring - Moss - FRETEX PLUSS AS, FRETEX PLUSS AS AVD MOSS	okt. 24	7.813	8.571	-0.758	110	1.335
-Øst-Viken	Avklaring - Moss - FRETEX PLUSS AS, FRETEX PLUSS AS AVD MOSS	nov. 24	7.349	9.388	-2.039	111	1.473
-Øst-Viken	Avklaring - Moss - FRETEX PLUSS AS, FRETEX PLUSS AS AVD MOSS	des. 24	6.659	9.598	-2.939	111	1.368
-Øst-Viken	Avklaring - Moss - FRETEX PLUSS AS, FRETEX PLUSS AS AVD MOSS	jan. 25	6.628	9.209	-2.581	96	1.609
-Øst-Viken	Avklaring - Moss - FRETEX PLUSS AS, FRETEX PLUSS AS AVD MOSS	feb. 25	5.979	8.859	-2.88	104	1.624
-Øst-Viken	Avklaring - Moss - FRETEX PLUSS AS, FRETEX PLUSS AS AVD MOSS	mar. 25	6.528	7.764	-1.236	111	1.598
-Øst-Viken	Avklaring - Moss - FRETEX PLUSS AS, FRETEX PLUSS AS AVD MOSS	apr. 25	8.332	8.961	-0.629	107	1.474
-Øst-Viken	Avklaring - Moss - FRETEX PLUSS AS, FRETEX PLUSS AS AVD MOSS	mai. 25	7.619	8.66	-1.041	111	1.584
-Øst-Viken	Avklaring - Moss - FRETEX PLUSS AS, FRETEX PLUSS AS AVD MOSS	jun. 25	7.997	9.83	-1.833	101	1.566
-Øst-Viken	Avklaring - Nedre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD LILLESTRØM STORGATA 18	jul. 23	7.058	6.464	0.594	80	2.013
-Øst-Viken	Avklaring - Nedre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD LILLESTRØM STORGATA 18	aug. 23	6.575	7.587	-1.012	146	1.376
-Øst-Viken	Avklaring - Nedre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD LILLESTRØM STORGATA 18	sep. 23	4.96	6.465	-1.505	181	0.994
-Øst-Viken	Avklaring - Nedre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD LILLESTRØM STORGATA 18	okt. 23	4.939	6.665	-1.726	214	0.963
-Øst-Viken	Avklaring - Nedre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD LILLESTRØM STORGATA 18	nov. 23	5.043	7.436	-2.393	225	0.961
-Øst-Viken	Avklaring - Nedre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD LILLESTRØM STORGATA 18	des. 23	6.433	7.933	-1.5	190	1.118
-Øst-Viken	Avklaring - Nedre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD LILLESTRØM STORGATA 18	jan. 24	7.017	7.877	-0.86	194	1.069
-Øst-Viken	Avklaring - Nedre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD LILLESTRØM STORGATA 18	feb. 24	7.691	8.695	-1.004	212	1.01
-Øst-Viken	Avklaring - Nedre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD LILLESTRØM STORGATA 18	mar. 24	6.835	7.607	-0.772	224	1.056
-Øst-Viken	Avklaring - Nedre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD LILLESTRØM STORGATA 18	apr. 24	6.172	7.749	-1.577	193	1.002
-Øst-Viken	Avklaring - Nedre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD LILLESTRØM STORGATA 18	mai. 24	5.695	7.46	-1.765	236	0.883
-Øst-Viken	Avklaring - Nedre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD LILLESTRØM STORGATA 18	jun. 24	5.182	7.588	-2.406	209	0.988
-Øst-Viken	Avklaring - Nedre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD LILLESTRØM STORGATA 18	jul. 24	5.691	7.69	-1.999	148	1.049
-Øst-Viken	Avklaring - Nedre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD LILLESTRØM STORGATA 18	aug. 24	6.595	9.063	-2.468	177	1.19
-Øst-Viken	Avklaring - Nedre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD LILLESTRØM STORGATA 18	sep. 24	6.615	8.074	-1.459	191	1.156
-Øst-Viken	Avklaring - Nedre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD LILLESTRØM STORGATA 18	okt. 24	5.795	7.044	-1.249	202	1.018
-Øst-Viken	Avklaring - Nedre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD LILLESTRØM STORGATA 18	nov. 24	8.314	9.169	-0.855	243	1.022
-Øst-Viken	Avklaring - Nedre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD LILLESTRØM STORGATA 18	des. 24	8.001	8.702	-0.701	222	1.033
-Øst-Viken	Avklaring - Nedre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD LILLESTRØM STORGATA 18	jan. 25	7.788	8.483	-0.695	214	1.07
-Øst-Viken	Avklaring - Nedre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD LILLESTRØM STORGATA 18	feb. 25	9.604	10.663	-1.059	223	1.115
-Øst-Viken	Avklaring - Nedre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD LILLESTRØM STORGATA 18	mar. 25	10.043	10.573	-0.53	231	1.038
-Øst-Viken	Avklaring - Nedre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD LILLESTRØM STORGATA 18	apr. 25	9.193	10.915	-1.722	235	1.076
-Øst-Viken	Avklaring - Nedre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD LILLESTRØM STORGATA 18	mai. 25	8.605	10.035	-1.43	248	0.951
-Øst-Viken	Avklaring - Nedre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD LILLESTRØM STORGATA 18	jun. 25	7.373	9.129	-1.756	219	1.037
-Øst-Viken	Avklaring - Sarpsborg - FALCK NORGE AS, FALCK NORGE AS AVD SARPSBORG PELLYGATA 73	aug. 23	4.277	5.488	-1.211	50	1.605
-Øst-Viken	Avklaring - Sarpsborg - FALCK NORGE AS, FALCK NORGE AS AVD SARPSBORG PELLYGATA 73	sep. 23	4.062	6.525	-2.463	91	1.497
-Øst-Viken	Avklaring - Sarpsborg - FALCK NORGE AS, FALCK NORGE AS AVD SARPSBORG PELLYGATA 73	okt. 23	4.719	6.947	-2.228	106	1.395
-Øst-Viken	Avklaring - Sarpsborg - FALCK NORGE AS, FALCK NORGE AS AVD SARPSBORG PELLYGATA 73	nov. 23	5.23	6.82	-1.59	115	1.322
-Øst-Viken	Avklaring - Sarpsborg - FALCK NORGE AS, FALCK NORGE AS AVD SARPSBORG PELLYGATA 73	des. 23	5.455	6.217	-0.762	98	1.394
-Øst-Viken	Avklaring - Sarpsborg - FALCK NORGE AS, FALCK NORGE AS AVD SARPSBORG PELLYGATA 73	jan. 24	6.156	6.143	0.013	115	1.298
-Øst-Viken	Avklaring - Sarpsborg - FALCK NORGE AS, FALCK NORGE AS AVD SARPSBORG PELLYGATA 73	feb. 24	5.514	7.381	-1.867	107	1.403
-Øst-Viken	Avklaring - Sarpsborg - FALCK NORGE AS, FALCK NORGE AS AVD SARPSBORG PELLYGATA 73	mar. 24	6.127	7.335	-1.208	112	1.567
-Øst-Viken	Avklaring - Sarpsborg - FALCK NORGE AS, FALCK NORGE AS AVD SARPSBORG PELLYGATA 73	apr. 24	4.757	5.815	-1.058	133	1.073
-Øst-Viken	Avklaring - Sarpsborg - FALCK NORGE AS, FALCK NORGE AS AVD SARPSBORG PELLYGATA 73	mai. 24	4.552	5.523	-0.971	117	0.988
-Øst-Viken	Avklaring - Sarpsborg - FALCK NORGE AS, FALCK NORGE AS AVD SARPSBORG PELLYGATA 73	jun. 24	3.991	4.829	-0.838	144	0.964
-Øst-Viken	Avklaring - Sarpsborg - FALCK NORGE AS, FALCK NORGE AS AVD SARPSBORG PELLYGATA 73	jul. 24	2.989	4.582	-1.593	95	0.957
-Øst-Viken	Avklaring - Sarpsborg - FALCK NORGE AS, FALCK NORGE AS AVD SARPSBORG PELLYGATA 73	aug. 24	2.751	4.609	-1.858	129	0.921
-Øst-Viken	Avklaring - Sarpsborg - FALCK NORGE AS, FALCK NORGE AS AVD SARPSBORG PELLYGATA 73	sep. 24	3.464	5	-1.536	153	0.969
-Øst-Viken	Avklaring - Sarpsborg - FALCK NORGE AS, FALCK NORGE AS AVD SARPSBORG PELLYGATA 73	okt. 24	4.696	6.357	-1.661	159	1.072
-Øst-Viken	Avklaring - Sarpsborg - FALCK NORGE AS, FALCK NORGE AS AVD SARPSBORG PELLYGATA 73	nov. 24	5	6.266	-1.266	151	1.075
-Øst-Viken	Avklaring - Sarpsborg - FALCK NORGE AS, FALCK NORGE AS AVD SARPSBORG PELLYGATA 73	des. 24	4.306	5.459	-1.153	170	1.031
-Øst-Viken	Avklaring - Sarpsborg - FALCK NORGE AS, FALCK NORGE AS AVD SARPSBORG PELLYGATA 73	jan. 25	4.833	5.444	-0.611	161	0.982
-Øst-Viken	Avklaring - Sarpsborg - FALCK NORGE AS, FALCK NORGE AS AVD SARPSBORG PELLYGATA 73	feb. 25	4.722	5.948	-1.226	162	0.998
-Øst-Viken	Avklaring - Sarpsborg - FALCK NORGE AS, FALCK NORGE AS AVD SARPSBORG PELLYGATA 73	mar. 25	4.831	5.875	-1.044	174	0.962
-Øst-Viken	Avklaring - Sarpsborg - FALCK NORGE AS, FALCK NORGE AS AVD SARPSBORG PELLYGATA 73	apr. 25	5.843	7.487	-1.644	157	1.037
-Øst-Viken	Avklaring - Sarpsborg - FALCK NORGE AS, FALCK NORGE AS AVD SARPSBORG PELLYGATA 73	mai. 25	5.227	6.28	-1.053	176	1.036
-Øst-Viken	Avklaring - Sarpsborg - FALCK NORGE AS, FALCK NORGE AS AVD SARPSBORG PELLYGATA 73	jun. 25	4.56	5.988	-1.428	160	1.125
-Øst-Viken	Avklaring - Øvre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD JESSHEIM STORGATA 12	nov. 23	4.628	7.125	-2.497	25	2.449
-Øst-Viken	Avklaring - Øvre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD JESSHEIM STORGATA 12	des. 23	6.229	7.709	-1.48	72	1.636
-Øst-Viken	Avklaring - Øvre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD JESSHEIM STORGATA 12	jan. 24	6.328	7.069	-0.741	120	1.379
-Øst-Viken	Avklaring - Øvre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD JESSHEIM STORGATA 12	feb. 24	6.144	6.259	-0.115	164	1.114
-Øst-Viken	Avklaring - Øvre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD JESSHEIM STORGATA 12	mar. 24	6.432	6.144	0.288	166	1.199
-Øst-Viken	Avklaring - Øvre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD JESSHEIM STORGATA 12	apr. 24	6.102	6.367	-0.265	170	1.35
-Øst-Viken	Avklaring - Øvre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD JESSHEIM STORGATA 12	mai. 24	5.616	7.488	-1.872	179	1.161
-Øst-Viken	Avklaring - Øvre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD JESSHEIM STORGATA 12	jun. 24	6.063	7.316	-1.253	177	1.19
-Øst-Viken	Avklaring - Øvre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD JESSHEIM STORGATA 12	jul. 24	4.411	5.91	-1.499	125	1.248
-Øst-Viken	Avklaring - Øvre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD JESSHEIM STORGATA 12	aug. 24	4.545	6.275	-1.73	167	1.114
-Øst-Viken	Avklaring - Øvre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD JESSHEIM STORGATA 12	sep. 24	5.166	7.486	-2.32	179	1.186
-Øst-Viken	Avklaring - Øvre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD JESSHEIM STORGATA 12	okt. 24	5.075	7	-1.925	169	1.154
-Øst-Viken	Avklaring - Øvre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD JESSHEIM STORGATA 12	nov. 24	6.775	8.671	-1.896	203	0.998
-Øst-Viken	Avklaring - Øvre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD JESSHEIM STORGATA 12	des. 24	7.153	8.747	-1.594	217	1.021
-Øst-Viken	Avklaring - Øvre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD JESSHEIM STORGATA 12	jan. 25	7.919	9.449	-1.53	186	1.233
-Øst-Viken	Avklaring - Øvre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD JESSHEIM STORGATA 12	feb. 25	7.95	10.688	-2.738	161	1.214
-Øst-Viken	Avklaring - Øvre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD JESSHEIM STORGATA 12	mar. 25	8.235	11.045	-2.81	190	1.247
-Øst-Viken	Avklaring - Øvre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD JESSHEIM STORGATA 12	apr. 25	7.385	9.693	-2.308	194	1.164
-Øst-Viken	Avklaring - Øvre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD JESSHEIM STORGATA 12	mai. 25	6.233	7.98	-1.747	212	1.122
-Øst-Viken	Avklaring - Øvre Romerike - FALCK NORGE AS, FALCK NORGE AS AVD JESSHEIM STORGATA 12	jun. 25	7.444	9.784	-2.34	174	1.38
+# Arbeidsindikator for personer i arbeidsrettet oppfølging. Tidsserie. Arbeidstid, snitt 1–12 mnd. etter oppfølgingsmåneden (atid12). Avklaring
+# Merknad: Merk: Måneder med færre enn 20 deltakere er ikke med. Avtalene vises med navn og leverandører. Har to avtaler samme navn, står begynnelsen av avtale-id-en i parentes. Bare aktive avtaler er med.
+Regioner der avtalen gjelder	Tiltaksavtale	Oppfølgingsmåned	Faktisk antall arbeidstimer	Forventet antall arbeidstimer	Indikator	Antall personer	Feilmargin
+Agder	Avklaringstiltaket v/ lokasjon Arendal - IFRONT KARRIERE AS	okt. 23	5.6	6.1	-0.5	102	1.6
+		nov. 23	6.3	7.5	-1.1	112	1.6
+		des. 23	6.1	7.9	-1.8	93	1.9
+		jan. 24	5.7	7.5	-1.8	98	1.8
+		feb. 24	4.9	7.3	-2.4	98	1.6
+		mar. 24	5.1	6.9	-1.8	115	1.6
+		apr. 24	6.5	7	-0.5	133	1.7
+		mai. 24	7.6	7.3	0.2	139	1.7
+		jun. 24	7	7.6	-0.6	158	1.6
+		jul. 24	6.2	7.6	-1.3	112	1.8
+		aug. 24	5.3	7.1	-1.9	143	1.5
+		sep. 24	6.4	7.2	-0.8	135	1.6
+		okt. 24	6.3	7.3	-0.9	145	1.5
+		nov. 24	7.5	7.6	-0.1	146	1.5
+		des. 24	7.5	7.6	-0.1	131	1.7
+		jan. 25	7.4	8.1	-0.7	142	1.7
+		feb. 25	7.4	8.3	-0.9	141	1.8
+		mar. 25	7	8.6	-1.6	133	1.6
+		apr. 25	7.4	8.4	-1	136	1.7
+		mai. 25	6.3	7.9	-1.6	146	1.5
+		jun. 25	5.5	7.3	-1.8	132	1.6
+		jul. 25	6.1	6.9	-0.8	104	1.9
+		aug. 25	5.9	7	-1.2	123	1.6
+		sep. 25	6	7.5	-1.6	126	1.5
+	Avklaringstiltaket v/ lokasjon Kristiansand - IFRONT KARRIERE AS	okt. 23	3.9	7.5	-3.5	143	1.3
+		nov. 23	3.9	7	-3.1	192	1
+		des. 23	4.7	7.1	-2.4	150	1.3
+		jan. 24	5.2	7.3	-2.1	154	1.3
+		feb. 24	6.3	7.8	-1.5	172	1.4
+		mar. 24	6.8	7.9	-1	146	1.6
+		apr. 24	6.1	7.4	-1.2	178	1.4
+		mai. 24	5.1	7	-2	185	1.3
+		jun. 24	4.4	6.9	-2.6	195	1.2
+		jul. 24	3.9	6.7	-2.8	150	1.3
+		aug. 24	4.2	7	-2.8	193	1.1
+		sep. 24	4.3	6.9	-2.6	204	1.1
+		okt. 24	4.8	7.4	-2.6	196	1.1
+		nov. 24	5.3	7.7	-2.4	221	1.2
+		des. 24	5.8	8	-2.2	174	1.4
+		jan. 25	5.3	7.6	-2.2	188	1.3
+		feb. 25	5.3	7.5	-2.2	186	1.3
+		mar. 25	5	7.1	-2.1	179	1.3
+		apr. 25	5.6	7.2	-1.6	175	1.4
+		mai. 25	4.4	6.8	-2.5	182	1.3
+		jun. 25	4.6	7.1	-2.5	177	1.2
+		jul. 25	4.3	7.8	-3.5	133	1.4
+		aug. 25	4.7	8.1	-3.4	159	1.3
+		sep. 25	4.9	8.1	-3.2	168	1.4
+	Avklaringstiltaket v/ lokasjon Lyngdal - IFRONT KARRIERE AS	okt. 23	3.3	8.6	-5.3	36	2.4
+		nov. 23	4.2	8.6	-4.4	37	2.7
+		des. 23	4.1	7.3	-3.2	34	2.4
+		jan. 24	4.7	8	-3.3	40	2.7
+		feb. 24	3.8	8	-4.2	42	2.2
+		mar. 24	3.8	8.3	-4.5	43	2.1
+		apr. 24	4.5	8.1	-3.6	50	2.1
+		mai. 24	5.1	9	-3.9	45	2.5
+		jun. 24	4.9	8.7	-3.8	50	2.4
+		jul. 24	4.4	8.5	-4.1	32	3.1
+		aug. 24	3.3	8.2	-4.9	47	2.1
+		sep. 24	2.9	7.5	-4.6	47	2.1
+		okt. 24	4.1	6.6	-2.5	45	2.7
+		nov. 24	4.4	7	-2.6	56	2.6
+		des. 24	6.1	7.5	-1.5	57	2.7
+		jan. 25	6.4	7.8	-1.4	49	2.9
+		feb. 25	5.3	7.6	-2.2	47	2.7
+		mar. 25	6.4	6.9	-0.5	42	2.7
+		apr. 25	4.3	7.2	-2.9	46	2.2
+		mai. 25	4.2	7.5	-3.3	48	2.3
+		jun. 25	3.8	7.9	-4.1	54	2
+		jul. 25	4.1	8.3	-4.2	38	2.5
+		aug. 25	4.6	8.6	-4	49	2.3
+		sep. 25	4	8.1	-4.1	51	2.3
+Innlandet	Avklaring | T1 | Hamarregionen - BEDRIFTSAKADEMIET AS	jul. 24	5	8.1	-3.1	25	3.9
+		aug. 24	4	8.2	-4.2	85	1.7
+		sep. 24	3.9	8.2	-4.3	97	1.6
+		okt. 24	4.6	8.4	-3.8	125	1.6
+		nov. 24	5.6	8	-2.5	123	1.7
+		des. 24	4.7	8.1	-3.5	118	1.6
+		jan. 25	5.1	8.2	-3.1	148	1.3
+		feb. 25	5.4	8	-2.6	141	1.4
+		mar. 25	4.7	8.1	-3.3	130	1.4
+		apr. 25	5.5	8.4	-3	143	1.4
+		mai. 25	4.2	8.8	-4.6	142	1.3
+		jun. 25	4.7	8.7	-4	118	1.5
+		jul. 25	4.5	9.4	-4.8	102	1.6
+		aug. 25	5.6	9.9	-4.3	80	2
+		sep. 25	5.7	9.5	-3.8	113	1.7
+	Avklaring | T2 | Østerdalen - ARBEIDSLIVSRESSURS AS	aug. 24	4.6	8.7	-4.1	63	1.8
+		sep. 24	5.7	8.4	-2.7	64	2.1
+		okt. 24	6.8	8.5	-1.7	82	2
+		nov. 24	9.5	9.6	-0.1	89	2.4
+		des. 24	8.3	9.6	-1.3	89	2.1
+		jan. 25	8.2	9.7	-1.5	75	2.3
+		feb. 25	8.5	9.8	-1.4	93	2.1
+		mar. 25	8.6	10.3	-1.7	81	2.2
+		apr. 25	8.6	11	-2.4	77	2.2
+		mai. 25	8.1	9.8	-1.7	91	2.1
+		jun. 25	9.2	10.3	-1.2	73	2.3
+		jul. 25	9.1	9.2	0	47	3
+		aug. 25	9	9.8	-0.8	67	2.5
+		sep. 25	8.6	9.9	-1.3	84	2.3
+	Avklaring | T3 | Kongsvingerregionen - FRETEX PLUSS AS, Ukjent	jul. 24	3	7.1	-4.1	27	2.2
+		aug. 24	5.1	7.8	-2.7	61	2.2
+		sep. 24	5.4	7.5	-2.1	67	2.3
+		okt. 24	5.1	8.4	-3.3	68	2.1
+		nov. 24	4.9	8.7	-3.8	72	1.8
+		des. 24	5.2	8	-2.8	60	2
+		jan. 25	5.8	8.5	-2.7	68	2.2
+		feb. 25	5.3	7.7	-2.4	75	2.1
+		mar. 25	4.4	7.7	-3.3	69	2.1
+		apr. 25	5.1	7.7	-2.6	71	2.1
+		mai. 25	5	8.3	-3.4	67	2.1
+		jun. 25	6.3	8.3	-2	48	2.5
+		jul. 25	7	7.5	-0.5	40	2.7
+		aug. 25	6.9	8.5	-1.5	53	2.5
+		sep. 25	6.5	8.3	-1.8	68	2.1
+	Avklaring | T4 | Gjøvikregionen, Hadeland og Valdres - BEDRIFTSAKADEMIET AS	jul. 24	7.5	9.6	-2.2	23	4
+		aug. 24	6.9	8.9	-2	68	2.1
+		sep. 24	6.9	8.8	-1.9	97	1.8
+		okt. 24	6.8	8.9	-2.1	115	1.7
+		nov. 24	8.8	9.5	-0.7	117	1.9
+		des. 24	10.4	9.5	0.9	117	2.1
+		jan. 25	10	9.4	0.6	123	2.1
+		feb. 25	8	9.2	-1.2	129	1.8
+		mar. 25	8.2	10	-1.8	132	1.7
+		apr. 25	8.7	9.9	-1.2	135	1.8
+		mai. 25	8.6	10.2	-1.6	133	1.7
+		jun. 25	9.3	10.3	-1	137	1.7
+		jul. 25	8.6	10.3	-1.7	105	2
+		aug. 25	7.8	9.4	-1.6	105	1.9
+		sep. 25	8.9	9.3	-0.4	127	1.8
+	Avklaring | T5 | Lillehammerregionen og Gudbrandsdalen - BEDRIFTSAKADEMIET AS	aug. 24	7.3	10.3	-3.1	42	2.9
+		sep. 24	7	10.5	-3.5	61	2.4
+		okt. 24	6.4	10.1	-3.7	68	2.3
+		nov. 24	6.6	10.1	-3.5	62	2.3
+		des. 24	6	9.5	-3.5	54	2.2
+		jan. 25	8.3	9.6	-1.3	70	2.3
+		feb. 25	9.4	9.8	-0.3	64	2.4
+		mar. 25	9.8	10.1	-0.4	68	2.5
+		apr. 25	8.8	10.3	-1.6	60	2.6
+		mai. 25	8.1	9.9	-1.9	55	2.5
+		jun. 25	6	10.2	-4.2	38	2.3
+		jul. 25	5.3	11.7	-6.3	27	3
+		aug. 25	8.7	11.6	-2.9	31	4
+		sep. 25	9.4	11.2	-1.7	47	3
+Innlandet, Oslo, Vest-Viken, Vestfold og Telemark, Øst-Viken	Avklaring for døve og personer med hørselshemming - STIFTELSEN SIGNO (03c0ea51)	feb. 25	9.5	8.2	1.3	20	5.2
+		apr. 25	11	9.2	1.8	20	5.2
+		sep. 25	11.8	10.9	0.9	20	5.6
+	Avklaring for personer med synshemming - ADAPTOR PLUSS AS	aug. 25	6.4	9.2	-2.8	20	4.5
+Møre og Romsdal	Avklaring - Nordmøre - INKLUDIA UTVIKLING AS	des. 23	4.5	6.2	-1.7	23	3.7
+		jan. 24	5.1	6.9	-1.8	37	3.4
+		feb. 24	5.9	7.6	-1.7	52	2.9
+		mar. 24	8.5	7.9	0.6	33	3.3
+		apr. 24	7.4	7.5	-0.1	42	2.8
+		mai. 24	5.5	7.4	-1.9	43	2.8
+		jun. 24	3.9	7.3	-3.4	31	3.3
+		aug. 24	3.3	8.1	-4.8	30	3
+		sep. 24	5.2	8.5	-3.3	51	2.5
+		okt. 24	4.6	8.6	-4	49	2.4
+		nov. 24	5.6	8.9	-3.4	41	2.7
+		des. 24	5.8	8.9	-3.1	35	2.9
+		jan. 25	5.4	8.1	-2.7	27	3
+		feb. 25	7.1	8.7	-1.6	36	3.2
+		mar. 25	7.4	9.1	-1.7	41	3.2
+		apr. 25	8.3	8.9	-0.6	45	3.2
+		mai. 25	6.7	9.8	-3.1	39	2.8
+		jun. 25	7.4	10.4	-3	37	3.1
+		jul. 25	6.4	9.9	-3.5	21	4.4
+		aug. 25	3.8	8.9	-5.1	35	2.8
+		sep. 25	3.9	8.5	-4.7	42	2.4
+	Avklaring - Romsdal - ASTERO KOMPETANSE AS	okt. 23	5.7	7.4	-1.8	38	3.1
+		nov. 23	4.5	6.5	-2	41	2.4
+		des. 23	5.6	7.6	-2	44	2.4
+		jan. 24	6.2	8	-1.9	61	2.1
+		feb. 24	7.8	8.3	-0.5	63	2.4
+		mar. 24	8.5	8.7	-0.2	58	2.4
+		apr. 24	7	6.9	0.1	53	2.4
+		mai. 24	7.2	6.9	0.3	63	2.5
+		jun. 24	7.1	7.1	0	60	3
+		jul. 24	5.3	7.4	-2.1	43	3.6
+		aug. 24	6.9	8	-1.1	51	2.8
+		sep. 24	8.4	7.9	0.6	53	2.7
+		okt. 24	9.8	7.8	1.9	54	2.8
+		nov. 24	7.9	7.8	0.1	61	2.4
+		des. 24	7.2	7.8	-0.6	41	2.9
+		jan. 25	4.2	7.3	-3.1	26	2.9
+		feb. 25	4.1	8	-3.9	32	2.8
+		mar. 25	3.8	8.7	-4.9	38	2.8
+		apr. 25	3	8.5	-5.5	41	2.5
+		mai. 25	4.9	8.4	-3.4	40	2.8
+		jun. 25	7.8	9	-1.3	32	3.3
+		aug. 25	9.8	8.1	1.7	27	4.3
+		sep. 25	10.3	8.8	1.5	41	3.7
+	Avklaring - Ålesundregionen - BRISK UTVIKLING AS	okt. 23	5.7	9	-3.2	27	3.8
+		nov. 23	7.3	8.4	-1.1	39	3.8
+		des. 23	7.3	8.8	-1.5	37	4
+		jan. 24	4.9	8.8	-3.9	28	3.8
+		feb. 24	4.9	8.1	-3.3	53	2.6
+		mar. 24	4.2	8	-3.8	61	2.2
+		apr. 24	3.4	7.8	-4.4	59	1.8
+		mai. 24	5.2	7.6	-2.4	58	2.1
+		jun. 24	5.1	8.5	-3.4	47	2.2
+		jul. 24	3.4	7.7	-4.3	34	2.2
+		aug. 24	3.9	7.7	-3.8	59	1.9
+		sep. 24	4.7	7.4	-2.7	66	2
+		okt. 24	5.3	8.2	-2.9	67	2.1
+		nov. 24	4.4	8.2	-3.7	58	2
+		des. 24	4.9	8.8	-3.8	40	2.3
+		jan. 25	5.5	8.4	-2.8	46	2.8
+		feb. 25	5.9	8.5	-2.6	57	2.6
+		mar. 25	4.6	7.7	-3.1	58	2.1
+		apr. 25	4.1	8.1	-4	58	2.1
+		mai. 25	3.1	7.6	-4.5	69	1.9
+		jun. 25	3.1	8.2	-5.1	52	2
+		sep. 25	2.7	8.5	-5.8	22	3.4
+	Avklaring Søre Sunnmøre - Furene Utvikling AS - FURENE UTVIKLING AS	nov. 23	2.1	4.3	-2.1	29	2.2
+		des. 23	3.4	4.7	-1.3	25	2.7
+		jan. 24	3.7	6	-2.2	32	3
+		feb. 24	2.7	5.9	-3.2	40	2.1
+		mar. 24	4.4	6.6	-2.2	46	2.5
+		apr. 24	4.2	7	-2.7	49	2.4
+		mai. 24	4.4	7.3	-2.9	63	2.1
+		jun. 24	5.2	7.9	-2.7	59	2.1
+		jul. 24	6.3	8.9	-2.6	35	3.2
+		aug. 24	5.8	7.7	-1.9	37	2.9
+		sep. 24	4.8	7.7	-2.9	56	2.5
+		okt. 24	4	8.7	-4.7	54	2.4
+		nov. 24	5.2	9	-3.8	41	2.9
+		des. 24	5.3	7.9	-2.6	29	3.1
+		jan. 25	5.5	8.1	-2.5	38	2.4
+		feb. 25	7.5	7.8	-0.3	35	3.5
+		mar. 25	7.2	8.7	-1.5	30	4.2
+		apr. 25	6.2	8.9	-2.7	28	3.7
+		mai. 25	7.3	9.1	-1.8	28	3.3
+		jun. 25	4.2	8.4	-4.2	27	2.7
+		aug. 25	3.7	7.3	-3.6	32	2.7
+		sep. 25	2.7	7.3	-4.6	55	1.6
+Nordland	1804 TO Ytre Salten Avklaringstiltak 20 plasser - AS3 NORGE AS	okt. 23	5.3	7.3	-2	31	3.1
+		nov. 23	4.6	8.1	-3.5	30	3.4
+		des. 23	6.2	9	-2.9	25	3.8
+		jan. 24	8.5	10.8	-2.3	28	4.2
+		feb. 24	8.8	10.7	-1.8	35	3.7
+		mar. 24	6.8	9.3	-2.6	38	3.2
+		apr. 24	5.1	8.7	-3.7	35	2.8
+		mai. 24	2.9	8.9	-6	43	1.8
+		jun. 24	4.4	10.2	-5.7	32	2.3
+		jul. 24	3.7	9.9	-6.2	37	2.3
+		aug. 24	4.6	10.6	-6	28	2.7
+		sep. 24	6.2	9.9	-3.7	28	3.6
+		okt. 24	6.8	10	-3.2	30	3
+		nov. 24	10.4	10.3	0.2	42	3.1
+		des. 24	10.3	9.5	0.7	41	3.3
+		jan. 25	8.5	9.2	-0.7	34	3.5
+		feb. 25	9.5	10.3	-0.7	32	3.7
+		mar. 25	8.7	10.6	-1.9	34	3.1
+		apr. 25	9.1	10.1	-1	32	3.5
+		mai. 25	11.2	10.1	1.1	22	4.7
+	1820 NAV Ytre Helgeland Avklaringstiltak 10 plasser - FRISKGÅRDEN AS	okt. 23	8	8.5	-0.5	23	4.1
+		jun. 24	12.4	9.3	3.1	21	6.2
+	1840 NAV Indre Salten Avklaringstiltak - MOMENT SALTEN AS	nov. 23	6.7	7	-0.2	26	3.1
+		des. 23	6.8	8.5	-1.7	30	2.9
+		jan. 24	7.7	9	-1.3	33	3.5
+		feb. 24	7.8	10.5	-2.7	27	4.5
+		mar. 24	8.3	10	-1.8	38	3.4
+		apr. 24	8.2	10.5	-2.3	33	3.6
+		mai. 24	11	11.2	-0.2	25	4.7
+		jun. 24	8.6	9.9	-1.3	22	4.2
+		jul. 24	8.3	9.6	-1.3	24	3.9
+		aug. 24	6.4	9.2	-2.8	27	3.9
+		sep. 24	7.5	9.6	-2.1	29	3.9
+		okt. 24	4.4	8.3	-3.9	32	2.9
+		nov. 24	3.5	8.1	-4.6	30	2.3
+		des. 24	6.5	9	-2.5	30	3.3
+		jan. 25	7.3	9.7	-2.4	31	3.2
+		feb. 25	7.9	10.7	-2.8	30	2.8
+		mar. 25	9.7	10.2	-0.5	35	3.4
+		apr. 25	8.3	9.4	-1.1	27	3.8
+		mai. 25	6.2	10	-3.8	22	3.8
+	1850 NAV Narvik Avklaringstiltak 25 plasser - AS3 NORGE AS	okt. 23	11.7	9	2.8	23	5.1
+		nov. 23	9.6	10.4	-0.8	20	5.2
+		des. 23	10.8	10.7	0.1	21	5.9
+		nov. 24	9.2	9.9	-0.6	21	4.6
+		des. 24	12	11.6	0.4	21	4.2
+	1870 TO Vesterålen Avklaringstiltak - Axello Marked As - AXELLO MARKED AS	okt. 23	8.6	11.4	-2.8	33	3.3
+		nov. 23	6.2	11.3	-5.1	36	3.3
+		des. 23	4	9.7	-5.8	36	3
+		jan. 24	3.7	8.7	-5	31	3
+		feb. 24	8.1	9.2	-1.1	32	3.4
+		mar. 24	8.5	9.9	-1.4	30	3.5
+		apr. 24	9.5	10.9	-1.4	25	4.6
+		mai. 24	9.9	11	-1.1	32	3.4
+		jun. 24	9.1	10.1	-1	21	5.1
+		sep. 24	8.5	10.1	-1.7	26	3.9
+		okt. 24	5.7	10.1	-4.4	36	2.3
+		nov. 24	7.2	10.2	-2.9	30	3.8
+		jan. 25	6.8	11.6	-4.8	32	3.5
+		feb. 25	5	10.9	-5.9	35	3
+		mar. 25	4.6	10.8	-6.2	43	2.4
+		apr. 25	5.8	11.1	-5.4	39	2.7
+	Avklaring Mo i Rana 30 plasser - DRIVHUSET HELGELAND AS	jan. 24	4.6	9.2	-4.6	21	3.3
+		feb. 24	4.5	9.8	-5.2	39	2.5
+		mar. 24	3.6	10.1	-6.5	35	2.6
+		apr. 24	4.7	9.5	-4.8	39	2.7
+		mai. 24	5.5	9.1	-3.6	43	2.7
+		jun. 24	4.4	9.1	-4.7	35	2.8
+		jul. 24	5.8	8.6	-2.8	30	3.7
+		aug. 24	7.3	8.5	-1.1	33	3.7
+		sep. 24	7.3	9.3	-2	37	3.3
+		okt. 24	5.9	10.2	-4.3	34	3.1
+		nov. 24	8	10.6	-2.6	43	3
+		des. 24	8.7	10.4	-1.6	34	3.7
+		jan. 25	10.5	11.9	-1.5	37	3.6
+		feb. 25	11.9	12.1	-0.2	41	3.9
+		mar. 25	9.8	10.2	-0.3	43	3.7
+		apr. 25	12.1	10.4	1.7	37	4.1
+		mai. 25	10.8	10.8	0	29	4.4
+	Avklaring Nordland - Helgeland - HELGELAND INDUSTRIER AS	jun. 25	9.6	10.9	-1.3	27	5.1
+		jul. 25	9.7	9.5	0.1	26	4.5
+		aug. 25	13.1	10	3.1	24	4.7
+		sep. 25	10.3	8.7	1.6	27	4.5
+	Avklaring Nordland - Indre Salten - MOMENT SALTEN AS	jun. 25	5.3	9.8	-4.5	21	3.6
+		jul. 25	5	9.9	-4.8	23	3.4
+		aug. 25	6.8	9.8	-3	23	4
+		sep. 25	7.1	9.7	-2.6	24	3.8
+	Avklaring Nordland - Lofoten (fra 2023 - ) - LIAS AS	nov. 24	11.4	10.6	0.8	21	4.7
+		feb. 25	8.3	9.2	-0.9	27	4.1
+	Avklaring Nordland - Rana - FALCK NORGE AS	jun. 25	4.7	9.2	-4.5	26	3.4
+		jul. 25	5.6	9.9	-4.3	29	3.5
+		aug. 25	9.3	10.7	-1.4	33	4.1
+		sep. 25	9.1	9.7	-0.6	41	3
+	Avklaring Nordland - Vesterålen - IFRONT KARRIERE AS	aug. 25	7.7	10.1	-2.4	23	4
+		sep. 25	6.3	9.4	-3.1	28	3.3
+	Avklaring Nordland - Ytre Salten - IFRONT KARRIERE AS	aug. 25	7.7	10.3	-2.6	31	4.2
+		sep. 25	7	9.5	-2.5	37	3.2
+Oslo	Avklaring - Tjenesteområde Nord - Oslo - IFRONT KARRIERE AS, Ukjent	okt. 24	5.1	6.8	-1.7	49	2.6
+		nov. 24	4.7	7.1	-2.5	84	1.7
+		des. 24	4.9	6.8	-1.9	110	1.4
+		jan. 25	5.1	7.7	-2.7	99	1.4
+		feb. 25	4.4	7.1	-2.7	112	1.4
+		mar. 25	4.7	6.7	-1.9	112	1.6
+		apr. 25	6	6.9	-0.9	114	1.8
+		mai. 25	5.5	6.8	-1.4	96	1.9
+		jun. 25	6.5	7.1	-0.6	85	2.3
+		jul. 25	5.6	7.2	-1.6	88	2
+		aug. 25	4.2	7.3	-3	111	1.4
+		sep. 25	5.5	6.5	-1	136	1.6
+	Avklaring - Tjenesteområde Sentrum - Oslo - IFRONT KARRIERE AS, Ukjent	okt. 24	4.4	7.3	-2.9	92	1.7
+		nov. 24	4.7	7.7	-3	152	1.3
+		des. 24	4.9	7	-2.2	164	1.3
+		jan. 25	5.1	7.2	-2.1	180	1.3
+		feb. 25	5.5	7.4	-1.9	190	1.4
+		mar. 25	5.3	7.4	-2.1	192	1.3
+		apr. 25	5.9	7.6	-1.6	196	1.3
+		mai. 25	5.8	8.3	-2.4	203	1.2
+		jun. 25	4.7	8.3	-3.6	179	1.1
+		jul. 25	5.2	8.4	-3.1	152	1.3
+		aug. 25	5.4	8.5	-3.2	177	1.3
+		sep. 25	5.7	8.2	-2.5	167	1.4
+	Avklaring - Tjenesteområde Sør - Oslo - HAPRO JOBB OG KARRIERE AS	okt. 24	4.5	7.8	-3.3	100	1.7
+		nov. 24	5.3	7.7	-2.4	163	1.3
+		des. 24	4.9	7.2	-2.4	177	1.2
+		jan. 25	5.7	8.1	-2.4	176	1.4
+		feb. 25	5	7.6	-2.6	174	1.3
+		mar. 25	5.5	7.8	-2.3	183	1.4
+		apr. 25	5.7	7.9	-2.2	153	1.5
+		mai. 25	5.8	7.7	-1.9	163	1.5
+		jun. 25	6.5	8.3	-1.9	159	1.5
+		jul. 25	7	8.5	-1.5	124	1.7
+		aug. 25	7.5	9.4	-1.9	123	1.8
+		sep. 25	7	9.2	-2.2	130	1.7
+	Avklaring - Tjenesteområde Vest - Oslo - HAPRO JOBB OG KARRIERE AS	okt. 24	5.3	6.9	-1.5	67	2.2
+		nov. 24	5.9	6.7	-0.7	87	2
+		des. 24	7.4	8	-0.6	76	2.4
+		jan. 25	7.5	7.8	-0.4	101	2.2
+		feb. 25	7.2	7.5	-0.4	111	1.9
+		mar. 25	5.3	6.6	-1.3	122	1.7
+		apr. 25	4.4	6.3	-1.9	100	1.8
+		mai. 25	5.6	7.6	-2	91	2.2
+		jun. 25	5.9	7.5	-1.6	90	2.3
+		jul. 25	5.2	8.4	-3.1	80	2.3
+		aug. 25	5.4	8	-2.6	81	2
+		sep. 25	5.9	7.8	-1.9	108	1.9
+	Avklaring Oslo - Tjenesteområde Nord - HAPRO JOBB OG KARRIERE AS	okt. 23	5.7	6.6	-0.9	125	1.5
+		nov. 23	5.4	6.8	-1.4	131	1.6
+		des. 23	4.3	6.1	-1.8	123	1.5
+		jan. 24	3.9	6.4	-2.5	119	1.6
+		feb. 24	3	6.4	-3.4	135	1.3
+		mar. 24	2.9	7.2	-4.3	116	1.2
+		apr. 24	3.9	7.1	-3.1	126	1.4
+		mai. 24	5.1	7.7	-2.6	131	1.5
+		jun. 24	6.1	7.7	-1.6	112	1.6
+		jul. 24	4.3	7.2	-2.9	54	2.3
+		aug. 24	5.2	6.7	-1.5	83	2.2
+		sep. 24	5.3	6.6	-1.3	70	2.5
+	Avklaring Oslo - Tjenesteområde Sentrum - HAPRO JOBB OG KARRIERE AS	okt. 23	5.2	7.4	-2.2	119	1.8
+		nov. 23	3.4	6.9	-3.5	131	1.5
+		des. 23	4.4	7.7	-3.3	130	1.5
+		jan. 24	5.3	8	-2.7	123	1.6
+		feb. 24	6.3	8.1	-1.8	120	1.7
+		mar. 24	6.8	8.1	-1.3	106	1.9
+		apr. 24	6.2	8.2	-2	132	1.7
+		mai. 24	6.4	8.3	-1.9	143	1.5
+		jun. 24	6	8.1	-2.1	140	1.5
+		jul. 24	5	7.4	-2.4	99	1.8
+		aug. 24	7	8.5	-1.5	115	1.9
+		sep. 24	7.4	8.3	-0.9	92	2.2
+	Avklaring Oslo - Tjenesteområde Sør - FALCK NORGE AS	okt. 23	6.1	7.4	-1.4	171	1.5
+		nov. 23	5.6	7.5	-1.9	186	1.4
+		des. 23	5.6	7.1	-1.5	176	1.3
+		jan. 24	6.1	7.9	-1.7	177	1.4
+		feb. 24	6.2	8.1	-1.9	176	1.5
+		mar. 24	6.1	8.4	-2.3	165	1.5
+		apr. 24	6.5	8.3	-1.8	153	1.6
+		mai. 24	4.6	7.8	-3.3	169	1.2
+		jun. 24	4.8	7.2	-2.4	132	1.3
+		jul. 24	4.9	6.8	-1.9	80	1.7
+		aug. 24	4.5	6.8	-2.2	53	2.2
+		sep. 24	3.7	6.3	-2.6	34	2.8
+	Avklaring Oslo - Tjenesteområde Vest - FALCK NORGE AS	okt. 23	7.7	8	-0.4	101	1.9
+		nov. 23	7.1	7.9	-0.9	109	1.8
+		des. 23	5.3	8.1	-2.8	81	1.8
+		jan. 24	5.4	7.5	-2.1	103	1.6
+		feb. 24	6.1	7.6	-1.5	116	1.6
+		mar. 24	6.2	7.1	-0.9	110	1.9
+		apr. 24	6.3	6.8	-0.6	124	1.9
+		mai. 24	7	7.6	-0.5	132	1.9
+		jun. 24	6	7.5	-1.4	115	2
+		jul. 24	5	8	-3.1	120	1.7
+		aug. 24	3.9	7.7	-3.9	107	1.7
+		sep. 24	3.9	8.6	-4.8	50	2.3
+	Avklaring for minoritetsspråklige - Oslo - BLÅ KORS ARBEIDSKOMPETANSE AS	feb. 24	2.1	5.4	-3.3	103	1.3
+		mar. 24	2.9	5.4	-2.5	129	1.3
+		apr. 24	2.6	5.3	-2.7	135	1.2
+		mai. 24	1.9	5.5	-3.6	132	1.1
+		jun. 24	2.1	5.9	-3.8	137	1.1
+		jul. 24	3	5.9	-2.9	110	1.5
+		aug. 24	3.6	6.3	-2.7	127	1.5
+		sep. 24	3	6.3	-3.4	124	1.5
+		okt. 24	2.4	5.8	-3.4	116	1.4
+		nov. 24	3.3	5.3	-2	140	1.4
+		des. 24	3.4	5.7	-2.3	132	1.5
+		jan. 25	3.2	5.8	-2.5	121	1.5
+		feb. 25	2.2	6	-3.8	128	1.3
+		mar. 25	2.2	5.7	-3.6	122	1.2
+		apr. 25	2.9	5.8	-3	115	1.3
+		mai. 25	2.2	5.4	-3.1	112	1.3
+		jun. 25	2.7	4.9	-2.2	140	1.2
+		jul. 25	3.8	4.9	-1.1	83	1.6
+		aug. 25	4.3	5.2	-0.9	48	2.4
+	Avklaring for minoritetsspråklige i Oslo - BLÅ KORS ARBEIDSKOMPETANSE AS	sep. 25	2.6	4.9	-2.3	50	2
+Rogaland	12028 - Avklaring Rogaland tjenesteområde 3 - FALCK NORGE AS	okt. 23	5.4	7.5	-2.1	72	2.2
+		nov. 23	5.2	7.8	-2.7	50	2.3
+		des. 23	3.9	7.8	-3.9	57	2.2
+		jan. 24	2.6	7.8	-5.2	83	1.5
+		feb. 24	2.4	7.4	-5	89	1.4
+		mar. 24	2.5	7.7	-5.2	82	1.6
+		apr. 24	3.1	6.8	-3.7	96	1.5
+		mai. 24	3.6	7	-3.4	84	1.7
+		jun. 24	4.1	7.5	-3.4	70	2.1
+		jul. 24	2.7	7.2	-4.5	82	1.8
+		aug. 24	2.4	6.9	-4.5	71	2
+		sep. 24	1.7	6.7	-5	53	2
+		okt. 24	1.6	6.6	-5	36	2.1
+	12032 Avklaring Rogaland tjenesteområde 4 - FALCK NORGE AS	okt. 23	5.8	9.5	-3.6	57	2.5
+		nov. 23	5.2	9.7	-4.5	63	2.1
+		des. 23	5.4	8.8	-3.3	53	2.6
+		jan. 24	5.5	8.9	-3.4	59	2.6
+		feb. 24	5.6	8.7	-3.1	57	2.3
+		mar. 24	5.2	8.7	-3.5	62	2.1
+		apr. 24	4.7	8.5	-3.8	73	1.9
+		mai. 24	5.8	8.4	-2.6	68	1.9
+		jun. 24	7	8.5	-1.5	43	2.8
+		jul. 24	6.6	7.7	-1.1	36	2.9
+		aug. 24	6.2	8.5	-2.3	59	2.6
+		sep. 24	4.9	7.8	-2.9	50	2.6
+		okt. 24	5	7.1	-2.1	28	3.8
+	12098 Avklaring Rogaland - tjenesteområde 1 - AS3 NORGE AS	okt. 23	3.5	8.4	-4.9	68	2.2
+		nov. 23	3.5	9.3	-5.9	53	2.2
+		des. 23	4.6	9.1	-4.5	58	2.4
+		jan. 24	6	9.1	-3.2	48	2.8
+		feb. 24	5.5	8	-2.5	44	2.6
+		mar. 24	4.6	8.3	-3.7	48	2.4
+		apr. 24	4.2	8.9	-4.8	50	2.5
+		mai. 24	4.5	9	-4.5	50	2.2
+		jun. 24	4.6	8.7	-4.1	50	2.1
+		jul. 24	5.3	8.4	-3.2	50	2.6
+		aug. 24	3.9	7.1	-3.3	40	3
+		sep. 24	4.1	7.3	-3.2	26	4.1
+	14148 - Avklaring T5 - ARBEIDSLIVSRESSURS AS	okt. 23	6.8	9	-2.2	61	2.6
+		nov. 23	5.8	8.6	-2.8	62	2.4
+		des. 23	6.7	8.2	-1.5	55	2.9
+		jan. 24	6.4	7.9	-1.5	57	2.9
+		feb. 24	7.4	8.3	-0.9	52	2.9
+		mar. 24	8.4	8.3	0.1	60	2.8
+		apr. 24	6.6	7.9	-1.3	51	2.6
+		mai. 24	7.8	9	-1.2	64	2.4
+		jun. 24	7.2	8.9	-1.7	57	2.4
+		jul. 24	6.5	8.8	-2.3	63	2
+		aug. 24	5.7	8.6	-2.9	57	2.4
+		sep. 24	8.1	9.1	-1	61	2.7
+		okt. 24	8.8	9.6	-0.8	42	3.5
+	15766 - Avklaring for minoritetsspråklige - T1 - Nord-Rogaland - AS3 NORGE AS	jan. 25	3	7.6	-4.7	20	3.6
+		feb. 25	3.7	6.7	-3	21	4
+		jun. 25	2.7	6	-3.2	20	3.7
+		aug. 25	0.6	6.5	-6	21	2.2
+	16077 - Avklaring minoritetsspråklige T2 - ATTENDE KOMPETANSE AS	okt. 23	0.7	3.4	-2.7	29	1.9
+		nov. 23	0.2	3.7	-3.5	29	1.8
+		des. 23	0.6	3.8	-3.2	26	1.7
+		jan. 24	0.7	4.4	-3.7	26	1.8
+		feb. 24	1.8	4.7	-2.9	25	2.3
+		mar. 24	0.9	4.8	-4	22	2.4
+		apr. 24	1.7	6.1	-4.4	22	2.3
+		mai. 24	1.9	7.1	-5.2	20	2.6
+		aug. 24	2.2	3.9	-1.7	30	2.8
+		sep. 24	2.1	4.1	-2	31	2.9
+		okt. 24	1.4	5	-3.6	44	2.1
+		nov. 24	2	5.6	-3.6	46	1.7
+		des. 24	1.8	5.4	-3.6	46	1.8
+		jan. 25	1.7	5.1	-3.4	54	1.7
+		feb. 25	1.1	5	-4	61	1.5
+		mar. 25	0.9	4.5	-3.6	59	1.5
+		apr. 25	0.7	5.4	-4.7	59	1.4
+		mai. 25	1	5	-3.9	59	1.3
+		jun. 25	1.1	5.6	-4.4	46	1.4
+		jul. 25	0.6	4.9	-4.3	44	1.1
+		aug. 25	1.3	5.3	-4	52	1.4
+		sep. 25	1.5	5.6	-4.1	56	1.6
+	Avklaring - T1 - Rogaland - AKTIO AS	nov. 24	3.2	8.4	-5.3	37	2.3
+		des. 24	4.6	7.9	-3.4	52	2.2
+		jan. 25	5.5	7.5	-2	54	2.4
+		feb. 25	4.6	7.6	-3	58	2.1
+		mar. 25	4.3	7.9	-3.6	46	2.5
+		apr. 25	2.9	8.3	-5.4	38	2.3
+		mai. 25	4.7	8.3	-3.6	43	2.6
+		jun. 25	4.8	8.4	-3.7	32	3.1
+		jul. 25	6.4	8.3	-1.9	38	3.4
+		aug. 25	7.9	8	-0.1	37	3.8
+		sep. 25	8.1	8.6	-0.5	44	3.4
+	Avklaring - T2 - Rogaland - JOBLEARN AS, Ukjent	nov. 24	5.3	9.1	-3.7	47	2.7
+		des. 24	5.3	8.3	-3	50	2.7
+		jan. 25	5.4	8.7	-3.3	66	2.4
+		feb. 25	4.5	8.3	-3.8	64	2.3
+		mar. 25	4	8.6	-4.6	64	2.1
+		apr. 25	3.6	8.2	-4.7	62	1.9
+		mai. 25	7.3	8.8	-1.4	59	2.3
+		jun. 25	7.4	8.8	-1.4	49	2.6
+		jul. 25	5.8	8.5	-2.7	44	2.3
+		aug. 25	4	8	-4.1	51	2.1
+		sep. 25	4.1	8.3	-4.2	57	2
+	Avklaring - T3 - Rogaland - BUFAR KOMPETANSE AS	nov. 24	4.3	7.8	-3.5	87	1.7
+		des. 24	5.4	8	-2.6	93	1.9
+		jan. 25	4.8	8.2	-3.4	105	1.8
+		feb. 25	6	8.6	-2.6	105	1.8
+		mar. 25	4.9	8.1	-3.3	92	1.7
+		apr. 25	3.4	7	-3.7	104	1.5
+		mai. 25	3.1	7.6	-4.5	101	1.4
+		jun. 25	3.9	8.4	-4.5	97	1.6
+		jul. 25	4.1	8.1	-4	89	1.6
+		aug. 25	4	7.3	-3.4	68	1.9
+		sep. 25	4.5	7.7	-3.2	85	1.7
+	Avklaring - T4 - Rogaland - BUFAR KOMPETANSE AS	nov. 24	4.5	7.2	-2.7	63	1.9
+		des. 24	4.8	7.7	-2.9	80	1.8
+		jan. 25	5.4	7.8	-2.4	84	1.9
+		feb. 25	6.2	8.3	-2.1	81	2.2
+		mar. 25	6.2	8.6	-2.4	80	2.2
+		apr. 25	5.3	8.9	-3.6	77	2
+		mai. 25	5.8	9.2	-3.4	78	1.9
+		jun. 25	4.8	8.4	-3.6	89	1.7
+		jul. 25	6.5	8.8	-2.4	94	2
+		aug. 25	7.8	9.6	-1.8	86	2
+		sep. 25	10.6	9.7	0.8	80	2.3
+	Avklaring - T5 - Rogaland - JOBLEARN AS	nov. 24	6.7	10.2	-3.5	43	2.3
+		des. 24	6	9.6	-3.6	47	2.1
+		jan. 25	7	9.6	-2.6	68	2.1
+		feb. 25	5.7	9.5	-3.8	70	2
+		mar. 25	4.5	8.7	-4.2	82	1.5
+		apr. 25	5.5	9	-3.5	77	1.9
+		mai. 25	5.6	9.4	-3.8	80	2
+		jun. 25	6.4	9.4	-3	75	2.1
+		jul. 25	6.3	9	-2.7	68	2.2
+		aug. 25	8.3	9.5	-1.2	67	2.6
+		sep. 25	6.2	9.3	-3.1	61	2.5
+	Avklaring Rogaland - ARBEIDSLIVSRESSURS AS	nov. 23	4.4	8	-3.7	33	2.9
+		des. 23	4.2	8.3	-4.2	60	2.1
+		jan. 24	3.6	7.8	-4.2	59	2
+		feb. 24	3.8	8	-4.1	53	1.9
+		mar. 24	4.8	8.1	-3.3	59	2.3
+		apr. 24	5.7	9.4	-3.7	59	2.4
+		mai. 24	5.5	9.8	-4.3	54	2.3
+		jun. 24	5.3	9.5	-4.2	61	2.3
+		jul. 24	3.9	8.9	-5.1	48	2.4
+		aug. 24	5.2	8.7	-3.5	63	2
+		sep. 24	4.6	7.8	-3.2	52	1.7
+		okt. 24	5	8	-3	40	2
+Troms og Finnmark	Avklaring - Nav Tromsø A leverandør - BUFAR KOMPETANSE AS	jul. 25	11.1	11.3	-0.2	28	4.6
+		aug. 25	9.5	11.1	-1.6	49	3
+		sep. 25	10.6	11.1	-0.5	67	2.6
+	Avklaring - GEO Midt-Troms - BUFAR KOMPETANSE AS	okt. 23	8	9.2	-1.3	61	2.7
+		nov. 23	7.4	9.3	-1.9	70	2.5
+		des. 23	9.5	9.7	-0.2	51	3.1
+		jan. 24	8.7	9.9	-1.2	53	3
+		feb. 24	7.6	8.5	-0.9	56	2.8
+		mar. 24	6.4	8.5	-2.2	63	2.1
+		apr. 24	6.7	8.8	-2.1	65	1.8
+		mai. 24	6	10	-4	63	1.9
+		jun. 24	7.2	9	-1.8	62	2.2
+		jul. 24	9.4	10.8	-1.4	38	3.3
+		aug. 24	10.9	10.1	0.9	48	3.1
+		sep. 24	11.7	9.6	2.2	48	3.5
+		okt. 24	10.5	9.3	1.2	56	2.8
+		nov. 24	12	9.9	2.1	66	2.9
+		des. 24	10.7	9.7	1	50	3.1
+		jan. 25	8.3	9.3	-0.9	60	2.7
+		feb. 25	8.5	9.5	-1	61	2.7
+		mar. 25	7.2	9	-1.8	60	2.5
+		apr. 25	8.5	9	-0.5	59	2.4
+		mai. 25	8	8.9	-0.8	64	2.3
+		jun. 25	9	9.6	-0.6	50	2.8
+		jul. 25	10.4	10.6	-0.2	35	3.8
+	Avklaring - GEO Sør - FRETEX PLUSS AS	okt. 23	5.3	9.9	-4.6	23	3.1
+		des. 23	7.3	9.5	-2.2	22	4.1
+		jan. 24	10.6	9.9	0.7	22	5.1
+		feb. 24	11.5	9.9	1.5	29	4.7
+		mar. 24	8.3	9.2	-0.9	30	4.1
+		apr. 24	6.2	10	-3.9	27	3.7
+		jun. 24	4.2	9.7	-5.5	23	3.2
+		jul. 24	7.1	9.8	-2.7	31	3.7
+		aug. 24	12.7	9	3.7	22	5.1
+		sep. 24	13.6	10.4	3.2	21	5.6
+		okt. 24	11	8.9	2.1	32	4.2
+		nov. 24	7.7	8.4	-0.8	37	3.2
+		des. 24	9.4	8.9	0.5	36	3.6
+		jan. 25	8.1	10.8	-2.6	34	3.7
+		feb. 25	9.6	11.8	-2.2	38	3.7
+		mar. 25	9.6	11.6	-2	32	3.8
+		apr. 25	11	12.1	-1.1	34	3.6
+	Avklaring - GEO Tromsøregionen - FRETEX PLUSS AS	okt. 23	7.2	9.3	-2.1	43	3.3
+		nov. 23	4.9	8.8	-3.9	29	2.8
+		des. 23	7.8	9.1	-1.3	39	3.2
+		jan. 24	5.5	8.5	-3	38	3.2
+		feb. 24	5.3	9.2	-3.9	42	3
+		mar. 24	4.6	7.9	-3.3	56	2.1
+		apr. 24	4.8	8.3	-3.5	54	2.1
+		mai. 24	3.7	7.9	-4.2	39	2.2
+		jun. 24	5.6	8.8	-3.2	50	2.5
+		jul. 24	7.1	9.3	-2.2	46	2.7
+		aug. 24	7.6	8.8	-1.2	36	2.8
+		sep. 24	7.1	8.3	-1.2	39	2.6
+		okt. 24	8.2	9.3	-1.1	47	2.4
+		nov. 24	8.5	8.8	-0.2	43	2.9
+		des. 24	8.8	8.6	0.2	32	3.1
+		jan. 25	10	9.4	0.6	27	4.5
+		feb. 25	10.6	10.7	-0.2	40	3
+		mar. 25	11.8	11	0.8	41	3
+		apr. 25	11.2	11.3	-0.1	44	3.1
+		mai. 25	11.6	12	-0.4	51	2.9
+		jun. 25	12.2	11.1	1.1	46	3.3
+		jul. 25	8.1	11.2	-3.1	27	3
+	Avklaring - TO Nord - BUFAR KOMPETANSE AS	jun. 24	5.7	10.7	-5	20	3.4
+		jun. 25	3.9	10.6	-6.7	20	3.3
+	Avklaring Finnmark - AKSIS KOMPETANSE AS	mai. 24	7.9	8.4	-0.4	34	2.9
+		jun. 24	6.8	8.2	-1.4	37	2.9
+		aug. 24	3.7	8.4	-4.7	42	1.9
+		sep. 24	4.2	7.9	-3.7	51	1.9
+		okt. 24	4.8	8.3	-3.5	55	2
+		nov. 24	6.9	9.4	-2.5	59	2.7
+		des. 24	6.4	9.6	-3.2	51	3
+		jan. 25	5.5	8.4	-2.9	53	2.9
+		feb. 25	3.7	8.2	-4.5	63	2.2
+		mar. 25	4.8	9	-4.2	67	1.9
+		apr. 25	5.5	8.3	-2.8	60	2.3
+		mai. 25	8.7	9.6	-0.9	66	2.8
+		jun. 25	6.4	9.1	-2.7	65	2.4
+		jul. 25	4.8	9.6	-4.8	43	2.4
+		aug. 25	3.7	10	-6.3	38	2.2
+		sep. 25	5.6	9.6	-3.9	63	2.1
+	Avklaring GEO Midt-Troms - BUFAR KOMPETANSE AS	aug. 25	8.3	9.6	-1.3	34	3.5
+		sep. 25	8	9.2	-1.2	52	2.8
+	Avklaring Nav Tromsø B leverandør - FRETEX PLUSS AS	aug. 25	6.5	9.7	-3.2	20	3.4
+		sep. 25	7.4	10.1	-2.8	34	3.5
+	Avklaring Sør-Troms - BUFAR KOMPETANSE AS	jun. 25	8.8	10.6	-1.7	43	2.8
+		jul. 25	8.3	9.9	-1.6	37	3.4
+		aug. 25	8.6	10.5	-1.9	32	3.4
+		sep. 25	6.9	10.1	-3.2	39	2.8
+	Avklaring deler av TO Tromsø og TO Nord området D - BUFAR KOMPETANSE AS	sep. 25	8.6	10.8	-2.3	20	4.5
+	Avklaring- GEO Tromsøområdet - RESSURS KOMPETANSE AS	okt. 23	6.4	9.1	-2.6	74	2.1
+		nov. 23	4.6	8.4	-3.8	103	1.5
+		des. 23	4.8	8.5	-3.7	80	2.2
+		jan. 24	6.8	9	-2.2	94	2.1
+		feb. 24	6.5	9.2	-2.7	100	1.9
+		mar. 24	7.5	9.1	-1.6	91	2.1
+		apr. 24	6.1	9.4	-3.3	96	1.9
+		mai. 24	5.6	9.4	-3.8	93	1.8
+		jun. 24	5.8	9.7	-3.8	104	1.8
+		jul. 24	4.5	9.7	-5.2	71	1.9
+		aug. 24	4.9	9.8	-4.9	78	1.9
+		sep. 24	4.9	8.9	-4	108	1.6
+		okt. 24	4.9	9.3	-4.4	117	1.5
+		nov. 24	6.7	9.3	-2.6	113	1.8
+		des. 24	7.4	9.9	-2.5	96	2.1
+		jan. 25	10.2	10.6	-0.4	92	2.3
+		feb. 25	10.3	10.6	-0.2	93	2.2
+		mar. 25	12	11.3	0.7	93	2.3
+		apr. 25	10.8	10.2	0.6	78	2.4
+		mai. 25	7.9	9.7	-1.8	74	2.3
+		jun. 25	8.1	9.9	-1.8	70	2.3
+		jul. 25	8.1	9.4	-1.4	36	3.4
+Trøndelag	Avklaring Trøndelag - Tjenesteområde A: Trondheim - PRIMA ARENA AS	jan. 24	6.5	7.6	-1.1	59	2.4
+		feb. 24	5.5	7.8	-2.3	90	1.9
+		mar. 24	4.3	7.1	-2.8	121	1.6
+		apr. 24	5.6	7.7	-2.1	165	1.5
+		mai. 24	5.7	7.6	-1.8	157	1.4
+		jun. 24	6.1	7.6	-1.6	183	1.4
+		jul. 24	5.9	7.9	-2	148	1.5
+		aug. 24	5.8	7.8	-2	205	1.3
+		sep. 24	7.4	7.8	-0.4	234	1.2
+		okt. 24	7.4	7.6	-0.2	234	1.2
+		nov. 24	7.3	7.8	-0.5	234	1.3
+		des. 24	5.9	7.9	-1.9	207	1.3
+		jan. 25	5.5	8	-2.5	213	1.2
+		feb. 25	5.6	8.2	-2.6	218	1.2
+		mar. 25	5.6	8.1	-2.5	224	1.2
+		apr. 25	5.9	8.2	-2.3	215	1.2
+		mai. 25	6.1	8.5	-2.5	211	1.3
+		jun. 25	5.8	8.3	-2.5	190	1.3
+		jul. 25	6.1	8.6	-2.5	147	1.6
+		aug. 25	6.1	8.8	-2.6	167	1.4
+		sep. 25	4.7	8.3	-3.6	171	1.2
+	Avklaring Trøndelag - Tjenesteområde B: Fosen - PRIMA ARENA AS	jan. 24	5.4	9.5	-4	25	2.8
+		feb. 24	4.6	9.3	-4.7	39	2.3
+		mar. 24	5.3	9.5	-4.1	52	2.2
+		apr. 24	5.6	9.6	-4	59	2.3
+		mai. 24	7.5	10.1	-2.6	54	2.8
+		jun. 24	8.2	9.7	-1.5	45	3.3
+		jul. 24	5.7	9.6	-3.9	38	3.1
+		aug. 24	5.7	9.1	-3.4	53	2.4
+		sep. 24	7.1	9.4	-2.2	67	2.3
+		okt. 24	7.1	9.7	-2.7	56	2.2
+		nov. 24	6.6	10.1	-3.5	60	2.4
+		des. 24	7.9	10.4	-2.5	59	2.6
+		jan. 25	7.5	10.2	-2.7	58	2.8
+		feb. 25	8.9	9.9	-1	54	3
+		mar. 25	8.6	9.6	-1.1	50	3.2
+		apr. 25	8.9	10.3	-1.4	50	3.2
+		mai. 25	9.5	10.3	-0.8	55	3.1
+		jun. 25	9.4	10	-0.6	53	3
+		jul. 25	10.8	10	0.8	30	4.2
+		aug. 25	10.2	9.7	0.5	40	4
+		sep. 25	10.5	10	0.5	52	3.4
+	Avklaring Trøndelag - Tjenesteområde C: Værnes - JOBLEARN AS	feb. 24	8.6	8.3	0.3	34	4.5
+		mar. 24	8.4	8	0.4	50	3.3
+		apr. 24	6	7.3	-1.4	53	2.8
+		mai. 24	6.3	7.9	-1.6	62	2.6
+		jun. 24	5.4	7.8	-2.4	51	2.3
+		jul. 24	4.6	7.9	-3.4	36	2.3
+		aug. 24	4.3	8.4	-4.1	53	2.1
+		sep. 24	5.6	8.6	-3	58	2
+		okt. 24	8.6	9.6	-0.9	64	2.7
+		nov. 24	9.4	9.2	0.1	64	2.7
+		des. 24	8.2	9.9	-1.7	57	2.8
+		jan. 25	10.7	10.3	0.4	66	2.9
+		feb. 25	9.9	9.9	0	64	2.6
+		mar. 25	7.8	9	-1.2	68	2.2
+		apr. 25	9.1	10	-0.9	67	2.6
+		mai. 25	7.9	9.7	-1.8	73	2.3
+		jun. 25	8	9.4	-1.4	73	2.3
+		jul. 25	9.1	10.9	-1.8	48	3.1
+		aug. 25	9.2	10.1	-0.9	73	2.4
+		sep. 25	10.5	10.5	0	73	2.6
+	Avklaring Trøndelag - Tjenesteområde D: Inntrøndelag - VEKSTTORGET MARKED AS	jan. 24	8.4	9.9	-1.5	35	3.2
+		feb. 24	7.8	9.1	-1.2	67	2.2
+		mar. 24	8.6	9.6	-1	73	2.3
+		apr. 24	8.6	9	-0.4	80	2.2
+		mai. 24	7.1	9.5	-2.4	78	2.2
+		jun. 24	8.3	9.3	-1	69	2.4
+		jul. 24	6.7	8.6	-2	54	2.7
+		aug. 24	6.1	7.9	-1.8	66	2.5
+		sep. 24	5.3	7.9	-2.6	71	2.2
+		okt. 24	4.6	8.3	-3.7	66	2.1
+		nov. 24	7.2	8.7	-1.6	69	2.4
+		des. 24	8.4	9.1	-0.7	58	2.6
+		jan. 25	8.9	8.8	0.1	64	2.5
+		feb. 25	9.7	9.1	0.5	70	2.4
+		mar. 25	7.5	9.8	-2.3	67	2.3
+		apr. 25	6.2	9.5	-3.3	70	2.1
+		mai. 25	7.4	9.7	-2.3	70	2.4
+		jun. 25	6.9	9.4	-2.5	71	2.5
+		jul. 25	5.4	9.2	-3.8	53	2.6
+		aug. 25	6.7	9.2	-2.6	69	2.3
+		sep. 25	6.5	9.4	-2.8	72	2.1
+	Avklaring Trøndelag - Tjenesteområde E: Orkland og kysten - ROSENVIK KOMPETANSE AS	feb. 24	5.5	9.4	-3.9	29	3.6
+		mar. 24	5.9	9	-3.1	30	3.3
+		apr. 24	4.1	9.1	-5	38	2.5
+		mai. 24	5.6	9	-3.4	35	3.3
+		jun. 24	5.7	7.4	-1.7	52	2.5
+		jul. 24	5.7	7.1	-1.4	37	2.9
+		aug. 24	6	8.1	-2.1	43	2.8
+		sep. 24	5.8	8	-2.2	57	2.4
+		okt. 24	6.8	8.7	-1.8	56	2.5
+		nov. 24	7.7	8.5	-0.8	69	2.3
+		des. 24	7.3	8.6	-1.3	67	2.2
+		jan. 25	7	8.8	-1.8	60	2.1
+		feb. 25	6.7	8.5	-1.8	65	2.2
+		mar. 25	6.7	8.9	-2.3	58	2.4
+		apr. 25	6.7	8.5	-1.8	57	2.5
+		mai. 25	6.2	8.3	-2	71	2.2
+		jun. 25	5.5	7.9	-2.4	65	2
+		jul. 25	5.4	8	-2.6	38	2.1
+		aug. 25	6.3	8.4	-2.1	50	2.2
+		sep. 25	7.5	8.5	-1	56	2.4
+	Avklaring Trøndelag - Tjenesteområde F: Trøndelag sør - JOBLEARN AS	feb. 24	4.6	9.3	-4.7	22	2.5
+		mar. 24	5.9	8.9	-3	26	3
+		apr. 24	5.6	9.1	-3.5	28	2.9
+		mai. 24	6.5	8.4	-1.9	32	3.2
+		jun. 24	7.5	7.8	-0.3	25	4.2
+		jul. 24	8.1	9.1	-1	22	4.6
+		aug. 24	9	9.7	-0.7	27	4.1
+		sep. 24	7.2	8	-0.8	38	3.1
+		okt. 24	6.4	8.4	-2	46	2.5
+		nov. 24	5.8	8.4	-2.6	49	2.7
+		des. 24	6.9	9.2	-2.3	50	2.8
+		jan. 25	8.4	9	-0.6	53	3.1
+		feb. 25	7.7	9.8	-2.1	57	2.7
+		mar. 25	8.9	10.2	-1.3	50	3
+		apr. 25	8.5	9.7	-1.2	48	2.9
+		mai. 25	7	9.4	-2.5	47	2.7
+		jun. 25	8.7	9.2	-0.5	47	3
+		jul. 25	7.6	9	-1.4	40	3.1
+		aug. 25	7.5	8.9	-1.4	44	2.9
+		sep. 25	7.1	9.2	-2.1	53	2.6
+	Avklaring Trøndelag - Tjenesteområde G: Namdalen (Indre Namdal, Midtre Namdal og Nærøysund) - VEKSTTORGET MARKED AS	feb. 24	6.4	9	-2.6	32	3.7
+		mar. 24	8.1	9.5	-1.4	33	3.7
+		apr. 24	8.8	10.3	-1.5	33	3.4
+		mai. 24	8.7	9.5	-0.8	33	2.8
+		jun. 24	8.4	8.6	-0.2	36	2.7
+		jul. 24	8.9	8	0.9	29	3.6
+		aug. 24	8.7	8.3	0.4	39	3.2
+		sep. 24	7.4	8.5	-1	41	3
+		okt. 24	7.5	9	-1.6	37	3.7
+		nov. 24	8.9	10.5	-1.6	45	3.7
+		des. 24	8.1	9.7	-1.6	41	3.7
+		jan. 25	5.9	9.8	-4	42	2.6
+		feb. 25	4.6	8.3	-3.6	40	2.5
+		mar. 25	5	9.6	-4.6	38	2.7
+		apr. 25	5.9	10.2	-4.3	38	2.9
+		mai. 25	7.7	10.2	-2.5	36	3.3
+		jun. 25	7.4	9.8	-2.4	36	3.4
+		jul. 25	7.6	9.8	-2.2	26	4
+		aug. 25	5.7	9.4	-3.7	36	3.5
+		sep. 25	5.4	9.6	-4.2	43	2.8
+Vest-Viken	Avklaring Bufar Kompetanse- E- Kongsberg, Øvre Eiker G- Modum - BUFAR KOMPETANSE AS	okt. 24	4.8	7.8	-3	34	2.3
+		nov. 24	7.9	8.8	-0.9	75	2.1
+		des. 24	8.2	9.1	-0.9	58	2.5
+		jan. 25	7.7	8.9	-1.2	71	2.2
+		feb. 25	9.1	9.5	-0.4	83	2.3
+		mar. 25	10.6	9.9	0.7	75	2.6
+		apr. 25	9.6	10.6	-1.1	71	2.7
+		mai. 25	8.9	10.2	-1.3	78	2.3
+		jun. 25	7.6	9.5	-1.9	74	2.2
+		jul. 25	7.3	9.1	-1.8	68	2.2
+		aug. 25	7.7	9	-1.3	81	2.4
+		sep. 25	7.4	8.9	-1.5	74	2.6
+	Avklaring Bærum - IFRONT KARRIERE AS, Ukjent	aug. 24	6.1	8.4	-2.3	44	3
+		sep. 24	6.5	8	-1.5	60	2.7
+		okt. 24	6.1	7.8	-1.7	103	1.9
+		nov. 24	8	8.6	-0.6	130	1.9
+		des. 24	8.9	8.4	0.5	117	2.1
+		jan. 25	7.8	8.3	-0.5	128	1.9
+		feb. 25	6.5	7.7	-1.2	135	1.8
+		mar. 25	7	8.6	-1.5	147	1.8
+		apr. 25	6.2	8.6	-2.4	145	1.6
+		mai. 25	6.8	8.5	-1.6	141	1.6
+		jun. 25	5.7	8	-2.4	150	1.4
+		jul. 25	4.2	8.2	-4	104	1.5
+		aug. 25	4	7.7	-3.6	131	1.4
+		sep. 25	3	7.1	-4.1	141	1.2
+	Avklaring Vinn Hallingdal - VINN HALLINGDAL AS	okt. 24	8.7	10.3	-1.6	22	3.7
+		nov. 24	4.9	10.5	-5.6	23	3.1
+		des. 24	5.5	10.5	-5	24	3.8
+		jan. 25	4.8	11.2	-6.4	21	4.1
+		mar. 25	9.3	10.2	-0.9	20	4.8
+		mai. 25	6.9	11	-4.2	21	3.7
+		jun. 25	8.2	10.3	-2.2	21	3.9
+		jul. 25	7.3	10.9	-3.5	24	4.4
+		sep. 25	8.2	10	-1.8	23	3.5
+	Avklaring- A- Drammen/Lier og B- Asker - FRETEX PLUSS AS	jul. 24	6.7	8.5	-1.9	42	3.7
+		aug. 24	6.2	8.5	-2.3	100	2.1
+		sep. 24	7.4	9.1	-1.7	140	1.7
+		okt. 24	6.9	8.5	-1.6	240	1.2
+		nov. 24	6.9	8.2	-1.3	289	1.1
+		des. 24	6.4	8.2	-1.8	290	1.1
+		jan. 25	6.3	8.1	-1.8	312	1.1
+		feb. 25	6.9	7.9	-1	370	1
+		mar. 25	6.9	8.2	-1.3	363	1
+		apr. 25	6.3	8.1	-1.8	335	1
+		mai. 25	6.5	8.2	-1.7	386	0.9
+		jun. 25	7.2	8.2	-1.1	381	1
+		jul. 25	7.3	8.3	-1	242	1.3
+		aug. 25	6.5	7.9	-1.4	312	1.1
+		sep. 25	7.1	7.8	-0.7	307	1.1
+	Individuell Avklaring NAV Vest Viken - FRETEX PLUSS AS	okt. 23	4.3	6.5	-2.1	173	1.2
+		nov. 23	5.1	7.1	-2	158	1.3
+		des. 23	4.8	7	-2.2	135	1.5
+		jan. 24	5.4	7.5	-2.1	157	1.5
+		feb. 24	5.1	6.4	-1.3	168	1.3
+		mar. 24	4.5	6.5	-2	165	1.3
+		apr. 24	4.4	6.2	-1.8	180	1.2
+		mai. 24	4.4	6.5	-2	182	1.2
+		jun. 24	5.6	6.5	-0.8	209	1.2
+		jul. 24	5.1	6.5	-1.5	127	1.5
+		aug. 24	5.2	6.7	-1.5	165	1.4
+		sep. 24	4.9	6.4	-1.5	110	1.7
+		okt. 24	6.6	6.4	0.2	22	4.1
+	Individuell Avklaring NAV Vest Viken - JOBLEARN AS	okt. 23	6.5	8.2	-1.6	274	1.1
+		nov. 23	6.5	8.1	-1.5	272	1.1
+		des. 23	6.7	8.5	-1.8	260	1.2
+		jan. 24	6.3	8.5	-2.2	244	1.2
+		feb. 24	6.4	7.9	-1.5	274	1.2
+		mar. 24	7	8	-1	267	1.2
+		apr. 24	6.5	7.8	-1.3	278	1.1
+		mai. 24	6.4	8	-1.5	263	1.2
+		jun. 24	5.7	8.3	-2.6	221	1.2
+		jul. 24	5.9	7.9	-2	110	1.7
+		aug. 24	5.6	8.3	-2.7	90	1.7
+		sep. 24	5.1	8.5	-3.4	97	1.7
+		okt. 24	8	9	-1.1	76	2.3
+		nov. 24	7.9	9.4	-1.5	49	2.8
+	Individuell Avklaring NAV Vest Viken - VINN HALLINGDAL AS	apr. 24	8.7	9.7	-1.1	21	5
+		mai. 24	9.3	11.2	-2	20	4.8
+		jun. 24	9.2	11.8	-2.6	24	4
+		aug. 24	10.4	10.7	-0.3	23	4.5
+		sep. 24	10.8	10.7	0.1	20	4.8
+	Individuell Avklaring NAV Vest-Viken - IDEA KOMPETANSE AS	okt. 23	9.2	10.2	-1	49	2.8
+		nov. 23	7.5	10.1	-2.5	54	2.8
+		des. 23	6.7	10.1	-3.5	42	3.4
+		jan. 24	7.5	9	-1.5	49	3.3
+		feb. 24	9	8.8	0.2	52	3.4
+		mar. 24	7.5	10.5	-3	43	3
+		apr. 24	7.7	10.5	-2.9	50	3.2
+		mai. 24	9.5	10.6	-1.1	45	3.4
+		jun. 24	8.7	9.7	-1	40	3.2
+		jul. 24	9.2	8.6	0.5	26	4.4
+		aug. 24	10.1	8.3	1.8	35	3.8
+		sep. 24	10.1	8.2	1.9	37	4
+Vestfold og Telemark	Avklaring - Områder i Telemark - IDEA KOMPETANSE JOBB OG UTVIKLING AS	okt. 23	4.4	7	-2.6	161	1.3
+		nov. 23	4.5	7.3	-2.8	147	1.4
+		des. 23	3.9	6.7	-2.8	141	1.4
+		jan. 24	4.2	7.1	-2.9	133	1.4
+		feb. 24	3.9	7.4	-3.5	147	1.3
+		mar. 24	4.4	7.1	-2.7	150	1.4
+		apr. 24	4.2	7.3	-3.2	153	1.4
+		mai. 24	4.5	7.5	-3	151	1.4
+		jun. 24	3.9	6.8	-2.9	125	1.5
+		jul. 24	3	6.7	-3.8	85	1.8
+		aug. 24	4.8	7.6	-2.8	83	2.1
+		sep. 24	5.5	7.9	-2.3	61	2.4
+		okt. 24	4.7	8.3	-3.5	25	3.9
+	Avklaring - Tjenesteområde Telemark nord - IDEA KOMPETANSE JOBB OG UTVIKLING AS	sep. 24	4	8	-4	29	2.6
+		okt. 24	4.8	9.1	-4.3	61	2
+		nov. 24	5.1	8.9	-3.7	67	2.1
+		des. 24	7.1	8.2	-1.2	41	3.1
+		jan. 25	5.3	7.9	-2.6	55	2.3
+		feb. 25	5	8.1	-3.1	67	2
+		mar. 25	6.3	8.4	-2.1	58	2.4
+		apr. 25	5.9	9.1	-3.2	62	2.1
+		mai. 25	5.6	8.4	-2.8	53	2.1
+		jun. 25	6	9.1	-3.1	46	2.4
+		jul. 25	6.1	7.7	-1.6	32	2.9
+		aug. 25	6.5	7.9	-1.4	38	2.7
+		sep. 25	6.4	7.3	-0.9	47	2.6
+	Avklaring - Tjenesteområde Telemark sør - KEOPS UTVIKLING PORSGRUNN KF	sep. 24	4.2	7	-2.8	36	2.6
+		okt. 24	6.1	7.7	-1.6	69	2.1
+		nov. 24	5.9	7.9	-1.9	96	1.8
+		des. 24	6.2	7.1	-0.9	96	1.8
+		jan. 25	5.5	7.5	-2	99	1.6
+		feb. 25	5.1	6.4	-1.2	107	1.5
+		mar. 25	4.7	6.7	-2	98	1.7
+		apr. 25	5.7	7.5	-1.7	89	1.9
+		mai. 25	5.5	7.6	-2.1	89	1.8
+		jun. 25	4.1	6.4	-2.3	76	1.7
+		jul. 25	3.2	5.7	-2.5	38	2.3
+		aug. 25	4.4	6.8	-2.4	49	2.2
+		sep. 25	5.9	7.9	-1.9	81	2
+	Avklaring Vestfold Nord - IFRONT KARRIERE AS	okt. 23	5.2	8.1	-2.9	57	2.1
+		nov. 23	4	6.6	-2.6	54	2.4
+		des. 23	4.4	7.1	-2.7	44	2.8
+		jan. 24	6.2	8.5	-2.3	46	2.6
+		feb. 24	5.5	6.9	-1.4	47	2.4
+		mar. 24	6	5.9	0.1	40	2.7
+		apr. 24	4.4	6.1	-1.7	43	2.2
+		mai. 24	4.6	6.1	-1.6	49	2.2
+		jun. 24	5.3	6.1	-0.8	47	2
+		jul. 24	4.6	7	-2.4	29	2.5
+		aug. 24	5.3	7.4	-2.1	45	2.5
+		sep. 24	5	6.3	-1.3	52	2.5
+		okt. 24	3.6	6.5	-2.8	53	2
+		nov. 24	5.5	7.2	-1.7	57	2.4
+		des. 24	5	7.2	-2.2	54	2.3
+		jan. 25	3.6	6.6	-3	54	2.1
+		feb. 25	5.5	6.2	-0.8	48	2.4
+		mar. 25	6.7	7.3	-0.5	38	3.2
+		apr. 25	5.2	6.1	-0.9	42	2.5
+		mai. 25	5.4	6.4	-1.1	43	2.4
+		jun. 25	6.1	6.5	-0.4	41	2.2
+		jul. 25	5.9	5.4	0.6	22	2.7
+		aug. 25	3.9	6.7	-2.9	55	2.1
+		sep. 25	2.2	5.7	-3.5	56	1.4
+	Avklaring Vestfold Sør - IFOKUS KOMPETANSE AS	okt. 23	6.8	7.9	-1.2	80	2
+		nov. 23	6.8	7.5	-0.7	97	1.9
+		des. 23	4.5	7.5	-3	83	1.7
+		jan. 24	3.1	7.4	-4.3	108	1.5
+		feb. 24	6.3	6.9	-0.6	92	2.1
+		mar. 24	8.1	7.2	0.9	94	2.3
+		apr. 24	8.4	7.8	0.7	119	1.9
+		mai. 24	6.4	7.5	-1.1	107	1.7
+		jun. 24	5.3	7.5	-2.2	110	1.7
+		jul. 24	6.4	7.5	-1.1	84	2.1
+		aug. 24	7.5	8	-0.5	113	1.9
+		sep. 24	8.4	7.6	0.8	121	1.9
+		okt. 24	8.1	8	0.1	127	1.9
+		nov. 24	7	8.3	-1.3	122	1.9
+		des. 24	7.9	8.9	-1	100	2
+		jan. 25	8	9.1	-1	99	1.9
+		feb. 25	9.5	8.7	0.9	113	2
+		mar. 25	10.5	8.8	1.7	114	2.1
+		apr. 25	8.9	8.6	0.3	115	2.1
+		mai. 25	8.1	9.1	-1	111	2.1
+		jun. 25	8.1	9.4	-1.2	104	2
+		jul. 25	7.8	9.9	-2.1	73	2.5
+		aug. 25	6.6	8.8	-2.3	105	1.8
+		sep. 25	9.1	9.5	-0.4	119	1.7
+Vestland	Avklaring - kontraktsområde A - FALCK NORGE AS	aug. 24	4.7	7.8	-3.1	164	1.2
+		sep. 24	5.4	7.5	-2.2	211	1.3
+		okt. 24	5.9	7.4	-1.5	249	1.2
+		nov. 24	6.8	8	-1.2	262	1.2
+		des. 24	6.4	8.4	-2	262	1.1
+		jan. 25	6.6	8.4	-1.9	290	1.1
+		feb. 25	5.3	8	-2.8	282	1
+		mar. 25	5.8	8.1	-2.4	279	1.1
+		apr. 25	5.5	8.1	-2.5	286	1.1
+		mai. 25	5.5	8	-2.4	285	1.1
+		jun. 25	4.9	7.9	-3	278	1
+		jul. 25	4.9	8.3	-3.3	225	1.1
+		aug. 25	6.1	8.7	-2.6	264	1.1
+		sep. 25	6.3	8.8	-2.4	282	1.1
+	Avklaring - kontraktsområde B - FALCK NORGE AS	aug. 24	5.2	9.9	-4.6	34	2.9
+		sep. 24	5.4	9.7	-4.3	49	2.4
+		okt. 24	5.9	9.8	-3.9	65	2.3
+		nov. 24	6.8	9.8	-3	78	2
+		des. 24	7	10.2	-3.2	76	2
+		jan. 25	4.4	9.4	-5	60	1.9
+		feb. 25	5.5	8.4	-3	80	2.1
+		mar. 25	6.8	8.7	-2	71	2.3
+		apr. 25	7	8.4	-1.4	72	2.3
+		mai. 25	8.1	9.4	-1.3	65	2.5
+		jun. 25	6.9	9.3	-2.4	61	2.8
+		jul. 25	5.2	9.5	-4.3	43	3
+		aug. 25	7.3	9.5	-2.2	41	3.4
+		sep. 25	6.1	9.3	-3.2	52	2.3
+	Avklaring - kontraktsområde C - FALCK NORGE AS	aug. 24	6.7	9.6	-2.9	48	2.6
+		sep. 24	6.2	9.1	-2.9	80	1.9
+		okt. 24	8.2	9.7	-1.5	101	2
+		nov. 24	8.1	10.6	-2.5	103	2
+		des. 24	8.8	10.7	-1.9	110	2
+		jan. 25	8.5	10.6	-2.1	94	2.1
+		feb. 25	9	9.5	-0.5	106	2.1
+		mar. 25	8.5	9.8	-1.2	92	2.2
+		apr. 25	8.1	9.3	-1.2	102	2.1
+		mai. 25	7.6	9.7	-2.2	105	1.9
+		jun. 25	7.5	10	-2.5	93	2
+		jul. 25	6.2	10.3	-4.1	81	2
+		aug. 25	8.2	10.2	-1.9	79	2.5
+		sep. 25	8	9.7	-1.7	100	2.2
+	Avklaring - kontraktsområde D - FALCK NORGE AS	aug. 24	3.4	8.2	-4.8	60	2.1
+		sep. 24	4.1	8	-3.9	76	1.9
+		okt. 24	3.6	7.9	-4.3	96	1.5
+		nov. 24	3.6	7.5	-3.9	90	1.5
+		des. 24	4.6	7.9	-3.3	92	1.7
+		jan. 25	5.9	8.1	-2.1	105	1.8
+		feb. 25	5.4	8.1	-2.8	97	1.8
+		mar. 25	5.6	8.4	-2.7	90	1.8
+		apr. 25	6.2	9	-2.9	102	1.9
+		mai. 25	5.9	8.7	-2.8	87	2
+		jun. 25	3.7	8.2	-4.5	65	2
+		jul. 25	3.1	7.6	-4.5	40	2.1
+		aug. 25	5.9	9.6	-3.6	43	3.3
+		sep. 25	6	9.3	-3.3	48	3
+	Avklaring - kontraktsområde E - FALCK NORGE AS	aug. 24	10.1	8.9	1.2	42	3.3
+		sep. 24	8.7	9.1	-0.4	57	2.5
+		okt. 24	7.2	8.6	-1.4	61	2.2
+		nov. 24	8.6	9.4	-0.8	72	2.5
+		des. 24	8.1	9.2	-1.1	66	2.5
+		jan. 25	8.6	9.4	-0.8	60	2.6
+		feb. 25	7.7	8.8	-1.1	65	2.4
+		mar. 25	9.9	9.6	0.3	63	2.3
+		apr. 25	9.5	9.5	0.1	66	2.3
+		mai. 25	8.7	9.5	-0.7	83	1.9
+		jun. 25	7.6	9	-1.3	78	2
+		jul. 25	6.7	9	-2.3	58	2.2
+		aug. 25	8.6	9.5	-0.9	79	2.3
+		sep. 25	9.4	9.8	-0.4	100	2.3
+Øst-Viken	Avklaring - Follo - FRETEX PLUSS AS	okt. 23	6.4	8	-1.6	112	1.8
+		nov. 23	5.5	7.1	-1.6	116	1.6
+		des. 23	6.8	6.9	-0.1	116	1.6
+		jan. 24	8.2	7.1	1.1	118	1.8
+		feb. 24	6.6	7	-0.5	115	1.7
+		mar. 24	6.7	7.8	-1.1	132	1.7
+		apr. 24	7	7.8	-0.8	142	1.6
+		mai. 24	6.5	7.6	-1.1	132	1.5
+		jun. 24	5	7.2	-2.2	135	1.3
+		jul. 24	4.1	7.1	-3	99	1.6
+		aug. 24	4.6	6.9	-2.3	133	1.4
+		sep. 24	5.4	6.9	-1.5	138	1.4
+		okt. 24	7.1	7.6	-0.5	143	1.7
+		nov. 24	8.2	8.6	-0.4	143	1.8
+		des. 24	7.6	8.6	-1	144	1.7
+		jan. 25	6.6	7.7	-1.1	121	1.6
+		feb. 25	5.9	7.7	-1.8	135	1.4
+		mar. 25	7.2	8.1	-0.9	130	1.6
+		apr. 25	7	8.8	-1.8	139	1.6
+		mai. 25	7.8	9	-1.2	127	1.8
+		jun. 25	8.7	9.6	-1	124	2.1
+		jul. 25	7.7	9.3	-1.6	94	2.2
+		aug. 25	7.2	8.4	-1.2	119	1.9
+		sep. 25	7.7	8.2	-0.5	132	1.9
+	Avklaring - Fredrikstad - FALCK NORGE AS	okt. 23	2.6	5.3	-2.7	148	1.1
+		nov. 23	2.8	5	-2.2	168	1
+		des. 23	2.7	5.5	-2.7	160	1
+		jan. 24	3.3	5.8	-2.5	161	1.2
+		feb. 24	3.5	5.7	-2.2	161	1.1
+		mar. 24	3.9	6.1	-2.2	149	1.3
+		apr. 24	3	5.5	-2.5	176	1.1
+		mai. 24	2.5	6	-3.4	169	1.1
+		jun. 24	3.4	5.6	-2.2	189	1.1
+		jul. 24	3.5	5.2	-1.7	126	1.3
+		aug. 24	3.5	5.6	-2.2	176	1.1
+		sep. 24	2.8	6	-3.2	202	1
+		okt. 24	3	6.3	-3.3	219	1
+		nov. 24	3.3	6.4	-3.1	249	0.9
+		des. 24	3.5	6.5	-2.9	231	1.1
+		jan. 25	4.1	6.1	-2	210	1.2
+		feb. 25	4	6.3	-2.4	224	1.1
+		mar. 25	3.6	7	-3.5	224	1.1
+		apr. 25	3.7	7.2	-3.6	238	1
+		mai. 25	3.8	6.7	-2.9	234	1
+		jun. 25	4.5	6.9	-2.5	217	1.1
+		jul. 25	4.2	6.8	-2.7	145	1.3
+		aug. 25	4.1	6.5	-2.4	196	1
+		sep. 25	4.4	6.5	-2.1	228	1
+	Avklaring - Halden - IFRONT KARRIERE AS	okt. 23	6.7	8	-1.3	39	2.8
+		nov. 23	4.8	8.6	-3.8	42	2.3
+		des. 23	6	9.3	-3.3	41	2.9
+		jan. 24	7.7	9	-1.2	49	3.2
+		feb. 24	7.3	8	-0.7	45	3.2
+		mar. 24	8.1	8.1	-0.1	47	3.4
+		apr. 24	7	7.8	-0.8	60	2.7
+		mai. 24	7.3	8.6	-1.4	56	2.9
+		jun. 24	7	8.9	-2	66	2.5
+		jul. 24	6.1	8.2	-2.1	43	3.1
+		aug. 24	6.6	7.4	-0.8	68	2.3
+		sep. 24	5.9	7	-1.1	75	2
+		okt. 24	5.7	6.7	-1	88	2
+		nov. 24	6.9	6.8	0	79	2.4
+		des. 24	5.8	7.6	-1.8	69	2.1
+		jan. 25	8.1	8	0.1	72	2.5
+		feb. 25	8.3	7.8	0.5	79	2.2
+		mar. 25	8.5	7.9	0.6	71	2.6
+		apr. 25	7.9	8.3	-0.4	77	2.4
+		mai. 25	7.6	8.3	-0.6	79	2.1
+		jun. 25	6.3	8	-1.8	81	2
+		jul. 25	5.8	8.4	-2.6	61	2.6
+		aug. 25	7.1	8.2	-1.1	68	2.6
+		sep. 25	7.7	7.9	-0.2	69	2.7
+	Avklaring - Indre Østfold - DELTA NÆRING AS	okt. 23	7.3	9.3	-2	64	2.4
+		nov. 23	6.7	7.9	-1.2	76	2.2
+		des. 23	5.3	8.2	-2.9	63	2.3
+		jan. 24	5	8.8	-3.8	79	2
+		feb. 24	4.6	9.1	-4.4	78	2
+		mar. 24	5.5	9.7	-4.2	90	2
+		apr. 24	6	9.1	-3.1	106	1.9
+		mai. 24	7.6	9.2	-1.6	88	2.3
+		jun. 24	8.6	8.8	-0.2	105	2.1
+		jul. 24	7.3	8.3	-1	69	2.4
+		aug. 24	6.2	7.9	-1.7	82	2.1
+		sep. 24	6.2	8.2	-2	98	2
+		okt. 24	4.8	8.2	-3.4	90	1.8
+		nov. 24	5.4	8.6	-3.1	121	1.6
+		des. 24	6.5	8.4	-1.9	103	1.9
+		jan. 25	6.9	8.2	-1.3	114	1.9
+		feb. 25	7.5	8.2	-0.7	116	1.8
+		mar. 25	7.4	8.4	-1	115	2
+		apr. 25	7.7	8.7	-1	122	1.9
+		mai. 25	8	9.4	-1.5	120	1.9
+		jun. 25	8.4	9.7	-1.3	120	1.9
+		jul. 25	8.6	10	-1.5	81	2.4
+		aug. 25	7.9	9.8	-1.9	91	2.1
+		sep. 25	6.3	8.7	-2.4	94	1.9
+	Avklaring - Moss - FRETEX PLUSS AS	okt. 23	7	7.3	-0.3	95	2
+		nov. 23	6.7	7.5	-0.8	99	1.9
+		des. 23	5.2	7.7	-2.4	106	1.6
+		jan. 24	6.2	7.9	-1.7	98	1.9
+		feb. 24	6.4	7.8	-1.5	99	1.9
+		mar. 24	7.2	8	-0.8	95	2
+		apr. 24	6.4	7.4	-1	79	2.3
+		mai. 24	6.1	7.5	-1.4	81	2.3
+		jun. 24	4.3	7.8	-3.5	87	1.8
+		jul. 24	4	8.1	-4.1	79	1.8
+		aug. 24	3.4	7.5	-4.1	95	1.5
+		sep. 24	5.8	7.7	-1.9	114	1.7
+		okt. 24	7.8	7.6	0.3	110	2.1
+		nov. 24	7.3	8.5	-1.1	111	2
+		des. 24	6.7	9.2	-2.6	111	1.6
+		jan. 25	6.6	9.8	-3.2	97	1.8
+		feb. 25	6	9.2	-3.3	104	1.7
+		mar. 25	6.5	8.3	-1.8	112	1.9
+		apr. 25	8.3	8.8	-0.4	107	2
+		mai. 25	7.5	8.7	-1.2	111	2
+		jun. 25	8	8.9	-0.9	101	2
+		jul. 25	7.9	9.3	-1.4	74	2.3
+		aug. 25	7.8	9.7	-2	86	2.1
+		sep. 25	6.5	8	-1.5	113	1.8
+	Avklaring - Nedre Romerike - FALCK NORGE AS	okt. 23	4.9	7.2	-2.3	214	1.2
+		nov. 23	5	7.6	-2.6	225	1.2
+		des. 23	6.4	7.9	-1.5	190	1.4
+		jan. 24	7	8.2	-1.1	194	1.4
+		feb. 24	7.7	7.7	0	212	1.4
+		mar. 24	6.8	7.3	-0.4	224	1.3
+		apr. 24	6.2	6.9	-0.7	193	1.3
+		mai. 24	5.8	7.5	-1.7	237	1.2
+		jun. 24	5.2	7.5	-2.2	211	1.3
+		jul. 24	5.7	7.9	-2.3	149	1.5
+		aug. 24	6.6	8	-1.4	176	1.5
+		sep. 24	6.5	8	-1.5	189	1.5
+		okt. 24	6	7.2	-1.2	202	1.4
+		nov. 24	8.3	7.7	0.6	243	1.4
+		des. 24	8	7.7	0.3	222	1.5
+		jan. 25	7.8	7.7	0	215	1.4
+		feb. 25	9.6	8.6	1.1	222	1.5
+		mar. 25	10	8.8	1.3	231	1.4
+		apr. 25	9.2	9	0.2	235	1.5
+		mai. 25	8.6	8.3	0.3	247	1.4
+		jun. 25	7.4	7.8	-0.4	219	1.4
+		jul. 25	5.6	8	-2.4	184	1.4
+		aug. 25	4.5	7.8	-3.3	163	1.4
+		sep. 25	5.6	8.3	-2.7	170	1.4
+	Avklaring - Sarpsborg - FALCK NORGE AS	okt. 23	4.7	7.2	-2.5	106	1.6
+		nov. 23	5.2	7.8	-2.6	115	1.8
+		des. 23	5.5	7.6	-2.1	98	2.1
+		jan. 24	6.2	7.5	-1.3	114	2
+		feb. 24	5.5	7.7	-2.2	107	1.6
+		mar. 24	6.1	7.5	-1.4	112	1.7
+		apr. 24	4.8	6.9	-2.2	133	1.4
+		mai. 24	4.6	6.7	-2.2	117	1.5
+		jun. 24	4	6.4	-2.4	144	1.4
+		jul. 24	3	6.6	-3.6	95	1.4
+		aug. 24	2.8	6.4	-3.6	128	1.1
+		sep. 24	3.4	6.6	-3.2	152	1.1
+		okt. 24	4.7	6.6	-1.9	159	1.3
+		nov. 24	5	6.6	-1.6	151	1.4
+		des. 24	4.3	6.4	-2.1	170	1.3
+		jan. 25	4.8	6.7	-1.9	161	1.4
+		feb. 25	4.7	7	-2.3	162	1.4
+		mar. 25	4.8	6.9	-2	174	1.3
+		apr. 25	5.8	7.6	-1.8	158	1.5
+		mai. 25	5.2	6.6	-1.4	176	1.5
+		jun. 25	4.6	6.4	-1.8	160	1.5
+		jul. 25	4.3	6.6	-2.3	107	1.8
+		aug. 25	3.7	7.1	-3.3	127	1.5
+		sep. 25	4.1	7.4	-3.4	144	1.5
+	Avklaring - Øvre Romerike - FALCK NORGE AS	nov. 23	4.6	6	-1.4	25	3
+		des. 23	6.2	6.9	-0.6	72	2.2
+		jan. 24	6.3	7.2	-0.9	121	1.7
+		feb. 24	6	7	-1	163	1.4
+		mar. 24	6.4	6.9	-0.5	166	1.4
+		apr. 24	6.1	7.6	-1.5	170	1.5
+		mai. 24	5.6	7.8	-2.2	180	1.4
+		jun. 24	6.1	7.8	-1.7	176	1.4
+		jul. 24	4.3	6.9	-2.6	124	1.4
+		aug. 24	4.5	7.5	-2.9	167	1.3
+		sep. 24	5.2	7.9	-2.7	180	1.3
+		okt. 24	5.1	7.3	-2.3	169	1.4
+		nov. 24	6.8	7.7	-0.9	203	1.4
+		des. 24	7.2	7.4	-0.1	217	1.3
+		jan. 25	8	7.9	0.1	187	1.5
+		feb. 25	8	8.8	-0.9	161	1.5
+		mar. 25	8.4	9	-0.6	190	1.6
+		apr. 25	7.5	9	-1.5	195	1.5
+		mai. 25	6.3	8.1	-1.8	213	1.4
+		jun. 25	7.3	8.5	-1.2	173	1.5
+		jul. 25	7.5	8	-0.5	150	1.6
+		aug. 25	6.5	7.9	-1.4	149	1.4
+		sep. 25	5.2	7.1	-2	196	1.2

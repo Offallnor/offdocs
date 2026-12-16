@@ -1,32 +1,32 @@
 # Kilde: Nav
 # Tabell: Arbeidsindikator, tidsserie tiltak, landet (tabell 4)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/arbeidsindikator
-# Lagt inn: 2026-10-17
+# Lagt inn: 2026-12-16
 # Ark: Individuell jobbstøtte
-# Arbeidsindikator for personer registrert hos Nav. Tidsserie. Gjennomsnittlig antall timer per uke neste tolv måneder. Individuell jobbstøtte. Hele landet
-# Merknad: Merk: *Oppgis i prosent
-Tiltaksgruppe	Måletidspunkt	Faktisk antall arbeidstimer	Forventet antall arbeidstimer	Indikator	Indeks*	Antall personer	Feilmargin
-Individuell jobbstøtte	jul. 23	8.112	8.197	-0.085	5.167	3014	0.305
-Individuell jobbstøtte	aug. 23	8.313	8.133	0.18	8.581	2877	0.317
-Individuell jobbstøtte	sep. 23	8.326	7.838	0.488	12.55	2826	0.308
-Individuell jobbstøtte	okt. 23	8.316	7.842	0.474	12.37	2847	0.308
-Individuell jobbstøtte	nov. 23	8.271	7.874	0.397	11.377	2915	0.303
-Individuell jobbstøtte	des. 23	8.169	8.051	0.118	7.783	2923	0.3
-Individuell jobbstøtte	jan. 24	8.286	7.7	0.586	13.813	2967	0.303
-Individuell jobbstøtte	feb. 24	8.133	7.621	0.512	12.859	3016	0.304
-Individuell jobbstøtte	mar. 24	8.239	7.69	0.549	13.336	3021	0.307
-Individuell jobbstøtte	apr. 24	8.136	7.746	0.39	11.287	3118	0.294
-Individuell jobbstøtte	mai. 24	8.075	8.05	0.025	6.584	3107	0.293
-Individuell jobbstøtte	jun. 24	7.761	8.247	-0.486	0	3150	0.296
-Individuell jobbstøtte	jul. 24	7.802	8.329	-0.527	-0.528	3209	0.29
-Individuell jobbstøtte	aug. 24	7.715	8.189	-0.474	0.155	3117	0.287
-Individuell jobbstøtte	sep. 24	7.697	7.723	-0.026	5.927	3110	0.294
-Individuell jobbstøtte	okt. 24	7.601	7.602	-0.001	6.249	3158	0.278
-Individuell jobbstøtte	nov. 24	7.73	7.792	-0.062	5.463	3258	0.282
-Individuell jobbstøtte	des. 24	7.744	7.826	-0.082	5.206	3217	0.287
-Individuell jobbstøtte	jan. 25	7.639	7.432	0.207	8.929	3325	0.276
-Individuell jobbstøtte	feb. 25	7.783	7.634	0.149	8.182	3309	0.283
-Individuell jobbstøtte	mar. 25	7.668	7.46	0.208	8.942	3347	0.283
-Individuell jobbstøtte	apr. 25	7.641	7.687	-0.046	5.669	3294	0.28
-Individuell jobbstøtte	mai. 25	7.783	7.919	-0.136	4.51	3277	0.287
-Individuell jobbstøtte	jun. 25	7.801	8.11	-0.309	2.281	3370	0.284
+# Arbeidsindikator for personer i arbeidsrettet oppfølging. Tidsserie. Arbeidstid, snitt 1–12 mnd. etter oppfølgingsmåneden (atid12). Individuell jobbstøtte. Hele landet
+# Merknad: Merk: * Indeks oppgis i prosent. Referansemåneden er september 2024, tolv måneder før siste måned i tabellen. Indeksen mangler når referansemåneden har færre enn 20 deltakere. Måneder med færre enn 20 deltakere er ikke med.
+Tiltaksgruppe	Oppfølgingsmåned	Faktisk antall arbeidstimer	Forventet antall arbeidstimer	Indikator	Indeks*	Antall personer	Feilmargin
+Individuell jobbstøtte	okt. 23	8.3	7.4	0.9	8.6	2847	0.4
+	nov. 23	8.3	7.4	0.9	7.8	2915	0.4
+	des. 23	8.2	7.5	0.7	5.6	2923	0.4
+	jan. 24	8.3	7.6	0.7	5.9	2967	0.4
+	feb. 24	8.1	7.6	0.5	3.1	3016	0.4
+	mar. 24	8.2	7.6	0.7	5.3	3021	0.4
+	apr. 24	8.1	7.6	0.6	4.1	3118	0.4
+	mai. 24	8.1	7.7	0.4	1.3	3107	0.4
+	jun. 24	7.8	7.6	0.2	-1	3150	0.4
+	jul. 24	7.8	7.5	0.3	0.1	3209	0.4
+	aug. 24	7.7	7.5	0.2	-0.1	3117	0.4
+	sep. 24	7.7	7.4	0.3	0	3110	0.4
+	okt. 24	7.6	7.5	0.1	-2.2	3158	0.4
+	nov. 24	7.7	7.6	0.2	-1.1	3258	0.3
+	des. 24	7.7	7.7	0	-3.1	3217	0.4
+	jan. 25	7.6	7.8	-0.1	-5.1	3325	0.3
+	feb. 25	7.8	7.9	-0.1	-5.1	3309	0.3
+	mar. 25	7.7	7.9	-0.2	-6.2	3347	0.3
+	apr. 25	7.6	7.9	-0.2	-6.6	3294	0.3
+	mai. 25	7.8	7.9	-0.1	-5.2	3277	0.4
+	jun. 25	7.8	7.9	-0.1	-4.4	3370	0.3
+	jul. 25	8	8	0	-3	3533	0.3
+	aug. 25	8.2	7.9	0.3	0	3503	0.3
+	sep. 25	8.1	7.9	0.2	-0.7	3569	0.3

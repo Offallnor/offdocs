@@ -1,379 +1,407 @@
 # Kilde: Nav
 # Tabell: Arbeidsindikator, tidsserie tiltak, avtaler (tabell 6)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/arbeidsindikator
-# Lagt inn: 2026-10-17
+# Lagt inn: 2026-12-16
 # Ark: Arbeidsrettet rehabilitering
-# Arbeidsindikator for personer registrert hos Nav. Tidsserie. Gjennomsnittlig antall timer per uke neste tolv måneder. Arbeidsrettet rehabilitering (dag).
-Regioner der avtalen gjelder	Tiltaksavtale	Måletidspunkt	Faktisk antall arbeidstimer	Forventet antall arbeidstimer	Indikator	Antall personer	Feilmargin
-Agder	ARR - Kristiansand - AS3 NORGE AS, AS3 NORGE AS AVD KRISTIANSAND	nov. 23	5.662	8.172	-2.51	85	1.398
-Agder	ARR - Kristiansand - AS3 NORGE AS, AS3 NORGE AS AVD KRISTIANSAND	des. 23	7.173	9.105	-1.932	137	1.475
-Agder	ARR - Kristiansand - AS3 NORGE AS, AS3 NORGE AS AVD KRISTIANSAND	jan. 24	6.675	7.787	-1.112	208	1.142
-Agder	ARR - Kristiansand - AS3 NORGE AS, AS3 NORGE AS AVD KRISTIANSAND	feb. 24	6.753	7.389	-0.636	215	1.083
-Agder	ARR - Kristiansand - AS3 NORGE AS, AS3 NORGE AS AVD KRISTIANSAND	mar. 24	7.55	7.884	-0.334	219	1.2
-Agder	ARR - Kristiansand - AS3 NORGE AS, AS3 NORGE AS AVD KRISTIANSAND	apr. 24	8.031	8.107	-0.076	231	1.082
-Agder	ARR - Kristiansand - AS3 NORGE AS, AS3 NORGE AS AVD KRISTIANSAND	mai. 24	7.493	8.657	-1.164	211	1.114
-Agder	ARR - Kristiansand - AS3 NORGE AS, AS3 NORGE AS AVD KRISTIANSAND	jun. 24	7.165	8.985	-1.82	193	1.289
-Agder	ARR - Kristiansand - AS3 NORGE AS, AS3 NORGE AS AVD KRISTIANSAND	jul. 24	7.333	8.32	-0.987	134	1.568
-Agder	ARR - Kristiansand - AS3 NORGE AS, AS3 NORGE AS AVD KRISTIANSAND	aug. 24	7.108	8.584	-1.476	218	1.147
-Agder	ARR - Kristiansand - AS3 NORGE AS, AS3 NORGE AS AVD KRISTIANSAND	sep. 24	7.308	8.692	-1.384	216	1.116
-Agder	ARR - Kristiansand - AS3 NORGE AS, AS3 NORGE AS AVD KRISTIANSAND	okt. 24	7.288	8.874	-1.586	217	1.12
-Agder	ARR - Kristiansand - AS3 NORGE AS, AS3 NORGE AS AVD KRISTIANSAND	nov. 24	11.519	12.321	-0.802	316	0.917
-Agder	ARR - Kristiansand - AS3 NORGE AS, AS3 NORGE AS AVD KRISTIANSAND	des. 24	11.375	12.532	-1.157	266	1.056
-Agder	ARR - Kristiansand - AS3 NORGE AS, AS3 NORGE AS AVD KRISTIANSAND	jan. 25	11.773	12.079	-0.306	284	1.119
-Agder	ARR - Kristiansand - AS3 NORGE AS, AS3 NORGE AS AVD KRISTIANSAND	feb. 25	12.276	13.382	-1.106	295	1.052
-Agder	ARR - Kristiansand - AS3 NORGE AS, AS3 NORGE AS AVD KRISTIANSAND	mar. 25	11.384	12.546	-1.162	271	0.988
-Agder	ARR - Kristiansand - AS3 NORGE AS, AS3 NORGE AS AVD KRISTIANSAND	apr. 25	12.728	13.209	-0.481	298	0.992
-Agder	ARR - Kristiansand - AS3 NORGE AS, AS3 NORGE AS AVD KRISTIANSAND	mai. 25	11.131	12.316	-1.185	300	0.972
-Agder	ARR - Kristiansand - AS3 NORGE AS, AS3 NORGE AS AVD KRISTIANSAND	jun. 25	10.222	12.435	-2.213	256	1.083
-Innlandet	ARR | T3 | Hamarregionen og Østerdalen - FALCK NORGE AS, FALCK NORGE AS AVD MOELV STORGATA 111	aug. 23	7.889	11.977	-4.088	20	3.973
-Innlandet	ARR | T3 | Hamarregionen og Østerdalen - FALCK NORGE AS, FALCK NORGE AS AVD MOELV STORGATA 111	okt. 23	10.41	13.153	-2.743	20	4.852
-Innlandet	ARR | T3 | Hamarregionen og Østerdalen - FALCK NORGE AS, FALCK NORGE AS AVD MOELV STORGATA 111	nov. 23	8.32	10.504	-2.184	20	3.329
-Innlandet	ARR | T3 | Hamarregionen og Østerdalen - FALCK NORGE AS, FALCK NORGE AS AVD MOELV STORGATA 111	aug. 24	13.89	14.349	-0.459	20	3.726
-Innlandet	ARR | T3 | Hamarregionen og Østerdalen - FALCK NORGE AS, FALCK NORGE AS AVD MOELV STORGATA 111	sep. 24	10.909	10.429	0.48	21	3.123
-Innlandet	ARR | T3 | Hamarregionen og Østerdalen - FALCK NORGE AS, FALCK NORGE AS AVD MOELV STORGATA 111	okt. 24	9.537	7.914	1.623	21	4.324
-Innlandet	ARR | T3 | Hamarregionen og Østerdalen - FALCK NORGE AS, FALCK NORGE AS AVD MOELV STORGATA 111	nov. 24	10.786	9.698	1.088	29	2.402
-Innlandet	ARR | T3 | Hamarregionen og Østerdalen - FALCK NORGE AS, FALCK NORGE AS AVD MOELV STORGATA 111	des. 24	12.527	11.901	0.626	26	2.091
-Innlandet	ARR | T3 | Hamarregionen og Østerdalen - FALCK NORGE AS, FALCK NORGE AS AVD MOELV STORGATA 111	jan. 25	11.116	11.517	-0.401	29	2.916
-Innlandet	ARR | T3 | Hamarregionen og Østerdalen - FALCK NORGE AS, FALCK NORGE AS AVD MOELV STORGATA 111	feb. 25	9.899	10.246	-0.347	31	2.46
-Innlandet	ARR | T3 | Hamarregionen og Østerdalen - FALCK NORGE AS, FALCK NORGE AS AVD MOELV STORGATA 111	mar. 25	10.362	11.031	-0.669	34	2.899
-Innlandet	ARR | T3 | Hamarregionen og Østerdalen - FALCK NORGE AS, FALCK NORGE AS AVD MOELV STORGATA 111	apr. 25	11.165	11.826	-0.661	26	3.523
-Innlandet	ARR | T3 | Hamarregionen og Østerdalen - FALCK NORGE AS, FALCK NORGE AS AVD MOELV STORGATA 111	mai. 25	13.516	13.622	-0.106	32	3.279
-Innlandet	ARR | T3 | Hamarregionen og Østerdalen - FALCK NORGE AS, FALCK NORGE AS AVD MOELV STORGATA 111	jun. 25	13.782	15.328	-1.546	21	3.85
-Møre og Romsdal	Arbeidsrettet rehabilitering - Romsdal - ASTERO KOMPETANSE ARBEDSMARKEDSKURS, ASTERO KOMPETANSE AS	feb. 24	9.431	8.801	0.63	20	3.143
-Møre og Romsdal	Arbeidsrettet rehabilitering - Romsdal - ASTERO KOMPETANSE ARBEDSMARKEDSKURS, ASTERO KOMPETANSE AS	apr. 24	11.926	10.838	1.088	26	3.627
-Møre og Romsdal	Arbeidsrettet rehabilitering - Romsdal - ASTERO KOMPETANSE ARBEDSMARKEDSKURS, ASTERO KOMPETANSE AS	mai. 24	13.726	13.151	0.575	32	2.701
-Møre og Romsdal	Arbeidsrettet rehabilitering - Romsdal - ASTERO KOMPETANSE ARBEDSMARKEDSKURS, ASTERO KOMPETANSE AS	jun. 24	13.071	14.545	-1.474	22	3.59
-Møre og Romsdal	Arbeidsrettet rehabilitering - Romsdal - ASTERO KOMPETANSE ARBEDSMARKEDSKURS, ASTERO KOMPETANSE AS	okt. 24	12.08	12.582	-0.502	29	3.487
-Møre og Romsdal	Arbeidsrettet rehabilitering - Romsdal - ASTERO KOMPETANSE ARBEDSMARKEDSKURS, ASTERO KOMPETANSE AS	nov. 24	13.145	14.325	-1.18	25	2.76
-Møre og Romsdal	Arbeidsrettet rehabilitering - Romsdal - ASTERO KOMPETANSE ARBEDSMARKEDSKURS, ASTERO KOMPETANSE AS	feb. 25	14.276	12.49	1.786	22	3.504
-Møre og Romsdal	Arbeidsrettet rehabilitering - Romsdal - ASTERO KOMPETANSE ARBEDSMARKEDSKURS, ASTERO KOMPETANSE AS	mar. 25	14.875	14.606	0.269	21	3.267
-Møre og Romsdal	Arbeidsrettet rehabilitering - Romsdal - ASTERO KOMPETANSE ARBEDSMARKEDSKURS, ASTERO KOMPETANSE AS	apr. 25	12.452	14.03	-1.578	20	4.26
-Møre og Romsdal	Arbeidsrettet rehabilitering - Søre Sunnmøre - Furene Utvikling AS - FURENE UTVIKLING AS	des. 23	16.374	17.945	-1.571	20	3.587
-Møre og Romsdal	Arbeidsrettet rehabilitering - Søre Sunnmøre - Furene Utvikling AS - FURENE UTVIKLING AS	jan. 24	10.275	12.013	-1.738	25	2.173
-Møre og Romsdal	Arbeidsrettet rehabilitering - Søre Sunnmøre - Furene Utvikling AS - FURENE UTVIKLING AS	feb. 24	13.986	15.675	-1.689	20	4.426
-Møre og Romsdal	Arbeidsrettet rehabilitering - Søre Sunnmøre - Furene Utvikling AS - FURENE UTVIKLING AS	mai. 24	13.603	13.088	0.515	20	3.728
-Møre og Romsdal	Arbeidsrettet rehabilitering - Søre Sunnmøre - Furene Utvikling AS - FURENE UTVIKLING AS	okt. 24	14.87	17.246	-2.376	22	4.482
-Møre og Romsdal	Arbeidsrettet rehabilitering - Søre Sunnmøre - Furene Utvikling AS - FURENE UTVIKLING AS	nov. 24	17.409	16.991	0.418	26	4.669
-Møre og Romsdal	Arbeidsrettet rehabilitering - Søre Sunnmøre - Furene Utvikling AS - FURENE UTVIKLING AS	jan. 25	16.958	13.679	3.279	20	4.468
-Møre og Romsdal	Arbeidsrettet rehabilitering - Søre Sunnmøre - Furene Utvikling AS - FURENE UTVIKLING AS	feb. 25	16.733	14.466	2.267	23	2.976
-Møre og Romsdal	Arbeidsrettet rehabilitering - Søre Sunnmøre - Furene Utvikling AS - FURENE UTVIKLING AS	mar. 25	16.192	14.072	2.12	26	3.11
-Møre og Romsdal	Arbeidsrettet rehabilitering - Søre Sunnmøre - Furene Utvikling AS - FURENE UTVIKLING AS	apr. 25	15.44	14.577	0.863	25	3.584
-Møre og Romsdal	Arbeidsrettet rehabilitering - Søre Sunnmøre - Furene Utvikling AS - FURENE UTVIKLING AS	mai. 25	17.304	15.426	1.878	26	3.201
-Møre og Romsdal	Arbeidsrettet rehabilitering - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	des. 23	7.604	11.935	-4.331	22	3.352
-Møre og Romsdal	Arbeidsrettet rehabilitering - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	jan. 24	6.027	8.333	-2.306	24	3.525
-Møre og Romsdal	Arbeidsrettet rehabilitering - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	feb. 24	7.776	9.358	-1.582	24	2.176
-Møre og Romsdal	Arbeidsrettet rehabilitering - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	mar. 24	7.947	8.752	-0.805	22	2.432
-Møre og Romsdal	Arbeidsrettet rehabilitering - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	apr. 24	10.025	9.162	0.863	34	3.081
-Møre og Romsdal	Arbeidsrettet rehabilitering - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	mai. 24	9.699	10.065	-0.366	45	3.454
-Møre og Romsdal	Arbeidsrettet rehabilitering - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	jun. 24	9.61	9.439	0.171	37	3.463
-Møre og Romsdal	Arbeidsrettet rehabilitering - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	jul. 24	8.107	8.055	0.052	34	3.575
-Møre og Romsdal	Arbeidsrettet rehabilitering - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	aug. 24	5.94	7.527	-1.587	43	2.307
-Møre og Romsdal	Arbeidsrettet rehabilitering - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	sep. 24	7.149	8.258	-1.109	44	2.738
-Møre og Romsdal	Arbeidsrettet rehabilitering - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	okt. 24	7.923	8.476	-0.553	46	2.838
-Møre og Romsdal	Arbeidsrettet rehabilitering - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	nov. 24	8.222	8.98	-0.758	41	3.074
-Møre og Romsdal	Arbeidsrettet rehabilitering - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	des. 24	6.428	8.418	-1.99	33	2.473
-Møre og Romsdal	Arbeidsrettet rehabilitering - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	jan. 25	7.417	9.125	-1.708	43	2.458
-Møre og Romsdal	Arbeidsrettet rehabilitering - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	feb. 25	7.033	8.531	-1.498	41	1.823
-Møre og Romsdal	Arbeidsrettet rehabilitering - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	mar. 25	8.635	8.224	0.411	47	2.061
-Møre og Romsdal	Arbeidsrettet rehabilitering - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	apr. 25	9.439	9.737	-0.298	38	2.993
-Møre og Romsdal	Arbeidsrettet rehabilitering - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	mai. 25	10.319	9.179	1.14	30	3.623
-Møre og Romsdal	Arbeidsrettet rehabilitering - Ålesundregionen - AI UTVIKLING, BRISK UTVIKLING AS	jun. 25	7.719	8.24	-0.521	26	3.547
-Nordland	Arbeidsrettet Rehabilitering TO Ytre Salten - FREM KOMPETANSE AS	feb. 24	8.383	10.92	-2.537	28	2.508
-Nordland	Arbeidsrettet Rehabilitering TO Ytre Salten - FREM KOMPETANSE AS	mar. 24	8.944	10.967	-2.023	35	2.45
-Nordland	Arbeidsrettet Rehabilitering TO Ytre Salten - FREM KOMPETANSE AS	apr. 24	8.036	8.25	-0.214	35	1.514
-Nordland	Arbeidsrettet Rehabilitering TO Ytre Salten - FREM KOMPETANSE AS	mai. 24	9.243	8.331	0.912	41	2.08
-Nordland	Arbeidsrettet Rehabilitering TO Ytre Salten - FREM KOMPETANSE AS	jun. 24	9.571	5.551	4.02	32	3.981
-Nordland	Arbeidsrettet Rehabilitering TO Ytre Salten - FREM KOMPETANSE AS	jul. 24	10.653	10.274	0.379	29	2.56
-Nordland	Arbeidsrettet Rehabilitering TO Ytre Salten - FREM KOMPETANSE AS	aug. 24	11.754	10.669	1.085	38	2.662
-Nordland	Arbeidsrettet Rehabilitering TO Ytre Salten - FREM KOMPETANSE AS	sep. 24	12.81	11.532	1.278	36	2.668
-Nordland	Arbeidsrettet Rehabilitering TO Ytre Salten - FREM KOMPETANSE AS	okt. 24	16.003	14.513	1.49	39	3.204
-Nordland	Arbeidsrettet Rehabilitering TO Ytre Salten - FREM KOMPETANSE AS	nov. 24	16.407	14.732	1.675	43	2.842
-Nordland	Arbeidsrettet Rehabilitering TO Ytre Salten - FREM KOMPETANSE AS	des. 24	14.798	14.116	0.682	41	3.055
-Nordland	Arbeidsrettet Rehabilitering TO Ytre Salten - FREM KOMPETANSE AS	jan. 25	12.81	13.483	-0.673	48	2.624
-Nordland	Arbeidsrettet Rehabilitering TO Ytre Salten - FREM KOMPETANSE AS	feb. 25	11.457	11.473	-0.016	48	2.194
-Nordland	Arbeidsrettet Rehabilitering TO Ytre Salten - FREM KOMPETANSE AS	mar. 25	9.741	11.806	-2.065	41	2.872
-Nordland	Arbeidsrettet Rehabilitering TO Ytre Salten - FREM KOMPETANSE AS	apr. 25	10.756	10.713	0.043	56	2.122
-Nordland	Arbeidsrettet Rehabilitering TO Ytre Salten - FREM KOMPETANSE AS	mai. 25	9.98	10.722	-0.742	55	2.037
-Nordland	Arbeidsrettet Rehabilitering TO Ytre Salten - FREM KOMPETANSE AS	jun. 25	9.184	9.604	-0.42	43	1.942
-Nordland	Arbeidsrettet rehabilitering TO Rana - DRIVHUSET HELGELAND AS	mar. 24	13.141	13.238	-0.097	22	4.142
-Nordland	Arbeidsrettet rehabilitering TO Rana - DRIVHUSET HELGELAND AS	jan. 25	24.864	22.45	2.414	23	4.041
-Nordland	Arbeidsrettet rehabilitering TO Rana - DRIVHUSET HELGELAND AS	mar. 25	22.769	18.551	4.218	21	3.985
-Nordland	Arbeidsrettet rehabilitering TO Rana - DRIVHUSET HELGELAND AS	apr. 25	25.339	19.987	5.352	22	4.302
-Nordland	Arbeidsrettet rehabilitering TO Rana - DRIVHUSET HELGELAND AS	mai. 25	24.69	19.444	5.246	22	5.153
-Nordland	Arbeidsrettet rehabilitering TO Rana - DRIVHUSET HELGELAND AS	jun. 25	23.312	20.974	2.338	23	5.606
-Oslo	Arbeidsrettet rehabilitering - Oslo - IDRETTENS HELSESENTER AS	aug. 23	5.501	5.997	-0.496	30	2.714
-Oslo	Arbeidsrettet rehabilitering - Oslo - IDRETTENS HELSESENTER AS	sep. 23	7.038	7.944	-0.906	80	2.011
-Oslo	Arbeidsrettet rehabilitering - Oslo - IDRETTENS HELSESENTER AS	okt. 23	6.84	8.258	-1.418	110	1.633
-Oslo	Arbeidsrettet rehabilitering - Oslo - IDRETTENS HELSESENTER AS	nov. 23	6.022	8.361	-2.339	110	1.554
-Oslo	Arbeidsrettet rehabilitering - Oslo - IDRETTENS HELSESENTER AS	des. 23	6.16	7.171	-1.011	99	1.839
-Oslo	Arbeidsrettet rehabilitering - Oslo - IDRETTENS HELSESENTER AS	jan. 24	7.417	8.745	-1.328	93	1.984
-Oslo	Arbeidsrettet rehabilitering - Oslo - IDRETTENS HELSESENTER AS	feb. 24	7.562	7.48	0.082	91	1.69
-Oslo	Arbeidsrettet rehabilitering - Oslo - IDRETTENS HELSESENTER AS	mar. 24	9.461	9.322	0.139	94	1.994
-Oslo	Arbeidsrettet rehabilitering - Oslo - IDRETTENS HELSESENTER AS	apr. 24	10.069	10.192	-0.123	102	1.884
-Oslo	Arbeidsrettet rehabilitering - Oslo - IDRETTENS HELSESENTER AS	mai. 24	10.789	10.608	0.181	105	1.641
-Oslo	Arbeidsrettet rehabilitering - Oslo - IDRETTENS HELSESENTER AS	jun. 24	11.814	11.482	0.332	90	1.985
-Oslo	Arbeidsrettet rehabilitering - Oslo - IDRETTENS HELSESENTER AS	jul. 24	7.927	8.862	-0.935	68	1.872
-Oslo	Arbeidsrettet rehabilitering - Oslo - IDRETTENS HELSESENTER AS	aug. 24	9.265	9.623	-0.358	109	1.48
-Oslo	Arbeidsrettet rehabilitering - Oslo - IDRETTENS HELSESENTER AS	sep. 24	10.413	10.207	0.206	121	1.578
-Oslo	Arbeidsrettet rehabilitering - Oslo - IDRETTENS HELSESENTER AS	okt. 24	10.115	10.516	-0.401	145	1.453
-Oslo	Arbeidsrettet rehabilitering - Oslo - IDRETTENS HELSESENTER AS	nov. 24	11.002	11.295	-0.293	198	1.263
-Oslo	Arbeidsrettet rehabilitering - Oslo - IDRETTENS HELSESENTER AS	des. 24	9.799	11.191	-1.392	154	1.467
-Oslo	Arbeidsrettet rehabilitering - Oslo - IDRETTENS HELSESENTER AS	jan. 25	10.132	11.826	-1.694	165	1.372
-Oslo	Arbeidsrettet rehabilitering - Oslo - IDRETTENS HELSESENTER AS	feb. 25	10.682	11.533	-0.851	169	1.471
-Oslo	Arbeidsrettet rehabilitering - Oslo - IDRETTENS HELSESENTER AS	mar. 25	10.496	11.134	-0.638	157	1.395
-Oslo	Arbeidsrettet rehabilitering - Oslo - IDRETTENS HELSESENTER AS	apr. 25	10.52	11.541	-1.021	152	1.327
-Oslo	Arbeidsrettet rehabilitering - Oslo - IDRETTENS HELSESENTER AS	mai. 25	10.87	11.68	-0.81	159	1.309
-Oslo	Arbeidsrettet rehabilitering - Oslo - IDRETTENS HELSESENTER AS	jun. 25	11.934	12.259	-0.325	136	1.609
-Rogaland	8169 - Arbeidsrettet rehabilitering Nord-Rogaland - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	okt. 23	5.104	7.941	-2.837	23	2.197
-Rogaland	8169 - Arbeidsrettet rehabilitering Nord-Rogaland - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	nov. 23	7.289	9.593	-2.304	32	1.975
-Rogaland	8169 - Arbeidsrettet rehabilitering Nord-Rogaland - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	des. 23	8.88	10.102	-1.222	31	2.157
-Rogaland	8169 - Arbeidsrettet rehabilitering Nord-Rogaland - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	jan. 24	10.159	10.685	-0.526	34	2.402
-Rogaland	8169 - Arbeidsrettet rehabilitering Nord-Rogaland - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	feb. 24	14.183	14.053	0.13	22	3.347
-Rogaland	8169 - Arbeidsrettet rehabilitering Nord-Rogaland - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	mar. 24	16.321	14.495	1.826	26	3.128
-Rogaland	8169 - Arbeidsrettet rehabilitering Nord-Rogaland - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	apr. 24	13.086	12.013	1.073	32	3.353
-Rogaland	8169 - Arbeidsrettet rehabilitering Nord-Rogaland - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	mai. 24	11.781	11.843	-0.062	34	3.937
-Rogaland	8169 - Arbeidsrettet rehabilitering Nord-Rogaland - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	jun. 24	9.708	12.767	-3.059	32	3.984
-Rogaland	8169 - Arbeidsrettet rehabilitering Nord-Rogaland - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	jul. 24	6.083	9.234	-3.151	22	2.809
-Rogaland	8169 - Arbeidsrettet rehabilitering Nord-Rogaland - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	aug. 24	9.175	9.65	-0.475	29	3.187
-Rogaland	8169 - Arbeidsrettet rehabilitering Nord-Rogaland - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	sep. 24	7.754	8.926	-1.172	33	2.032
-Rogaland	8169 - Arbeidsrettet rehabilitering Nord-Rogaland - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	okt. 24	7.78	9.391	-1.611	38	1.891
-Rogaland	8169 - Arbeidsrettet rehabilitering Nord-Rogaland - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	nov. 24	8.638	10.707	-2.069	42	1.917
-Rogaland	8169 - Arbeidsrettet rehabilitering Nord-Rogaland - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	des. 24	10.386	11.78	-1.394	42	2.36
-Rogaland	8169 - Arbeidsrettet rehabilitering Nord-Rogaland - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	jan. 25	12.368	13.725	-1.357	40	2.627
-Rogaland	8169 - Arbeidsrettet rehabilitering Nord-Rogaland - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	feb. 25	12.042	13.157	-1.115	42	2.972
-Rogaland	8169 - Arbeidsrettet rehabilitering Nord-Rogaland - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	mar. 25	9.973	12.161	-2.188	48	2.747
-Rogaland	8169 - Arbeidsrettet rehabilitering Nord-Rogaland - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	apr. 25	9.019	12.056	-3.037	41	2.367
-Rogaland	8169 - Arbeidsrettet rehabilitering Nord-Rogaland - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	mai. 25	7.408	10.332	-2.924	50	2.188
-Rogaland	8169 - Arbeidsrettet rehabilitering Nord-Rogaland - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	jun. 25	7.535	10.874	-3.339	43	2.409
-Rogaland	8171 - Arbeidsrettet rehabilitering Sør-Roganad - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	okt. 23	3.294	8.187	-4.893	20	3.097
-Rogaland	8171 - Arbeidsrettet rehabilitering Sør-Roganad - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	nov. 23	6.934	8.446	-1.512	30	2.748
-Rogaland	8171 - Arbeidsrettet rehabilitering Sør-Roganad - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	des. 23	5.075	6.764	-1.689	33	2.877
-Rogaland	8171 - Arbeidsrettet rehabilitering Sør-Roganad - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	jan. 24	5.386	6.583	-1.197	46	2.321
-Rogaland	8171 - Arbeidsrettet rehabilitering Sør-Roganad - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	feb. 24	6.409	5.951	0.458	44	2.348
-Rogaland	8171 - Arbeidsrettet rehabilitering Sør-Roganad - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	mar. 24	5.722	5.732	-0.01	43	1.803
-Rogaland	8171 - Arbeidsrettet rehabilitering Sør-Roganad - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	apr. 24	5.716	5.333	0.383	56	1.721
-Rogaland	8171 - Arbeidsrettet rehabilitering Sør-Roganad - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	mai. 24	5.324	7.18	-1.856	38	2.056
-Rogaland	8171 - Arbeidsrettet rehabilitering Sør-Roganad - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	jun. 24	5.272	6.97	-1.698	33	1.669
-Rogaland	8171 - Arbeidsrettet rehabilitering Sør-Roganad - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	jul. 24	5.577	5.994	-0.417	52	1.442
-Rogaland	8171 - Arbeidsrettet rehabilitering Sør-Roganad - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	aug. 24	5.218	5.77	-0.552	43	1.532
-Rogaland	8171 - Arbeidsrettet rehabilitering Sør-Roganad - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	sep. 24	5.361	5.536	-0.175	55	1.64
-Rogaland	8171 - Arbeidsrettet rehabilitering Sør-Roganad - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	okt. 24	6.211	6.258	-0.047	65	1.714
-Rogaland	8171 - Arbeidsrettet rehabilitering Sør-Roganad - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	nov. 24	5.896	6.707	-0.811	58	2.107
-Rogaland	8171 - Arbeidsrettet rehabilitering Sør-Roganad - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	des. 24	6.162	7.075	-0.913	70	1.601
-Rogaland	8171 - Arbeidsrettet rehabilitering Sør-Roganad - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	jan. 25	5.372	7.185	-1.813	58	1.636
-Rogaland	8171 - Arbeidsrettet rehabilitering Sør-Roganad - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	feb. 25	6.486	8.384	-1.898	66	1.722
-Rogaland	8171 - Arbeidsrettet rehabilitering Sør-Roganad - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	mar. 25	6.136	7.776	-1.64	66	1.638
-Rogaland	8171 - Arbeidsrettet rehabilitering Sør-Roganad - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	apr. 25	6.029	7.31	-1.281	64	1.523
-Rogaland	8171 - Arbeidsrettet rehabilitering Sør-Roganad - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	mai. 25	5.694	6.754	-1.06	68	1.748
-Rogaland	8171 - Arbeidsrettet rehabilitering Sør-Roganad - BUFAR KOMPETANSE AS, BUFAR KOMPETANSE AS AVD FAGERNES	jun. 25	4.446	7.296	-2.85	64	1.578
-Trøndelag	Arbeidsrettet rehabilitering - Levanger og Steinkjer - FRISKGÅRDEN AS	okt. 24	10.343	12.964	-2.621	22	4.421
-Trøndelag	Arbeidsrettet rehabilitering - Levanger og Steinkjer - FRISKGÅRDEN AS	nov. 24	16.381	17.279	-0.898	47	3.508
-Trøndelag	Arbeidsrettet rehabilitering - Levanger og Steinkjer - FRISKGÅRDEN AS	des. 24	16.546	16.571	-0.025	37	3.351
-Trøndelag	Arbeidsrettet rehabilitering - Levanger og Steinkjer - FRISKGÅRDEN AS	jan. 25	15.051	15.423	-0.372	47	3.076
-Trøndelag	Arbeidsrettet rehabilitering - Levanger og Steinkjer - FRISKGÅRDEN AS	feb. 25	13.491	13.134	0.357	50	2.515
-Trøndelag	Arbeidsrettet rehabilitering - Levanger og Steinkjer - FRISKGÅRDEN AS	mar. 25	11.737	13.196	-1.459	51	2.648
-Trøndelag	Arbeidsrettet rehabilitering - Levanger og Steinkjer - FRISKGÅRDEN AS	apr. 25	13.336	13.919	-0.583	56	2.799
-Trøndelag	Arbeidsrettet rehabilitering - Levanger og Steinkjer - FRISKGÅRDEN AS	mai. 25	15.973	16.035	-0.062	56	3.009
-Trøndelag	Arbeidsrettet rehabilitering - Levanger og Steinkjer - FRISKGÅRDEN AS	jun. 25	16.379	15.286	1.093	48	2.725
-Trøndelag	Arbeidsrettet rehabilitering - Trondheim - FRISKGÅRDEN TRONDHEIM AS	aug. 24	8.634	9.521	-0.887	33	2.457
-Trøndelag	Arbeidsrettet rehabilitering - Trondheim - FRISKGÅRDEN TRONDHEIM AS	sep. 24	7.548	8.085	-0.537	65	2.178
-Trøndelag	Arbeidsrettet rehabilitering - Trondheim - FRISKGÅRDEN TRONDHEIM AS	okt. 24	6.256	6.768	-0.512	78	1.539
-Trøndelag	Arbeidsrettet rehabilitering - Trondheim - FRISKGÅRDEN TRONDHEIM AS	nov. 24	6.326	6.601	-0.275	71	1.743
-Trøndelag	Arbeidsrettet rehabilitering - Trondheim - FRISKGÅRDEN TRONDHEIM AS	des. 24	5.935	6.339	-0.404	34	2.031
-Trøndelag	Arbeidsrettet rehabilitering Trondheim - FRISKGÅRDEN AS	okt. 24	8.286	10.657	-2.371	50	2.08
-Trøndelag	Arbeidsrettet rehabilitering Trondheim - FRISKGÅRDEN AS	nov. 24	9.726	11.496	-1.77	90	1.748
-Trøndelag	Arbeidsrettet rehabilitering Trondheim - FRISKGÅRDEN AS	des. 24	9.877	10.976	-1.099	109	1.625
-Trøndelag	Arbeidsrettet rehabilitering Trondheim - FRISKGÅRDEN AS	jan. 25	11.167	12.47	-1.303	146	1.435
-Trøndelag	Arbeidsrettet rehabilitering Trondheim - FRISKGÅRDEN AS	feb. 25	12.212	12.774	-0.562	132	1.548
-Trøndelag	Arbeidsrettet rehabilitering Trondheim - FRISKGÅRDEN AS	mar. 25	11.929	12.631	-0.702	132	1.598
-Trøndelag	Arbeidsrettet rehabilitering Trondheim - FRISKGÅRDEN AS	apr. 25	11.085	12.015	-0.93	127	1.384
-Trøndelag	Arbeidsrettet rehabilitering Trondheim - FRISKGÅRDEN AS	mai. 25	10.251	11.036	-0.785	133	1.408
-Trøndelag	Arbeidsrettet rehabilitering Trondheim - FRISKGÅRDEN AS	jun. 25	9.733	11.606	-1.873	140	1.444
-Vest-Viken	Arbeidsrettet rehabilitering - område - BUFAR KOMPETANSE AS AVD FAGERNES	nov. 24	17.556	18.51	-0.954	20	4.255
-Vest-Viken	Arbeidsrettet rehabilitering - område - BUFAR KOMPETANSE AS AVD FAGERNES	des. 24	19.605	21.127	-1.522	23	4.447
-Vest-Viken	Arbeidsrettet rehabilitering - område - BUFAR KOMPETANSE AS AVD FAGERNES	feb. 25	15.617	19.178	-3.561	21	5.671
-Vest-Viken	Arbeidsrettet rehabilitering - område - BUFAR KOMPETANSE AS AVD FAGERNES	apr. 25	17.602	22.423	-4.821	22	4.974
-Vest-Viken	Arbeidsrettet rehabilitering - område - BUFAR KOMPETANSE AS AVD FAGERNES	mai. 25	17.78	21.632	-3.852	21	5.649
-Vest-Viken	Arbeidsrettet rehabilitering - område - BUFAR KOMPETANSE AS AVD FAGERNES	jun. 25	15.59	19.638	-4.048	22	5.036
-Vest-Viken	Arbeidsrettet rehabilitering - område A - AS3 NORGE AS, AS3 NORGE AS AVD LYSAKER TORG	mar. 24	11.146	10.41	0.736	25	4.936
-Vest-Viken	Arbeidsrettet rehabilitering - område A - AS3 NORGE AS, AS3 NORGE AS AVD LYSAKER TORG	apr. 24	11.598	10.201	1.397	29	3.826
-Vest-Viken	Arbeidsrettet rehabilitering - område A - AS3 NORGE AS, AS3 NORGE AS AVD LYSAKER TORG	mai. 24	11.703	12.343	-0.64	37	3.357
-Vest-Viken	Arbeidsrettet rehabilitering - område A - AS3 NORGE AS, AS3 NORGE AS AVD LYSAKER TORG	jun. 24	10.05	10.343	-0.293	28	3.152
-Vest-Viken	Arbeidsrettet rehabilitering - område A - AS3 NORGE AS, AS3 NORGE AS AVD LYSAKER TORG	jul. 24	8.052	10.513	-2.461	21	2.505
-Vest-Viken	Arbeidsrettet rehabilitering - område A - AS3 NORGE AS, AS3 NORGE AS AVD LYSAKER TORG	aug. 24	10.053	10.639	-0.586	40	3.113
-Vest-Viken	Arbeidsrettet rehabilitering - område A - AS3 NORGE AS, AS3 NORGE AS AVD LYSAKER TORG	sep. 24	8.981	9.608	-0.627	53	2.091
-Vest-Viken	Arbeidsrettet rehabilitering - område A - AS3 NORGE AS, AS3 NORGE AS AVD LYSAKER TORG	okt. 24	11.428	9.875	1.553	55	2.351
-Vest-Viken	Arbeidsrettet rehabilitering - område A - AS3 NORGE AS, AS3 NORGE AS AVD LYSAKER TORG	nov. 24	12.081	11.717	0.364	61	2.455
-Vest-Viken	Arbeidsrettet rehabilitering - område A - AS3 NORGE AS, AS3 NORGE AS AVD LYSAKER TORG	des. 24	12.307	12.9	-0.593	52	2.262
-Vest-Viken	Arbeidsrettet rehabilitering - område A - AS3 NORGE AS, AS3 NORGE AS AVD LYSAKER TORG	jan. 25	14.262	14.381	-0.119	50	2.443
-Vest-Viken	Arbeidsrettet rehabilitering - område A - AS3 NORGE AS, AS3 NORGE AS AVD LYSAKER TORG	feb. 25	14.804	13.756	1.048	62	2.305
-Vest-Viken	Arbeidsrettet rehabilitering - område A - AS3 NORGE AS, AS3 NORGE AS AVD LYSAKER TORG	mar. 25	15.893	14.032	1.861	56	2.465
-Vest-Viken	Arbeidsrettet rehabilitering - område A - AS3 NORGE AS, AS3 NORGE AS AVD LYSAKER TORG	apr. 25	15.406	13.379	2.027	60	1.908
-Vest-Viken	Arbeidsrettet rehabilitering - område A - AS3 NORGE AS, AS3 NORGE AS AVD LYSAKER TORG	mai. 25	12.456	12.156	0.3	59	2.139
-Vest-Viken	Arbeidsrettet rehabilitering - område A - AS3 NORGE AS, AS3 NORGE AS AVD LYSAKER TORG	jun. 25	11.795	10.235	1.56	55	1.851
-Vest-Viken	Arbeidsrettet rehabilitering - område B - AS3 NORGE AS, AS3 NORGE AS AVD LYSAKER TORG	des. 23	4.069	6.428	-2.359	22	2.84
-Vest-Viken	Arbeidsrettet rehabilitering - område B - AS3 NORGE AS, AS3 NORGE AS AVD LYSAKER TORG	feb. 24	12.402	10.027	2.375	23	4.351
-Vest-Viken	Arbeidsrettet rehabilitering - område B - AS3 NORGE AS, AS3 NORGE AS AVD LYSAKER TORG	mar. 24	6.855	8.94	-2.085	27	3.944
-Vest-Viken	Arbeidsrettet rehabilitering - område B - AS3 NORGE AS, AS3 NORGE AS AVD LYSAKER TORG	apr. 24	10.161	10.852	-0.691	31	2.82
-Vest-Viken	Arbeidsrettet rehabilitering - område B - AS3 NORGE AS, AS3 NORGE AS AVD LYSAKER TORG	mai. 24	11.89	14.407	-2.517	31	3.383
-Vest-Viken	Arbeidsrettet rehabilitering - område B - AS3 NORGE AS, AS3 NORGE AS AVD LYSAKER TORG	jun. 24	9.221	12.245	-3.024	29	3.652
-Vest-Viken	Arbeidsrettet rehabilitering - område B - AS3 NORGE AS, AS3 NORGE AS AVD LYSAKER TORG	jul. 24	7.045	10.658	-3.613	27	2.966
-Vest-Viken	Arbeidsrettet rehabilitering - område B - AS3 NORGE AS, AS3 NORGE AS AVD LYSAKER TORG	aug. 24	5.914	8.699	-2.785	35	2.024
-Vest-Viken	Arbeidsrettet rehabilitering - område B - AS3 NORGE AS, AS3 NORGE AS AVD LYSAKER TORG	sep. 24	7.222	10.359	-3.137	38	2.382
-Vest-Viken	Arbeidsrettet rehabilitering - område B - AS3 NORGE AS, AS3 NORGE AS AVD LYSAKER TORG	okt. 24	8.059	9.224	-1.165	45	1.862
-Vest-Viken	Arbeidsrettet rehabilitering - område B - AS3 NORGE AS, AS3 NORGE AS AVD LYSAKER TORG	nov. 24	7.099	8.674	-1.575	46	1.844
-Vest-Viken	Arbeidsrettet rehabilitering - område B - AS3 NORGE AS, AS3 NORGE AS AVD LYSAKER TORG	des. 24	9.821	11.569	-1.748	41	3.085
-Vest-Viken	Arbeidsrettet rehabilitering - område B - AS3 NORGE AS, AS3 NORGE AS AVD LYSAKER TORG	jan. 25	11.929	12.902	-0.973	41	3.214
-Vest-Viken	Arbeidsrettet rehabilitering - område B - AS3 NORGE AS, AS3 NORGE AS AVD LYSAKER TORG	feb. 25	11.509	12.64	-1.131	52	3.024
-Vest-Viken	Arbeidsrettet rehabilitering - område B - AS3 NORGE AS, AS3 NORGE AS AVD LYSAKER TORG	mar. 25	12.529	12.141	0.388	51	2.576
-Vest-Viken	Arbeidsrettet rehabilitering - område B - AS3 NORGE AS, AS3 NORGE AS AVD LYSAKER TORG	apr. 25	13.281	12.021	1.26	48	2.56
-Vest-Viken	Arbeidsrettet rehabilitering - område B - AS3 NORGE AS, AS3 NORGE AS AVD LYSAKER TORG	mai. 25	15.338	14.293	1.045	60	2.444
-Vest-Viken	Arbeidsrettet rehabilitering - område B - AS3 NORGE AS, AS3 NORGE AS AVD LYSAKER TORG	jun. 25	15.998	16.09	-0.092	50	2.759
-Vest-Viken	Arbeidsrettet rehabilitering - område C - BUFAR KOMPETANSE AS	nov. 24	17.556	18.51	-0.954	20	4.255
-Vest-Viken	Arbeidsrettet rehabilitering - område C - BUFAR KOMPETANSE AS	des. 24	19.605	21.127	-1.522	23	4.447
-Vest-Viken	Arbeidsrettet rehabilitering - område C - BUFAR KOMPETANSE AS	feb. 25	15.617	19.178	-3.561	21	5.671
-Vest-Viken	Arbeidsrettet rehabilitering - område C - BUFAR KOMPETANSE AS	apr. 25	17.602	22.423	-4.821	22	4.974
-Vest-Viken	Arbeidsrettet rehabilitering - område C - BUFAR KOMPETANSE AS	mai. 25	17.78	21.632	-3.852	21	5.649
-Vest-Viken	Arbeidsrettet rehabilitering - område C - BUFAR KOMPETANSE AS	jun. 25	15.59	19.638	-4.048	22	5.036
-Vest-Viken	Arbeidsrettet rehabilitering - område C Ringerike - BUFAR KOMPETANSE AS	nov. 24	17.556	18.51	-0.954	20	4.255
-Vest-Viken	Arbeidsrettet rehabilitering - område C Ringerike - BUFAR KOMPETANSE AS	des. 24	19.605	21.127	-1.522	23	4.447
-Vest-Viken	Arbeidsrettet rehabilitering - område C Ringerike - BUFAR KOMPETANSE AS	feb. 25	15.617	19.178	-3.561	21	5.671
-Vest-Viken	Arbeidsrettet rehabilitering - område C Ringerike - BUFAR KOMPETANSE AS	apr. 25	17.602	22.423	-4.821	22	4.974
-Vest-Viken	Arbeidsrettet rehabilitering - område C Ringerike - BUFAR KOMPETANSE AS	mai. 25	17.78	21.632	-3.852	21	5.649
-Vest-Viken	Arbeidsrettet rehabilitering - område C Ringerike - BUFAR KOMPETANSE AS	jun. 25	15.59	19.638	-4.048	22	5.036
-Vestfold og Telemark	Arbeidsrettet Rehabilitering - FØNIX AS, FØNIX AS AVD HOVEDKONTOR	jul. 23	14.563	14.879	-0.316	20	4.455
-Vestfold og Telemark	Arbeidsrettet Rehabilitering - FØNIX AS, FØNIX AS AVD HOVEDKONTOR	aug. 23	18.327	17.517	0.81	24	3.85
-Vestfold og Telemark	Arbeidsrettet Rehabilitering - FØNIX AS, FØNIX AS AVD HOVEDKONTOR	sep. 23	12.753	14.259	-1.506	20	3.358
-Vestfold og Telemark	Arbeidsrettet Rehabilitering - FØNIX AS, FØNIX AS AVD HOVEDKONTOR	okt. 23	17.893	18.246	-0.353	25	4.186
-Vestfold og Telemark	Arbeidsrettet Rehabilitering - FØNIX AS, FØNIX AS AVD HOVEDKONTOR	nov. 23	16.634	18.717	-2.083	21	4.81
-Vestfold og Telemark	Arbeidsrettet Rehabilitering - FØNIX AS, FØNIX AS AVD HOVEDKONTOR	des. 23	16.606	16.616	-0.01	21	3.725
-Vestfold og Telemark	Arbeidsrettet Rehabilitering - FØNIX AS, FØNIX AS AVD HOVEDKONTOR	jan. 24	20.034	17.644	2.39	25	3.722
-Vestfold og Telemark	Arbeidsrettet Rehabilitering - FØNIX AS, FØNIX AS AVD HOVEDKONTOR	feb. 24	17.239	17.468	-0.229	28	4.027
-Vestfold og Telemark	Arbeidsrettet Rehabilitering - FØNIX AS, FØNIX AS AVD HOVEDKONTOR	apr. 24	18.411	16.688	1.723	31	3.691
-Vestfold og Telemark	Arbeidsrettet Rehabilitering - FØNIX AS, FØNIX AS AVD HOVEDKONTOR	mai. 24	18.123	15.335	2.788	32	2.506
-Vestfold og Telemark	Arbeidsrettet Rehabilitering - FØNIX AS, FØNIX AS AVD HOVEDKONTOR	jun. 24	14.907	14.941	-0.034	28	2.677
-Vestfold og Telemark	Arbeidsrettet Rehabilitering - FØNIX AS, FØNIX AS AVD HOVEDKONTOR	aug. 24	16.952	15.185	1.767	20	2.728
-Vestfold og Telemark	Arbeidsrettet Rehabilitering - FØNIX AS, FØNIX AS AVD HOVEDKONTOR	sep. 24	14.593	13.267	1.326	21	3.366
-Vestfold og Telemark	Arbeidsrettet Rehabilitering - FØNIX AS, FØNIX AS AVD HOVEDKONTOR	okt. 24	15.443	13.839	1.604	30	3.429
-Vestfold og Telemark	Arbeidsrettet Rehabilitering - FØNIX AS, FØNIX AS AVD HOVEDKONTOR	nov. 24	18.671	15.975	2.696	50	2.516
-Vestfold og Telemark	Arbeidsrettet Rehabilitering - FØNIX AS, FØNIX AS AVD HOVEDKONTOR	des. 24	18.346	17.571	0.775	42	2.971
-Vestfold og Telemark	Arbeidsrettet Rehabilitering - FØNIX AS, FØNIX AS AVD HOVEDKONTOR	jan. 25	21.394	17.031	4.363	36	3.562
-Vestfold og Telemark	Arbeidsrettet Rehabilitering - FØNIX AS, FØNIX AS AVD HOVEDKONTOR	feb. 25	22.318	17.528	4.79	33	4.09
-Vestfold og Telemark	Arbeidsrettet Rehabilitering - FØNIX AS, FØNIX AS AVD HOVEDKONTOR	mar. 25	23.106	17.267	5.839	33	3.567
-Vestfold og Telemark	Arbeidsrettet Rehabilitering - FØNIX AS, FØNIX AS AVD HOVEDKONTOR	apr. 25	20.768	18.734	2.034	33	3.229
-Vestfold og Telemark	Arbeidsrettet Rehabilitering - FØNIX AS, FØNIX AS AVD HOVEDKONTOR	mai. 25	17.262	16.232	1.03	30	2.791
-Vestfold og Telemark	Arbeidsrettet Rehabilitering - FØNIX AS, FØNIX AS AVD HOVEDKONTOR	jun. 25	17.433	18.236	-0.803	35	3.174
-Vestland	Arbeidsrettet rehabilitering (Sogn og Fjordane) - A2G KOMPETANSE AS	aug. 23	5.885	8.793	-2.908	25	3.595
-Vestland	Arbeidsrettet rehabilitering (Sogn og Fjordane) - A2G KOMPETANSE AS	sep. 23	6.857	11.003	-4.146	23	3.095
-Vestland	Arbeidsrettet rehabilitering (Sogn og Fjordane) - A2G KOMPETANSE AS	okt. 23	7.523	9.735	-2.212	30	2.425
-Vestland	Arbeidsrettet rehabilitering (Sogn og Fjordane) - A2G KOMPETANSE AS	nov. 23	9.268	10.292	-1.024	28	2.842
-Vestland	Arbeidsrettet rehabilitering (Sogn og Fjordane) - A2G KOMPETANSE AS	des. 23	9.715	10.695	-0.98	20	3.21
-Vestland	Arbeidsrettet rehabilitering (Sogn og Fjordane) - A2G KOMPETANSE AS	jan. 24	13.76	11.323	2.437	21	3.708
-Vestland	Arbeidsrettet rehabilitering (Sogn og Fjordane) - A2G KOMPETANSE AS	feb. 24	17.394	13.518	3.876	25	4.225
-Vestland	Arbeidsrettet rehabilitering (Sogn og Fjordane) - A2G KOMPETANSE AS	mar. 24	16.991	13.465	3.526	30	4.916
-Vestland	Arbeidsrettet rehabilitering (Sogn og Fjordane) - A2G KOMPETANSE AS	apr. 24	18.508	13.717	4.791	31	4.709
-Vestland	Arbeidsrettet rehabilitering (Sogn og Fjordane) - A2G KOMPETANSE AS	mai. 24	14.658	13.495	1.163	31	4.093
-Vestland	Arbeidsrettet rehabilitering (Sogn og Fjordane) - A2G KOMPETANSE AS	jun. 24	10.217	12.408	-2.191	26	4.527
-Vestland	Arbeidsrettet rehabilitering (Sogn og Fjordane) - A2G KOMPETANSE AS	aug. 24	12.158	13.898	-1.74	21	2.457
-Vestland	Arbeidsrettet rehabilitering (Sogn og Fjordane) - A2G KOMPETANSE AS	sep. 24	15.55	17.639	-2.089	22	3.962
-Vestland	Arbeidsrettet rehabilitering (Sogn og Fjordane) - A2G KOMPETANSE AS	okt. 24	17.806	17.759	0.047	22	4.564
-Vestland	Arbeidsrettet rehabilitering (Sogn og Fjordane) - A2G KOMPETANSE AS	nov. 24	18.487	16.9	1.587	29	2.895
-Vestland	Arbeidsrettet rehabilitering (Sogn og Fjordane) - A2G KOMPETANSE AS	des. 24	17.628	18.047	-0.419	23	2.873
-Vestland	Arbeidsrettet rehabilitering (Sogn og Fjordane) - A2G KOMPETANSE AS	jan. 25	16.217	14.885	1.332	35	3.252
-Vestland	Arbeidsrettet rehabilitering (Sogn og Fjordane) - A2G KOMPETANSE AS	feb. 25	14.859	13.96	0.899	32	3.696
-Vestland	Arbeidsrettet rehabilitering (Sogn og Fjordane) - A2G KOMPETANSE AS	mar. 25	16.284	14.466	1.818	31	2.847
-Vestland	Arbeidsrettet rehabilitering (Sogn og Fjordane) - A2G KOMPETANSE AS	apr. 25	14.71	12.76	1.95	35	3.443
-Vestland	Arbeidsrettet rehabilitering (Sogn og Fjordane) - A2G KOMPETANSE AS	mai. 25	15.624	16.195	-0.571	36	3.437
-Vestland	Arbeidsrettet rehabilitering (Sogn og Fjordane) - A2G KOMPETANSE AS	jun. 25	14.643	16.017	-1.374	36	3.929
-Vestland	Arbeidsrettet rehabilitering - Hordaland (NY) - A2G KOMPETANSE AS	aug. 23	9.093	9.797	-0.704	166	1.321
-Vestland	Arbeidsrettet rehabilitering - Hordaland (NY) - A2G KOMPETANSE AS	sep. 23	8.272	8.823	-0.551	178	1.245
-Vestland	Arbeidsrettet rehabilitering - Hordaland (NY) - A2G KOMPETANSE AS	okt. 23	7.936	9.525	-1.589	187	1.153
-Vestland	Arbeidsrettet rehabilitering - Hordaland (NY) - A2G KOMPETANSE AS	nov. 23	7.826	9.192	-1.366	209	1.109
-Vestland	Arbeidsrettet rehabilitering - Hordaland (NY) - A2G KOMPETANSE AS	des. 23	7.756	8.352	-0.596	194	1.291
-Vestland	Arbeidsrettet rehabilitering - Hordaland (NY) - A2G KOMPETANSE AS	jan. 24	8.563	9.97	-1.407	215	1.169
-Vestland	Arbeidsrettet rehabilitering - Hordaland (NY) - A2G KOMPETANSE AS	feb. 24	9.848	9.984	-0.136	210	1.197
-Vestland	Arbeidsrettet rehabilitering - Hordaland (NY) - A2G KOMPETANSE AS	mar. 24	10.106	10.286	-0.18	198	1.182
-Vestland	Arbeidsrettet rehabilitering - Hordaland (NY) - A2G KOMPETANSE AS	apr. 24	9.737	10.226	-0.489	199	1.275
-Vestland	Arbeidsrettet rehabilitering - Hordaland (NY) - A2G KOMPETANSE AS	mai. 24	10.543	11.482	-0.939	207	1.327
-Vestland	Arbeidsrettet rehabilitering - Hordaland (NY) - A2G KOMPETANSE AS	jun. 24	10.128	11.744	-1.616	194	1.415
-Vestland	Arbeidsrettet rehabilitering - Hordaland (NY) - A2G KOMPETANSE AS	jul. 24	10.019	10.776	-0.757	181	1.51
-Vestland	Arbeidsrettet rehabilitering - Hordaland (NY) - A2G KOMPETANSE AS	aug. 24	10.119	11.364	-1.245	215	1.317
-Vestland	Arbeidsrettet rehabilitering - Hordaland (NY) - A2G KOMPETANSE AS	sep. 24	10.73	11.093	-0.363	225	1.157
-Vestland	Arbeidsrettet rehabilitering - Hordaland (NY) - A2G KOMPETANSE AS	okt. 24	10.844	11.628	-0.784	237	1.244
-Vestland	Arbeidsrettet rehabilitering - Hordaland (NY) - A2G KOMPETANSE AS	nov. 24	12.621	13.789	-1.168	305	1.066
-Vestland	Arbeidsrettet rehabilitering - Hordaland (NY) - A2G KOMPETANSE AS	des. 24	11.822	13.742	-1.92	276	1.11
-Vestland	Arbeidsrettet rehabilitering - Hordaland (NY) - A2G KOMPETANSE AS	jan. 25	10.943	12.813	-1.87	312	1.022
-Vestland	Arbeidsrettet rehabilitering - Hordaland (NY) - A2G KOMPETANSE AS	feb. 25	11.027	12.469	-1.442	310	1.081
-Vestland	Arbeidsrettet rehabilitering - Hordaland (NY) - A2G KOMPETANSE AS	mar. 25	10.752	12.085	-1.333	291	1.02
-Vestland	Arbeidsrettet rehabilitering - Hordaland (NY) - A2G KOMPETANSE AS	apr. 25	11.731	12.963	-1.232	315	1.002
-Vestland	Arbeidsrettet rehabilitering - Hordaland (NY) - A2G KOMPETANSE AS	mai. 25	12.13	13.474	-1.344	304	0.986
-Vestland	Arbeidsrettet rehabilitering - Hordaland (NY) - A2G KOMPETANSE AS	jun. 25	11.912	13.094	-1.182	297	1.073
-Øst-Viken	Arbeidsrettet rehabilitering - Follo - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR VESTBY	aug. 23	10.923	9.824	1.099	51	3.031
-Øst-Viken	Arbeidsrettet rehabilitering - Follo - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR VESTBY	sep. 23	10.812	9.517	1.295	65	2.878
-Øst-Viken	Arbeidsrettet rehabilitering - Follo - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR VESTBY	okt. 23	10.03	11.166	-1.136	71	2.466
-Øst-Viken	Arbeidsrettet rehabilitering - Follo - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR VESTBY	nov. 23	10.122	11.611	-1.489	78	2.358
-Øst-Viken	Arbeidsrettet rehabilitering - Follo - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR VESTBY	des. 23	7.267	10.062	-2.795	60	2.244
-Øst-Viken	Arbeidsrettet rehabilitering - Follo - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR VESTBY	jan. 24	9.097	10.306	-1.209	62	2.214
-Øst-Viken	Arbeidsrettet rehabilitering - Follo - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR VESTBY	feb. 24	9.152	9.363	-0.211	72	1.981
-Øst-Viken	Arbeidsrettet rehabilitering - Follo - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR VESTBY	mar. 24	8.813	10.235	-1.422	61	2.123
-Øst-Viken	Arbeidsrettet rehabilitering - Follo - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR VESTBY	apr. 24	11.305	11.623	-0.318	62	2.462
-Øst-Viken	Arbeidsrettet rehabilitering - Follo - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR VESTBY	mai. 24	11.382	13	-1.618	70	2.507
-Øst-Viken	Arbeidsrettet rehabilitering - Follo - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR VESTBY	jun. 24	9.712	13.189	-3.477	78	1.968
-Øst-Viken	Arbeidsrettet rehabilitering - Follo - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR VESTBY	jul. 24	9.371	11.455	-2.084	42	3.096
-Øst-Viken	Arbeidsrettet rehabilitering - Follo - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR VESTBY	aug. 24	8.342	9.703	-1.361	96	2.074
-Øst-Viken	Arbeidsrettet rehabilitering - Follo - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR VESTBY	sep. 24	9.689	9.63	0.059	81	1.917
-Øst-Viken	Arbeidsrettet rehabilitering - Follo - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR VESTBY	okt. 24	8.631	10.107	-1.476	95	1.684
-Øst-Viken	Arbeidsrettet rehabilitering - Follo - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR VESTBY	nov. 24	11.833	12.477	-0.644	106	1.702
-Øst-Viken	Arbeidsrettet rehabilitering - Follo - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR VESTBY	des. 24	13.516	14.006	-0.49	109	1.487
-Øst-Viken	Arbeidsrettet rehabilitering - Follo - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR VESTBY	jan. 25	12.639	13.582	-0.943	121	1.596
-Øst-Viken	Arbeidsrettet rehabilitering - Follo - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR VESTBY	feb. 25	12.04	12.91	-0.87	113	1.678
-Øst-Viken	Arbeidsrettet rehabilitering - Follo - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR VESTBY	mar. 25	13.361	13.148	0.213	122	1.889
-Øst-Viken	Arbeidsrettet rehabilitering - Follo - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR VESTBY	apr. 25	16.086	15.983	0.103	105	1.706
-Øst-Viken	Arbeidsrettet rehabilitering - Follo - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR VESTBY	mai. 25	14.524	15.456	-0.932	106	1.87
-Øst-Viken	Arbeidsrettet rehabilitering - Follo - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR VESTBY	jun. 25	13.028	14.484	-1.456	94	2.031
-Øst-Viken	Arbeidsrettet rehabilitering - Nedre Glomma - JOBLEARN AS, JOBLEARN AS AVD 813101 OSLO, Ukjent	aug. 23	4.011	10.66	-6.649	24	3.039
-Øst-Viken	Arbeidsrettet rehabilitering - Nedre Glomma - JOBLEARN AS, JOBLEARN AS AVD 813101 OSLO, Ukjent	sep. 23	6.84	11.081	-4.241	32	2.746
-Øst-Viken	Arbeidsrettet rehabilitering - Nedre Glomma - JOBLEARN AS, JOBLEARN AS AVD 813101 OSLO, Ukjent	okt. 23	7.734	8.899	-1.165	41	1.901
-Øst-Viken	Arbeidsrettet rehabilitering - Nedre Glomma - JOBLEARN AS, JOBLEARN AS AVD 813101 OSLO, Ukjent	nov. 23	7.687	10.167	-2.48	36	2.402
-Øst-Viken	Arbeidsrettet rehabilitering - Nedre Glomma - JOBLEARN AS, JOBLEARN AS AVD 813101 OSLO, Ukjent	des. 23	7.604	7.781	-0.177	28	3.46
-Øst-Viken	Arbeidsrettet rehabilitering - Nedre Glomma - JOBLEARN AS, JOBLEARN AS AVD 813101 OSLO, Ukjent	jan. 24	6.567	7.509	-0.942	34	2.208
-Øst-Viken	Arbeidsrettet rehabilitering - Nedre Glomma - JOBLEARN AS, JOBLEARN AS AVD 813101 OSLO, Ukjent	feb. 24	9.382	10.525	-1.143	45	2.192
-Øst-Viken	Arbeidsrettet rehabilitering - Nedre Glomma - JOBLEARN AS, JOBLEARN AS AVD 813101 OSLO, Ukjent	mar. 24	9.855	11.173	-1.318	38	2.893
-Øst-Viken	Arbeidsrettet rehabilitering - Nedre Glomma - JOBLEARN AS, JOBLEARN AS AVD 813101 OSLO, Ukjent	apr. 24	8.744	10.578	-1.834	36	2.809
-Øst-Viken	Arbeidsrettet rehabilitering - Nedre Glomma - JOBLEARN AS, JOBLEARN AS AVD 813101 OSLO, Ukjent	mai. 24	9.905	11.296	-1.391	52	2.062
-Øst-Viken	Arbeidsrettet rehabilitering - Nedre Glomma - JOBLEARN AS, JOBLEARN AS AVD 813101 OSLO, Ukjent	jun. 24	9.598	11.672	-2.074	49	2.272
-Øst-Viken	Arbeidsrettet rehabilitering - Nedre Glomma - JOBLEARN AS, JOBLEARN AS AVD 813101 OSLO, Ukjent	jul. 24	8.183	12.056	-3.873	32	3.016
-Øst-Viken	Arbeidsrettet rehabilitering - Nedre Glomma - JOBLEARN AS, JOBLEARN AS AVD 813101 OSLO, Ukjent	aug. 24	6.539	10.211	-3.672	64	1.986
-Øst-Viken	Arbeidsrettet rehabilitering - Nedre Glomma - JOBLEARN AS, JOBLEARN AS AVD 813101 OSLO, Ukjent	sep. 24	6.491	10.147	-3.656	74	2.052
-Øst-Viken	Arbeidsrettet rehabilitering - Nedre Glomma - JOBLEARN AS, JOBLEARN AS AVD 813101 OSLO, Ukjent	okt. 24	6.162	10.106	-3.944	64	2.087
-Øst-Viken	Arbeidsrettet rehabilitering - Nedre Glomma - JOBLEARN AS, JOBLEARN AS AVD 813101 OSLO, Ukjent	nov. 24	7.974	10.208	-2.234	66	2.102
-Øst-Viken	Arbeidsrettet rehabilitering - Nedre Glomma - JOBLEARN AS, JOBLEARN AS AVD 813101 OSLO, Ukjent	des. 24	10.401	10.51	-0.109	62	2.282
-Øst-Viken	Arbeidsrettet rehabilitering - Nedre Glomma - JOBLEARN AS, JOBLEARN AS AVD 813101 OSLO, Ukjent	jan. 25	9.724	9.983	-0.259	79	2.05
-Øst-Viken	Arbeidsrettet rehabilitering - Nedre Glomma - JOBLEARN AS, JOBLEARN AS AVD 813101 OSLO, Ukjent	feb. 25	11.5	10.738	0.762	67	2.147
-Øst-Viken	Arbeidsrettet rehabilitering - Nedre Glomma - JOBLEARN AS, JOBLEARN AS AVD 813101 OSLO, Ukjent	mar. 25	9.127	11.841	-2.714	68	1.958
-Øst-Viken	Arbeidsrettet rehabilitering - Nedre Glomma - JOBLEARN AS, JOBLEARN AS AVD 813101 OSLO, Ukjent	apr. 25	9.734	12.824	-3.09	65	1.748
-Øst-Viken	Arbeidsrettet rehabilitering - Nedre Glomma - JOBLEARN AS, JOBLEARN AS AVD 813101 OSLO, Ukjent	mai. 25	11.41	13.494	-2.084	76	2.342
-Øst-Viken	Arbeidsrettet rehabilitering - Nedre Glomma - JOBLEARN AS, JOBLEARN AS AVD 813101 OSLO, Ukjent	jun. 25	11.555	12.671	-1.116	67	2.46
-Øst-Viken	Arbeidsrettet rehabilitering Romerike - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR LILLESTRØM, AVONOVA HELSE AS AVD ARR VESTBY	aug. 23	6.027	8.704	-2.677	26	3.66
-Øst-Viken	Arbeidsrettet rehabilitering Romerike - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR LILLESTRØM, AVONOVA HELSE AS AVD ARR VESTBY	sep. 23	5.612	7.301	-1.689	45	2.447
-Øst-Viken	Arbeidsrettet rehabilitering Romerike - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR LILLESTRØM, AVONOVA HELSE AS AVD ARR VESTBY	okt. 23	6.083	8.512	-2.429	56	2.437
-Øst-Viken	Arbeidsrettet rehabilitering Romerike - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR LILLESTRØM, AVONOVA HELSE AS AVD ARR VESTBY	nov. 23	6.627	8.768	-2.141	78	2.044
-Øst-Viken	Arbeidsrettet rehabilitering Romerike - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR LILLESTRØM, AVONOVA HELSE AS AVD ARR VESTBY	des. 23	7.467	8.328	-0.861	74	1.658
-Øst-Viken	Arbeidsrettet rehabilitering Romerike - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR LILLESTRØM, AVONOVA HELSE AS AVD ARR VESTBY	jan. 24	9.55	11.026	-1.476	86	1.859
-Øst-Viken	Arbeidsrettet rehabilitering Romerike - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR LILLESTRØM, AVONOVA HELSE AS AVD ARR VESTBY	feb. 24	10.183	10.464	-0.281	84	2.068
-Øst-Viken	Arbeidsrettet rehabilitering Romerike - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR LILLESTRØM, AVONOVA HELSE AS AVD ARR VESTBY	mar. 24	8.423	9.148	-0.725	74	2.323
-Øst-Viken	Arbeidsrettet rehabilitering Romerike - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR LILLESTRØM, AVONOVA HELSE AS AVD ARR VESTBY	apr. 24	8.803	9.519	-0.716	82	1.863
-Øst-Viken	Arbeidsrettet rehabilitering Romerike - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR LILLESTRØM, AVONOVA HELSE AS AVD ARR VESTBY	mai. 24	8.251	9.043	-0.792	96	1.946
-Øst-Viken	Arbeidsrettet rehabilitering Romerike - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR LILLESTRØM, AVONOVA HELSE AS AVD ARR VESTBY	jun. 24	8.673	9.446	-0.773	75	1.863
-Øst-Viken	Arbeidsrettet rehabilitering Romerike - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR LILLESTRØM, AVONOVA HELSE AS AVD ARR VESTBY	jul. 24	10.677	11.718	-1.041	48	2.857
-Øst-Viken	Arbeidsrettet rehabilitering Romerike - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR LILLESTRØM, AVONOVA HELSE AS AVD ARR VESTBY	aug. 24	8.18	10.747	-2.567	84	2.044
-Øst-Viken	Arbeidsrettet rehabilitering Romerike - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR LILLESTRØM, AVONOVA HELSE AS AVD ARR VESTBY	sep. 24	6.623	8.808	-2.185	93	1.682
-Øst-Viken	Arbeidsrettet rehabilitering Romerike - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR LILLESTRØM, AVONOVA HELSE AS AVD ARR VESTBY	okt. 24	7.213	8.719	-1.506	99	1.737
-Øst-Viken	Arbeidsrettet rehabilitering Romerike - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR LILLESTRØM, AVONOVA HELSE AS AVD ARR VESTBY	nov. 24	10.028	10.806	-0.778	106	1.616
-Øst-Viken	Arbeidsrettet rehabilitering Romerike - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR LILLESTRØM, AVONOVA HELSE AS AVD ARR VESTBY	des. 24	10.969	11.68	-0.711	118	1.715
-Øst-Viken	Arbeidsrettet rehabilitering Romerike - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR LILLESTRØM, AVONOVA HELSE AS AVD ARR VESTBY	jan. 25	11.401	12.35	-0.949	129	1.755
-Øst-Viken	Arbeidsrettet rehabilitering Romerike - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR LILLESTRØM, AVONOVA HELSE AS AVD ARR VESTBY	feb. 25	9.099	11.729	-2.63	140	1.566
-Øst-Viken	Arbeidsrettet rehabilitering Romerike - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR LILLESTRØM, AVONOVA HELSE AS AVD ARR VESTBY	mar. 25	8.166	10.222	-2.056	145	1.413
-Øst-Viken	Arbeidsrettet rehabilitering Romerike - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR LILLESTRØM, AVONOVA HELSE AS AVD ARR VESTBY	apr. 25	8.224	11.047	-2.823	132	1.533
-Øst-Viken	Arbeidsrettet rehabilitering Romerike - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR LILLESTRØM, AVONOVA HELSE AS AVD ARR VESTBY	mai. 25	9.112	11.139	-2.027	146	1.407
-Øst-Viken	Arbeidsrettet rehabilitering Romerike - AVONOVA HELSE AS, AVONOVA HELSE AS AVD ARR LILLESTRØM, AVONOVA HELSE AS AVD ARR VESTBY	jun. 25	10.226	11.386	-1.16	144	1.384
+# Arbeidsindikator for personer i arbeidsrettet oppfølging. Tidsserie. Arbeidstid, snitt 1–12 mnd. etter oppfølgingsmåneden (atid12). Arbeidsrettet rehabilitering
+# Merknad: Merk: Måneder med færre enn 20 deltakere er ikke med. Avtalene vises med navn og leverandører. Har to avtaler samme navn, står begynnelsen av avtale-id-en i parentes. Bare aktive avtaler er med.
+Regioner der avtalen gjelder	Tiltaksavtale	Oppfølgingsmåned	Faktisk antall arbeidstimer	Forventet antall arbeidstimer	Indikator	Antall personer	Feilmargin
+Agder	ARR - Kristiansand - AS3 NORGE AS	nov. 23	5.6	8.8	-3.2	86	2
+		des. 23	7	9	-1.9	140	1.8
+		jan. 24	6.7	8	-1.3	208	1.4
+		feb. 24	6.8	7.3	-0.6	215	1.3
+		mar. 24	7.5	7.6	-0.1	218	1.4
+		apr. 24	7.9	7.5	0.4	229	1.3
+		mai. 24	7.5	8.3	-0.8	211	1.4
+		jun. 24	7.2	8.5	-1.3	193	1.4
+		jul. 24	7.3	8.5	-1.2	135	1.8
+		aug. 24	7.1	8.9	-1.8	218	1.4
+		sep. 24	7.3	9.2	-1.8	215	1.4
+		okt. 24	7.3	8.7	-1.4	219	1.4
+		nov. 24	11.6	9.6	1.9	315	1.3
+		des. 24	11.4	9.6	1.7	265	1.4
+		jan. 25	11.7	9.8	1.9	286	1.4
+		feb. 25	12.3	9.6	2.7	295	1.4
+		mar. 25	11.4	9.5	1.9	272	1.4
+		apr. 25	12.7	9.9	2.8	299	1.4
+		mai. 25	11.1	9.9	1.1	302	1.3
+		jun. 25	10.3	9.7	0.7	253	1.4
+		jul. 25	9.2	10.4	-1.2	152	1.8
+		aug. 25	9.9	10.7	-0.8	251	1.4
+		sep. 25	9.9	10.1	-0.3	274	1.3
+Innlandet	ARR | T3 | Hamarregionen og Østerdalen - FALCK NORGE AS	okt. 23	10.4	8.7	1.7	20	5.4
+		nov. 23	8.3	7.8	0.5	20	4.8
+		aug. 24	13.9	9.4	4.4	20	4.9
+		sep. 24	10.9	9	2	21	4.8
+		okt. 24	9.5	8.6	0.9	21	4.4
+		nov. 24	10.8	7.7	3.1	29	3.9
+		des. 24	12.1	8.8	3.3	25	4.7
+		jan. 25	11.1	9.4	1.7	29	4.5
+		feb. 25	9.9	9.7	0.2	31	4
+		mar. 25	10.4	10.4	0	34	4.3
+		apr. 25	11.2	10.3	0.8	26	4.9
+		mai. 25	13.5	10.4	3.1	32	4.5
+		jun. 25	12.6	8.8	3.7	20	5.9
+		aug. 25	7.4	11.1	-3.7	21	3.8
+		sep. 25	11	10.8	0.2	22	4.7
+	ARR | T4 | Kongsvingerregionen - BUFAR KOMPETANSE AS	aug. 25	9.5	9.6	-0.1	21	4.5
+Møre og Romsdal	Arbeidsrettet rehabilitering - Nordmøre - INKLUDIA UTVIKLING AS	apr. 24	13.4	9.9	3.5	21	4.2
+	Arbeidsrettet rehabilitering - Romsdal - ASTERO KOMPETANSE AS	feb. 24	9	9.5	-0.5	21	4.6
+		apr. 24	11.5	8.8	2.7	27	4.8
+		mai. 24	13.4	9.3	4.1	32	4
+		jun. 24	13.7	11.2	2.5	23	3.5
+		okt. 24	12	10.4	1.7	30	4.3
+		nov. 24	13.1	10.2	3	25	4.2
+		feb. 25	14	10.9	3.1	21	5.2
+		mar. 25	14.9	12.5	2.4	21	4.1
+		apr. 25	12.5	12	0.4	20	4.1
+		sep. 25	12.9	10.1	2.8	22	6.1
+	Arbeidsrettet rehabilitering - Søre Sunnmøre - Furene Utvikling AS - FURENE UTVIKLING AS	des. 23	16.4	11.1	5.2	20	4.5
+		jan. 24	10.3	9	1.3	25	3.6
+		feb. 24	14	11	3	20	5.9
+		mai. 24	13.6	9	4.6	20	4.5
+		okt. 24	15.6	12.3	3.3	21	5.7
+		nov. 24	17.4	11.8	5.6	26	5.8
+		feb. 25	17.3	10.2	7.1	22	5.5
+		mar. 25	15.8	10.9	4.9	24	4.7
+		apr. 25	15.4	10.7	4.7	25	4.1
+		mai. 25	17.3	10.4	6.9	26	4.2
+	Arbeidsrettet rehabilitering - Ålesundregionen - BRISK UTVIKLING AS	des. 23	7.6	9.7	-2.1	22	4.1
+		jan. 24	5.7	9.9	-4.2	26	4.1
+		feb. 24	7.5	9.8	-2.3	25	4.3
+		mar. 24	8.8	9.8	-1	23	4.6
+		apr. 24	9.7	9.4	0.3	35	4
+		mai. 24	9.6	9	0.6	46	3.5
+		jun. 24	9.6	8.9	0.7	37	4.3
+		jul. 24	8.1	8.4	-0.3	34	4.3
+		aug. 24	5.9	8.7	-2.8	43	3
+		sep. 24	7	8.6	-1.6	45	3
+		okt. 24	7.8	9.4	-1.7	47	3.2
+		nov. 24	8.2	8.8	-0.6	41	3.6
+		des. 24	6.4	8.8	-2.3	33	3.5
+		jan. 25	7.6	9.1	-1.6	42	3.4
+		feb. 25	7	9.3	-2.3	41	3.4
+		mar. 25	8.6	9.4	-0.7	47	3.3
+		apr. 25	9.4	9.8	-0.4	39	3.7
+		mai. 25	10.3	9.2	1.1	31	4.3
+		jun. 25	7.7	9.6	-1.9	26	4.7
+		sep. 25	8.7	9.3	-0.6	22	4.7
+Nordland	Arbeidsrettet Rehabilitering TO Ytre Salten - FREM KOMPETANSE AS	jan. 24	6.4	10.2	-3.8	27	3.2
+		feb. 24	7.4	9.6	-2.2	36	2.8
+		mar. 24	8.5	9.6	-1.1	37	2.8
+		apr. 24	7.7	9.1	-1.4	39	2.7
+		mai. 24	8.8	9.2	-0.4	43	2.8
+		jun. 24	9.9	9.5	0.4	31	4
+		jul. 24	10.4	10.4	0	30	3.7
+		aug. 24	12.1	10.5	1.6	37	3.5
+		sep. 24	12.5	10	2.5	37	3.4
+		okt. 24	16.2	11.1	5.1	40	3.4
+		nov. 24	16.9	10.9	6	43	3.3
+		des. 24	14.8	10.4	4.4	41	3.6
+		jan. 25	12.8	11.3	1.5	48	3.5
+		feb. 25	11.5	11.8	-0.4	48	3.3
+		mar. 25	9.7	11.4	-1.7	41	3.5
+		apr. 25	10.2	9.8	0.4	56	3
+		mai. 25	10	9.7	0.3	55	3
+		jun. 25	9.2	9.4	-0.2	43	3.4
+		jul. 25	11.3	10.1	1.2	25	4.8
+		aug. 25	14.7	11.7	3	37	4.2
+		sep. 25	11.8	11	0.8	49	3.6
+	Arbeidsrettet rehabilitering TO Rana - DRIVHUSET HELGELAND AS	mar. 24	13.1	12.1	1.1	22	5.2
+		jan. 25	24.9	13.7	11.2	23	5.6
+		mar. 25	22.8	12.1	10.7	21	5.3
+		apr. 25	25.3	13	12.3	22	5.7
+		mai. 25	24.7	14.4	10.3	22	6.6
+		jun. 25	23.3	13.4	9.9	23	6.1
+		jul. 25	23	13.2	9.8	22	5.3
+		aug. 25	25.1	14.7	10.4	27	4.7
+		sep. 25	23.1	14.8	8.3	25	5.2
+Oslo	Arbeidsrettet rehabilitering - Oslo - IDRETTENS HELSESENTER AS	okt. 23	6.8	7.6	-0.8	110	1.9
+		nov. 23	5.9	8.1	-2.1	110	1.7
+		des. 23	6.2	7.7	-1.6	99	2
+		jan. 24	7.3	8.6	-1.3	95	2.1
+		feb. 24	7.4	8.8	-1.4	93	2
+		mar. 24	9.4	8.8	0.5	95	2.2
+		apr. 24	9.9	8.5	1.4	104	2.3
+		mai. 24	10.9	8.9	1.9	104	2.4
+		jun. 24	11.8	8.8	3.1	90	2.7
+		jul. 24	7.9	8.8	-0.9	68	2.7
+		aug. 24	9.3	9.3	-0.1	109	2.2
+		sep. 24	10.4	9.1	1.4	121	2.2
+		okt. 24	10.1	8.8	1.3	145	2
+		nov. 24	11	9.1	1.9	198	1.7
+		des. 24	9.8	9.1	0.7	156	1.8
+		jan. 25	10.2	9.8	0.5	169	1.8
+		feb. 25	10.7	9.6	1.1	174	1.8
+		mar. 25	10.5	9.6	0.9	157	1.8
+		apr. 25	10.4	9.9	0.5	154	1.8
+		mai. 25	10.9	9.7	1.2	159	1.8
+		jun. 25	11.8	9.1	2.7	137	2
+		jul. 25	12.1	9.8	2.3	103	2.5
+		aug. 25	10.4	9.8	0.6	142	2
+		sep. 25	11.1	10.2	0.9	132	2
+Rogaland	8169 - Arbeidsrettet rehabilitering Nord-Rogaland - BUFAR KOMPETANSE AS	okt. 23	5.1	8.5	-3.4	23	3.4
+		nov. 23	7.3	8.6	-1.3	32	3.4
+		des. 23	8.9	9.4	-0.5	31	3.5
+		jan. 24	10.2	9.9	0.2	34	3.6
+		feb. 24	14.2	11.4	2.8	22	5.2
+		mar. 24	16.3	12.1	4.2	26	5
+		apr. 24	13.1	11	2.1	32	4.6
+		mai. 24	11.8	11.6	0.2	34	4.6
+		jun. 24	9.7	10.3	-0.6	32	4.1
+		jul. 24	6.1	10.3	-4.2	22	4
+		aug. 24	9.2	10	-0.8	29	4.1
+		sep. 24	7.8	10.1	-2.4	33	3.7
+		okt. 24	7.8	10.6	-2.8	38	3.4
+		nov. 24	8.4	10.2	-1.8	43	3.2
+		des. 24	10.4	10.5	-0.1	43	3.8
+		jan. 25	12.4	11	1.4	41	4.1
+		feb. 25	11.8	11.1	0.7	41	4.3
+		mar. 25	10	10.9	-0.9	48	3.5
+		apr. 25	9	10.7	-1.6	41	3.6
+		mai. 25	7.4	9.5	-2.1	50	3
+		jun. 25	7.4	10.3	-3	42	3.4
+		jul. 25	7.8	10.4	-2.6	48	3.6
+		aug. 25	8.9	10.5	-1.7	42	3.6
+		sep. 25	8	10.5	-2.5	42	3.4
+	8171 - Arbeidsrettet rehabilitering Sør-Roganad - BUFAR KOMPETANSE AS	okt. 23	3.3	9.5	-6.2	20	3.5
+		nov. 23	6.9	8.8	-1.9	30	4.4
+		des. 23	5.1	8.6	-3.5	33	3.6
+		jan. 24	5.4	8.1	-2.8	46	3.4
+		feb. 24	6.4	7.4	-1	44	3.5
+		mar. 24	5.7	7.3	-1.5	43	3.2
+		apr. 24	5.7	6.4	-0.7	56	2.5
+		mai. 24	5.3	7.1	-1.7	38	2.4
+		jun. 24	5.3	7.4	-2.1	33	2.8
+		jul. 24	5.6	6.9	-1.3	52	2
+		aug. 24	5.2	7.1	-1.9	43	2.4
+		sep. 24	5.4	7.2	-1.8	55	2.3
+		okt. 24	6.2	7.4	-1.2	65	2.4
+		nov. 24	5.9	7.6	-1.7	58	2.7
+		des. 24	6.2	7.8	-1.6	70	2.3
+		jan. 25	5.3	7.6	-2.3	59	2.3
+		feb. 25	6.5	8.3	-1.8	66	2.1
+		mar. 25	6.1	8	-1.9	66	2.1
+		apr. 25	5.9	7.7	-1.8	65	2.1
+		mai. 25	5.7	7.6	-1.9	68	2.2
+		jun. 25	4.4	7.9	-3.5	64	2
+		jul. 25	4.8	8.3	-3.6	71	1.9
+		aug. 25	6	7.9	-1.9	62	2.3
+		sep. 25	6.4	8.6	-2.2	65	2.3
+Trøndelag	Arbeidsrettet rehabilitering - Levanger og Steinkjer - FRISKGÅRDEN AS	okt. 24	10.3	12.1	-1.8	22	4.9
+		nov. 24	16.4	13.1	3.3	47	3.7
+		des. 24	16.5	12.8	3.8	37	4.4
+		jan. 25	15.1	12.1	2.9	47	3.7
+		feb. 25	13.5	11.4	2.1	50	3.3
+		mar. 25	11.7	11	0.7	51	3.1
+		apr. 25	13.6	11	2.6	55	3.1
+		mai. 25	15.6	11	4.6	54	3.5
+		jun. 25	16.4	10.9	5.5	48	3.7
+		jul. 25	16.2	11.4	4.8	29	4.7
+		aug. 25	17.6	12.2	5.4	41	3.5
+		sep. 25	19.3	13.3	5.9	45	3.5
+	Arbeidsrettet rehabilitering - Trondheim - FRISKGÅRDEN TRONDHEIM AS	aug. 24	8.6	9.4	-0.8	33	3.5
+		sep. 24	7.5	8.8	-1.2	65	2.6
+		okt. 24	6.3	8	-1.7	78	2.4
+		nov. 24	6.2	8.2	-1.9	70	2.5
+		des. 24	5.9	7.8	-1.8	34	3.8
+	Arbeidsrettet rehabilitering Trondheim - FRISKGÅRDEN AS	okt. 24	8.3	8.9	-0.6	50	2.8
+		nov. 24	9.7	9.6	0.1	90	2.4
+		des. 24	9.9	9.9	0	109	2.2
+		jan. 25	11	10.6	0.4	145	2
+		feb. 25	12.2	10.5	1.8	132	2.2
+		mar. 25	11.9	9.9	2.1	132	2.1
+		apr. 25	11.1	10.1	1	127	2.1
+		mai. 25	10.3	9.9	0.3	133	2
+		jun. 25	9.7	10.4	-0.6	140	1.9
+		jul. 25	10.4	10.7	-0.4	96	2.3
+		aug. 25	9.7	10.7	-1	122	2.1
+		sep. 25	9.5	10.2	-0.8	141	1.7
+Vest-Viken	Arbeidsrettet rehabilitering - område A - AS3 NORGE AS	mar. 24	11.1	8.8	2.3	25	4.5
+		apr. 24	11.6	8.3	3.3	29	4.2
+		mai. 24	11.7	9	2.7	37	3.8
+		jun. 24	10.1	8.5	1.5	28	4.1
+		jul. 24	8.1	9.5	-1.5	21	4.2
+		aug. 24	10.1	9.8	0.3	40	4.1
+		sep. 24	9	9.8	-0.8	53	3.1
+		okt. 24	11.4	8.4	3	55	3.2
+		nov. 24	12.1	8.9	3.2	61	3.1
+		des. 24	12.3	9.6	2.7	52	3.3
+		jan. 25	14.3	11.2	3.1	50	3.4
+		feb. 25	14.8	11	3.8	61	3.5
+		mar. 25	16.2	10.9	5.3	55	3.6
+		apr. 25	15.4	10.5	4.9	60	3.1
+		mai. 25	12.5	9.8	2.6	59	3
+		jun. 25	11.8	8.9	2.9	55	3
+		jul. 25	12.4	10	2.4	37	3.8
+		aug. 25	11	9.8	1.2	56	3.2
+		sep. 25	10.4	9	1.4	62	2.9
+	Arbeidsrettet rehabilitering - område B - AS3 NORGE AS	des. 23	4.1	6.2	-2.1	22	2.9
+		feb. 24	12.4	9.8	2.6	23	5.3
+		mar. 24	6.9	9.3	-2.4	27	4.3
+		apr. 24	10.2	9.4	0.7	31	4.1
+		mai. 24	11.9	10.8	1.1	31	3.8
+		jun. 24	9.2	9.6	-0.3	29	3.7
+		jul. 24	7	7.1	0	27	3.1
+		aug. 24	6.4	7.9	-1.5	36	2.7
+		sep. 24	7.2	9.1	-1.8	38	3.1
+		okt. 24	8	9	-1	47	2.8
+		nov. 24	7.1	9.1	-2	46	2.6
+		des. 24	9.8	8.9	0.9	41	3.7
+		jan. 25	11.9	9.4	2.6	41	3.9
+		feb. 25	11.5	10.2	1.3	52	3.8
+		mar. 25	12.5	10.7	1.8	51	3.6
+		apr. 25	13.3	11.2	2.1	48	3.8
+		mai. 25	15.3	10.7	4.6	60	3.2
+		jun. 25	16	11.4	4.6	50	3.6
+		jul. 25	14.6	11.7	2.8	33	3.8
+		aug. 25	14.2	12.4	1.9	46	3.3
+		sep. 25	13.7	11.6	2.1	52	3.4
+	Arbeidsrettet rehabilitering - område C Ringerike - BUFAR KOMPETANSE AS	nov. 24	17.6	10.9	6.6	20	5.1
+		des. 24	19.6	12.3	7.3	23	4.5
+		feb. 25	15.6	11.9	3.7	21	5.5
+		apr. 25	17.6	14	3.6	22	4.9
+		mai. 25	17.8	12.9	4.9	21	5.2
+		jun. 25	15.6	11.8	3.8	22	5.6
+		aug. 25	19.9	11.3	8.6	20	6.3
+Vestfold og Telemark	Arbeidsrettet Rehabilitering - FØNIX AS (81aec5a6)	okt. 23	18	10.4	7.5	27	4.9
+		nov. 23	16.6	10.2	6.4	21	5.8
+		des. 23	16.6	10.1	6.5	21	5
+		jan. 24	20	10.5	9.5	25	4.7
+		feb. 24	17.2	11.2	6	28	4
+		apr. 24	18.4	11.6	6.8	31	4.1
+		mai. 24	17.6	10.9	6.7	35	3.8
+		jun. 24	15.9	10.5	5.4	31	4
+		aug. 24	15.7	10.7	5	23	4.6
+		sep. 24	15.4	9.9	5.6	23	5
+		okt. 24	14.9	10.7	4.2	31	3.8
+		nov. 24	18.7	10.6	8.1	50	3.1
+		des. 24	18.3	11.2	7.2	41	3.4
+		jan. 25	21.4	11.1	10.3	36	3.8
+		feb. 25	22.7	11.7	11	32	4.6
+		mar. 25	23.2	12.3	10.9	32	5
+		apr. 25	20.7	12.2	8.6	31	4.7
+		mai. 25	17.8	11.5	6.3	29	4
+		jun. 25	17.5	11.3	6.2	32	3.6
+		jul. 25	16.6	11.2	5.4	22	4.8
+		aug. 25	14.1	9.7	4.4	31	3.6
+		sep. 25	13.1	8.8	4.3	33	3.4
+Vestland	Arbeidsrettet rehabilitering (Sogn og Fjordane) - A2G KOMPETANSE AS (061f833d)	okt. 23	8.2	10.1	-1.9	26	4.5
+		nov. 23	10.8	11	-0.2	24	5.1
+		des. 23	9.7	11.3	-1.6	20	5.4
+		jan. 24	14.2	10.9	3.3	21	5.8
+		feb. 24	17.4	10.6	6.8	25	4.7
+		mar. 24	17.2	10.1	7	27	4.7
+		apr. 24	18.6	10.9	7.7	30	4.5
+		mai. 24	14.9	10.8	4.1	32	4.2
+		jun. 24	10.2	10.3	-0.1	26	4.5
+		aug. 24	12.2	10.6	1.6	20	5.6
+		sep. 24	15.9	11.8	4	20	6.4
+		okt. 24	17.4	10.8	6.6	21	6.3
+		nov. 24	18.9	11.6	7.3	28	3.9
+		des. 24	17.2	10.9	6.3	20	4.7
+		jan. 25	16.7	11.8	4.9	34	4.5
+		feb. 25	15.8	11.4	4.4	28	5.4
+		mar. 25	16.3	11.6	4.7	31	5
+		apr. 25	15.1	11.9	3.3	34	4.2
+		mai. 25	15.6	12.2	3.5	36	4.4
+		jun. 25	14.6	11.9	2.8	36	4.3
+		jul. 25	11.6	12.9	-1.3	20	5.4
+		aug. 25	11	12.9	-1.9	28	4.8
+		sep. 25	12.8	12.5	0.4	34	3.6
+	Arbeidsrettet rehabilitering - Hordaland (NY) - A2G KOMPETANSE AS	okt. 23	8	9.6	-1.6	186	1.5
+		nov. 23	7.8	9.3	-1.5	210	1.4
+		des. 23	7.7	9.2	-1.5	195	1.5
+		jan. 24	8.7	9.9	-1.2	216	1.4
+		feb. 24	9.8	10.3	-0.5	213	1.5
+		mar. 24	10.1	10.4	-0.3	198	1.6
+		apr. 24	9.8	10.1	-0.3	198	1.6
+		mai. 24	10.5	10.3	0.2	207	1.6
+		jun. 24	10.2	10.4	-0.2	193	1.7
+		jul. 24	10	10.5	-0.6	182	1.8
+		aug. 24	10.1	10.8	-0.7	215	1.6
+		sep. 24	10.7	10.7	0	226	1.6
+		okt. 24	10.8	10.6	0.2	238	1.5
+		nov. 24	12.6	11	1.5	304	1.4
+		des. 24	11.8	11.3	0.5	276	1.4
+		jan. 25	11.1	11	0.1	310	1.3
+		feb. 25	11	10.8	0.2	309	1.4
+		mar. 25	10.7	11.1	-0.5	290	1.4
+		apr. 25	11.7	11.6	0.2	315	1.3
+		mai. 25	12	11.4	0.6	303	1.4
+		jun. 25	11.9	10.8	1.1	296	1.4
+		jul. 25	12	10.9	1	297	1.4
+		aug. 25	11.7	11.2	0.5	267	1.6
+		sep. 25	12.1	11.2	0.9	290	1.5
+Øst-Viken	Arbeidsrettet rehabilitering - Follo - AVONOVA HELSE AS	okt. 23	9.9	10.1	-0.2	72	3.1
+		nov. 23	10.1	9.9	0.2	78	2.7
+		des. 23	7.2	8.4	-1.2	62	2.7
+		jan. 24	9	8.9	0.1	63	3
+		feb. 24	9.2	8.6	0.5	72	2.5
+		mar. 24	8.8	8.9	-0.1	61	2.6
+		apr. 24	11.3	9.2	2.1	62	3
+		mai. 24	11.4	9.6	1.7	70	2.8
+		jun. 24	9.7	9.4	0.3	78	2.4
+		jul. 24	9.4	9.5	-0.1	42	3.4
+		aug. 24	8.4	8.6	-0.3	97	2.1
+		sep. 24	9.7	8.9	0.8	81	2.6
+		okt. 24	8.6	10.1	-1.5	95	2.2
+		nov. 24	12	10.9	1.1	104	2.6
+		des. 24	13.6	11.2	2.4	108	2.3
+		jan. 25	12.7	10.8	1.9	120	2.2
+		feb. 25	12	10.3	1.7	112	2.3
+		mar. 25	13.4	10	3.3	122	2.3
+		apr. 25	16	10.9	5.1	106	2.4
+		mai. 25	14.6	10.8	3.8	104	2.4
+		jun. 25	12.9	11.1	1.8	93	2.5
+		jul. 25	12.7	11.5	1.2	63	3.1
+		aug. 25	10.7	11	-0.2	92	2.4
+		sep. 25	10.8	10.5	0.3	81	2.7
+	Arbeidsrettet rehabilitering - Nedre Glomma - JOBLEARN AS	okt. 23	7.7	7.9	-0.2	41	3.3
+		nov. 23	7.7	7	0.7	36	3.2
+		des. 23	7.3	7.9	-0.6	29	3.7
+		jan. 24	6.6	8.2	-1.6	34	3.1
+		feb. 24	9.4	8.7	0.7	45	3.4
+		mar. 24	9.9	8.5	1.3	38	3.6
+		apr. 24	8.7	7.8	1	36	3.9
+		mai. 24	10.1	8.7	1.4	51	3.5
+		jun. 24	9.6	9.2	0.4	49	3.2
+		jul. 24	8.2	8.4	-0.2	32	3.7
+		aug. 24	6.6	8	-1.3	63	2.4
+		sep. 24	6.6	9	-2.5	73	2.1
+		okt. 24	6.2	9.5	-3.4	64	2.2
+		nov. 24	8	9.1	-1.2	66	2.5
+		des. 24	10.4	8.9	1.5	62	2.9
+		jan. 25	9.7	8.7	1	79	2.7
+		feb. 25	11.5	8.7	2.8	67	3
+		mar. 25	9.1	8.4	0.7	68	2.4
+		apr. 25	9.7	9.1	0.6	65	2.6
+		mai. 25	11.4	10.2	1.2	76	2.6
+		jun. 25	11.6	9	2.6	67	3
+		jul. 25	8.8	9.8	-1	51	3.1
+		aug. 25	9.3	9.9	-0.6	64	2.8
+		sep. 25	10.1	9.4	0.7	58	3.1
+	Arbeidsrettet rehabilitering Romerike - AVONOVA HELSE AS	okt. 23	6.1	9.3	-3.2	56	2.5
+		nov. 23	6.6	8.8	-2.2	78	2.2
+		des. 23	7.6	9	-1.4	75	2.2
+		jan. 24	9.6	9.3	0.2	86	2.4
+		feb. 24	10.2	9.1	1.1	83	2.5
+		mar. 24	8.3	8.5	-0.2	75	2.6
+		apr. 24	8.8	9.5	-0.6	82	2.6
+		mai. 24	8.3	9.4	-1.2	96	2.3
+		jun. 24	8.7	9.9	-1.3	76	2.6
+		jul. 24	10.7	10.1	0.6	49	3.4
+		aug. 24	8.2	10.3	-2	85	2.5
+		sep. 24	7	10.1	-3.1	94	2.1
+		okt. 24	7	9.2	-2.2	98	2
+		nov. 24	10	9.7	0.4	106	2.3
+		des. 24	11	10.2	0.8	119	2.2
+		jan. 25	11.5	10.3	1.1	128	2.2
+		feb. 25	9.1	10.4	-1.3	141	1.9
+		mar. 25	8.3	9.5	-1.2	147	1.8
+		apr. 25	8.2	10.1	-1.9	132	1.9
+		mai. 25	9	10.4	-1.4	148	1.8
+		jun. 25	10.2	10.4	-0.2	145	1.8
+		jul. 25	10.3	11	-0.7	115	2.1
+		aug. 25	10.7	11	-0.4	131	2
+		sep. 25	9.7	10	-0.3	144	1.7

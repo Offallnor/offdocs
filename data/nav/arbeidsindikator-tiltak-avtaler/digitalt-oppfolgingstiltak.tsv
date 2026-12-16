@@ -1,0 +1,63 @@
+# Kilde: Nav
+# Tabell: Arbeidsindikator, tidsserie tiltak, avtaler (tabell 6)
+# Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/arbeidsindikator
+# Lagt inn: 2026-12-16
+# Ark: Digitalt oppfølgingstiltak
+# Arbeidsindikator for personer i arbeidsrettet oppfølging. Tidsserie. Arbeidstid, snitt 1–12 mnd. etter oppfølgingsmåneden (atid12). Digitalt oppfølgingstiltak for arbeidsledige
+# Merknad: Merk: Måneder med færre enn 20 deltakere er ikke med. Avtalene vises med navn og leverandører. Har to avtaler samme navn, står begynnelsen av avtale-id-en i parentes. Bare aktive avtaler er med.
+Regioner der avtalen gjelder	Tiltaksavtale	Oppfølgingsmåned	Faktisk antall arbeidstimer	Forventet antall arbeidstimer	Indikator	Antall personer	Feilmargin
+Agder, Innlandet, Møre og Romsdal, Nordland, Oslo, Rogaland, Troms og Finnmark, Trøndelag, Vest-Viken, Vestfold og Telemark, Vestland, Øst-Viken	Digitalt oppfølgingstiltak for arbeidssøkere - FALCK NORGE AS	jun. 24	9.2	14	-4.8	97	2.4
+		jul. 24	9.2	13.2	-4	277	1.3
+		aug. 24	9.8	12.7	-2.8	423	1.1
+		sep. 24	11.5	12.7	-1.2	509	1.1
+		okt. 24	11.4	12.7	-1.3	658	0.9
+		nov. 24	10.7	12.5	-1.7	688	0.9
+		des. 24	10.5	12.5	-2	709	0.9
+		jan. 25	10.4	12.5	-2.1	720	0.9
+		feb. 25	10.8	12.9	-2.1	926	0.8
+		mar. 25	11	13	-2	1418	0.6
+		apr. 25	10.4	13	-2.6	1728	0.6
+		mai. 25	10.2	12.7	-2.5	1991	0.5
+		jun. 25	9.9	12.7	-2.7	1790	0.5
+		jul. 25	10.1	12.6	-2.5	1524	0.6
+		aug. 25	10.5	12.6	-2.1	1157	0.7
+		sep. 25	10.8	12.9	-2.1	1223	0.6
+Agder, Møre og Romsdal, Rogaland, Vestfold og Telemark, Vestland	Tjenesteområdene C og D - digitalt oppfølgingstiltak - FALCK NORGE AS	okt. 23	12.4	13.4	-0.9	688	0.9
+		nov. 23	12.8	13.5	-0.7	788	0.9
+		des. 23	12.5	13.6	-1.1	709	0.9
+		jan. 24	13.1	13.4	-0.3	554	1
+		feb. 24	14	13.4	0.6	496	1.1
+		mar. 24	13.3	13.4	-0.1	565	1
+		apr. 24	12	13.1	-1	701	0.9
+		mai. 24	11.2	13	-1.8	529	1
+		jun. 24	10.7	12.7	-2	497	1
+		jul. 24	11.1	12.7	-1.5	450	1.1
+		aug. 24	11.4	12.6	-1.1	488	1.1
+		sep. 24	12	12.6	-0.7	521	1
+		okt. 24	11	12.6	-1.6	698	0.9
+		nov. 24	10.5	12.7	-2.3	668	0.9
+		des. 24	10.3	12.6	-2.3	646	0.9
+		jan. 25	11.5	12.7	-1.2	759	0.9
+		feb. 25	11.6	12.6	-1	664	0.9
+		mar. 25	11.4	12.3	-0.8	463	1.1
+		apr. 25	9.5	12.3	-2.8	62	2.7
+Nordland, Troms og Finnmark, Trøndelag	Tjenesteområde E - digitalt oppfølgingstiltak - PRIMA ARENA AS	okt. 23	12.3	12.8	-0.5	147	2
+		nov. 23	12.4	13.9	-1.5	182	1.8
+		des. 23	12.4	13.8	-1.4	112	2.4
+		jan. 24	12.8	13.8	-1	201	1.7
+		feb. 24	13.3	13.9	-0.6	241	1.6
+		mar. 24	11.7	13.6	-1.9	190	1.8
+		apr. 24	11.3	13.3	-2	230	1.6
+		mai. 24	11.4	13.6	-2.2	153	1.8
+		jun. 24	12.3	13.4	-1.1	134	2.1
+		jul. 24	12.8	13.4	-0.7	105	2.4
+		aug. 24	12.2	13.3	-1.1	157	2
+		sep. 24	12.1	13	-0.9	147	2.2
+		okt. 24	11.6	13.4	-1.8	169	1.8
+		nov. 24	11.9	13.2	-1.3	113	2.2
+		des. 24	12.6	13.5	-0.9	167	1.8
+		jan. 25	11.8	13.2	-1.4	145	2
+		feb. 25	11.9	13.2	-1.3	203	1.7
+		mar. 25	11.5	13.4	-1.9	176	1.8
+		apr. 25	10.8	12.7	-1.9	63	2.9
+		mai. 25	7.5	12.2	-4.8	26	4.4

@@ -1,32 +1,32 @@
 # Kilde: Nav
 # Tabell: Arbeidsindikator, tidsserie tiltak, landet (tabell 4)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/arbeidsindikator
-# Lagt inn: 2026-10-17
+# Lagt inn: 2026-12-16
 # Ark: Digitalt oppfølgingstiltak
-# Arbeidsindikator for personer registrert hos Nav. Tidsserie. Gjennomsnittlig antall timer per uke neste tolv måneder. Digitalt oppfølgingstiltak for arbeidsledige. Hele landet
-# Merknad: Merk: *Oppgis i prosent
-Tiltaksgruppe	Måletidspunkt	Faktisk antall arbeidstimer	Forventet antall arbeidstimer	Indikator	Indeks*	Antall personer	Feilmargin
-Digitalt oppfølgingstiltak for arbeidsledige	jul. 23	10.323	10.191	0.132	2.65	208	1.502
-Digitalt oppfølgingstiltak for arbeidsledige	aug. 23	11.96	10.719	1.241	13.109	217	1.547
-Digitalt oppfølgingstiltak for arbeidsledige	sep. 23	11.872	10.591	1.281	13.487	369	1.221
-Digitalt oppfølgingstiltak for arbeidsledige	okt. 23	12.223	11.688	0.535	6.451	575	0.973
-Digitalt oppfølgingstiltak for arbeidsledige	nov. 23	11.815	11.42	0.395	5.131	668	0.873
-Digitalt oppfølgingstiltak for arbeidsledige	des. 23	11.912	11.409	0.503	6.149	433	1.082
-Digitalt oppfølgingstiltak for arbeidsledige	jan. 24	13.11	11.289	1.821	18.58	363	1.236
-Digitalt oppfølgingstiltak for arbeidsledige	feb. 24	13.053	11.366	1.687	17.316	472	1.077
-Digitalt oppfølgingstiltak for arbeidsledige	mar. 24	12.023	11.073	0.95	10.365	554	0.974
-Digitalt oppfølgingstiltak for arbeidsledige	apr. 24	10.847	10.523	0.324	4.461	492	0.988
-Digitalt oppfølgingstiltak for arbeidsledige	mai. 24	10.356	10.905	-0.549	-3.773	370	1.124
-Digitalt oppfølgingstiltak for arbeidsledige	jun. 24	10.603	10.752	-0.149	0	440	1.07
-Digitalt oppfølgingstiltak for arbeidsledige	jul. 24	9.804	10.509	-0.705	-5.244	619	0.844
-Digitalt oppfølgingstiltak for arbeidsledige	aug. 24	10.799	10.285	0.514	6.253	656	0.872
-Digitalt oppfølgingstiltak for arbeidsledige	sep. 24	11.32	10.56	0.76	8.573	817	0.783
-Digitalt oppfølgingstiltak for arbeidsledige	okt. 24	10.461	10.623	-0.162	-0.123	1015	0.685
-Digitalt oppfølgingstiltak for arbeidsledige	nov. 24	9.919	10.649	-0.73	-5.48	1006	0.655
-Digitalt oppfølgingstiltak for arbeidsledige	des. 24	9.956	10.938	-0.982	-7.856	838	0.72
-Digitalt oppfølgingstiltak for arbeidsledige	jan. 25	11.011	10.467	0.544	6.536	1042	0.7
-Digitalt oppfølgingstiltak for arbeidsledige	feb. 25	10.629	10.735	-0.106	0.406	1311	0.608
-Digitalt oppfølgingstiltak for arbeidsledige	mar. 25	10.238	10.507	-0.269	-1.132	1234	0.599
-Digitalt oppfølgingstiltak for arbeidsledige	apr. 25	9.897	10.746	-0.849	-6.602	1325	0.576
-Digitalt oppfølgingstiltak for arbeidsledige	mai. 25	9.657	10.79	-1.133	-9.28	1187	0.608
-Digitalt oppfølgingstiltak for arbeidsledige	jun. 25	9.517	10.5	-0.983	-7.866	1208	0.595
+# Arbeidsindikator for personer i arbeidsrettet oppfølging. Tidsserie. Arbeidstid, snitt 1–12 mnd. etter oppfølgingsmåneden (atid12). Digitalt oppfølgingstiltak for arbeidsledige. Hele landet
+# Merknad: Merk: * Indeks oppgis i prosent. Referansemåneden er september 2024, tolv måneder før siste måned i tabellen. Indeksen mangler når referansemåneden har færre enn 20 deltakere. Måneder med færre enn 20 deltakere er ikke med.
+Tiltaksgruppe	Oppfølgingsmåned	Faktisk antall arbeidstimer	Forventet antall arbeidstimer	Indikator	Indeks*	Antall personer	Feilmargin
+Digitalt oppfølgingstiltak for arbeidsledige	okt. 23	12.2	13.6	-1.4	0.6	575	1
+	nov. 23	11.8	13.6	-1.8	-3.7	668	0.9
+	des. 23	11.9	13.5	-1.5	-1.1	433	1.1
+	jan. 24	13.1	13.5	-0.4	9.3	363	1.2
+	feb. 24	13.1	13.7	-0.6	7	472	1.1
+	mar. 24	12	13.4	-1.3	0.7	554	1
+	apr. 24	10.8	13.1	-2.2	-7.1	492	1
+	mai. 24	10.4	13.1	-2.7	-11.7	370	1.2
+	jun. 24	10.6	13	-2.4	-8.7	440	1.1
+	jul. 24	9.8	12.9	-3.1	-14.6	619	0.9
+	aug. 24	10.8	12.7	-1.9	-4.1	656	0.9
+	sep. 24	11.3	12.7	-1.4	0	817	0.8
+	okt. 24	10.5	12.8	-2.4	-8.4	1015	0.7
+	nov. 24	9.9	12.5	-2.6	-10.7	1006	0.7
+	des. 24	10	12.6	-2.7	-10.9	838	0.8
+	jan. 25	11	12.8	-1.8	-3.5	1042	0.7
+	feb. 25	10.6	12.8	-2.2	-6.9	1311	0.6
+	mar. 25	10.2	13	-2.8	-11.9	1234	0.7
+	apr. 25	9.9	13	-3.1	-14.6	1325	0.6
+	mai. 25	9.7	12.8	-3.2	-15.6	1187	0.6
+	jun. 25	9.5	12.5	-3	-14.3	1208	0.6
+	jul. 25	9.5	12.4	-2.9	-13	685	0.8
+	aug. 25	10.5	12.9	-2.4	-8.9	664	0.9
+	sep. 25	10.7	13.1	-2.4	-8.9	799	0.8

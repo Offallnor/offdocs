@@ -1,254 +1,253 @@
 # Kilde: Nav
 # Tabell: Arbeidsindikator, resultater (tabell 1)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/arbeidsindikator
-# Lagt inn: 2026-10-17
+# Lagt inn: 2026-12-16
 # Ark: Nav-kontor
-# Arbeidsindikator for personer registrert hos Nav mars 2026. Andel i jobb tre måneder senere, juni 2026. Fordelt på Nav-kontor
+# Arbeidsindikator for personer registrert hos Nav juni 2026. Andel i jobb tre måneder senere, september 2026. Fordelt på Nav-kontor
 # Merknad: Merk: *Oppgis i prosentpoeng **Oppgis i prosent
-Fylkesenhet	Nav-kontor	Indikator referanse Mar 25*	Indikator Mar 26*	Indeks**	Faktisk andel Mar 26**	Antall personer	Feilmargin Mar 26*
-Nav Agder	Nav Arendal	-0.8	1.8	14.1	19.1	3034	1.1
-	Nav Birkenes	3.5	1.7	-7.7	21.2	318	3.7
-	Nav Evje og Hornnes	-1.3	0.9	13	16.8	220	4.3
-	Nav Grimstad	-0.1	1.8	9.4	20.3	1689	1.6
-	Nav Hægebostad	-3.9	1.6	27.4	21.4	92	6.4
-	Nav Kristiansand	-1.6	-1.8	-1.2	15.4	7753	0.7
-	Nav Lillesand	-0.9	0.7	8.2	22.8	681	2.5
-	Nav Lindesnes	-0.5	-0.4	0.5	18.6	1482	1.7
-	Nav Lister	-0.3	-1	-3.4	19.4	2151	1.3
-	Nav Midt-Agder	0	0.2	0.9	21.3	1553	1.6
-	Nav Risør	6.7	1.2	-20	22.4	408	3.2
-	Nav Åmli	-3.2	-1.5	9.8	17.8	99	6
-	Nav Øst i Agder	0.6	2.7	10.1	22.8	1086	2
-Nav Innlandet	Nav Eidskog	-3	-2.9	0.8	15.1	413	2.8
-	Nav Elverum	-1.9	-1.2	4.3	17.5	1278	1.8
-	Nav Engerdal	3.4	-7.6	-42	14.3	51	8.9
-	Nav Gjøvik	0.9	-2.1	-13.7	20.7	1848	1.5
-	Nav Hadeland	0.7	0.1	-3.2	19.7	1214	1.8
-	Nav Hamar	-4.3	-3	10.9	12.9	1599	1.4
-	Nav Kongsvinger	-3.5	-0.2	24.4	16	1161	1.8
-	Nav Land	3.5	-0.2	-15.5	22.1	742	2.5
-	Nav Lesja - Dovre	-2	-0.6	5.5	23.4	129	5.8
-	Nav Lillehammer-Gausdal	0.9	0.2	-3.1	22	1638	1.6
-	Nav Lom-Skjåk	3.1	6.3	8.9	36.1	168	5.5
-	Nav Løten	0.8	-1.7	-15.4	13.8	408	2.9
-	Nav Midt-Gudbrandsdal	-1.9	-0.7	4.6	22	607	2.8
-	Nav Nord-Østerdal	1.3	-1.9	-13.1	19.4	486	3
-	Nav Odal	-1.5	-1.7	-1	17.1	790	2.1
-	Nav Ringsaker	-0.4	-1.5	-7	14.3	1499	1.5
-	Nav Sel	0.3	1.7	5.8	25.1	238	4.6
-	Nav Solør	-1.3	2.1	21.8	20.5	910	2.3
-	Nav Stange	-1.7	-2	-2	15.1	862	2
-	Nav Stor-Elvdal	-5.5	-6.2	-4.2	14.8	74	7.4
-	Nav Trysil	0.1	-3.8	-17.1	21.3	397	3.4
-	Nav Valdres	-1.2	-2.6	-6.2	22	788	2.4
-	Nav Vestre Toten	0.4	-2.4	-13.4	19.6	784	2.3
-	Nav Vågå	2.2	1.6	-2.1	26.5	183	5.2
-	Nav Åmot	0.2	-3.2	-14.5	15.8	204	4.1
-	Nav Østre Toten	3.5	0.4	-11.8	22.1	703	2.5
-	Nav Øyer	-3.4	-2.4	5.7	20.6	296	3.8
-Nav Møre og Romsdal	Nav Aukra	1	3.3	13.4	23.4	153	5.3
-	Nav Aure	-2.6	1.9	20.6	30	185	4.9
-	Nav Averøy	0	-0.8	-3.4	17.8	360	3.2
-	Nav Giske	0.8	3.4	11.3	28.8	563	2.7
-	Nav Gjemnes	-0.9	3.3	20.3	29.2	147	5.4
-	Nav Haram	0.4	0.9	2.1	24.5	540	2.9
-	Nav Hustadvika	1.4	1.1	-1.3	20.5	653	2.4
-	Nav Indre Nordmøre	-2.8	-1.3	7.4	19.1	697	2.3
-	Nav Kristiansund	0.3	-2.1	-10.9	17.4	1487	1.5
-	Nav Molde	1.1	2.1	4.3	23.3	1715	1.6
-	Nav Rauma	3.4	7.5	12.9	35.2	344	3.9
-	Nav Smøla	1.9	-4	-22.6	21.3	97	7
-	Nav Sula	5.4	0.7	-16.3	21.9	515	2.7
-	Nav Sykkylven - Stranda	2.7	0.6	-7	24.8	721	2.4
-	Nav Vestnes	0.8	3.2	10.3	27.4	466	3.1
-	Nav ytre Søre Sunnmøre	5	2.1	-10.3	25.1	1596	1.7
-	Nav Ålesund	0.1	-0.2	-1.4	20	3422	1.1
-	Nav Ørsta-Volda	0.8	-1.6	-9.9	20.5	1015	2
-Nav Nordland	Nav Andøy	-1.8	2.6	17.7	30.2	177	5.1
-	Nav Bodø	-1.1	-0.1	4.2	25	2821	1.3
-	Nav Bø	-1.4	6.6	37	33.7	174	5.6
-	Nav Hadsel	2.7	1.6	-4.2	24.3	475	3.1
-	Nav Hattfjelldal	-4.2	0.1	51.8	37.5	36	11.3
-	Nav Hemnes	-3.2	-1.3	9.5	19.2	257	3.7
-	Nav Indre Salten	0.6	0	-2.3	26.1	1128	2
-	Nav Lofoten	1.1	-1	-9.8	19.1	1308	1.8
-	Nav Lurøy	-4.6	-5.6	-6	19.7	90	6.2
-	Nav Lødingen	2.2	5.2	13.2	35	99	7
-	Nav Narvik	1.8	-2.1	-17.7	19.2	1237	1.9
-	Nav Nesna	-3.8	2.7	34	26.6	75	7.4
-	Nav Rana	-0.2	-0.4	-0.9	22.5	1232	1.9
-	Nav Røst	4.9	12.2	22.9	41.9	30	9.9
-	Nav Sortland	0.5	1.4	4	21.1	699	2.4
-	Nav Steigen	7.5	-2.8	-32.3	25.3	146	5.3
-	Nav Sør-Helgeland	2.2	-2.9	-25.4	17.8	525	2.7
-	Nav Sør-Salten	-3.7	-1.9	9.2	20	485	2.8
-	Nav Vefsna	-1	1.6	11.6	24	669	2.6
-	Nav Værøy	-1.4	-8.1	-38.5	9.7	36	7.1
-	Nav Ytre Helgeland	-0.1	2.6	13.6	26.8	726	2.4
-	Nav Øksnes	-0.9	-2.1	-4.2	31.6	364	3.9
-Nav Oslo	Nav Alna	-0.8	-0.9	-0.6	15.6	4387	0.9
-	Nav Bjerke	-2.6	-1.2	10.2	14.3	2710	1.1
-	Nav Frogner	-1.1	-1.8	-4.3	13.7	3103	1.1
-	Nav Gamle Oslo	-1.9	-2.2	-1.9	15	4713	0.8
-	Nav Grorud	-0.5	-1.8	-7.4	15.8	2410	1.2
-	Nav Grünerløkka	-1.4	-1.7	-1.8	15.1	4898	0.9
-	Nav Nordre Aker	-0.1	-0.1	0	19.8	2437	1.2
-	Nav Nordstrand	0.7	0.7	0	20.1	2566	1.2
-	Nav Sagene	-0.5	-1.7	-6.8	15.7	3291	1.1
-	Nav St. Hanshaugen	-1.9	-1.7	1.2	16	2987	1.1
-	Nav Stovner	-1.5	-2.2	-4.9	13	3782	0.9
-	Nav Søndre Nordstrand	-2.7	-2.9	-1.6	12	3920	0.7
-	Nav Ullern	-1.3	-1.9	-3.4	15.6	1509	1.5
-	Nav Vestre Aker	0.5	-0.5	-4.9	19.5	2210	1.3
-	Nav Østensjø	-0.5	-1.1	-3.4	17.7	3062	1.1
-Nav Rogaland	Nav Dalane	3.4	5.1	7	25.1	1135	2.2
-	Nav Eiganes og Tasta	-0.9	-2.5	-9.3	15.3	2024	1.3
-	Nav Gjesdal	-2.8	-2.6	1.1	16.3	628	2.3
-	Nav Haugesund-Utsira	-0.7	-0.3	2	18.2	2361	1.3
-	Nav Hillevåg og Hinna	-1.7	-1.2	2.5	17.6	1722	1.5
-	Nav Hjelmeland	-0.5	2	8.7	24	71	8.7
-	Nav Hundvåg og Storhaug	-1.4	-1	2.2	17.2	2070	1.4
-	Nav Hå	0.9	-1.2	-9.7	20.6	990	2
-	Nav Karmøy-Bokn	-0.3	-2.1	-9	16	2211	1.3
-	Nav Klepp-Time	-0.9	1.1	9.5	21	1884	1.5
-	Nav Madla	-2.5	-2	2.6	16.7	1376	1.6
-	Nav Randaberg-Kvitsøy	0.7	-0.9	-7.7	18	665	2.4
-	Nav Rennesøy og Finnøy	-0.6	-3.8	-14.7	16.4	338	3.1
-	Nav Sandnes	-1.8	-2.1	-1.7	16.9	5008	0.8
-	Nav Sauda	0.7	-2.1	-8.6	20.1	200	4.3
-	Nav Sola	-1.6	-1	3.1	19.8	1270	1.9
-	Nav Strand	-3	0.1	17.8	19.4	741	2.2
-	Nav Suldal	-0.3	1	5.7	22.7	162	5.7
-	Nav Tysvær	-1.4	1.4	14.1	23.1	617	2.5
-	Nav Vindafjord-Etne	-0.4	-5.1	-20.9	17.1	557	2.6
-Nav Troms og Finnmark	Nav Alta-Kvænangen-Loppa	0.1	-0.4	-2.4	21.5	1358	1.7
-	Nav Balsfjord-Storfjord	0.9	2.4	7.4	22.3	443	3
-	Nav Berlevåg	2.1	0.5	-5.8	19.7	57	6.9
-	Nav Båtsfjord	4	-2.4	-14	28	170	4.9
-	Nav Deatnu/Tana	0	-1.5	-6.4	20.3	189	4.7
-	Nav Gamvik	-1.8	5.6	33.8	29.9	96	6.1
-	Nav Gáivuotna/Kåfjord	-2.4	-13.1	-56.6	12.1	111	6.4
-	Nav Hammerfest-Måsøy	-0.7	-0.5	1	23.7	649	2.4
-	Nav Hasvik	-7.9	5.8	77.4	22.4	42	9.1
-	Nav Karlsøy	2.7	2	-2.9	22.1	153	4.3
-	Nav Lebesby	-1.2	-4.4	-18.6	15.9	75	6.1
-	Nav Lyngen	4.5	4.5	0	26.7	146	6.1
-	Nav Målselv-Bardu	-0.9	-2	-4.8	20.2	356	3.5
-	Nav Nordkapp	3.8	1.9	-6	22.9	173	5.2
-	Nav Nordreisa	-2.9	-0.7	11.8	19	226	4.1
-	Nav Porsanger	-1.1	3.1	17.7	24.1	196	4
-	Nav Salangen-Lavangen-Dyrøy	0.8	-1.3	-8.4	23.7	219	4.3
-	Nav Senja-Sørreisa	-0.2	-0.3	-0.4	26.5	973	2.2
-	Nav Skjervøy	-1.3	-1.1	0.8	32.5	227	4.1
-	Nav Sør-Troms	0	-0.4	-1.7	23.1	1786	1.6
-	Nav Sør-Varanger	-1	-0.4	2.8	22.4	547	3.1
-	Nav Tromsø	-0.2	0.5	3.1	22.4	3688	1.1
-	Nav Unjárga/Nesseby	-0.2	7.3	34.4	30.2	57	8.6
-	Nav Vadsø	5.2	-2.1	-28.2	17.5	297	3.7
-	Nav Vardø	-7.8	1.3	60.7	17.4	144	4.9
-	Nav Ávjovárri	0.2	-0.7	-4.5	18.1	338	3.3
-Nav Trøndelag	Nav Falkenborg	-0.9	-0.2	3.6	19	5734	0.8
-	Nav Fosen	-0.1	-1.7	-8.7	18.1	1275	1.7
-	Nav Heim	1.2	-1.2	-9.4	22.2	326	3.6
-	Nav Hitra Frøya	1.9	-0.6	-9.7	24.2	562	2.8
-	Nav Indre Namdal	0.7	3.4	9.5	27.8	219	4.8
-	Nav Inn-Trøndelag	-0.8	0.1	4.4	22.6	1995	1.4
-	Nav Lerkendal	-1.3	-0.9	2	20.3	5521	0.9
-	Nav Levanger	-0.3	-0.5	-0.9	21.6	927	2.2
-	Nav Malvik	2.7	0.2	-9.7	20.7	766	2.4
-	Nav Midtre Gauldal	0.4	1.6	5.2	26.5	315	3.8
-	Nav Midtre Namdal	-2	0.2	10.2	25.6	1076	2
-	Nav Nærøysund	-1.5	-3.4	-9.8	19.4	638	2.4
-	Nav Oppdal og Rennebu	0.3	-2.5	-12.4	22.8	472	3.2
-	Nav Orkland	0	0.9	3.8	23.9	1223	2
-	Nav Røros, Os og Holtålen	2.1	-2	-14.8	22.7	448	3.2
-	Nav Skaun Melhus	0.5	1.6	4.7	25.4	1371	1.9
-	Nav Verdal	0.9	-1.8	-11.3	23	895	2.3
-	Nav Værnes	1.8	-1.1	-12.7	18.9	2009	1.3
-Nav Vest-Viken	Nav Asker	-0.1	-0.4	-1.7	17.5	5347	0.9
-	Nav Bærum	-0.6	-1.3	-4	16.6	5558	0.7
-	Nav Drammen	1.3	-0.2	-7	20.1	7642	0.7
-	Nav Hallingdal	0.4	-1	-6.8	19.8	931	2.1
-	Nav Hole	2.1	1.8	-1.4	21.6	400	2.9
-	Nav Jevnaker	1.7	-2.5	-17.3	19.5	421	3.2
-	Nav Kongsberg	-0.1	-0.2	-0.4	22.8	1348	1.8
-	Nav Lier	1.6	-0.7	-10.7	19	1538	1.5
-	Nav Midt-Buskerud	-0.7	1	7.8	23.4	1228	1.8
-	Nav Numedal	2.5	-2.4	-18.2	22	380	3.2
-	Nav Ringerike	-0.7	-0.6	0.6	19.2	1991	1.4
-	Nav Øvre Eiker	2.2	0.5	-7.2	21.1	1260	1.7
-Nav Vestfold og Telemark	Nav Bamble	2.4	0.7	-8.1	19.7	889	2.2
-	Nav Drangedal	0.1	-2.7	-14.5	14.7	254	3.5
-	Nav Færder	1.2	-0.6	-9.7	16.7	1418	1.7
-	Nav Holmestrand	1.5	-1.4	-14.4	16.4	1586	1.5
-	Nav Horten	-0.4	-0.8	-2.6	15.6	1983	1.3
-	Nav Kragerø	2.5	1	-7.2	20	570	2.7
-	Nav Larvik	-0.8	-1.3	-2.5	18	2693	1.3
-	Nav Midt-Telemark	1.7	-0.9	-13.1	16.6	1061	1.9
-	Nav Notodden og Hjartdal	1.5	-1.1	-13.5	18.6	877	2.1
-	Nav Porsgrunn	-0.3	1.5	9.2	21.4	2189	1.4
-	Nav Sandefjord	1.1	0.9	-1	18.6	4184	1
-	Nav Siljan	0.8	-0.1	-4.8	21.7	117	6
-	Nav Skien	0.5	-0.3	-4.4	17.8	3277	1.1
-	Nav Tinn	-0.7	-2.6	-9.8	18.9	172	4.6
-	Nav Tønsberg	1.4	-0.3	-8.6	18.8	3834	1.1
-	Nav Vest-Telemark	-1.8	0.4	11.8	20.9	605	2.7
-Nav Vestland	Nav Alver	-1.3	0	6.4	19.3	1544	1.6
-	Nav Askvoll	-3.7	-7.5	-21.2	12.9	105	5.1
-	Nav Askøy	0.3	1.8	6.4	24.7	1803	1.5
-	Nav Aurland og Lærdal	5.5	4.6	-2.9	30.9	164	6.2
-	Nav Austevoll	0.9	-3.4	-22.8	14.4	183	4.6
-	Nav Bergen nord	-2.3	-1.6	3.7	17.6	2939	1.1
-	Nav Bergen sentrum	-0.5	-1.7	-6.5	15.7	5208	0.8
-	Nav Bergen sør	-0.5	-1.5	-4.9	18.5	3181	1.1
-	Nav Bergen vest	-1	-1	0	18.9	3568	1
-	Nav Bjørnafjorden	-2.2	-2.2	0	18.7	1475	1.5
-	Nav Bømlo	-3.3	1.2	24.1	29.7	614	2.6
-	Nav Eidfjord	-4.3	9.3	52.5	35.8	43	11.3
-	Nav Fensfjorden	1	-1.9	-11.1	18.7	398	3.1
-	Nav Fitjar	0.7	0.9	0.8	30.9	130	5.7
-	Nav Kinn	4.9	4.7	-0.7	25.6	725	2.6
-	Nav Kvam	2.7	-2.4	-22	20.2	388	3.3
-	Nav Kvinnherad	-4.2	-2.1	12	18.6	594	2.4
-	Nav Luster	3.2	3.4	0.8	25.5	264	4.8
-	Nav Nordfjord	3.6	0.8	-10	25.3	1267	1.9
-	Nav Osterøy	-0.6	2.8	17.9	21.6	430	2.9
-	Nav Samnanger	-3.2	2.4	28	22	107	5.9
-	Nav Sogndal	2.1	2.5	1.5	26.1	557	3
-	Nav Solund	7.3	0.7	-18.7	28.6	30	13.3
-	Nav Stord	-0.9	-1.8	-4.1	20.4	793	2.1
-	Nav Sunnfjord og Ytre Sogn	0.8	0.5	-1.4	18.5	991	2.2
-	Nav Sveio	-0.5	2.8	16.8	23.3	239	4
-	Nav Tysnes	0.7	-5	-24.4	14.2	128	4.7
-	Nav Ullensvang	3.2	-0.9	-14.6	23.1	420	3.3
-	Nav Ulvik	5.5	9.3	10.8	30.2	57	10.8
-	Nav Vaksdal	0.5	-0.3	-3.6	20.2	231	3.9
-	Nav Vik	2.1	2.1	0	28.5	87	7.5
-	Nav Voss	0.6	-1.1	-7.1	23.1	715	2.4
-	Nav Årdal	-0.3	-3.1	-10.2	23.9	261	4.2
-	Nav Øygarden	-1.1	-0.7	2.2	17.5	2475	1.2
-Nav Øst-Viken	Nav Aurskog-Høland	-0.1	-1.2	-6.9	15.4	1281	1.6
-	Nav Eidsvoll Hurdal	0.5	0	-2.8	16.3	2150	1.2
-	Nav Enebakk	0.2	-0.1	-1.3	19.8	679	2.4
-	Nav Fredrikstad	-0.8	-0.8	0	14.1	6824	0.6
-	Nav Frogn	0.5	1	2.4	24.2	850	2.3
-	Nav Halden-Aremark	-0.5	-1.8	-7.5	17.5	2782	1.1
-	Nav Hvaler	2.9	1	-8.4	19.7	270	3.9
-	Nav Indre Østfold	-1.1	-2.3	-7.5	14.5	3468	1
-	Nav Lillestrøm	-0.4	-1.2	-4.5	17.3	6327	0.8
-	Nav Lørenskog	-2.5	-1.7	4.9	16.7	3817	1
-	Nav Moss	0.9	-0.5	-7.3	18.2	3568	0.9
-	Nav Nannestad Gjerdrum	2.1	-0.7	-12.8	18.4	1444	1.6
-	Nav Nes i Akershus	-0.8	-0.9	-0.6	17.1	1461	1.6
-	Nav Nesodden	-1.1	-1.7	-3.2	17.8	1209	1.7
-	Nav Nittedal	-1.2	0.2	7	19.3	1411	1.6
-	Nav Nordre Follo	0.5	0.1	-1.9	21.2	3831	1.1
-	Nav Rakkestad	0.2	0.7	2.6	19.5	561	2.6
-	Nav Råde	-0.6	0.2	4.3	18	468	2.5
-	Nav Rælingen	-1.4	-0.2	6.3	18.5	1314	1.6
-	Nav Sarpsborg	0.7	0	-4	16.6	5197	0.8
-	Nav Skiptvet Marker	0.4	-1.3	-9.3	15.6	501	2.5
-	Nav Ullensaker	0.8	0.4	-2.2	17.1	3746	1
-	Nav Vestby	1.1	0.4	-3.6	17.3	1086	1.9
-	Nav Våler	5.3	2.3	-11	26.9	385	3.6
-	Nav Ås	0.9	-0.1	-4.6	21.8	1516	1.6
+Fylkesenhet	Nav-kontor	Indikator referanse Jun 25*	Indikator Jun 26*	Indeks**	Faktisk andel Jun 26**	Antall personer	Feilmargin Jun 26*
+Nav Agder	Nav Arendal	-0.2	1	6.6	19.6	3055	1.4
+	Nav Birkenes	-1	2.9	23.8	21.8	311	4.3
+	Nav Evje og Hornnes	-1.5	-2	-2.7	19.3	207	5.2
+	Nav Grimstad	0.6	0.1	-2.6	19.5	1659	1.9
+	Nav Hægebostad	0.9	-4	-24	19.9	80	8.5
+	Nav Kristiansand	-1.6	-2.4	-4.9	16	7665	0.8
+	Nav Lillesand	1.2	1.8	2.8	22	665	3
+	Nav Lindesnes	0.2	1.6	7.7	20	1408	2
+	Nav Lister	-0.5	-0.5	0	19.9	2067	1.6
+	Nav Midt-Agder	2.4	2.1	-1.4	21.4	1496	2
+	Nav Risør	5.2	2.7	-10	21.9	405	3.8
+	Nav Åmli	-7.5	-8.2	-4.5	12.7	86	6.8
+	Nav Øst i Agder	3.3	0.8	-11.5	20.5	1017	2.4
+Nav Innlandet	Nav Eidskog	-4.6	-1.4	24.1	18.2	383	3.7
+	Nav Elverum	-2.6	-1.4	6.7	19.5	1256	2.1
+	Nav Engerdal	1.5	-1.2	-12.1	18.3	49	11
+	Nav Gjøvik	1.4	-0.4	-8.5	22.2	1823	1.8
+	Nav Hadeland	-0.1	1.1	6.4	20.5	1202	2.2
+	Nav Hamar	-3.5	-6.7	-22.2	13.7	1557	1.6
+	Nav Kongsvinger	-1.2	-2.9	-10.1	16	1167	2
+	Nav Land	0.9	1.2	1.4	23.8	705	2.9
+	Nav Lesja - Dovre	1.5	5.3	14.4	29	124	7.8
+	Nav Lillehammer-Gausdal	1.4	0.5	-4	23.7	1612	1.9
+	Nav Lom-Skjåk	9.1	0.4	-22.7	27.4	153	6.7
+	Nav Løten	-2.7	-6	-21.9	14.2	372	3.4
+	Nav Midt-Gudbrandsdal	3.3	-0.8	-15.1	22.5	616	3.2
+	Nav Nord-Østerdal	0.8	-1	-7.2	22.6	480	3.6
+	Nav Odal	-1.6	-0.3	7	20.9	785	2.6
+	Nav Ringsaker	-3.9	-6.4	-17	14.1	1469	1.8
+	Nav Sel	6	7	3.5	31	225	5.7
+	Nav Solør	-1.9	-0.6	7.9	20.9	879	2.6
+	Nav Stange	-2.9	-7.5	-29.1	14.2	852	2.3
+	Nav Stor-Elvdal	0.9	-1	-7.6	20.7	77	8
+	Nav Trysil	-1.3	0.6	10.2	21.2	413	3.6
+	Nav Valdres	-3	-0.5	11.2	24.6	767	2.9
+	Nav Vestre Toten	2	-2.2	-19.7	19.1	772	2.6
+	Nav Vågå	5.4	9.1	13.9	33.1	169	6.6
+	Nav Åmot	-2.1	0.7	14.5	22.6	207	5.4
+	Nav Østre Toten	3.2	-0.7	-16.7	22.2	691	2.9
+	Nav Øyer	-2.9	-1.6	7	21.2	301	4.4
+Nav Møre og Romsdal	Nav Aukra	-4.5	2.2	41.4	25.8	143	6.9
+	Nav Aure	-0.1	5.4	20.5	31.4	181	6
+	Nav Averøy	1.5	0	-6.8	21.2	385	3.6
+	Nav Giske	2.5	10.5	34.3	32.2	579	3.4
+	Nav Gjemnes	4.5	0.2	-16.7	22.4	138	6.9
+	Nav Haram	4.3	1.8	-9.3	23.4	542	3.5
+	Nav Hustadvika	0.4	0	-1.8	21.9	660	2.8
+	Nav Indre Nordmøre	-1.5	-3.3	-8.2	21.2	669	3
+	Nav Kristiansund	2.6	2.4	-0.9	21.7	1439	1.9
+	Nav Molde	3.1	3	-0.4	25	1726	2
+	Nav Rauma	7.2	7.9	2.2	32.5	335	4.7
+	Nav Smøla	-5.4	-6.1	-3.2	19	89	7.4
+	Nav Sula	6.9	3.1	-13.2	24.2	510	3.5
+	Nav Sykkylven - Stranda	9.3	3.9	-18.6	25.5	704	3
+	Nav Vestnes	5.6	4.6	-4	26.1	444	3.9
+	Nav ytre Søre Sunnmøre	8	5.5	-8.7	26.4	1535	2.2
+	Nav Ålesund	0.6	-0.2	-3.8	20.5	3308	1.3
+	Nav Ørsta-Volda	4.4	1.7	-11.1	22.4	1031	2.4
+Nav Nordland	Nav Andøy	4.2	2.6	-6.3	30.2	195	5.8
+	Nav Bodø	2.3	2.1	-0.8	27.4	2767	1.6
+	Nav Bø	6.8	5.6	-4.5	28.1	149	6.7
+	Nav Hadsel	6.5	2.2	-15.8	24.1	471	3.5
+	Nav Hattfjelldal	-11.3	11.8	339.7	39.9	35	14
+	Nav Hemnes	-7.6	0.9	53.1	25.4	267	4.8
+	Nav Indre Salten	3.2	2.2	-4.1	25	1099	2.3
+	Nav Lofoten	1.5	1.8	1.4	21.4	1339	2.1
+	Nav Lurøy	-2.5	-6.9	-23.4	19.4	82	8.2
+	Nav Lødingen	5.5	6.5	3.9	32.5	89	9.2
+	Nav Narvik	2.2	0.3	-8	22.8	1228	2.2
+	Nav Nesna	1.2	1.4	0.8	22.8	92	7.6
+	Nav Rana	0.4	-0.7	-4.4	24.1	1219	2.2
+	Nav Sortland	4	1.3	-11.6	21.9	674	3
+	Nav Steigen	10.2	3.1	-21.2	28.2	138	6.9
+	Nav Sør-Helgeland	-5.2	-2.3	15.3	19	503	3.2
+	Nav Sør-Salten	-1.2	0.8	9.8	23.4	464	3.6
+	Nav Vefsna	1.4	-1.7	-13.1	23	620	3.1
+	Nav Værøy	-10.7	-7.2	19.3	14.2	28	11.3
+	Nav Ytre Helgeland	-2.8	-2.6	1.1	18.2	635	2.8
+	Nav Øksnes	6.8	5.8	-3.3	32.8	368	4.2
+Nav Oslo	Nav Alna	-2.3	-1.6	4.4	16.8	4375	1
+	Nav Bjerke	-2.6	-1.2	9.1	17.5	2777	1.3
+	Nav Frogner	-5.1	-5.6	-3.5	14.2	3111	1.1
+	Nav Gamle Oslo	-2.9	-2.8	0.6	16.8	4664	1.1
+	Nav Grorud	-0.9	-2.1	-6.7	16.7	2442	1.4
+	Nav Grünerløkka	-3.6	-3.6	0	15.6	4833	1
+	Nav Nordre Aker	-0.3	-1.6	-6.6	18.9	2473	1.5
+	Nav Nordstrand	0.6	-0.8	-6.8	19.8	2588	1.5
+	Nav Sagene	-2	-2.3	-1.8	16.9	3215	1.3
+	Nav St. Hanshaugen	-3.6	-4.3	-4.3	15.6	2989	1.4
+	Nav Stovner	-3.1	-3.1	0	14.4	3752	1
+	Nav Søndre Nordstrand	-3.3	-3.2	0.7	14.2	3998	1
+	Nav Ullern	-1	-2.1	-5.8	17.6	1494	1.8
+	Nav Vestre Aker	0.8	0.5	-1.4	20.3	2191	1.6
+	Nav Østensjø	-1.5	-1.8	-1.7	18	3009	1.4
+Nav Rogaland	Nav Dalane	1.2	-0.3	-5.9	23.2	1100	2.4
+	Nav Eiganes og Tasta	-3.1	-3.2	-0.6	18.3	2018	1.7
+	Nav Gjesdal	-1	-1.2	-1.1	19.6	662	2.9
+	Nav Haugesund-Utsira	-0.5	-0.4	0.5	19.3	2337	1.6
+	Nav Hillevåg og Hinna	-2.3	-4.1	-9.4	17.8	1701	1.8
+	Nav Hjelmeland	6.1	-3.3	-36.2	21.1	71	9.3
+	Nav Hundvåg og Storhaug	-2.7	-3	-1.7	18	1975	1.7
+	Nav Hå	-1.2	1.9	16.1	24.2	969	2.6
+	Nav Karmøy-Bokn	-2	-2.2	-1	18.4	2190	1.5
+	Nav Klepp-Time	0.4	-0.6	-4.7	20.9	1867	1.7
+	Nav Madla	-1.9	-3.6	-9.1	17.7	1342	1.9
+	Nav Randaberg-Kvitsøy	1.4	-0.3	-8.1	19.6	675	2.8
+	Nav Rennesøy og Finnøy	3	-2.3	-21.5	17.9	322	4
+	Nav Sandnes	-1.5	-2.1	-3.2	18.8	4971	1.1
+	Nav Sauda	3.2	-1	-16.4	22.3	188	5.5
+	Nav Sola	-0.2	-1.9	-7.9	20.2	1287	2.2
+	Nav Strand	-0.9	-0.9	0	19.4	699	2.8
+	Nav Suldal	0.3	-0.4	-2.8	22.3	134	6.9
+	Nav Tysvær	-0.3	-0.3	0	20.1	609	2.9
+	Nav Vindafjord-Etne	-0.8	-4.3	-15.5	20.6	536	3.3
+Nav Troms og Finnmark	Nav Alta-Kvænangen-Loppa	-1.4	-2.3	-4.2	22.9	1360	2
+	Nav Balsfjord-Storfjord	-0.1	-3.7	-16.5	18.4	407	3.6
+	Nav Berlevåg	-9.2	-6.3	14.8	12.4	56	9.3
+	Nav Båtsfjord	4.2	-0.1	-11.1	31.1	173	6.3
+	Nav Deatnu/Tana	1.8	-3	-18.6	20.6	189	5.3
+	Nav Gamvik	1.5	-7	-33.3	17.3	69	7.5
+	Nav Gáivuotna/Kåfjord	3.7	-2.2	-24.7	19.1	115	6.6
+	Nav Hammerfest-Måsøy	4.7	-2	-26.8	21.3	628	3
+	Nav Hasvik	-2.7	-6	-11.5	23	52	8.9
+	Nav Karlsøy	7.1	-2.2	-34.1	20.4	156	5.7
+	Nav Lebesby	-0.7	1.5	10.7	22.7	66	8.5
+	Nav Lyngen	1	0.3	-2.8	24.6	138	6.7
+	Nav Målselv-Bardu	-5.6	-2.2	17.9	23.8	352	4.1
+	Nav Nordkapp	7.3	5.6	-5.7	27.6	170	6.1
+	Nav Nordreisa	0.2	0.6	1.9	20.5	233	4.9
+	Nav Porsanger	-1	-0.9	0.4	22.7	202	5.3
+	Nav Salangen-Lavangen-Dyrøy	-1.6	3.2	21.6	25.3	209	5.5
+	Nav Senja-Sørreisa	5.2	6.3	4.1	30.1	955	2.7
+	Nav Skjervøy	13	5.9	-20.5	32	184	6.3
+	Nav Sør-Troms	-0.7	0.5	5.1	25.5	1782	1.9
+	Nav Sør-Varanger	1.7	2.2	2.1	24.9	564	3.3
+	Nav Tromsø	0.9	-1	-8.2	22.9	3615	1.3
+	Nav Unjárga/Nesseby	5.4	-3.5	-35	19.3	62	9.1
+	Nav Vadsø	4.4	-0.4	-20.4	20.3	309	4.4
+	Nav Vardø	-4.8	-1.5	18.3	16.6	126	6
+	Nav Ávjovárri	0.1	-2.1	-10.7	19.2	316	4.1
+Nav Trøndelag	Nav Falkenborg	0.5	-0.8	-6.4	20.1	5688	1
+	Nav Fosen	-2.7	-1.4	6.9	19	1280	2
+	Nav Heim	3.6	3.6	0	26.4	317	4.4
+	Nav Hitra Frøya	2.5	-1.7	-16.4	21.9	492	3.5
+	Nav Indre Namdal	6.1	5.4	-2.4	27	203	5.8
+	Nav Inn-Trøndelag	3.2	2.2	-4.3	21.8	1928	1.7
+	Nav Lerkendal	1.4	0.4	-4.7	21.6	5453	1
+	Nav Levanger	3.4	2.1	-5.7	22.9	916	2.6
+	Nav Malvik	3.9	1.4	-10.3	22.9	750	2.9
+	Nav Midtre Gauldal	3.5	4.8	5.4	26.1	310	4.7
+	Nav Midtre Namdal	0.2	1.1	4	24.1	1035	2.4
+	Nav Nærøysund	-4.4	-3.6	4.3	18.4	602	3
+	Nav Oppdal og Rennebu	3	1.1	-8	24.6	437	3.8
+	Nav Orkland	1.8	2.3	2.1	24.3	1164	2.3
+	Nav Røros, Os og Holtålen	2.5	0.4	-8.2	24	432	3.8
+	Nav Skaun Melhus	1.7	2.3	2.6	23.9	1309	2.2
+	Nav Verdal	1.9	1.6	-1.3	23.5	836	2.7
+	Nav Værnes	1.7	-0.2	-8.8	20.3	1997	1.6
+Nav Vest-Viken	Nav Asker	0.1	0.3	1.1	19.7	5392	1
+	Nav Bærum	-1.9	-2.2	-1.8	17.3	5519	1
+	Nav Drammen	1.5	1.1	-1.9	20.4	7404	0.8
+	Nav Hallingdal	0.3	-0.5	-3.5	21.7	933	2.6
+	Nav Hole	0.4	5.9	27.2	26.4	408	3.9
+	Nav Jevnaker	1.1	0.6	-2.1	22.6	402	4
+	Nav Kongsberg	1.2	2.6	6.5	24.9	1328	2.2
+	Nav Lier	0.1	-1.4	-7.6	18.3	1487	1.8
+	Nav Midt-Buskerud	2.1	3.7	7.1	23.9	1244	2.2
+	Nav Numedal	1.9	-2.3	-17.6	21.1	355	4
+	Nav Ringerike	-1	-0.7	1.6	21	1983	1.7
+	Nav Øvre Eiker	1.7	2.6	3.8	21.7	1229	2.1
+Nav Vestfold og Telemark	Nav Bamble	0	0.3	1.5	19.9	872	2.5
+	Nav Drangedal	-2.1	-2.7	-3.2	15.5	250	4.1
+	Nav Færder	-3	-3.1	-0.6	18.3	1437	2
+	Nav Holmestrand	-1.9	-1.4	2.7	17.6	1568	1.8
+	Nav Horten	-0.5	-3	-14.3	16	1887	1.6
+	Nav Kragerø	-1.7	-3.4	-10	16.5	537	2.9
+	Nav Larvik	-1.7	-2.2	-2.7	18.2	2612	1.4
+	Nav Midt-Telemark	1.4	-0.5	-9.4	19	1028	2.2
+	Nav Notodden og Hjartdal	-0.8	-2.6	-9.9	17.6	828	2.5
+	Nav Porsgrunn	-1.5	0.6	10.6	20.6	2121	1.7
+	Nav Sandefjord	-0.7	-2.4	-9.3	18	4042	1.1
+	Nav Siljan	4.3	4	-1.2	23.9	117	7.4
+	Nav Skien	-1	0.9	10.8	19.6	3217	1.3
+	Nav Tinn	-5	-0.4	23.2	25.1	195	5.9
+	Nav Tønsberg	-1	-2.4	-7.4	18.5	3735	1.2
+	Nav Vest-Telemark	-2.6	-0.6	10	22.2	611	3.1
+Nav Vestland	Nav Alver	-0.3	-2.7	-11.2	18.8	1509	1.8
+	Nav Askvoll	-7.8	-14.3	-44.2	8.8	90	5.5
+	Nav Askøy	3	1.5	-6.3	22.6	1721	1.8
+	Nav Aurland og Lærdal	0.4	-2.5	-12.7	20.1	139	6.5
+	Nav Austevoll	-2	-6.8	-21.6	17.1	181	5.5
+	Nav Bergen nord	-1	-1.9	-4.8	18.3	2872	1.4
+	Nav Bergen sentrum	-1.6	-3.7	-11.7	16.4	5119	1
+	Nav Bergen sør	-0.4	-2.7	-11.5	18.4	3107	1.2
+	Nav Bergen vest	-1.5	-1.4	0.5	19.4	3485	1.2
+	Nav Bjørnafjorden	-1.2	-1.4	-1	20	1426	1.9
+	Nav Bømlo	0.7	2.3	7.7	24.7	578	3.2
+	Nav Eidfjord	-0.1	7.7	33.5	37.1	35	15.8
+	Nav Fensfjorden	-1.1	-4.2	-12.8	19.4	390	3.7
+	Nav Fitjar	4.1	2.4	-6.4	26.2	114	7.5
+	Nav Kinn	7	4.1	-9.8	26.1	715	3
+	Nav Kvam	-4.8	-4.3	2.8	20.3	369	4
+	Nav Kvinnherad	-4.2	-4.9	-3.6	18.7	582	3.1
+	Nav Luster	-2.6	-0.2	11.5	23.6	220	5.4
+	Nav Nordfjord	5.6	6.7	3.7	29.9	1196	2.5
+	Nav Osterøy	-2.3	-1.1	6.5	20.2	425	3.4
+	Nav Samnanger	4.3	-3	-30.7	18.8	111	6.8
+	Nav Sogndal	6.4	4.6	-6.1	27.2	536	3.6
+	Nav Solund	0.6	-5.5	-20.4	23.3	30	15.1
+	Nav Stord	4.8	2	-11.5	23.2	778	2.8
+	Nav Sunnfjord og Ytre Sogn	1.5	-1.5	-14.2	19.6	947	2.5
+	Nav Sveio	-2.3	5.2	39.3	25.5	250	4.8
+	Nav Tysnes	-9	-8.9	0.9	11.1	116	5.2
+	Nav Ullensvang	0.4	-6.3	-26	18.1	397	3.7
+	Nav Ulvik	14.6	-0.4	-43.4	25.9	50	11.5
+	Nav Vaksdal	-0.3	-1.2	-4.4	21.1	231	5.1
+	Nav Vik	-0.5	8.3	34	32.1	84	9.1
+	Nav Voss	2.8	-0.7	-14.5	23.7	689	3
+	Nav Årdal	1.4	-2.4	-14.1	23.3	235	5.2
+	Nav Øygarden	1.5	-2.2	-18.2	18.1	2474	1.5
+Nav Øst-Viken	Nav Aurskog-Høland	-1.3	-2.5	-6.8	16.6	1252	1.9
+	Nav Eidsvoll Hurdal	-1.3	-3	-9.1	15.9	2096	1.6
+	Nav Enebakk	-1.2	0	5.8	22.9	680	2.9
+	Nav Fredrikstad	-2.5	-2	3.3	15.1	6689	0.8
+	Nav Frogn	3	4.2	4.8	26.1	852	2.8
+	Nav Halden-Aremark	0	0.9	4.7	19.4	2720	1.4
+	Nav Hvaler	1.3	1.8	2.2	21.8	274	4.7
+	Nav Indre Østfold	-2.5	-2.6	-0.6	16.4	3494	1.1
+	Nav Lillestrøm	-2.3	-1.9	2.2	18	6292	0.9
+	Nav Lørenskog	-2.6	-2.2	2.3	17.4	3837	1.1
+	Nav Moss	-0.2	0.2	2.1	19.7	3527	1.2
+	Nav Nannestad Gjerdrum	-0.6	-1.3	-3.4	18.6	1342	1.9
+	Nav Nes i Akershus	-2	-4.6	-15.2	15	1403	1.8
+	Nav Nesodden	-3.5	-2.3	6.9	18.6	1178	2.2
+	Nav Nittedal	-0.5	-0.7	-1	19.5	1365	2
+	Nav Nordre Follo	0.2	1.4	5.8	22.3	3834	1.3
+	Nav Rakkestad	0	-1.5	-8.1	18.3	544	3
+	Nav Råde	-2.1	-1.2	4.8	18.3	442	3.5
+	Nav Rælingen	-2.6	-1.7	4.8	19.3	1270	2
+	Nav Sarpsborg	-1.1	-1.3	-1.1	16.7	5107	0.9
+	Nav Skiptvet Marker	-3.4	-4.1	-4.5	16	479	3
+	Nav Ullensaker	-1.8	-1.5	1.7	17.4	3700	1.1
+	Nav Vestby	-1.8	-3.5	-9.3	15.7	1062	2.2
+	Nav Våler	2.5	3.4	3.8	23.5	356	4.2
+	Nav Ås	1	1.1	0.5	23	1470	2

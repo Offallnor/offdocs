@@ -1,32 +1,32 @@
 # Kilde: Nav
 # Tabell: Arbeidsindikator, tidsserie tiltak, landet (tabell 4)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/arbeidsindikator
-# Lagt inn: 2026-10-17
+# Lagt inn: 2026-12-16
 # Ark: Midlertidig lønnstilskudd
-# Arbeidsindikator for personer registrert hos Nav. Tidsserie. Gjennomsnittlig antall timer per uke neste tolv måneder. Midlertidig lønnstilskudd. Hele landet
-# Merknad: Merk: *Oppgis i prosent
-Tiltaksgruppe	Måletidspunkt	Faktisk antall arbeidstimer	Forventet antall arbeidstimer	Indikator	Indeks*	Antall personer	Feilmargin
-Midlertidig lønnstilskudd	jul. 23	25.651	21.823	3.828	-2.584	4768	0.307
-Midlertidig lønnstilskudd	aug. 23	25.853	21.439	4.414	-0.357	4980	0.306
-Midlertidig lønnstilskudd	sep. 23	26.097	21.552	4.545	0.141	5232	0.29
-Midlertidig lønnstilskudd	okt. 23	26.067	21.676	4.391	-0.445	5693	0.272
-Midlertidig lønnstilskudd	nov. 23	26.177	21.795	4.382	-0.479	6231	0.256
-Midlertidig lønnstilskudd	des. 23	26.249	22.368	3.881	-2.382	6472	0.249
-Midlertidig lønnstilskudd	jan. 24	26.501	21.914	4.587	0.3	6521	0.252
-Midlertidig lønnstilskudd	feb. 24	26.63	22.281	4.349	-0.604	6842	0.241
-Midlertidig lønnstilskudd	mar. 24	26.7	22.278	4.422	-0.327	7045	0.238
-Midlertidig lønnstilskudd	apr. 24	26.701	21.994	4.707	0.756	7354	0.235
-Midlertidig lønnstilskudd	mai. 24	26.479	22.038	4.441	-0.255	7708	0.233
-Midlertidig lønnstilskudd	jun. 24	26.318	21.81	4.508	0	7907	0.232
-Midlertidig lønnstilskudd	jul. 24	26.344	22.13	4.214	-1.117	7498	0.233
-Midlertidig lønnstilskudd	aug. 24	26.432	22.004	4.428	-0.304	7560	0.237
-Midlertidig lønnstilskudd	sep. 24	26.624	22.108	4.516	0.03	7607	0.226
-Midlertidig lønnstilskudd	okt. 24	26.542	22.098	4.444	-0.243	7812	0.225
-Midlertidig lønnstilskudd	nov. 24	26.601	22.244	4.357	-0.574	8101	0.221
-Midlertidig lønnstilskudd	des. 24	26.503	22.677	3.826	-2.591	8129	0.22
-Midlertidig lønnstilskudd	jan. 25	26.539	22.016	4.523	0.057	8023	0.227
-Midlertidig lønnstilskudd	feb. 25	26.421	22.23	4.191	-1.204	8302	0.223
-Midlertidig lønnstilskudd	mar. 25	26.189	22.084	4.105	-1.531	8588	0.218
-Midlertidig lønnstilskudd	apr. 25	26.061	22.216	3.845	-2.519	8611	0.221
-Midlertidig lønnstilskudd	mai. 25	25.658	22.08	3.578	-3.534	8537	0.226
-Midlertidig lønnstilskudd	jun. 25	25.381	22.237	3.144	-5.183	7968	0.235
+# Arbeidsindikator for personer i arbeidsrettet oppfølging. Tidsserie. Arbeidstid, snitt 1–12 mnd. etter oppfølgingsmåneden (atid12). Midlertidig lønnstilskudd. Hele landet
+# Merknad: Merk: * Indeks oppgis i prosent. Referansemåneden er september 2024, tolv måneder før siste måned i tabellen. Indeksen mangler når referansemåneden har færre enn 20 deltakere. Måneder med færre enn 20 deltakere er ikke med.
+Tiltaksgruppe	Oppfølgingsmåned	Faktisk antall arbeidstimer	Forventet antall arbeidstimer	Indikator	Indeks*	Antall personer	Feilmargin
+Midlertidig lønnstilskudd	okt. 23	26.1	11.3	14.8	-1.5	5693	0.3
+	nov. 23	26.2	11.4	14.8	-1.5	6231	0.3
+	des. 23	26.2	11.5	14.7	-1.9	6472	0.3
+	jan. 24	26.5	11.5	15	-0.8	6521	0.3
+	feb. 24	26.6	11.8	14.9	-1.3	6842	0.3
+	mar. 24	26.7	11.7	15	-0.8	7045	0.3
+	apr. 24	26.7	11.6	15.1	-0.5	7354	0.3
+	mai. 24	26.5	11.6	14.8	-1.4	7708	0.2
+	jun. 24	26.3	11.6	14.7	-1.9	7907	0.2
+	jul. 24	26.3	11.6	14.8	-1.6	7498	0.3
+	aug. 24	26.4	11.4	15	-0.7	7560	0.3
+	sep. 24	26.6	11.4	15.2	0	7607	0.2
+	okt. 24	26.5	11.6	15	-1	7812	0.2
+	nov. 24	26.6	11.6	15	-0.6	8101	0.2
+	des. 24	26.5	11.7	14.8	-1.4	8129	0.2
+	jan. 25	26.5	11.6	15	-0.9	8023	0.2
+	feb. 25	26.4	11.7	14.7	-1.8	8302	0.2
+	mar. 25	26.2	11.7	14.5	-2.6	8588	0.2
+	apr. 25	26.1	11.7	14.3	-3.3	8611	0.2
+	mai. 25	25.7	11.6	14	-4.4	8537	0.2
+	jun. 25	25.4	11.5	13.9	-5.1	7968	0.3
+	jul. 25	25.4	11.5	13.9	-5.1	6266	0.3
+	aug. 25	25.3	11.4	13.9	-4.9	5177	0.3
+	sep. 25	25.5	11.2	14.3	-3.4	4096	0.3

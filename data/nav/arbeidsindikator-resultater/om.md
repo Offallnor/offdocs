@@ -1,30 +1,32 @@
 # Arbeidsindikator, resultater (tabell 1)
 
 Kilde: Nav, https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/arbeidsindikator
-Lagt inn: 2026-10-17
+Lagt inn: 2026-12-16
 
 ## Om statistikken
 
 - Arbeidsindikator
-- Statistikken er oppdatert 15.09.2026
+- Statistikken er oppdatert 08.12.2026
 - Begrep
 - Beskrivelse
 - Faktisk andel i jobb
-- Andel personer under arbeidsrettet oppfølging av Nav som ukentlig jobber mer enn 19 tre måneder etter registrering. Oppgitt i prosent.
+- Andelen personer i arbeidsrettet oppfølging som jobber mer enn 19 timer per uke tre måneder etter oppfølgingsmåneden. Oppgitt i prosent.
 - Forventet andel i jobb
-- Statistisk forventet andel i jobb (over 19 timer i uka) tre måneder etter måletidspunkt. Beregnet ved en statistisk modell basert på brukersammensetningen og arbeidsmarkedet. Oppgitt i prosent.
+- Statistisk forventet andel i jobb (mer enn 19 timer per uke) tre måneder etter oppfølgingsmåneden, gitt kjennetegn ved personene og arbeidsmarkedet de bor i. Beregnet med en statistisk modell. Oppgitt i prosent.
 - Indikator
-- Faktisk andel i jobb minus forventet andel i jobb. Forventet andel i jobb er beregnet ved en statistisk modell basert på brukersammensetningen og arbeidsmarkedet.
+- Faktisk minus forventet andel i jobb, i prosentpoeng. En positiv verdi betyr at flere er i jobb enn statistisk forventet. Indikatoren gir en indikasjon på Navs bidrag, men er ikke et mål på effekten av Navs oppfølging.
 - Feilmargin
-- Feilmarginen viser hvor nøyaktige tallene er. For små grupper er tallene mindre nøyaktige. Ved å legge til og trekke fra feilmarginene får man et 95%-konfidensintervall for indikator mars 2026.
+- Feilmarginen viser hvor nøyaktige tallene er. For små grupper er tallene mindre nøyaktige. Indikatoren pluss og minus feilmarginen gir et 95 %-konfidensintervall. Er feilmarginen større enn indikatoren, kan vi ikke si at resultatet er forskjellig fra det forventede. Oppgitt i prosentpoeng.
 - Indeks
-- Endring i indiktatorverdien for mars 2026 mot samme måned året før. Oppgitt i prosent.
+- Endringen i indikatoren fra samme måned året før, delt på faktisk andel i jobb samme måned året før. Oppgitt i prosent.
+- Oppfølgingsmåned
+- Måneden personen er i arbeidsrettet oppfølging. Andelen i jobb måles tre måneder senere. Tallene er sesongjustert. Modellen er justert fra desember 2026, og alle månedene er beregnet på nytt.
 - Trenger veiledning, nedsatt arbeidsevne
-- Personer som har fått vurdert innsatsbehovet sitt til at de trenger veiledning og at de har nedsatt arbeidsevne.
+- Personer som har fått vurdert innsatsbehovet sitt til at de trenger veiledning og har nedsatt arbeidsevne.
 - Landgruppe 3
-- Landgruppe 3 omfatter Asia, Afrika, Amerika (utenom USA og Canada), Øst-Europa (utenfor EU), Oseania (utenom Australia og New Zealand).
+- Innvandrere født i Asia, Afrika, Amerika (utenom USA og Canada), Øst-Europa (utenfor EU) og Oseania (utenom Australia og New Zealand). Norskfødte med innvandrerforeldre er ikke med.
 - Langtidsarbeidssøker
-- Arbeidssøkere med varighet over 1 år.
+- Arbeidssøkere som har vært registrert i mer enn ett år.
 - Ungdomsgaranti
-- Personer som er under 30 år og som har fått vurdert innsatsbehovet sitt til at de trenger veiledning.
+- Personer under 30 år i innsatsgruppene «Trenger veiledning» og «Trenger veiledning, nedsatt arbeidsevne».
 

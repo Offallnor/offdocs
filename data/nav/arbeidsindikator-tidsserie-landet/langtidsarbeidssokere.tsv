@@ -1,33 +1,33 @@
 # Kilde: Nav
 # Tabell: Arbeidsindikator, tidsserie landet (tabell 2)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/arbeidsindikator
-# Lagt inn: 2026-10-17
+# Lagt inn: 2026-12-16
 # Ark: Langtidsarbeidssøkere
 # Arbeidsindikator for personer registrert hos Nav, og definert som langtidsarbeidssøkere. Tidsserie. Andel i jobb tre måneder senere. Hele landet
 # Merknad: Merk: *Oppgis i prosentpoeng **Oppgis i prosent
 Måletidspunkt	Forventet andel**	Indikator*	Faktisk andel**	Antall personer	Feilmargin*
-mar. 24	22.6	0.3	22.9	24608	0.5
-apr. 24	19.9	-1	18.9	24844	0.5
-mai. 24	21.1	-0.5	20.6	24958	0.5
-jun. 24	21.5	-0.9	20.6	25179	0.4
-jul. 24	21.2	-0.7	20.5	25015	0.5
-aug. 24	21.5	-0.9	20.6	25602	0.5
-sep. 24	21.4	-0.6	20.8	25922	0.4
-okt. 24	21.8	-1.2	20.6	26513	0.3
-nov. 24	22	-0.8	21.2	26894	0.4
-des. 24	22.2	-0.9	21.3	27224	0.4
-jan. 25	21.9	-0.5	21.4	28211	0.4
-feb. 25	21.7	-0.5	21.2	28845	0.4
-mar. 25	22.1	-0.6	21.5	28917	0.5
-apr. 25	18	-2.6	15.4	27891	0.4
-mai. 25	18.8	-2.1	16.7	27746	0.4
-jun. 25	18.7	-2.5	16.2	28208	0.4
-jul. 25	19.6	-3	16.6	27156	0.4
-aug. 25	20	-2.8	17.2	27794	0.4
-sep. 25	20.1	-3.1	17	28277	0.5
-okt. 25	20.1	-2.6	17.5	28047	0.4
-nov. 25	20.2	-2.5	17.7	28556	0.3
-des. 25	19.8	-2.1	17.7	28628	0.4
-jan. 26	20.3	-1.9	18.4	29451	0.3
-feb. 26	20.5	-1.9	18.6	29846	0.4
-mar. 26	20.3	-1.9	18.4	30004	0.3
+jun. 24	22.7	0.1	22.8	25179	0.5
+jul. 24	22.4	-2.8	19.6	25015	0.5
+aug. 24	22.4	-2.6	19.8	25602	0.6
+sep. 24	22	-2	20	25922	0.5
+okt. 24	22.7	-2.9	19.8	26513	0.5
+nov. 24	22.7	-2.4	20.3	26894	0.4
+des. 24	22.8	-2.3	20.5	27224	0.5
+jan. 25	22.5	-2	20.5	28211	0.4
+feb. 25	22.2	-1.9	20.3	28845	0.4
+mar. 25	22.7	-2.1	20.6	28917	0.5
+apr. 25	22.2	-3.8	18.4	27891	0.4
+mai. 25	22.3	-3.7	18.6	27746	0.5
+jun. 25	22.1	-3.7	18.4	28208	0.5
+jul. 25	22.1	-6.4	15.7	27156	0.4
+aug. 25	22.2	-5.8	16.4	27794	0.5
+sep. 25	23	-6.9	16.1	28277	0.5
+okt. 25	22.7	-6	16.7	28047	0.5
+nov. 25	22.6	-5.7	16.9	28556	0.4
+des. 25	22.5	-5.7	16.8	28628	0.4
+jan. 26	22.6	-5	17.6	29451	0.4
+feb. 26	22.9	-5.1	17.8	29846	0.4
+mar. 26	22.5	-4.9	17.6	30004	0.4
+apr. 26	23.1	-4.3	18.8	29884	0.5
+mai. 26	23.2	-4.5	18.7	29723	0.4
+jun. 26	23.2	-5.1	18.1	29716	0.4
