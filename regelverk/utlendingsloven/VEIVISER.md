@@ -54,6 +54,7 @@ Fra Norsk Lovtidend. Teksten i paragraffilene er gjeldende tekst; ny ordlyd stå
 - **Endringslov til konkursloven mv.** (LOV-2026-06-19-48). Ikrafttredelse: Kongen bestemmer. Satt i kraft ved FOR-2026-11-13-2341 (Ikraftsetting av lov 19. juni 2026 nr. 48 om endringer i konkursloven mv. (rekonstruksjonsforhandling)): 2027-01-01. Endrer: § 77. Ny tekst: `vedtatte-endringer/lov-2026-06-19-48.md`
 - **Endringslov til utlendingsloven** (LOV-2026-06-19-50). Ikrafttredelse: Kongen bestemmer. Satt i kraft ved FOR-2026-06-19-1136 (Delt ikraftsetting av lov 19. juni 2026 nr. 50 om endringer i utlendingsloven (saksbehandlingsregler for kollektiv beskyttelse)): 2026-07-01. Bare deler av endringene er satt i kraft. Sjekk vedtaket for hvilke deler som gjelder. Endrer: § 94. Ny tekst: `vedtatte-endringer/lov-2026-06-19-50.md`
 - **Endr. i utlendingsforskriften** (FOR-2026-12-10-2729). Trer i kraft 2027-01-01. Endrer: Forskrift om utlendingers adgang til riket og deres opphold her (utlendingsforskriften). Ny tekst: `vedtatte-endringer/for-2026-12-10-2729.md`
+- **Endr. i utlendingsforskriften** (FOR-2026-12-14-2807). Trer i kraft 2027-02-01. Endrer: Forskrift om utlendingers adgang til riket og deres opphold her (utlendingsforskriften). Ny tekst: `vedtatte-endringer/for-2026-12-14-2807.md`
 
 ## Innhold
 

@@ -75,7 +75,7 @@ Vet du allerede hvilken paragraf det gjelder, kan du gå rett til filen. `indeks
 | Stortingets forretningsorden | `regelverk/stortingets-forretningsorden/VEIVISER.md` | 2026-10-01 |
 | Barnehageloven | `regelverk/barnehageloven/VEIVISER.md` | 2026-08-01 · **vedtatte endringer venter** |
 | Privatskolelova | `regelverk/privatskolelova/VEIVISER.md` | 2026-08-01 · **vedtatte endringer venter** |
-| Folkehøgskoleloven | `regelverk/folkehogskoleloven/VEIVISER.md` | 2026-06-19 |
+| Folkehøgskoleloven | `regelverk/folkehogskoleloven/VEIVISER.md` | 2026-06-19 · **vedtatte endringer venter** |
 | Voksenopplæringsloven | `regelverk/voksenopplaeringsloven/VEIVISER.md` | 2021-01-01 |
 | Fagskoleloven | `regelverk/fagskoleloven/VEIVISER.md` | 2025-08-01 · **vedtatte endringer venter** |
 | Studentsamskipnadsloven | `regelverk/studentsamskipnadsloven/VEIVISER.md` | 2026-01-01 |

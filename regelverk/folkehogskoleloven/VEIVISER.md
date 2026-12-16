@@ -26,7 +26,9 @@ Dette er ikke lov- eller forskriftstekst. Oppgi kilden med navn i svaret. Listen
 
 ## Vedtatte endringer som ikke er i kraft
 
-Ingen funnet i Norsk Lovtidend for regelverket i denne mappen.
+Fra Norsk Lovtidend. Teksten i paragraffilene er gjeldende tekst; ny ordlyd står i filene under.
+
+- **Forskrift om endring i økonomiforskrift til privatskolelova, forskrift til privatskolelova kapittel 6A og forskrift til folkehøgskoleloven (folkehøgskoleforskriften)** (FOR-2026-12-14-2806). Trer i kraft 2027-01-01. Endrer: Forskrift til folkehøgskoleloven (folkehøgskoleforskriften). Ny tekst: `vedtatte-endringer/for-2026-12-14-2806.md`
 
 ## Innhold
 

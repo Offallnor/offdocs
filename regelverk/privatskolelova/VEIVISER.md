@@ -32,6 +32,7 @@ Dette er ikke lov- eller forskriftstekst. Oppgi kilden med navn i svaret. Listen
 Fra Norsk Lovtidend. Teksten i paragraffilene er gjeldende tekst; ny ordlyd står i filene under.
 
 - **Endringslov til opplæringslova og friskolelova** (LOV-2005-06-17-106). Ikrafttredelse: Kongen bestemmer, og tidspunktet er ikke fastsatt i Lovtidend ennå. Endrer: Privatskolelova. Ny tekst: `vedtatte-endringer/lov-2005-06-17-106.md`
+- **Forskrift om endring i økonomiforskrift til privatskolelova, forskrift til privatskolelova kapittel 6A og forskrift til folkehøgskoleloven (folkehøgskoleforskriften)** (FOR-2026-12-14-2806). Trer i kraft 2027-01-01. Endrer: Økonomiforskrift til privatskolelova, Forskrift til privatskolelova kapittel 6A. Ny tekst: `vedtatte-endringer/for-2026-12-14-2806.md`
 
 ## Innhold
 
