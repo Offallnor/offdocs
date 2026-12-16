@@ -460,7 +460,7 @@ Endringene vil gi en umiddelbar utgiftsendring på post 71 (engangsstønad) side
 
 Tabell 2: Merutgifter fordelt på post og år. Innføringstidspunkt for barn født 1.1.2026 eller senere. Sammenliknet med at satsen ellers ville vært 92 648 kroner i 1. halvår 2026 og blitt satt ned til 60 000 kroner fra 1.7.2026. Beløp i mill. kroner.
 
-|  |  | 2026 | 2027 | 2028 (helårseffekt) |  |  |  |  |  |  |
+|  |  | 2026 |  |  | 2027 |  |  | 2028 (helårseffekt) |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Alternativ | Ny sats | Post 70 | Post 71 | Sum | Post 70 | Post 71 | Sum | Post 70 | Post 71 | Sum |
 | a) Satsen økes med 10 000 kr | 102 648 | -6 | 222 | 217 | -23 | 359 | 336 | -26 | 359 | 333 |
@@ -470,7 +470,7 @@ Tabell 2: Merutgifter fordelt på post og år. Innføringstidspunkt for barn fø
 
 Tabell 3: Merutgifter fordelt på post og år. Innføringstidspunkt for barn født 1.3.2026 eller senere. Sammenliknet med at satsen ellers ville vært 92 648 kroner i 1. halvår 2026 og blitt satt ned til 60 000 kroner fra 1.7.2026. Beløp oppgitt i mill. kroner
 
-|  |  | 2026 | 2027 | 2028 (helårseffekt |  |  |  |  |  |  |
+|  |  | 2026 |  |  | 2027 |  |  | 2028 (helårseffekt |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Alternativ | Ny sats | Post 70 | Post 71 | Sum | Post 70 | Post 71 | Sum | Post 70 | Post 71 | Sum |
 | a) Satsen økes med 10 000 kr | 102 648 | -5 | 208 | 203 | -23 | 359 | 336 | -26 | 359 | 333 |
@@ -480,7 +480,7 @@ Tabell 3: Merutgifter fordelt på post og år. Innføringstidspunkt for barn fø
 
 Tabell 4: Merutgifter fordelt på post og år. Innføringstidspunkt for barn født 1.5.2026 eller senere. Sammenliknet med at satsen ellers ville vært 92 648 kroner i 1. halvår 2026 og blitt satt ned til 60 000 kroner fra 1.7.2026. Beløp oppgitt i mill. kroner
 
-|  |  | 2026 | 2027 | 2028 (helårseffekt) |  |  |  |  |  |  |
+|  |  | 2026 |  |  | 2027 |  |  | 2028 (helårseffekt) |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Alternativ | Ny sats | Post 70 | Post 71 | Sum | Post 70 | Post 71 | Sum | Post 70 | Post 71 | Sum |
 | a) Satsen økes med 10 000 kr | 102 648 | -4 | 194 | 190 | -23 | 359 | 336 | -26 | 359 | 333 |

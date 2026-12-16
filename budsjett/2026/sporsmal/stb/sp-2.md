@@ -20,36 +20,36 @@ Spørsmålet er forelagt Arbeids- og inkluderingsdepartementet, som har gitt fø
 
 1. august 2022 – 30. juni 2023
 
-Sats 1 750 kr
+Sats 1750 kr
 
-Sats 2 1 950 kr
+Sats 21 950 kr
 
-Sats 3 2 650 kr
+Sats 32 650 kr
 
-Sats 4 3 150 kr
+Sats 43 150 kr
 
-Sats 5 4 850 kr
+Sats 54 850 kr
 
 1. juli 2023 – 31. desember 2023
 
-Sats 1 770 kr
+Sats 1770 kr
 
-Sats 2 2 200 kr
+Sats 22 200 kr
 
-Sats 3 2 715 kr
+Sats 32 715 kr
 
-Sats 4 3 230 kr
+Sats 43 230 kr
 
-Sats 5 4 975 kr
+Sats 54 975 kr
 
 1. januar 2024 – 31. desember 2025
 
-Sats 1 800 kr
+Sats 1800 kr
 
-Sats 2 2 075 kr
+Sats 22 075 kr
 
-Sats 3 2 820 kr
+Sats 32 820 kr
 
-Sats 4 3 355 kr
+Sats 43 355 kr
 
-Sats 5 5 165 kr»
+Sats 55 165 kr»

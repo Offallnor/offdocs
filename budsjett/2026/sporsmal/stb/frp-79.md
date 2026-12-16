@@ -20,13 +20,13 @@ Spørsmålet er forelagt Arbeids- og inkluderingsdepartementet, som har gitt fø
 
 Tabell 1 Satser minste pensjonsnivå i 2026 etter gjeldende regler (1. januar) og ved EU60. I G
 
-| Alderspensjon | Særskilt sats (enslige) |  | Ordinær sats (gifte) |  |  |
+| Alderspensjon | Særskilt sats (enslige) |  |  |  | Ordinær sats (gifte) |
 |---|---|---|---|---|---|
 |  | Nivå | Endring |  | Nivå | Endring |
 | Gjeldende | 2,151 |  |  | 1,780 |  |
 | EU-60 | 2,458 | 0,307 |  | 1,844 | 0,064 |
 
-For gifte i gammel opptjeningsmodell gjelder endringen ordinær sats. Personer med lav sats kan likevel få høyere pensjon via minstenivåtillegg. Effekten av dette inngår i de samlede økonomiske effektene som framkommer av tabellen under. Det legges til grunn at minste pensjonsnivå høy sats og særskilt sats for personer som forsørger ektefelle over 60 år heller ikke skal endres.
+For gifte i gammel opptjeningsmodell gjelder endringen ordinær sats . Personer med lav sats kan likevel få høyere pensjon via minstenivåtillegg. Effekten av dette inngår i de samlede økonomiske effektene som framkommer av tabellen under. Det legges til grunn at minste pensjonsnivå høy sats og særskilt sats for personer som forsørger ektefelle over 60 år heller ikke skal endres.
 
 I Tabell 2 nedenfor vises anslag på merutgifter for 2026 forbundet med å øke minste pensjonsnivå til EU60-nivået med virkning fra 1. januar, 1. mai, 1. juli og 1. august 2026.
 

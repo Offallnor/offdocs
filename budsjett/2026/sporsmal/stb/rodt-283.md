@@ -16,7 +16,7 @@ Viser til spørsmål nummer 225 fra SV til Statsbudsjettet 2022. Ber om oppdater
 
 Spørsmålet er forelagt Arbeids- og inkluderingsdepartementet, som har gitt følgende svar:
 
-«SVs spørsmål 225 til Statsbudsjettet 2022 var følgende: «Ber om oversikt over kostnadene i 2022 av å reversere regjeringens avvikling av folketrygdens særskilte bestemmelser for flyktninger og heving av folketrygdens botidskrav fra tre til fem år fra og med 01.01.2022. Ber om oversikt over kostnader for alle ytelser og ordninger som omfattes av innstrammingene. Ber også om oversikt over administrative kostnader som følge av at ordningen legges om.»
+«SVs spørsmål 225 til Statsbudsjettet 2022 var følgende: « Ber om oversikt over kostnadene i 2022 av å reversere regjeringens avvikling av folketrygdens særskilte bestemmelser for flyktninger og heving av folketrygdens botidskrav fra tre til fem år fra og med 01.01.2022. Ber om oversikt over kostnader for alle ytelser og ordninger som omfattes av innstrammingene. Ber også om oversikt over administrative kostnader som følge av at ordningen legges om.»
 
 De økonomiske beregningene er basert på de samme forutsetninger som i svar på spørsmål 225 fra Finanskomiteen/SVs fraksjon 14. oktober 2022, og er oppdatert med nytt anslag for G i 2026 (133 241 kroner). Innfasingen av effektene er også justert noe fram mot 2030 for å få en mer rimelig utgiftsbane de nærmeste årene. I tillegg er anslagene justert ut fra at regjeringen vil fase ut stønadene til enslig mor eller far for hovedgruppen av mottakere fra 1. juli 2026, for nye tilfeller. Det er stor usikkerhet i anslagene, og usikkerheten øker jo lenger frem i tid det er gjort beregninger. Anslaget for full effekt i 2060 er basert på et svært usikkert grunnlag.
 

@@ -20,8 +20,6 @@ Spørsmålet er forelagt Arbeids- og inkluderingsdepartementet, som har gitt fø
 
 Per september 2025 er det i sum 143 037 mottakere av grunnstønad. For 2026 anslår Arbeids- og velferdsdirektoratet et gjennomsnittlig antall mottakere gjennom året på 146 520.
 
-Ved at alle mottakere får 100 kroner mer utbetalt vil de ekstra utgiftene være på om lag 14,7 mill. kroner.
+- Ved at alle mottakere får 100 kroner mer utbetalt vil de ekstra utgiftene være på om lag 14,7 mill. kroner.
 
-Ved at alle mottakere får 200 kroner mer utbetalt vil de ekstra utgiftene være på om lag 29,4 mill. kroner.
-
-Dersom spørsmålet skulle tolkes til at de månedlige satsene økes med 100 eller 200 kroner, kan det antas at merutgiftene blir 12 ganger høyere.»
+- Ved at alle mottakere får 200 kroner mer utbetalt vil de ekstra utgiftene være på om lag 29,4 mill. kroner.

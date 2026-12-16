@@ -16,6 +16,6 @@ a) Hvor mange årsverk arbeider med økonomirådstelefonen? b) Blir alle henvend
 
 Spørsmålet er forelagt Arbeids- og inkluderingsdepartementet, som har gitt følgende svar:
 
-«Økonomi- og gjeldsrådgivningstelefonen i Arbeids- og velferdsetaten tilbyr råd om privatøkonomi til innringere. Det er 4,3 årsverk i etaten knyttet til denne tjenesten.
+- «Økonomi- og gjeldsrådgivningstelefonen i Arbeids- og velferdsetaten tilbyr råd om privatøkonomi til innringere. Det er 4,3 årsverk i etaten knyttet til denne tjenesten.
 
-I år har svarprosenten vært 84 pst. Når ventetiden er estimert til mer enn 6 minutter, tilbys tjenesten "tilbakering". Gjennomsnittlig ventetid hittil i år er 6:25 minutter.»
+- I år har svarprosenten vært 84 pst. Når ventetiden er estimert til mer enn 6 minutter, tilbys tjenesten "tilbakering". Gjennomsnittlig ventetid hittil i år er 6:25 minutter.»

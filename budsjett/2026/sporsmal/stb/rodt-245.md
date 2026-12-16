@@ -8,7 +8,7 @@
 - **Departement:** AID
 - **Tittel:** Svar på spørsmål 245 fra Finanskomiteen/Rødts fraksjon av 15.10.2025
 
-## Kostand og antall ansatte som er brukt på kontrollvirksomhet
+## Kostnad og antall ansatte som er brukt på kontrollvirksomhet
 
 Ber om oppdatert beregninger for SVs spørsmål nummer 502 til statsbudsjettet 2021.
 

@@ -18,13 +18,11 @@ Spørsmålet er forelagt Arbeids- og inkluderingsdepartementet, som har gitt fø
 
 «a) For å få en årlig økning i dagpenger på henholdsvis i) 10 000 kroner, ii) 12 000 kroner og iii) 15 000 kroner for en gjennomsnittlig mottaker som er helt ledig, må kompensasjonsgraden økes fra 62,4 prosent til:
 
-64, 2 pst.
+- 64, 2 pst.
 
-64,6 pst.
+- 64,6 pst.
 
-65,1 pst.
-
-b) Vi legger til grunn at kompensasjonsgraden skal øke for de første 3 G av beregningsgrunnlaget. For å få en årlig økning på henholdsvis iv) 10 000 kroner v) 12 000 kroner og vi) 15 000 kroner for en gjennomsnittlig helt ledig dagpengemottaker, må kompensasjonsgraden for de første 3 G av beregningsgrunnlaget økes fra 62,4 pst til:
+- 65,1 pst.
 
 iv) 64,9 pst.
 

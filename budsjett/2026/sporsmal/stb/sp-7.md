@@ -20,9 +20,9 @@ Spørsmålet er forelagt Arbeids- og inkluderingsdepartementet, som har gitt fø
 
 Tabell 1 Merutgifter ved økt minste pensjonsnivå enslige fra 2026. Mill. 2026-kr. (G=133 241 kr.)
 
-|  | Økning 6 000 kroner | Økning 12 000 kroner |  |  |  |  |
+|  | Økning 6 000 kroner |  |  | Økning 12 000 kroner |  |  |
 |---|---|---|---|---|---|---|
-|  | Innføringstidspunkt | Innføringstidspunkt |  |  |  |  |
+|  | Innføringstidspunkt |  |  | Innføringstidspunkt |  |  |
 |  | 1. januar | 1. april | 1. juli | 1. januar | 1. april | 1. juli |
 | 2026 | 500 | 375 | 241 | 1 054 | 791 | 509 |
 
@@ -32,9 +32,9 @@ Gitt forutsetninger om at det ikke foretas endringer i samordningsreglene, vil f
 
 Tabell 2 Mindreutgifter SPK ved økt minste pensjonsnivå enslige fra 2026. Mill. 2026-kr. (G=133 241 kr.)
 
-|  | Økning 6 000 kroner | Økning 12 000 kroner |  |  |  |  |
+|  | Økning 6 000 kroner |  |  | Økning 12 000 kroner |  |  |
 |---|---|---|---|---|---|---|
-|  | Innføringstidspunkt | Innføringstidspunkt |  |  |  |  |
+|  | Innføringstidspunkt |  |  | Innføringstidspunkt |  |  |
 |  | 1 .januar | 1. april | 1. juli | 1. januar | 1. april | 1. juli |
 | 2026 | -16 | -12 | -8 | -33 | -25 | -16 |
 

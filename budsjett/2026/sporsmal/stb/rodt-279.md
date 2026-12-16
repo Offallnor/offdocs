@@ -18,7 +18,7 @@ Spørsmålet er forelagt Arbeids- og inkluderingsdepartementet, som har gitt fø
 
 «Uføretrygdede kan ha en inntekt på 0,4 G ved siden av uføretrygden før uføretrygden blir redusert (fribeløp). Personer med gradert uføretrygd kan i tillegg ha den inntekten de er forventet å tjene på grunnlag av gjenværende inntektsevne. Avkortingen av ytelsen utover inntektsgrensen avhenger av fastsatt kompensasjonsgrad. Med kompensasjonsgrad menes hvor stor andel 100 prosent uføretrygd utgjør av inntekt før uførhet. Inntekt før uførhet fastsettes til personens normale årsinntekt i full stilling før uføretidspunktet, mens uføretrygden beregnes på grunnlag av gjennomsnittet av de tre beste av de fem siste årene forut for uføretidspunktet.
 
-I utregningen av budsjetteffekten for de foreslåtte modellene er det benyttet inntektsdata for 2021, og uføretrygdede per desember 2021 som har vært registrert uføretrygdet hele året. Videre legges det til grunn et anslag for antall mottakere i 2026 på 380 652, og effektene av forslaget er anslått i 2026-kroner med anslått gjennomsnittlig G på 133 241 kr.
+I utregningen av budsjetteffekten for de foreslåtte modellene er det benyttet inntektsdata for 2021, og uføretrygdede per desember 2021 som har vært registrert uføretrygdet hele året. Videre legges det til grunn et anslag for antall mottakere i 2026 på 380 652 kroner, og effektene av forslaget er anslått i 2026-kroner med anslått gjennomsnittlig G på 133 241 kr.
 
 I tabellen nedenfor oppgis anslått budsjetteffekt ved iverksettelse 1. januar og 1. juli 2026. Vi understreker at anslagene er beheftet med usikkerhet.
 

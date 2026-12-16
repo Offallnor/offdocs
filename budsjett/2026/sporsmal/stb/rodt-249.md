@@ -18,7 +18,7 @@ Spørsmålet er forelagt Arbeids- og inkluderingsdepartementet, som har gitt fø
 
 «Arbeids- og velferdsetaten saksbehandler et stort antall ulike ytelser. Nedenfor følger et utvalg av ytelsesområdene under Arbeids- og inkluderingsdepartementets ansvarsområde. Departementet gjør oppmerksom på at normtider fastsettes av Arbeids- og velferdsdirektoratet, og disse brukes i direktoratets interne styring. Tallene nedenfor er i hovedsak basert på Arbeids- og velferdsdirektoratets virksomhetsrapportering for andre tertial 2025. Saksbehandlingstidene som oppgis gjelder nasjonale saker.
 
-Tabell: Oversikt over gjennomsnittlig saksbehandlingstid hittil i år til og med 2. tertial 2025. Utvalgte ytelsesområder.
+Tabell : Oversikt over gjennomsnittlig saksbehandlingstid hittil i år til og med 2. tertial 2025. Utvalgte ytelsesområder.
 
 | Ytelse/ ytelsesområde | Gjennomsnittlig saksbehandlingstid (dager) | Norm (dager) |
 |---|---|---|

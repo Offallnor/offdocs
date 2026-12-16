@@ -20,19 +20,19 @@ Spørsmålet er forelagt Arbeids- og inkluderingsdepartementet, som har gitt fø
 
 Følgende tiltak inngår i summeringen av plasser og utgifter:
 
-Gruppe Arbeidsmarkedsopplæring (AMO)
+- Gruppe Arbeidsmarkedsopplæring (AMO)
 
-Gruppe fag- og yrkesopplæring (VGS/HYU)
+- Gruppe fag- og yrkesopplæring (VGS/HYU)
 
-Avklaring
+- Avklaring
 
-Oppfølging
+- Oppfølging
 
-Digitalt oppfølgingstiltak/digital jobbklubb
+- Digitalt oppfølgingstiltak/digital jobbklubb
 
-Jobbklubb
+- Jobbklubb
 
-Arbeidsrettet rehabilitering
+- Arbeidsrettet rehabilitering
 
 Tabellen under viser summen av faktiske utbetalinger per tiltakstype og faktisk gjennomførte tiltaksplasser per måned per september 2025.
 

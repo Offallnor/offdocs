@@ -20,10 +20,10 @@ Spørsmålet er forelagt Arbeids- og inkluderingsdepartementet, som har gitt fø
 
 Tabellen under viser hvor mange i Arbeids- og velferdsdirektoratet og i øvrig del av etaten som har forventet utbetalt lønn over 1 mill. kroner fordelt på ledere og medarbeidere. Tabellen viser ressurser med registrert årslønn ganget med stillingsprosent. Tallene vil endres avhengig av månedlige variasjoner, som fungeringer og opphør/endring av engasjementer, samt som følge av at resultatene for lønnsoppgjøret 2025 legges inn.
 
-|  |  | Direktoratet | Øvrig del av etaten | Sum alle med over 1 mill |  |  |  |  |  |  |  |  |  |  |
+|  |  | Direktoratet |  |  |  |  |  | Øvrig del av etaten |  |  |  |  |  | Sum alle med over 1 mill |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  |  | Ledere | Medarbeidere | Ledere | Medarbeidere | Sum alle med over 1 mill |  |  |  |  |  |  |  |  |
-| Dato | Hendelse | Over 1 mill | Totalt | Prosentandel | Over 1 mill | Totalt | Prosentandel | Over 1 mill | Totalt | Prosentandel | Over 1 mill | Totalt | Prosentandel | Sum alle med over 1 mill |
+|  |  | Ledere |  |  | Medarbeidere |  |  | Ledere |  |  | Medarbeidere |  |  |  |
+| Dato | Hendelse | Over 1 mill | Totalt | Prosentandel | Over 1 mill | Totalt | Prosentandel | Over 1 mill | Totalt | Prosentandel | Over 1 mill | Totalt | Prosentandel |  |
 | 01.01.2020 | Inngangen av året | 40 | 116 | 34,48 % | 15 | 1227 | 1,22 % | 45 | 1063 | 4,23 % | 11 | 11773 | 0,09 % | 111 |
 | 01.01.2021 | Inngangen av året | 44 | 110 | 40,00 % | 25 | 1329 | 1,88 % | 48 | 1037 | 4,63 % | 13 | 12501 | 0,10 % | 130 |
 | 01.01.2022 | Inngangen av året | 66 | 135 | 48,89 % | 36 | 1387 | 2,60 % | 67 | 1029 | 6,51 % | 24 | 12997 | 0,18 % | 193 |

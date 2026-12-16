@@ -16,7 +16,7 @@ Hva vil det koste å pensjonsregulere gjenlevendetillegget til alderspensjoniste
 
 Spørsmålet er forelagt Arbeids- og inkluderingsdepartementet, som har gitt følgende svar:
 
-«Departementet legger til grunn at spørsmålet som ønskes besvart er kostnaden av å pensjonsregulere gjenlevendetillegget i 2026. Utgiftene til gjenlevendetillegget i 2026 er anslått til om lag 4,4 mrd. kroner når tillegget nominelt videreføres ved reguleringen 1. mai 2026. Forutsatt anslag på pris- og lønnsvekst i Nasjonalbudsjett 2026 er merutgiftene av å regulere gjenlevendetillegget i alderspensjon med gjennomsnittet av pris- og lønnsvekst anslått til 82 mill. kroner i 2026.
+«Departementet legger til grunn at spørsmålet som ønskes besvart er kostnaden av å pensjonsregulere gjenlevendetillegget i 2026 . Utgiftene til gjenlevendetillegget i 2026 er anslått til om lag 4,4 mrd. kroner når tillegget nominelt videreføres ved reguleringen 1. mai 2026. Forutsatt anslag på pris- og lønnsvekst i Nasjonalbudsjett 2026 er merutgiftene av å regulere gjenlevendetillegget i alderspensjon med gjennomsnittet av pris- og lønnsvekst anslått til 82 mill. kroner i 2026.
 
 Gitt forutsetninger om at det ikke foretas endringer i samordningsreglene, vil forslaget innebære mindreutgifter for Statens pensjonskasse under kap. 612, post 01. Effektene av dette vil være små, og er av kapasitetshensyn ikke beregnet.
 

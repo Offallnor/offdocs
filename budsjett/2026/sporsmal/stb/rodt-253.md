@@ -18,25 +18,23 @@ Spørsmålet er forelagt Arbeids- og inkluderingsdepartementet, som har gitt fø
 
 «Eksterne tiltaksleverandører kan ha avtaler innen følgende arbeidsmarkedstiltak:
 
-Gruppe arbeidsmarkedsopplæring (AMO)
+- Gruppe arbeidsmarkedsopplæring (AMO)
 
-Gruppe fag- og yrkesopplæring (Videregående skole/ Høyere yrkesfaglig utdanning)
+- Gruppe fag- og yrkesopplæring (Videregående skole/ Høyere yrkesfaglig utdanning)
 
-Avklaring
+- Avklaring
 
-Oppfølging
+- Oppfølging
 
-Digitalt oppfølgingstiltak/digital jobbklubb
+- Digitalt oppfølgingstiltak/digital jobbklubb
 
-Jobbklubb
+- Jobbklubb
 
-Arbeidsrettet rehabilitering
+- Arbeidsrettet rehabilitering
 
-Arbeidsforberedende trening
+- Arbeidsforberedende trening
 
-Varig tilrettelagt arbeid (VTA) i forhåndsgodkjent virksomhet
-
-Tabellen under viser gjennomsnittlig antall tiltaksplasser per måned og regnskapsførte utgifter per tiltak. Arbeids- og velferdsetaten har ved utgangen av september 2025 kjøpt tiltak for om lag fem milliarder kroner fra eksterne tiltaksleverandører.
+- Varig tilrettelagt arbeid (VTA) i forhåndsgodkjent virksomhet
 
 Tall per september 2025
 

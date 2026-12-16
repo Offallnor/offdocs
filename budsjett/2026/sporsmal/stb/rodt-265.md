@@ -24,7 +24,7 @@ Det benyttes data over uføretrygdede i 2021 og pensjonsgivende inntekt for 2021
 
 Tabell: Oversikt over gjennomsnittlig merinntekt til hhv alle uføre og uføretrygdede med registrert inntekt mer enn 0 kroner i pensjonsgivende inntekt (år 2021).
 
-| Fribeløp | Gjennomsnittlig merinntekt ved høyere fribeløp. Samtlige uføre (i kroner) | Gjennomsnittlig merinntekt ved høyere fribeløp. Uføre med inntekt (i kroner) |
+| Fribeløp | Gjennomsnittlig merinntektved høyere fribeløp.Samtlige uføre (i kroner) | Gjennomsnittlig merinntektved høyere fribeløp.Uføre med inntekt (i kroner) |
 |---|---|---|
 | 0,4* | 0 | 0 |
 | 0,5 | 511 | 1 725 |

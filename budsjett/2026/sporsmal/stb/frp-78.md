@@ -16,13 +16,13 @@ Hva vil være provenyvirkningen av å halvere eller fjerne avkortningen i pensjo
 
 «Spørsmålet er forelagt Arbeids- og inkluderingsdepartementet, som har gitt følgende svar:
 
-«Alderspensjon, uføretrygd, gjenlevendepensjon og AFP
+« Alderspensjon, uføretrygd, gjenlevendepensjon og AFP
 
 Tabell 1 og 2 viser merutgifter til alderspensjon, uføretrygd, gjenlevendepensjon og offentlig AFP som følge av en økning i grunnpensjon til gifte/samboende ved innføring hhv. 1. juli og 1. september 2026.
 
 Tabell 1. Økonomiske konsekvenser av å øke grunnpensjonen til gifte/samboende pensjonister. Innføring 1. juli 2026. Tall i mill. kroner (G=133 241 kroner)
 
-|  | Alderspensjon (2670.70) | Uføretrygd (2655.70) | Gjenlevendepensjon (2680.70) | SPK (612.01) | Sum |  |  |  |  |  |
+|  | Alderspensjon (2670.70) |  | Uføretrygd (2655.70) |  | Gjenlevendepensjon (2680.70) |  | SPK (612.01) |  | Sum |  |
 |---|---|---|---|---|---|---|---|---|---|---|
 |  | 0,95 G | 1,00 G | 0,95 G | 1,00 G | 0,95 G | 1,00 G | 0,95 G | 1,00 G | 0,95 G | 1,00 G |
 | 2026 | 1 425 | 2 855 | 149 | 298 | 0,9 | 1,9 | 11 | 21 | 1 586 | 3 146 |
@@ -30,7 +30,7 @@ Tabell 1. Økonomiske konsekvenser av å øke grunnpensjonen til gifte/samboende
 
 Tabell 2. Økonomiske konsekvenser av å øke grunnpensjonen til gifte/samboende pensjonister. Innføring 1. september 2026. Tall i mill. kroner (G=133 241 kroner)
 
-|  | Alderspensjon (2670.70) | Uføretrygd (2655.70) | Gjenlevendepensjon (2680.70) | SPK (612.01) | Sum |  |  |  |  |  |
+|  | Alderspensjon (2670.70) |  | Uføretrygd (2655.70) |  | Gjenlevendepensjon (2680.70) |  | SPK (612.01) |  | Sum |  |
 |---|---|---|---|---|---|---|---|---|---|---|
 |  | 0,95 G | 1,00 G | 0,95 G | 1,00 G | 0,95 G | 1,00 G | 0,95 G | 1,00 G | 0,95 G | 1,00 G |
 | 2026 | 950 | 1 903 | 99 | 198 | 0,6 | 1,2 | 7 | 14 | 1 057 | 2 097 |
@@ -64,4 +64,4 @@ Denne må endres til «Minste årlige ytelse er likevel 2,454 ganger grunnbeløp
 
 Dersom minsteytelsen for denne gruppen fra i stedet skal bli lik som for enslige må § 12-13 andre ledd endres til:
 
-«Minste årlige ytelse er 2,329 ganger grunnbeløpet (ordinær sats) for personer som lever sammen med en ektefelle (se § 1-5) eller med en samboer i et samboerforhold som har vart i minst 12 av de siste 18 månedene. Minste årlige ytelse er likevel 2,529 ganger grunnbeløpet dersom vedkommende mottar en uføretrygd som er en omregnet uførepensjon. (...).»
+«Minste årlige ytelse er 2,329 ganger grunnbeløpet (ordinær sats) for personer som lever sammen med en ektefelle (se § 1-5) eller med en samboer i et samboerforhold som har vart i minst 12 av de siste 18 månedene. Minste årlige ytelse er likevel 2, 529 ganger grunnbeløpet dersom vedkommende mottar en uføretrygd som er en omregnet uførepensjon. (...).»

@@ -18,9 +18,9 @@ Spørsmålet er forelagt Arbeids- og inkluderingsdepartementet, som har gitt fø
 
 «Sykepengeutgiftene for selvstendige (kap. 2650, post 71) omfatter også sykepenger til selvstendige som har tegnet forsikring. Dvs. at i tillegg til de obligatoriske sykepengene fra trygden med 80 prosent kompensasjon fra 17. dag, omfatter utbetalingene også sykepenger til selvstendige som har tegnet forsikring for å få:
 
-100 prosent av sykepengegrunnlaget fra 17. sykedag, eller
+- 100 prosent av sykepengegrunnlaget fra 17. sykedag, eller
 
-100 prosent av sykepengegrunnlaget fra 1. sykedag.
+- 100 prosent av sykepengegrunnlaget fra 1. sykedag.
 
 For jordbrukere og fiskere er dekningen fom. 17. dag allerede 100 pst. som følge av kollektivavtaler. Dette betyr at en oppjustering av kompensasjonsgraden ikke vil ha noen direkte betydning for folketrygdens utgifter, men medføre lavere inntekter fra produktavgift og jordbruksavtale. Dette føres utenfor folketrygden.
 
@@ -30,7 +30,7 @@ Merutgiftene omfatter dermed merutgifter på kap. 2650, post 71 og mindreinntekt
 
 Tabell 1 viser anslåtte netto merutgifter ved en økning til 100 pst. dekningsgrad.
 
-Tabell 1: Netto merutgifter (Kap. 2650.71 og Kap. 5700.71), mill. 2026-kroner
+Tabell 1 : Netto merutgifter (Kap. 2650.71 og Kap. 5700.71), mill. 2026-kroner
 
 | Dekningsgrad | Merutgift (Helårseffekt – kommer i 2027) | Merutgifter i 2026 ved innføring fra 1.4.2026 |
 |---|---|---|

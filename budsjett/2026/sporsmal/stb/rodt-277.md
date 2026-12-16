@@ -24,7 +24,7 @@ Arbeids- og velferdsdirektoratet anslår på usikkert grunnlag at provenyeffekte
 
 Tabell 1: Budsjetteffekt av å øke barnetillegget for uføre. Innføring fra januar og juli 2026.
 
-|  | Økt barnetillegg (per barn) i G | Budsjetteffekt 2026 ved innføring 1. januar (i mill. kr.) | Budsjetteffekt 2026 ved innføring 1. mai (i mill. kr.) | Budsjetteffekt 2026 ved innføring 1. juli (i mill. kr.) |
+|  | Økt barnetillegg (per barn) i G | Budsjetteffekt 2026 ved innføring 1. januar (i mill. kr.) | Budsjetteffekt 2026 ved innføring 1. mai(i mill. kr.) | Budsjetteffekt 2026 ved innføring 1. juli (i mill. kr.) |
 |---|---|---|---|---|
 | a | 0,007 G (993 kr) | 55 | 37 | 27 |
 | b | 0,015 G (2 000 kr) | 118 | 78 | 59 |

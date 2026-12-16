@@ -16,4 +16,4 @@ Ber om en detaljert beskrivelse og tallgrunnlag for at departementet anslår at 
 
 Spørsmålet er forelagt Arbeids- og inkluderingsdepartementet, som har gitt følgende svar:
 
-«Departementet har lagt oljepionerkommisjonens rapport, beregninger og anbefalinger til grunn i arbeidet. Der er det anslått at 650 personer vil oppfylle kravene til å motta kompensasjon, gitt anbefalt innretning på ordningen. Dette fremkommer i tabell 15.1 på side 122 i NOU 2022: 19 Oljepionerene en kompensasjonsordning.»
+«Departementet har lagt oljepionerkommisjonens rapport, beregninger og anbefalinger til grunn i arbeidet. Der er det anslått at 650 personer vil oppfylle kravene til å motta kompensasjon, gitt anbefalt innretning på ordningen. Dette fremkommer i tabell 15.1 på side 122 i NOU 2022: 19 Oljepionerene en kompensasjonsordning. »
