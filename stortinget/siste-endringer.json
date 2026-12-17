@@ -1,731 +1,449 @@
 {
- "dato": "2026-12-16",
+ "dato": "2026-12-17",
  "nye": {
   "sporsmal": [
    {
-    "id": "132819",
+    "id": "132832",
     "type": "Skriftlig spørsmål",
-    "dato": "2026-12-16",
-    "tittel": "Er statsråden enig med AP-representant fra Østfold, Hashim Abdi, i at ordførerne i Sarpsborg og Fredrikstad ikke evner annet enn å snakke om ulempene Sarpsborg og Fredrikstad har, og deler hun oppfatningen om at den jobben ordførerne i Nedre Glomma har gjort de siste årene har bidratt til et hotspot for fremmedfrykt?",
-    "fra": "Tage Pettersen (H)",
-    "til_minister_id": "ARI",
-    "til": "arbeids- og inkluderingsministeren",
+    "dato": "2026-12-17",
+    "tittel": "Ifølge Prop.1 S (2026-2027) er det reduksjon i direkte utslipp fra anlegg, drift og vedlikehold hos Statens vegvesen fra 2024 til 2025. Det fremkommer imidlertid at deler av denne utslippsreduksjonen skyldes lavere utbyggingsaktivitet. \nStatsråden bes redegjøre for hvor stor andel av utslippsreduksjonen som skyldes fallende utbyggingsaktivitet hos Statens vegvesen?",
+    "fra": "Bård Hoksrud (FrP)",
+    "til_minister_id": "SD",
+    "til": "samferdselsministeren",
     "besvart_av": null,
     "status": "til_behandling",
     "emne": [],
-    "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111823"
+    "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111838"
    },
    {
-    "id": "132818",
+    "id": "132831",
     "type": "Skriftlig spørsmål",
-    "dato": "2026-12-16",
-    "tittel": "Vil statsråden utdype hva som er grunnlaget for påstanden om at pasientenes erfaringer med gruppeunntaket er gode, herunder offentliggjøre statistikk over antall søknader, innvilgelser og avslag for pasientene fordelt på helseforetak og helseregioner, samt oppsummere begrunnelse for avslag hos de respektive helseforetak og regioner?",
-    "fra": "Alf Erik Andersen (FrP)",
+    "dato": "2026-12-17",
+    "tittel": "Har statsråden vurdert hvilke konsekvenser av økt CO₂-avgift og skjerpede omsetningskrav for biodrivstoff i sjøfarten kan få for nasjonal drivstoffberedskap og maritim transportkapasitet, og hvilke tiltak vil statsråden iverksette for å sikre tilgang på fartøy, sjøfolk og bunkringsinfrastruktur som et ledd i totalforsvaret i krise og krig?",
+    "fra": "Mahmoud Farahmand (H)",
+    "til_minister_id": "SD",
+    "til": "samferdselsministeren",
+    "besvart_av": null,
+    "status": "til_behandling",
+    "emne": [],
+    "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111837"
+   },
+   {
+    "id": "132830",
+    "type": "Skriftlig spørsmål",
+    "dato": "2026-12-17",
+    "tittel": "Vil statsråden sørge for at regionale flyforbindelser til og fra Bardufoss lufthavn blir særskilt utredet før konkurransegrunnlaget for FOT-kjøpet fra 1. november 2028 fastsettes, med oppdaterte militære og sivile transportbehov som grunnlag, og når vil en slik vurdering foreligge?",
+    "fra": "Erlend Svardal Bøe (H)",
+    "til_minister_id": "SD",
+    "til": "samferdselsministeren",
+    "besvart_av": null,
+    "status": "til_behandling",
+    "emne": [],
+    "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111836"
+   },
+   {
+    "id": "132829",
+    "type": "Skriftlig spørsmål",
+    "dato": "2026-12-17",
+    "tittel": "Hva er bakgrunnen for presiseringen av rammebetingelsene for anskaffelsen av standardfartøy som ble offentliggjort 21.11.26, hvor FMA skriver at tidligere etablerte økonomiske terskelverdier ikke utgjør «absolutte minimumskrav», og mener statsråden at regjeringen og underliggende etaters dialog med verftsnæringen før markedssignaliseringen 20.10.26. var god nok, til tross for behovet for å presisere kravene i etterkant av offentliggjøringen?",
+    "fra": "Peter Frølich (H)",
+    "til_minister_id": "FD",
+    "til": "forsvarsministeren",
+    "besvart_av": null,
+    "status": "til_behandling",
+    "emne": [],
+    "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111834"
+   },
+   {
+    "id": "132828",
+    "type": "Skriftlig spørsmål",
+    "dato": "2026-12-17",
+    "tittel": "Hvordan planlegger regjeringen å ivareta Stortingets forventning om at de nye standardfartøyene til Sjøforsvaret skal «utvikles og bygges av norskkontrollerte virksomheter», og at det skal «etableres kapasitet og kompetanse for å kunne understøtte og reparere militære fartøyer langs hele kysten»? Ber om en konkretisert og helhetlig oversikt over gjennomførte og planlagte tiltak for å ivareta Stortingets intensjon.",
+    "fra": "Peter Frølich (H)",
+    "til_minister_id": "FD",
+    "til": "forsvarsministeren",
+    "besvart_av": null,
+    "status": "til_behandling",
+    "emne": [],
+    "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111833"
+   },
+   {
+    "id": "132827",
+    "type": "Skriftlig spørsmål",
+    "dato": "2026-12-17",
+    "tittel": "Kan statsråden gi en full oversikt over de cirka 300 bedriftene som hennes eget departement anslår vil bli rammet av regjeringens forslag om å forby fossilt brensel til indirekte fyring i ikke-kvotepliktig industri fra 2030?",
+    "fra": "Marius Arion Nilsen (FrP)",
+    "til_minister_id": "KLD",
+    "til": "klima- og miljøministeren",
+    "besvart_av": null,
+    "status": "til_behandling",
+    "emne": [],
+    "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111831"
+   },
+   {
+    "id": "132826",
+    "type": "Skriftlig spørsmål",
+    "dato": "2026-12-17",
+    "tittel": "Vil statsråden ta initiativ til å gjennomgå finansieringen av Ryfast og bidra til å redusere bompengebelastningen, slik at vanlige folk fortsatt har råd til å bo og arbeide i Ryfylke, og hvordan kan statsråden forsvare at innbyggerne i Ryfylke skal betale stadig mer for å bruke denne veiforbindelsen til Nord-Jæren?",
+    "fra": "May Helen Hetland Ervik (FrP)",
+    "til_minister_id": "SD",
+    "til": "samferdselsministeren",
+    "besvart_av": null,
+    "status": "til_behandling",
+    "emne": [],
+    "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111830"
+   },
+   {
+    "id": "132825",
+    "type": "Skriftlig spørsmål",
+    "dato": "2026-12-17",
+    "tittel": "Ambulansepersonell må ha førerkort klasse C1 for å kunne kjøre ambulanse. Dette er et tilleggskrav som ikke er en integrert del av utdanningen, og som studentene og lærlingene i stor grad må betale selv. Dette er en betydelig utgift for unge mennesker som utdanner seg til et yrke helsetjenesten er avhengig av. \nVil statsråden sikre at nødvendige førerkort dekkes for lærlinger og studenter i prehospitale tjenester?",
+    "fra": "Audun Hammer Hovda (SV)",
     "til_minister_id": "HHD",
     "til": "helse- og omsorgsministeren",
     "besvart_av": null,
     "status": "til_behandling",
     "emne": [],
-    "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111822"
+    "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111829"
    },
    {
-    "id": "132817",
+    "id": "132824",
     "type": "Skriftlig spørsmål",
-    "dato": "2026-12-16",
-    "tittel": "Mener statsråden at lokaldemokratiet er tilstrekkelig ivaretatt når Statnett går videre med en kraftledningstrasé som berørte kommuner har sterke innvendinger mot, og vil statsråden sikre at alternative traseer blir grundig utredet?",
+    "dato": "2026-12-17",
+    "tittel": "Hvordan vurderer statsråden finansieringsmodellen for Ryfast sammenlignet med andre ferjeavløsningsprosjekter, og hvilke konsekvenser venter statsråden at takstøkningen fra 2027 vil få for pendling mellom Ryfylke og Nord-Jæren?",
+    "fra": "Anne Kristine Linnestad (H)",
+    "til_minister_id": "SD",
+    "til": "samferdselsministeren",
+    "besvart_av": null,
+    "status": "til_behandling",
+    "emne": [],
+    "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111828"
+   },
+   {
+    "id": "132823",
+    "type": "Skriftlig spørsmål",
+    "dato": "2026-12-17",
+    "tittel": "Hvordan vil statsråden sikre at utenlandske formidlingsplattformer som Airbnb, samt korttidsutleie formidlet via annonsemarkedsplasser som Finn.no, faktisk krever inn og innbetaler overnattingsavgift på lik linje med hotell- og overnattingsnæringen i de kommunene som innfører besøksbidrag, og hvilke kontroll- og sanksjonsmuligheter vil kommunene få for å følge opp dette?",
+    "fra": "Erlend Larsen (H)",
+    "til_minister_id": "NFD",
+    "til": "næringsministeren",
+    "besvart_av": null,
+    "status": "til_behandling",
+    "emne": [],
+    "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111827"
+   },
+   {
+    "id": "132822",
+    "type": "Skriftlig spørsmål",
+    "dato": "2026-12-17",
+    "tittel": "Vil statsråden ta initiativ til å gjenoppta og ferdigstille del 2 av Landbruksdirektoratets utredning om en teknologi- og konkurransenøytral tilskuddsordning for behandling av husdyrgjødsel, slik at utredningen foreligger som beslutningsgrunnlag før jordbruksforhandlingene i 2027?",
+    "fra": "Erlend Larsen (H)",
+    "til_minister_id": "LMD",
+    "til": "landbruks- og matministeren",
+    "besvart_av": null,
+    "status": "til_behandling",
+    "emne": [],
+    "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111826"
+   },
+   {
+    "id": "132821",
+    "type": "Skriftlig spørsmål",
+    "dato": "2026-12-17",
+    "tittel": "Hvilken konsekvensutredning ligger til grunn for økningen av omsetningskravet for biodrivstoff i sjøfarten til 14,5 volumprosent i 2027, og kan statsråden legge fram beregningene som begrunner dette nivået sammenlignet med et krav på 8 prosent, herunder tilgjengelige biodrivstoffvolumer, kostnader og utslippsreduksjoner?",
     "fra": "Hans Edvard Askjer (KrF)",
-    "til_minister_id": "END",
-    "til": "energiministeren",
+    "til_minister_id": "KLD",
+    "til": "klima- og miljøministeren",
     "besvart_av": null,
     "status": "til_behandling",
     "emne": [],
-    "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111821"
+    "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111825"
    },
    {
-    "id": "132816",
+    "id": "132820",
     "type": "Skriftlig spørsmål",
-    "dato": "2026-12-16",
-    "tittel": "Hva vil statsråden gjøre for å sikre at personer med funksjonsnedsettelser kan delta i det politiske liv på lik linje med andre?",
-    "fra": "Grunde Almeland (V)",
-    "til_minister_id": "KUKUD",
-    "til": "kultur- og likestillingsministeren",
+    "dato": "2026-12-17",
+    "tittel": "Hvordan vil regjeringen legge til rette for økt handel og styrkede handelsforbindelser med Israel, samtidig som den arbeider for å innføre et forbud mot handel med deler av Israel?",
+    "fra": "Joel Ystebø (KrF)",
+    "til_minister_id": "UD",
+    "til": "utenriksministeren",
     "besvart_av": null,
     "status": "til_behandling",
     "emne": [],
-    "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111820"
-   },
-   {
-    "id": "132815",
-    "type": "Skriftlig spørsmål",
-    "dato": "2026-12-16",
-    "tittel": "Deler statsråden sin partifelle stortingsrepresentant Hashim Abdis karakteristikk av Anders Magnus som en «sjarlatan» som har gjort karriere av å fortelle minoritetskvinner hvor undertrykte de er, og mener statsråden at slike karakteristikker bidrar til å styrke eller svekke arbeidet mot negativ sosial kontroll og kvinneundertrykking i Norge?",
-    "fra": "Erlend Wiborg (FrP)",
-    "til_minister_id": "ARI",
-    "til": "arbeids- og inkluderingsministeren",
-    "besvart_av": null,
-    "status": "til_behandling",
-    "emne": [],
-    "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111814"
-   },
-   {
-    "id": "132814",
-    "type": "Skriftlig spørsmål",
-    "dato": "2026-12-16",
-    "tittel": "Er det riktig at Forsvarets hundeskole ikke skal godkjenne eller re-godkjenne hunder for HV i 2027 og hva er begrunnelsen for det?",
-    "fra": "Alf Erik Andersen (FrP)",
-    "til_minister_id": "FD",
-    "til": "forsvarsministeren",
-    "besvart_av": null,
-    "status": "til_behandling",
-    "emne": [],
-    "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111813"
-   },
-   {
-    "id": "132813",
-    "type": "Skriftlig spørsmål",
-    "dato": "2026-12-16",
-    "tittel": "Kan statsråden redegjøre for hvilke større kapasitetsøkende prosjekter på strekningen R13 Hovedbanen Kongsberg-Dal og spesifikt for strekningen Lillestrøm-Dal som har vært foreslått, prioritert, utsatt eller ikke realisert i de nasjonale transportplanene gjennom perioden, samt hvordan investeringene har utviklet seg sammenlignet med passasjervekst, kapasitetsutnyttelse og dokumentert vedlikeholdsbehov?",
-    "fra": "Tom Staahle (FrP)",
-    "til_minister_id": "SD",
-    "til": "samferdselsministeren",
-    "besvart_av": null,
-    "status": "til_behandling",
-    "emne": [],
-    "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111812"
-   },
-   {
-    "id": "132812",
-    "type": "Skriftlig spørsmål",
-    "dato": "2026-12-16",
-    "tittel": "Kan samferdselsministeren legge frem en oversikt over samlede statlige bevilgninger og faktiske investeringer til kapasitetsutvidelser, vedlikehold og fornyelse på jernbanestrekningen Kongsberg––Jessheim–Dal i perioden 2001–2026 der R13 går, fordelt på år og tiltak?",
-    "fra": "Tom Staahle (FrP)",
-    "til_minister_id": "SD",
-    "til": "samferdselsministeren",
-    "besvart_av": null,
-    "status": "til_behandling",
-    "emne": [],
-    "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111811"
-   },
-   {
-    "id": "132811",
-    "type": "Skriftlig spørsmål",
-    "dato": "2026-12-16",
-    "tittel": "Hvilket handlingsrom har statsråden til å gi Statens vegvesen føringer ved utformingen av nye ferjekontrakter på riksveinettet, og hvordan vil statsråden sikre vertskommunene reell innflytelse på premissene for ferjedriften, slik at nye langsiktige kontrakter ikke blir til hinder for fremtidige veiløsninger og lokal by- og samfunnsutvikling?",
-    "fra": "Remi Sølvberg (R)",
-    "til_minister_id": "SD",
-    "til": "samferdselsministeren",
-    "besvart_av": null,
-    "status": "til_behandling",
-    "emne": [],
-    "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111810"
-   },
-   {
-    "id": "132810",
-    "type": "Skriftlig spørsmål",
-    "dato": "2026-12-16",
-    "tittel": "Kan statsråden klargjere om ein framleis kan legge til grunn at tunnelen på er tilgjengeleg for naudetatar under utrykking på natta - eller om naudetatane må oppfatte signala frå entreprenør som ei endring i desse føresetnadane. Og vil statsråden i så fall klargjere om ekstrakostnadane dette eventuelt medfører vil bli dekka av regjeringa?",
-    "fra": "Erling Sande (Sp)",
-    "til_minister_id": "SD",
-    "til": "samferdselsministeren",
-    "besvart_av": null,
-    "status": "til_behandling",
-    "emne": [],
-    "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111809"
-   },
-   {
-    "id": "132796",
-    "type": "Skriftlig spørsmål",
-    "dato": "2026-12-16",
-    "tittel": "Kan statsråden dokumentere hvordan Jernbanedirektoratet har oppfylt kravet om dialog med Østfold fylkeskommune i forbindelse med beslutningen om å innstille togtrafikken på Østre linje, hvilke alternative tiltak som er vurdert, og om statsråden vil kreve en ny vurdering av beslutningen dersom departementets forutsetninger ikke er fulgt?",
-    "fra": "Remi Sølvberg (R)",
-    "til_minister_id": "SD",
-    "til": "samferdselsministeren",
-    "besvart_av": null,
-    "status": "til_behandling",
-    "emne": [],
-    "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111808"
-   },
-   {
-    "id": "132795",
-    "type": "Skriftlig spørsmål",
-    "dato": "2026-12-16",
-    "tittel": "En person ble skadet under ei treningsøkt i Forsvaret og har i ettertid fått varige men. Han ble ikke tilkjent erstatning for yrkesskade og tok dette til retten. Etter å ha vunnet i tingretten tapte han i lagmannsretten og Høyesterett tok ikke inn anken. I etterkant av hans sak er lovverket endret. Ville saken til Eirik Lundby fått et annet utfall med dagens lovgivning og vil statsråden om så er tilfelle ta initiativ til å rydde opp i saken?",
-    "fra": "Bent-Joacim Bentzen (Sp)",
-    "til_minister_id": "FD",
-    "til": "forsvarsministeren",
-    "besvart_av": null,
-    "status": "til_behandling",
-    "emne": [],
-    "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111807"
-   },
-   {
-    "id": "132794",
-    "type": "Skriftlig spørsmål",
-    "dato": "2026-12-16",
-    "tittel": "Har regjeringen faktisk gjennomført en utredning av forbud mot faste etter-skole-tilbud med overnatting, slik Stortinget gjentatte ganger er blitt opplyst om og vil statsråden oversende den fullstendige utredningen, inkludert vurderinger av et generelt, religionsnøytralt forbud og et forbud for yngre barn? Dersom ingen slik utredning foreligger bes det om at det redegjøres for hva regjeringens opplysninger og konklusjon baseres på?",
-    "fra": "Jon Engen-Helgheim (FrP)",
-    "til_minister_id": "BABAD",
-    "til": "barne- og familieministeren",
-    "besvart_av": null,
-    "status": "til_behandling",
-    "emne": [],
-    "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111806"
-   },
-   {
-    "id": "132793",
-    "type": "Skriftlig spørsmål",
-    "dato": "2026-12-16",
-    "tittel": "Undertegnede er blitt gjort kjent med utfordringer knyttet til å få etablert det nye politihuset og Samvirkesenter Nord i Bodø innenfor en rimelig tidsramme. Statsbygg har overtatt prosjektarbeidet etter en beslutning av departementet, og venter nå på oppdragsbrev for å forhindre at prosjektet både blir fordyrende og kraftig forsinket. \nNår vil nytt politihus og Samvirkesenter Nord i Bodø være etablert og tatt i bruk?",
-    "fra": "Bent-Joacim Bentzen (Sp)",
-    "til_minister_id": "JUJUD",
-    "til": "justis- og beredskapsministeren",
-    "besvart_av": null,
-    "status": "til_behandling",
-    "emne": [],
-    "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111805"
-   },
-   {
-    "id": "132792",
-    "type": "Skriftlig spørsmål",
-    "dato": "2026-12-16",
-    "tittel": "Voldserstatningsloven har en erstatningsbestemmelse som gir erstatning der den voldsutsatte har dom mot skadevolder, og en erstatningsbestemmelse som gir erstatning der den voldsutsatte ikke kan få dom. Når den voldsutsatte skal få tilleggserstatning etter overgangsregelen, krever imidlertid loven dom mot skadevolder. \nHvorfor har lovgiver valgt å forskjellsbehandle voldsutsatte med og uten dom mot skadevolder, når det skal innvilges tilleggserstatning etter overgangsregelen?",
-    "fra": "Mirell Høyer-Berntsen (SV)",
-    "til_minister_id": "JUJUD",
-    "til": "justis- og beredskapsministeren",
-    "besvart_av": null,
-    "status": "til_behandling",
-    "emne": [],
-    "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111804"
+    "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111824"
    }
   ],
   "anmodningsvedtak": [],
   "representantforslag": [
    {
-    "id": "200593",
+    "id": "200598",
     "sesjon_fremmet": "2026-2027",
     "behandlet_sesjon": null,
-    "tittel": "Representantforslag fra stortingsrepresentantene Bård Hoksrud, Liv Gustavsen, May Helen Hetland Ervik, Ingunn Skogmo-Nordvang, Frank Edvard Sve, Erlend Wiborg, Morgan Langfeldt, Jon Engen-Helgheim, Tom Staahle og Julia Brännström Nordtug om å sikre togpendlerne tog fremfor buss for tog",
+    "tittel": "Representantforslag fra stortingsrepresentantene Hans Edvard Askjer, Jorunn Gleditsch Lossius og Harry Valderhaug om å frita husholdningene fra nettleie",
     "komite": null,
     "emne": [],
     "forslagstillere": [
      {
-      "navn": "Bård Hoksrud",
-      "parti": "FrP"
+      "navn": "Hans Edvard Askjer",
+      "parti": "KrF"
      },
      {
-      "navn": "Erlend Wiborg",
-      "parti": "FrP"
+      "navn": "Harry Valderhaug",
+      "parti": "KrF"
      },
      {
-      "navn": "Frank Edvard Sve",
-      "parti": "FrP"
-     },
-     {
-      "navn": "Ingunn Skogmo-Nordvang",
-      "parti": "FrP"
-     },
-     {
-      "navn": "Jon Engen-Helgheim",
-      "parti": "FrP"
-     },
-     {
-      "navn": "Julia Brännström Nordtug",
-      "parti": "FrP"
-     },
-     {
-      "navn": "Liv Gustavsen",
-      "parti": "FrP"
-     },
-     {
-      "navn": "May Helen Hetland Ervik",
-      "parti": "FrP"
-     },
-     {
-      "navn": "Morgan Langfeldt",
-      "parti": "FrP"
-     },
-     {
-      "navn": "Tom Staahle",
-      "parti": "FrP"
+      "navn": "Jorunn Gleditsch Lossius",
+      "parti": "KrF"
      }
     ],
-    "henvisning": "Dokument 8:81 S (2026-2027)",
+    "henvisning": "Dokument 8:86 S (2026-2027)",
     "status": "mottatt",
     "utfall": "ukjent",
     "utfall_tekst": null,
-    "sak_url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200593"
+    "sak_url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200598"
    },
    {
-    "id": "200594",
+    "id": "200599",
     "sesjon_fremmet": "2026-2027",
     "behandlet_sesjon": null,
-    "tittel": "Representantforslag fra stortingsrepresentantene Geir Inge Lien, Bengt Fasteraune og Trygve Slagsvold Vedum om hastetiltak for togkapasiteten",
+    "tittel": "Representantforslag fra stortingsrepresentantene Hans Edvard Askjer, Jorunn Gleditsch Lossius og Harry Valderhaug om å gi alle husholdninger i områder med dyr strøm Norgespris automatisk uten å måtte søke",
     "komite": null,
     "emne": [],
     "forslagstillere": [
      {
-      "navn": "Bengt Fasteraune",
-      "parti": "Sp"
+      "navn": "Hans Edvard Askjer",
+      "parti": "KrF"
      },
      {
-      "navn": "Geir Inge Lien",
-      "parti": "Sp"
+      "navn": "Harry Valderhaug",
+      "parti": "KrF"
      },
      {
-      "navn": "Trygve Slagsvold Vedum",
-      "parti": "Sp"
+      "navn": "Jorunn Gleditsch Lossius",
+      "parti": "KrF"
      }
     ],
-    "henvisning": "Dokument 8:82 S (2026-2027)",
+    "henvisning": "Dokument 8:87 S (2026-2027)",
     "status": "mottatt",
     "utfall": "ukjent",
     "utfall_tekst": null,
-    "sak_url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200594"
+    "sak_url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200599"
+   }
+  ],
+  "saker": [
+   {
+    "id": "200592",
+    "sesjon": "2026-2027",
+    "dokumentgruppe": "representantforslag",
+    "type": "alminneligsak",
+    "tittel": "Representantforslag fra stortingsrepresentantene Hege Bae Nyholt, Marie Sneve Martinussen og Remi Sølvberg om å reversere teoretiseringa av norsk skole og kutte timetall",
+    "korttittel": "Representantforslag om å reversere teoretiseringa av norsk skole og kutte timetall",
+    "henvisning": "Dokument 8:79 S (2026-2027)",
+    "komite": "Utdannings- og forskningskomiteen",
+    "emne": [],
+    "status": "til_behandling",
+    "vedtak": [],
+    "sak_url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200592",
+    "forslag_hentet": false,
+    "enkeltsak": false
    },
    {
     "id": "200595",
-    "sesjon_fremmet": "2026-2027",
-    "behandlet_sesjon": null,
-    "tittel": "Representantforslag fra stortingsrepresentantene Anna Molberg, Amalie Gunnufsen, Tage Pettersen, Erlend Svardal Bøe og Haagen Poppe om å sikre at integrering fører til arbeid, ikke stønadsavhengighet",
-    "komite": null,
-    "emne": [],
-    "forslagstillere": [
-     {
-      "navn": "Anna Molberg",
-      "parti": "H"
-     },
-     {
-      "navn": "Amalie Gunnufsen",
-      "parti": "H"
-     },
-     {
-      "navn": "Erlend Svardal Bøe",
-      "parti": "H"
-     },
-     {
-      "navn": "Haagen Poppe",
-      "parti": "H"
-     },
-     {
-      "navn": "Tage Pettersen",
-      "parti": "H"
-     }
-    ],
+    "sesjon": "2026-2027",
+    "dokumentgruppe": "representantforslag",
+    "type": "alminneligsak",
+    "tittel": "Representantforslag fra stortingsrepresentantene Anna Molberg, Amalie Gunnufsen, Tage Pettersen, Erlend Svardal Bøe og Haagen Poppe om  å sikre at integrering fører til arbeid, ikke stønadsavhengighet",
+    "korttittel": "Representantforslag om å sikre at integrering fører til arbeid, ikke stønadsavhengighet",
     "henvisning": "Dokument 8:83 S (2026-2027)",
-    "status": "mottatt",
-    "utfall": "ukjent",
-    "utfall_tekst": null,
-    "sak_url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200595"
-   },
-   {
-    "id": "200596",
-    "sesjon_fremmet": "2026-2027",
-    "behandlet_sesjon": null,
-    "tittel": "Representantforslag fra stortingsrepresentantene Bård Hoksrud, Frank Edvard Sve, May Helen Hetland Ervik, Liv Gustavsen og Ingunn Skogmo-Nordvang om trygge veier for alle trafikanter",
-    "komite": null,
+    "komite": "Arbeids- og sosialkomiteen",
     "emne": [],
-    "forslagstillere": [
-     {
-      "navn": "Bård Hoksrud",
-      "parti": "FrP"
-     },
-     {
-      "navn": "Frank Edvard Sve",
-      "parti": "FrP"
-     },
-     {
-      "navn": "Ingunn Skogmo-Nordvang",
-      "parti": "FrP"
-     },
-     {
-      "navn": "Liv Gustavsen",
-      "parti": "FrP"
-     },
-     {
-      "navn": "May Helen Hetland Ervik",
-      "parti": "FrP"
-     }
-    ],
-    "henvisning": "Dokument 8:84 S (2026-2027)",
-    "status": "mottatt",
-    "utfall": "ukjent",
-    "utfall_tekst": null,
-    "sak_url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200596"
-   },
-   {
-    "id": "200597",
-    "sesjon_fremmet": "2026-2027",
-    "behandlet_sesjon": null,
-    "tittel": "Representantforslag fra stortingsrepresentantene Julie E. Stuestøl, Ingrid Liland, Marius Langballe Dalin, Grunde Almeland og Guri Melby om en mer uavhengig prosess for valg av medlemmer til Den Norske Nobelkomite",
-    "komite": null,
-    "emne": [],
-    "forslagstillere": [
-     {
-      "navn": "Grunde Almeland",
-      "parti": "V"
-     },
-     {
-      "navn": "Guri Melby",
-      "parti": "V"
-     },
-     {
-      "navn": "Ingrid Liland",
-      "parti": "MDG"
-     },
-     {
-      "navn": "Julie E. Stuestøl",
-      "parti": "MDG"
-     },
-     {
-      "navn": "Marius Langballe Dalin",
-      "parti": "MDG"
-     }
-    ],
-    "henvisning": "Dokument 8:85 S (2026-2027)",
-    "status": "mottatt",
-    "utfall": "ukjent",
-    "utfall_tekst": null,
-    "sak_url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200597"
+    "status": "til_behandling",
+    "vedtak": [],
+    "sak_url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200595",
+    "forslag_hentet": false,
+    "enkeltsak": false
    }
   ],
-  "saker": [],
-  "forslag": [],
+  "forslag": [
+   {
+    "id": "40088735",
+    "sak_id": "200446",
+    "sesjon": "2026-2027",
+    "dato": "2026-12-16",
+    "sak_tittel": "Statsbudsjettet 2027 (kapitler fordelt til arbeids- og sosialkomiteen)",
+    "henvisning": "Prop. 1 S (2026–2027); Innst. 15 S (2026-2027)",
+    "forslag_type": "mindretallsforslag",
+    "betegnelse": "Forslag nr. 2 fra Høyre",
+    "partier": [
+     "H"
+    ],
+    "tekst": "Stortinget ber regjeringen utrede alternative modeller for ordningen med aktivitetshjelpemidler for personer over 26 år hvor målet er at alle skal kunne få mulighet til inntil to aktivitetshjelpemidler. Utredningen skal vurdere hvordan ordningen best kan organiseres og finansieres for å sikre at flere får muligheten til å være i fysisk aktivitet.",
+    "vedtatt": false,
+    "resultat": null,
+    "antall_for": 16,
+    "antall_mot": 85,
+    "sak_url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200446"
+   },
+   {
+    "id": "40088736",
+    "sak_id": "200446",
+    "sesjon": "2026-2027",
+    "dato": "2026-12-16",
+    "sak_tittel": "Statsbudsjettet 2027 (kapitler fordelt til arbeids- og sosialkomiteen)",
+    "henvisning": "Prop. 1 S (2026–2027); Innst. 15 S (2026-2027)",
+    "forslag_type": "mindretallsforslag",
+    "betegnelse": "Forslag nr. 3 fra Høyre",
+    "partier": [
+     "H"
+    ],
+    "tekst": "Stortinget ber regjeringen fremskaffe aggregerte tall for aktivitetshjelpemidler for å sikre bedre oversikt over hvor mange hjelpemidler som er utlånt per bruker innenfor ordningen med aktivitetshjelpemidler til personer over 26 år.",
+    "vedtatt": false,
+    "resultat": null,
+    "antall_for": 16,
+    "antall_mot": 85,
+    "sak_url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200446"
+   },
+   {
+    "id": "40088734",
+    "sak_id": "200446",
+    "sesjon": "2026-2027",
+    "dato": "2026-12-16",
+    "sak_tittel": "Statsbudsjettet 2027 (kapitler fordelt til arbeids- og sosialkomiteen)",
+    "henvisning": "Prop. 1 S (2026–2027); Innst. 15 S (2026-2027)",
+    "forslag_type": "mindretallsforslag",
+    "betegnelse": "Forslag nr. 1 fra Fremskrittspartiet, Høyre",
+    "partier": [
+     "FrP",
+     "H"
+    ],
+    "tekst": "Stortinget ber regjeringen påse at Arbeids- og inkluderingsdepartementets underliggende etater, gjennom tildelingsbrev, instrueres om å jobbe målrettet med forenklinger.",
+    "vedtatt": false,
+    "resultat": null,
+    "antall_for": 49,
+    "antall_mot": 51,
+    "sak_url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200446"
+   }
+  ],
   "horinger": [
    {
-    "id": "10006064",
+    "id": "10006065",
     "sesjon": "2026-2027",
-    "komite_id": "KOMMFORV",
-    "komite": "Kommunal- og forvaltningskomiteen",
+    "komite_id": "ARBSOS",
+    "komite": "Arbeids- og sosialkomiteen",
     "type": "komite",
-    "skriftlig": false,
-    "horing_status": "Planlagt",
-    "start_dato": "2027-01-21T00:00:00",
+    "skriftlig": true,
+    "horing_status": "Aktiv",
+    "start_dato": "2027-01-14T23:59:00",
     "tidspunkt": [
      {
-      "tidspunkt": "2027-01-21T00:00:00",
-      "sted": "Stortinget, Prinsens gate 26 N-202"
+      "tidspunkt": "2027-01-14T23:59:00",
+      "sted": "skriftlig"
      }
     ],
-    "anmodningsfrist": "2027-01-07T23:59:00",
+    "anmodningsfrist": "0001-01-01T00:00:00Z",
     "innspillsfrist": "2027-01-14T23:59:00",
     "saker": [
      {
-      "sak_id": "200506",
-      "tittel": "Representantforslag om at staten må bidra i spleiselaget for å sikre nitrogenrensing av norsk avløpsvann",
-      "korttittel": "Representantforslag om at staten må bidra i spleiselaget for å sikre nitrogenrensing av norsk avløpsvann",
-      "henvisning": "Dokument 8:39 S (2026–2027)",
-      "sak_url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200506"
-     },
-     {
-      "sak_id": "200507",
-      "tittel": "Representantforslag om et spleiselag mellom stat og kommune for å redusere husholdningenes gebyrer ved investeringer i nye renseanlegg",
-      "korttittel": "Representantforslag om et spleiselag mellom stat og kommune for å redusere husholdningenes gebyrer ved investeringer i nye renseanlegg",
-      "henvisning": "Dokument 8:40 S (2026–2027)",
-      "sak_url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200507"
+      "sak_id": "200595",
+      "tittel": "Representantforslag om å sikre at integrering fører til arbeid, ikke stønadsavhengighet",
+      "korttittel": "Representantforslag om å sikre at integrering fører til arbeid, ikke stønadsavhengighet",
+      "henvisning": "Dokument 8:83 S (2026-2027)",
+      "sak_url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200595"
      }
     ],
-    "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200506",
+    "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200595",
     "program": []
    }
   ]
  },
  "besvart": [
   {
-   "id": "131671",
+   "id": "131629",
    "type": "Skriftlig spørsmål",
-   "dato": "2026-12-16",
-   "tittel": "Meiner statsråden at dei sjukaste ME-pasientane får forsvarleg og kunnskapsbasert helsehjelp, slik lova og menneskerettane krev, og kva vil statsråden gjera for at kommunane får tilgang til kompetansen som finst?",
-   "fra": "Anne Grethe Hauan (FrP)",
-   "til_minister_id": "HHD",
-   "til": "helse- og omsorgsministeren",
-   "besvart_av": "Jan Christian Vestre",
-   "status": "besvart",
-   "emne": [],
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111648"
-  },
-  {
-   "id": "131664",
-   "type": "Skriftlig spørsmål",
-   "dato": "2026-12-16",
-   "tittel": "Betydelig mange flere plasser kunne ha blitt frigjort i norske fengsler dersom regjeringen hadde gjort en større innsats med soningsoverføring enn kun én soningsoverføring i oktober og kun 17 hittil i 2026.\nHvor mange utenlandske statsborgere kunne innen ganske kort tid ha blitt overført til sine hjemland for soning i stedet for å oppta plasser i norske fengsler, og hva er hovedgrunnen til at dette ikke blir gjennomført?",
-   "fra": "Anette Carnarius Elseth (FrP)",
-   "til_minister_id": "JUJUD",
-   "til": "justis- og beredskapsministeren",
-   "besvart_av": "Astri Aas-Hansen",
-   "status": "besvart",
-   "emne": [],
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111633"
-  },
-  {
-   "id": "131659",
-   "type": "Skriftlig spørsmål",
-   "dato": "2026-12-16",
-   "tittel": "Kan statsråden redegjøre for hvilke konkrete forbedringer innen drift og vedlikehold som er planlagt gjennomført på Gjøvikbanen de neste fem årene, og er det planlagt at nye tog skal settes i drift på Gjøvikbanen?",
-   "fra": "Finn Krokeide (FrP)",
-   "til_minister_id": "SD",
-   "til": "samferdselsministeren",
-   "besvart_av": "Kamzy Gunaratnam",
-   "status": "besvart",
-   "emne": [],
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111630"
-  },
-  {
-   "id": "131647",
-   "type": "Skriftlig spørsmål",
-   "dato": "2026-12-15",
-   "tittel": "Vil regjeringen følge opp Stortingets vedtak om å gå over til en vaksine med bredere beskyttelse mot HPV-viruset, eller vil regjeringen videreføre dagens vaksine?",
-   "fra": "Erlend Svardal Bøe (H)",
-   "til_minister_id": "HHD",
-   "til": "helse- og omsorgsministeren",
-   "besvart_av": "Jan Christian Vestre",
-   "status": "besvart",
-   "emne": [],
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111620"
-  },
-  {
-   "id": "131693",
-   "type": "Skriftlig spørsmål",
-   "dato": "2026-12-15",
-   "tittel": "Da seks reketrålfiskere fikk tre uker på å velge om de ville tre ut av fisket, hadde departementet opplyst at seks av 21 søkere oppfylte vilkårene for støtte. \nHar Garantikassen praktisert vilkårene på samme måte i klagebehandlingen som da de seks fikk tilbudet, og hva vil statsråden gjøre dersom endret praksis gir fiskerne et lavere sluttoppgjør enn de hadde grunn til å regne med da de takket ja?",
-   "fra": "Erlend Wiborg (FrP)",
-   "til_minister_id": "NFDFH",
-   "til": "fiskeri- og havministeren",
-   "besvart_av": "Marianne Sivertsen Næss",
-   "status": "besvart",
-   "emne": [],
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111675"
-  },
-  {
-   "id": "131686",
-   "type": "Skriftlig spørsmål",
-   "dato": "2026-12-15",
-   "tittel": "Viser til Dokument nr. 15:3184 (2025-2026). Statsråden svarte at Helsedirektoratet skal legge frem en revidert veileder for blodforskriften i høst. \nNår kommer denne reviderte veilederen?",
-   "fra": "Ida Lindtveit Røse (KrF)",
-   "til_minister_id": "HHD",
-   "til": "helse- og omsorgsministeren",
-   "besvart_av": "Jan Christian Vestre",
-   "status": "besvart",
-   "emne": [],
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111667"
-  },
-  {
-   "id": "131685",
-   "type": "Skriftlig spørsmål",
-   "dato": "2026-12-15",
-   "tittel": "Hvordan vil Helseministeren sikre at Folkehelseinstituttet er i stand til følge opp det ansvaret de har for å overvåke bruken av rusmidler, evaluere politikk og generere ny kunnskap som kan ligge til grunn for en kunnskapsbasert politikk?",
-   "fra": "Ida Lindtveit Røse (KrF)",
-   "til_minister_id": "HHD",
-   "til": "helse- og omsorgsministeren",
-   "besvart_av": "Jan Christian Vestre",
-   "status": "besvart",
-   "emne": [],
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111666"
-  },
-  {
-   "id": "131680",
-   "type": "Skriftlig spørsmål",
-   "dato": "2026-12-15",
-   "tittel": "Mener statsråden at denne endringen er i tråd med de forutsetningene som lå til grunn for hans tidligere svar til Stortinget, og hvilke vurderinger er gjort av konsekvensene for pasienter i Dalane som nå mister muligheten til å bli henvist til ordinær røntgenundersøkelse i Egersund?",
-   "fra": "May Helen Hetland Ervik (FrP)",
-   "til_minister_id": "HHD",
-   "til": "helse- og omsorgsministeren",
-   "besvart_av": "Jan Christian Vestre",
-   "status": "besvart",
-   "emne": [],
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111659"
-  },
-  {
-   "id": "131710",
-   "type": "Skriftlig spørsmål",
-   "dato": "2026-12-16",
-   "tittel": "Vil statsråden sikre at kommunale prosjekter for etablering av heldøgns omsorgsplasser, som allerede er utviklet gjennom markedsdialog og politisk vedtatt i tråd med gjeldende regelverk, ikke må starte prosessen på nytt som følge av nye retningslinjer for Husbankens investeringstilskudd, for eksempel gjennom en overgangsordning som ivaretar slike prosjekter og begrenser kommunenes økonomiske og juridiske risiko?",
-   "fra": "Erlend Svardal Bøe (H)",
-   "til_minister_id": "HHD",
-   "til": "helse- og omsorgsministeren",
-   "besvart_av": "Jan Christian Vestre",
-   "status": "besvart",
-   "emne": [],
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111692"
-  },
-  {
-   "id": "131709",
-   "type": "Skriftlig spørsmål",
-   "dato": "2026-12-16",
-   "tittel": "Hvor mange virksomheter har siden oppstarten av håndhevingen blitt ilagt tvangsmulkt for manglende registrering av reelle rettighetshavere, hvor store beløp er samlet ilagt, fakturert og faktisk innbetalt, hvor mange virksomheter har fått krav over henholdsvis 50.000, 100.000 og 200.000 kroner, og kan statsråden opplyse hvor mange av virksomhetene som er små aksjeselskaper og om regjeringen vil vurdere et øvre tak eller andre tiltak for å sikre forholdsmessighet?",
-   "fra": "Hilde Grande (FrP)",
+   "dato": "2026-12-17",
+   "tittel": "Har statsråden, eller skatteetaten, oversikt over hvor mye enkeltpersonforetak i matleveringsbransjen har fått utbetalt fra plattformselskapene, og hvor mye merverdiavgift de har rapportert og betalt inn?",
+   "fra": "Mímir Kristjánsson (R)",
    "til_minister_id": "FIN",
    "til": "finansministeren",
    "besvart_av": "Jens Stoltenberg",
    "status": "besvart",
    "emne": [],
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111691"
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111599"
   },
   {
-   "id": "131708",
+   "id": "131698",
    "type": "Skriftlig spørsmål",
-   "dato": "2026-12-16",
-   "tittel": "Regjeringen har varslet at forslag til endringer i helligdagsfredloven, som skal åpne for kinovisninger før klokken 13.00 på søndager og helligdager, skulle legges frem for Stortinget i løpet av november 2026. November er nå passert uten at saken er lagt frem. \nHva er årsaken til forsinkelsen, og når kan Stortinget forvente å få lovforslaget til behandling?",
-   "fra": "Haagen Poppe (H)",
-   "til_minister_id": "KUKUD",
-   "til": "kultur- og likestillingsministeren",
-   "besvart_av": "Lubna Boby Jaffery",
-   "status": "besvart",
-   "emne": [],
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111690"
-  },
-  {
-   "id": "131704",
-   "type": "Skriftlig spørsmål",
-   "dato": "2026-12-16",
-   "tittel": "Hva er det konkrete tallet Helse Nord styrkes med etter budsjettforliket i Stortinget for både inneværende år og neste år?",
-   "fra": "Bent-Joacim Bentzen (Sp)",
+   "dato": "2026-12-17",
+   "tittel": "Hvor mange avvik er registrert under sommermånedene på landets fødeavdelinger i inneværende år og i 2025, og kan det bes om oversikt fordelt på fødeavdeling og etter pasientgruppe (mor/barn), hendelsestype og alvorlighetsgrad?",
+   "fra": "Julia Brännström Nordtug (FrP)",
    "til_minister_id": "HHD",
    "til": "helse- og omsorgsministeren",
    "besvart_av": "Jan Christian Vestre",
    "status": "besvart",
    "emne": [],
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111687"
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111680"
   },
   {
-   "id": "131702",
+   "id": "131720",
    "type": "Skriftlig spørsmål",
-   "dato": "2026-12-16",
-   "tittel": "Hvor mye vil pumpeprisen isolert sett øke i 2027, 2028, 2029 og 2030 som følge av enigheten om statsbudsjettet for 2027 om økt bruk av biodrivstoff, bl.a. i veitrafikken?",
-   "fra": "Abid Raja (V)",
-   "til_minister_id": "KLD",
-   "til": "klima- og miljøministeren",
-   "besvart_av": "Sigrun Aasland",
-   "status": "besvart",
-   "emne": [],
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111684"
-  },
-  {
-   "id": "131701",
-   "type": "Skriftlig spørsmål",
-   "dato": "2026-12-16",
-   "tittel": "Hva anslår Finansdepartementet budsjettimpulsen, eller prosentvis virkning på BNP av budsjettopplegget for 2027 for Fastlands-Norge som følge av budsjettavtalen mellom Ap, SV, Sp, Rødt og MDG, og tror Finansdepartementet til blir enklere eller vanskeligere for Norges Bank å justere ned rentebanene som følge av en budsjettavtale finansiert gjennom økt oljepengebruk, engangsinntekter og selektive anslagsendringer?",
-   "fra": "Abid Raja (V)",
-   "til_minister_id": "FIN",
-   "til": "finansministeren",
-   "besvart_av": "Jens Stoltenberg",
-   "status": "besvart",
-   "emne": [],
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111683"
-  },
-  {
-   "id": "131700",
-   "type": "Skriftlig spørsmål",
-   "dato": "2026-12-15",
-   "tittel": "Hva er helseministerens vurdering av de sparetiltakene som gjennomføres ved Sjukehuset Nordmøre og Romsdal (SNR), mener statsråden at det eksisterer et tilstrekkelig faglig grunnlag for en permanent stenging av døgndriften ved SNR, og er hensynet til barnets beste tilstrekkelig ivaretatt gitt de store konsekvensene dette kan få for barn?",
-   "fra": "Seher Aydar (R)",
-   "til_minister_id": "HHD",
-   "til": "helse- og omsorgsministeren",
-   "besvart_av": "Jan Christian Vestre",
-   "status": "besvart",
-   "emne": [],
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111682"
-  },
-  {
-   "id": "131697",
-   "type": "Skriftlig spørsmål",
-   "dato": "2026-12-16",
-   "tittel": "I sitt svar på spørsmål nr. 577 la statsråden vekt på midlertidige ulemper i anleggsperioden. Bekkeveiensaken gjelder derimot varige og irreversible konsekvenser etter at prosjektet er ferdig, herunder dokumentert verdifall, permanent støy, tap av utearealer, utsikt og bokvalitet for boligeiere som ikke får boligen innløst. Bekkeveien går fra en stille gate til fylkesvei med ÅDT på 8 000 kjøretøy.\nVil statsråden vurdere regelendringer eller kompensasjonsordninger for slike tilfeller der belastningen og verditapet er varig?",
-   "fra": "Jørgen H. Kristiansen (KrF)",
+   "dato": "2026-12-17",
+   "tittel": "Statsråden bes redegjøre for på hvilket grunnlag Stortingets vedtak nr. 673 av 28. april 2026 om nødvendige endringer i førerkortforskriften vedrørende synsfelttest kan ansees som fulgt opp når seksmånedersfristen er overskredet og Helsedirektoratet nå opplyser at førerkortveilederen først kan forventes ferdigbehandlet 20. januar 2027. Hvorfor har Regjeringen valgt å ikke overholde Stortingets tidsfrist i saken og når vil statsråden sørge for at vedtaket faktisk gjennomføres?",
+   "fra": "Bård Hoksrud (FrP)",
    "til_minister_id": "SD",
    "til": "samferdselsministeren",
    "besvart_av": "Kamzy Gunaratnam",
    "status": "besvart",
    "emne": [],
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111679"
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111705"
   },
   {
-   "id": "131696",
+   "id": "131728",
    "type": "Skriftlig spørsmål",
-   "dato": "2026-12-16",
-   "tittel": "Kan statsråden redegjøre for hva det konkret vil si at tiltak for raskere boligbygging er gjennomført, igangsatt eller allerede ivaretatt i dagens lovverk?",
-   "fra": "Jørgen H. Kristiansen (KrF)",
-   "til_minister_id": "KMDI",
-   "til": "kommunal- og distriktsministeren",
-   "besvart_av": "Bjørnar Skjæran",
+   "dato": "2026-12-17",
+   "tittel": "Kan det bes om en oppdatert tabell som følge av budsjettforliket der man viser effekten av å heve personfradraget til 130.000 kr, redusere trinnskatten med 0.5 prosentpoeng i trinn 2 og fjerne trinnskatten i trinn 1, og kan det bes om en oversikt over effekten tiltakene har hver for seg og samlet fordelt på de ulike inntektsklassene: \n0 – 194 200\n194 200 – 343 800\n343 800 – 432 600\n432 600 – 520 200\n520 200 – 610 000\n610 000 – 705 000\n705 000 – 810 800\n810 800 – 953 000\n953 000 – 1 228 600\n1 228 600 –.",
+   "fra": "Martin Virkesdal Jonsterhaug (FrP)",
+   "til_minister_id": "FIN",
+   "til": "finansministeren",
+   "besvart_av": "Jens Stoltenberg",
    "status": "besvart",
    "emne": [],
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111678"
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111711"
   },
   {
-   "id": "131694",
+   "id": "131723",
    "type": "Skriftlig spørsmål",
-   "dato": "2026-12-16",
-   "tittel": "I flere år har det i politiet blitt jobbet frem et nytt gradsystem og endring av stillingskoder. Det har blitt satt ned arbeidsgrupper, blitt planlagt på ulike nivåer, det har blitt undersøkt og tilrettelagt for IT-integrering bl.a. i SAP-systemet, og i tillegg må det utarbeides nye uniforms-distinksjoner til ulike typer uniformer.\nHva vil alt dette arbeidet koste totalt og hvilken merverdi vil det gi for innbyggerne til løsning av samfunnsoppdraget?",
-   "fra": "Anette Carnarius Elseth (FrP)",
-   "til_minister_id": "JUJUD",
-   "til": "justis- og beredskapsministeren",
-   "besvart_av": "Astri Aas-Hansen",
+   "dato": "2026-12-17",
+   "tittel": "I november kunne vi lese i Folkebladet om daglig leder Roar Lange ved GO2 American Diner på Finnsnes som har avdekket at en rekke virksomheter i Midt-Troms urettmessig betaler 15 prosent moms. Det til tross for at kundene spiser maten på stedet. Lange har meldt ifra til Skatteetaten, men det er lite som tyder på at varslet blir fulgt opp. \nMener finansministeren Skatteetaten har nødvendige ressurser til å følge opp og kontrollere at virksomheter betaler korrekt moms, slik som tilfellene som beskrives i Folkebladet?",
+   "fra": "Erlend Svardal Bøe (H)",
+   "til_minister_id": "FIN",
+   "til": "finansministeren",
+   "besvart_av": "Jens Stoltenberg",
    "status": "besvart",
    "emne": [],
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111676"
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111707"
   },
   {
-   "id": "131722",
+   "id": "131766",
    "type": "Skriftlig spørsmål",
-   "dato": "2026-12-16",
-   "tittel": "Mener statsråden det er forsvarlig å starte innkrevingen av overnattingsavgift fra 1. januar 2027 når bedriftene fortsatt mangler nødvendige tekniske løsninger og avklaringer, og hvilke konkrete grep vil regjeringen ta for å hindre at små og mellomstore reiselivsbedrifter påføres betydelig merarbeid, økte kostnader og økonomisk risiko som følge av en mangelfullt forberedt innføring?",
-   "fra": "Ingunn Skogmo-Nordvang (FrP)",
-   "til_minister_id": "NFD",
-   "til": "næringsministeren",
-   "besvart_av": "Cecilie Myrseth",
+   "dato": "2026-12-17",
+   "tittel": "Det er interessant å få vite mye energiproduksjon Norge taper grunnet den meget lave vannstanden, som gir lavere trykk i magasinene, redusert fallhøyde til turbin, og som gir mindre effektiv kraftproduksjon. \nKan statsråden derfor besvare hvor stor reduksjonen i virkningsgrad og produksjon 10-20-30-40% høyere og lavere fyllingsgrad enn median gir, og avklare hvordan virkningsgraden blir hvis vi går helt ned til 7% fyllingsgrad?",
+   "fra": "Marius Arion Nilsen (FrP)",
+   "til_minister_id": "END",
+   "til": "energiministeren",
+   "besvart_av": "Terje Aasland",
    "status": "besvart",
    "emne": [],
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111706"
-  },
-  {
-   "id": "131713",
-   "type": "Skriftlig spørsmål",
-   "dato": "2026-12-16",
-   "tittel": "Mener statsråden det er forsvarlig at responstiden for redningshelikopteret i Tromsø øker fra 15 til inntil 45 minutter, og at ambulanseflyene kan få inntil 30 minutter lengre responstid, og hvilke tiltak vil statsråden sørge for å iverksette for raskest mulig å gjenopprette normal responstid og sikre at beredskapen for alvorlig syke og skadde ikke svekkes?",
-   "fra": "Kristian August Eilertsen (FrP)",
-   "til_minister_id": "JUJUD",
-   "til": "justis- og beredskapsministeren",
-   "besvart_av": "Astri Aas-Hansen",
-   "status": "besvart",
-   "emne": [],
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111696"
-  },
-  {
-   "id": "131731",
-   "type": "Skriftlig spørsmål",
-   "dato": "2026-12-16",
-   "tittel": "Kan det bes om tabell som viser politibemanning per politidistrikt og særorgan, fordelt på stillingskategori fra T2 2021 til T2 2026?",
-   "fra": "Mari Holm Lønseth (H)",
-   "til_minister_id": "JUJUD",
-   "til": "justis- og beredskapsministeren",
-   "besvart_av": "Astri Aas-Hansen",
-   "status": "besvart",
-   "emne": [],
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111714"
-  },
-  {
-   "id": "131714",
-   "type": "Skriftlig spørsmål",
-   "dato": "2026-12-16",
-   "tittel": "Kva er status for Helsedirektoratet sitt arbeid med å greia ut eit nasjonalt screeningprogram for lungekreft, og når kan departementet venta å få den endelege tilrådinga?",
-   "fra": "Anne Grethe Hauan (FrP)",
-   "til_minister_id": "HHD",
-   "til": "helse- og omsorgsministeren",
-   "besvart_av": "Jan Christian Vestre",
-   "status": "besvart",
-   "emne": [],
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111755"
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111760"
   }
  ],
  "innstilling": [],
  "antall": {
-  "sporsmal": 15,
+  "sporsmal": 13,
   "anmodningsvedtak": 0,
-  "representantforslag": 5,
-  "saker": 0,
-  "forslag": 0,
+  "representantforslag": 2,
+  "saker": 2,
+  "forslag": 3,
   "horinger": 1,
-  "besvart": 22,
+  "besvart": 6,
   "innstilling": 0
  }
 }
