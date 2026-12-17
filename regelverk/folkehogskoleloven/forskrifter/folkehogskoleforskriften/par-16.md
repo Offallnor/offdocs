@@ -13,3 +13,9 @@ Revisor skal i tillegg til regnskapsrevisjon bekrefte elevtallet på skolen, her
 **3. ledd**
 
 Styret skal gjøre revisor kjent med folkehøgskoleloven , forskrift til folkehøgskoleloven og andre relevante dokumenter.
+
+---
+
+**Endringshistorikk:**
+
+- Endres ved forskrift 14 des 2026 nr. 2806 (i kraft 1 jan 2027).

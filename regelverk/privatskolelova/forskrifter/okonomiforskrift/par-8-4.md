@@ -22,4 +22,4 @@ Utdanningsdirektoratet kan også krevje andre stadfestingar eller opplysningar f
 
 **Endringshistorikk:**
 
-- Endra ved forskrifter 11 des 2020 nr. 2746 , 11 nov 2025 nr. 2261 .
+- Endra ved forskrifter 11 des 2020 nr. 2746 , 11 nov 2025 nr. 2261 . Vert endra ved forskrift 14 des 2026 nr. 2806 (i kraft 1 jan 2027).

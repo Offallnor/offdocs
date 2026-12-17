@@ -17,3 +17,9 @@ Hvis revisor sier fra seg revisjonsoppdraget for en skole som en følge av at re
 **4. ledd**
 
 Utdanningsdirektoratet kan også kreve andre bekreftelser eller opplysninger av revisor enn de som er nevnt i denne bestemmelsen.
+
+---
+
+**Endringshistorikk:**
+
+- Endres ved forskrift 14 des 2026 nr. 2806 (i kraft 1 jan 2027).

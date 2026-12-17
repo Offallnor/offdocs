@@ -21,3 +21,9 @@ Skolen skal føre avdelingsregnskap hvor det skilles mellom virksomhet etter fol
 **5. ledd**
 
 Årsregnskap, årsberetning og revisors beretning skal uten oppfordring sendes departementet innen 1. juni året etter regnskapsåret. Dersom skolen driver øvrig virksomhet, skal skolen også sende inn avdelingsregnskap.
+
+---
+
+**Endringshistorikk:**
+
+- Endres ved forskrift 14 des 2026 nr. 2806 (i kraft 1 jan 2027).

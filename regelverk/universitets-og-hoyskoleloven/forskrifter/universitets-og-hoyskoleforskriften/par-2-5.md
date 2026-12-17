@@ -21,4 +21,4 @@ I en bachelorgrad skal det inngå enten fordypning i emne eller emnegruppe på m
 
 **Endringshistorikk:**
 
-- Tilføyd ved forskrift 4 juli 2025 nr. 1452 (i kraft 1 aug 2025).
+- Tilføyd ved forskrift 4 juli 2025 nr. 1452 (i kraft 1 aug 2025). Endres ved forskrift 13 des 2026 nr. 2854 (i kraft 1 jan 2027).

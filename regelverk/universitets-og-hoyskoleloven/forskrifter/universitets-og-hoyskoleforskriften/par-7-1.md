@@ -56,4 +56,4 @@ Institusjonene skal også gjøre skikkethetsvurderinger i master- og videreutdan
 
 **Endringshistorikk:**
 
-- Endret ved forskrifter 12 des 2025 nr. 2609 (i kraft 1 jan 2026, endringene i nr. 39 og 40 gjelder for utdanninger som starter opp etter 1. august 2026), 19 juni 2026 nr. 1251 (i kraft 1 aug 2026).
+- Endret ved forskrifter 12 des 2025 nr. 2609 (i kraft 1 jan 2026, endringene i nr. 39 og 40 gjelder for utdanninger som starter opp etter 1. august 2026), 19 juni 2026 nr. 1251 (i kraft 1 aug 2026). Endres ved forskrift 13 des 2026 nr. 2854 (i kraft 1 jan 2027).

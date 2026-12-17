@@ -11,3 +11,9 @@ b. skolepengesatsene. Skoler som ikke tar skolepenger, skal spesifisere dette.
 c. disponering av overskudd. Beregningen skal vise hvor mye skolen har disponert i forhold til totalt inntektsgrunnlag, både i kronebeløp og i prosent av inntektsgrunnlaget.
 d. handel med eierne til skolen eller deres nærstående. Spesifiseringen skal vise hvem skolen handler med, hva slags vare eller tjeneste som er kjøpt og totalbeløpene for de ulike varene og tjenestene. Skoler som ikke har hatt handel med eiere eller nærstående, skal spesifisere dette.
 e. tilleggsvirksomhet. Driver skolen tilleggsvirksomhet etter § 2-4 og § 7-1 , skal det i note til årsregnskapet gi særskilte opplysninger om avdelingsvis fordeling av felleskostnader.
+
+---
+
+**Endringshistorikk:**
+
+- Endres ved forskrift 14 des 2026 nr. 2806 (i kraft 1 jan 2027).
