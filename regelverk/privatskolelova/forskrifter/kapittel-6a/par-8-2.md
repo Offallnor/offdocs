@@ -2,6 +2,8 @@
 
 **Kilde:** Forskrift til privatskolelova kapittel 6A § 8-2
 
+> **Vedtatt endring, ikke i kraft:** Forskrift om endring i økonomiforskrift til privatskolelova, forskrift til privatskolelova kapittel 6A og forskrift til folkehøgskoleloven (folkehøgskoleforskriften) (FOR-2026-12-14-2806). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/privatskolelova/vedtatte-endringer/for-2026-12-14-2806.md`
+
 **1. ledd**
 
 I tillegg til de kravene regnskapsloven stiller til regnskapsføringen, skal skolen i note til årsregnskapet gi særskilte opplysninger om:

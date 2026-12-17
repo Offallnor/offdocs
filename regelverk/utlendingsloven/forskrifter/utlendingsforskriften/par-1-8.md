@@ -2,6 +2,8 @@
 
 **Kilde:** Forskrift om utlendingers adgang til riket og deres opphold her (utlendingsforskriften) § 1-8
 
+> **Vedtatt endring, ikke i kraft:** Endr. i utlendingsforskriften (FOR-2026-12-16-2883). Trer i kraft 2027-01-15. Ny ordlyd: `regelverk/utlendingsloven/vedtatte-endringer/for-2026-12-16-2883.md`
+
 **1. ledd**
 
 Diplomater mv. som nevnt i § 1-4 første ledd og § 1-5 første ledd, og utlendinger som kommer til riket i offentlig oppdrag, må ha visum dersom visumplikt består mellom Norge og den stat utlendingen representerer og det ellers ikke er gjort spesielle unntak. Liste over diplomater og tjenestemenn som er unntatt fra visumplikten følger som vedlegg 2 til forskriften.

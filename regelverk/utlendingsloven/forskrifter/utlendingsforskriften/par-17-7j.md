@@ -2,6 +2,10 @@
 
 **Kilde:** Forskrift om utlendingers adgang til riket og deres opphold her (utlendingsforskriften) § 17-7j
 
+> **Vedtatt endring, ikke i kraft:** Endr. i utlendingsforskriften (FOR-2026-12-16-2883). Trer i kraft 2027-01-15. Ny ordlyd: `regelverk/utlendingsloven/vedtatte-endringer/for-2026-12-16-2883.md`
+
+> **Vedtatt endring, ikke i kraft:** Endr. i utlendingsforskriften (FOR-2026-12-10-2729). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/utlendingsloven/vedtatte-endringer/for-2026-12-10-2729.md`
+
 **1. ledd**
 
 Folkeregistermyndigheten skal etter anmodning fra politiet, norsk utenrikstjeneste, Utlendingsdirektoratet eller Utlendingsnemnda, uten hinder av taushetsplikt, gi opplysninger om utlendingen registrert etter folkeregisterloven § 3-1 og § 3-2 i sak om

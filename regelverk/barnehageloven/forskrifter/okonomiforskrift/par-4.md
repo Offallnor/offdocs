@@ -2,6 +2,8 @@
 
 **Kilde:** Forskrift om regnskapsplikt mv. for private barnehager (økonomiforskrift til barnehageloven) § 4
 
+> **Vedtatt endring, ikke i kraft:** Endr. i økonomiforskrift til barnehageloven (FOR-2026-06-26-1394). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/barnehageloven/vedtatte-endringer/for-2026-06-26-1394.md`
+
 **1. ledd**
 
 Barnehager som er pålagt å være et selvstendig rettssubjekt etter barnehageloven § 7a første ledd, skal følge bokføringsloven og utarbeide årsregnskap i samsvar med kravene i regnskapsloven .

@@ -2,6 +2,8 @@
 
 **Kilde:** Forskrift om utlendingers adgang til riket og deres opphold her (utlendingsforskriften) § 2-7
 
+> **Vedtatt endring, ikke i kraft:** Endr. i utlendingsforskriften (FOR-2026-12-10-2729). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/utlendingsloven/vedtatte-endringer/for-2026-12-10-2729.md`
+
 **1. ledd**
 
 For utlendinger som skal reise gjennom riket i samlet følge eller oppholde seg her i kortere tid i felles øyemed som turistselskaper, idrettslag, foreninger mv., kan godtas felles pass (kollektivpass). Gruppen kan bestå av inntil 50 personer.

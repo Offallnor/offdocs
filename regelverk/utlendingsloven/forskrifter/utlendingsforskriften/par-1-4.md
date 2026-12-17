@@ -2,6 +2,8 @@
 
 **Kilde:** Forskrift om utlendingers adgang til riket og deres opphold her (utlendingsforskriften) § 1-4
 
+> **Vedtatt endring, ikke i kraft:** Endr. i utlendingsforskriften (FOR-2026-12-16-2883). Trer i kraft 2027-01-15. Ny ordlyd: `regelverk/utlendingsloven/vedtatte-endringer/for-2026-12-16-2883.md`
+
 **1. ledd**
 
 Med de begrensninger som er anerkjent i folkeretten eller følger av overenskomst med fremmed stat, gjøres det unntak fra kravet om oppholdstillatelse for utlendinger som er

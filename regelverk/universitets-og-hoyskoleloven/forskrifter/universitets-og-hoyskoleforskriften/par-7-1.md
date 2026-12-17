@@ -2,6 +2,8 @@
 
 **Kilde:** Forskrift til universitets- og høyskoleloven (universitets- og høyskoleforskriften) § 7-1
 
+> **Vedtatt endring, ikke i kraft:** Endr. i universitets- og høyskoleforskriften (FOR-2026-12-13-2854). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/universitets-og-hoyskoleloven/vedtatte-endringer/for-2026-12-13-2854.md`
+
 **1. ledd**
 
 Universiteter og høyskoler skal gjøre skikkethetsvurdering etter universitets- og høyskoleloven § 12-3 , ved følgende studier:

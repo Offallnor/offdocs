@@ -2,6 +2,8 @@
 
 **Kilde:** Forskrift til folkehøgskoleloven (folkehøgskoleforskriften) § 16
 
+> **Vedtatt endring, ikke i kraft:** Forskrift om endring i økonomiforskrift til privatskolelova, forskrift til privatskolelova kapittel 6A og forskrift til folkehøgskoleloven (folkehøgskoleforskriften) (FOR-2026-12-14-2806). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/folkehogskoleloven/vedtatte-endringer/for-2026-12-14-2806.md`
+
 **1. ledd**
 
 Revisjon skal utføres av statsautorisert revisor i samsvar med revisorloven . Skoler som fører regnskap etter kommuneloven , jf. § 15 andre ledd , kan benytte revisor i tråd med kommuneloven .

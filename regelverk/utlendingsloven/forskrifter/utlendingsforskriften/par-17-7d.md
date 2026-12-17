@@ -2,6 +2,8 @@
 
 **Kilde:** Forskrift om utlendingers adgang til riket og deres opphold her (utlendingsforskriften) § 17-7d
 
+> **Vedtatt endring, ikke i kraft:** Endr. i utlendingsforskriften (FOR-2026-12-10-2729). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/utlendingsloven/vedtatte-endringer/for-2026-12-10-2729.md`
+
 **1. ledd**
 
 Barnevernsmyndighetene skal etter anmodning fra politiet i sak om iverksetting av vedtak, gi opplysninger om utlendingens navn og adresse.

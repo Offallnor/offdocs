@@ -2,6 +2,8 @@
 
 **Kilde:** Forskrift om utlendingers adgang til riket og deres opphold her (utlendingsforskriften) § 1-7
 
+> **Vedtatt endring, ikke i kraft:** Endr. i utlendingsforskriften (FOR-2026-12-10-2729). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/utlendingsloven/vedtatte-endringer/for-2026-12-10-2729.md`
+
 **1. ledd**
 
 I stedet for pass, jf. lovens § 8, kan godtas gyldig legitimasjonsdokument utstedt av vedkommende internasjonale organisasjon til følgende personer:

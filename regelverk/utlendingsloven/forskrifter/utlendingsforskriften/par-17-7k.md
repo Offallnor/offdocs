@@ -2,6 +2,8 @@
 
 **Kilde:** Forskrift om utlendingers adgang til riket og deres opphold her (utlendingsforskriften) § 17-7k
 
+> **Vedtatt endring, ikke i kraft:** Endr. i utlendingsforskriften (FOR-2026-12-10-2729). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/utlendingsloven/vedtatte-endringer/for-2026-12-10-2729.md`
+
 **1. ledd**
 
 Fylkeskommunene, universiteter, høyskoler, frittstående skoler og studentsamskipnadene skal etter anmodning fra politiet, Utlendingsdirektoratet eller Utlendingsnemnda gi opplysninger om utlendingens studier, herunder opptak, hjemmel for opptak, progresjon, permisjoner, vitnemål, bolig og underhold, dersom det er nødvendig for å behandle sak om

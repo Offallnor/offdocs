@@ -47,7 +47,7 @@ Dette er ikke lov- eller forskriftstekst. Oppgi kilden med navn i svaret. Listen
 Fra Norsk Lovtidend. Teksten i paragraffilene er gjeldende tekst; ny ordlyd står i filene under.
 
 - **Endringslov til barnehageloven** (LOV-2025-06-20-100). Ikrafttredelse: Kongen bestemmer. Satt i kraft ved FOR-2025-06-20-1100 (Delt ikraftsetting av lov 20. juni 2025 nr. 100 om endringer i barnehageloven (styring og finansiering av barnehagesektoren)): 2025-07-01, 2026-08-01. Bare deler av endringene er satt i kraft. Sjekk vedtaket for hvilke deler som gjelder. Endrer: § 14b. Ny tekst: `vedtatte-endringer/lov-2025-06-20-100.md`
-- **Endr. i økonomiforskrift til barnehageloven** (FOR-2026-06-26-1394). Trer i kraft 2027-01-01. Endrer: Forskrift om regnskapsplikt mv. for private barnehager (økonomiforskrift til barnehageloven). Ny tekst: `vedtatte-endringer/for-2026-06-26-1394.md`
+- **Endr. i økonomiforskrift til barnehageloven** (FOR-2026-06-26-1394). Trer i kraft 2027-01-01. Endrer: § 4. Ny tekst: `vedtatte-endringer/for-2026-06-26-1394.md`
 
 ## Innhold
 

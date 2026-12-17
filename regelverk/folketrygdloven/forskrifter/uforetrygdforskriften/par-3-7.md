@@ -2,6 +2,8 @@
 
 **Kilde:** Forskrift om uføretrygd fra folketrygden § 3-7
 
+> **Vedtatt endring, ikke i kraft:** Forskrift om endring i forskrift om uføretrygd fra folketrygden (FOR-2026-12-04-2675). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/folketrygdloven/vedtatte-endringer/for-2026-12-04-2675.md`
+
 **1. ledd**
 
 Dersom fribeløpet til en person som mottar uføretrygd har endret seg i løpet av et kalenderår, utgjør fribeløpet for kalenderåret summen av fribeløpene for hver av årets kalendermåneder.

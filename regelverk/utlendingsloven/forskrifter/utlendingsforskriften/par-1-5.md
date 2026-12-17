@@ -2,6 +2,8 @@
 
 **Kilde:** Forskrift om utlendingers adgang til riket og deres opphold her (utlendingsforskriften) § 1-5
 
+> **Vedtatt endring, ikke i kraft:** Endr. i utlendingsforskriften (FOR-2026-12-16-2883). Trer i kraft 2027-01-15. Ny ordlyd: `regelverk/utlendingsloven/vedtatte-endringer/for-2026-12-16-2883.md`
+
 **1. ledd**
 
 Ektefelle eller samboer og forsørget barn av diplomater mv. som nevnt i § 1-4 første ledd, er unntatt fra kravet i lovens § 55 annet ledd om oppholdstillatelse for å ta opphold i riket utover tre måneder uten å ta arbeid. Det er et vilkår at familiemedlemmet er tilmeldt og akseptert av Utenriksdepartementet, eventuelt annen norsk myndighet.

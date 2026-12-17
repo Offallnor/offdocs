@@ -2,6 +2,8 @@
 
 **Kilde:** Forskrift om systematisk helse-, miljø- og sikkerhetsarbeid i virksomheter (internkontrollforskriften) § 2
 
+> **Vedtatt endring, ikke i kraft:** Endr. i internkontrollforskriften (FOR-2026-12-11-2732). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/arbeidsmiljoloven/vedtatte-endringer/for-2026-12-11-2732.md`
+
 **1. ledd**
 
 Forskriften gjelder for virksomhet som omfattes av

@@ -33,7 +33,7 @@ Dette er ikke lov- eller forskriftstekst. Oppgi kilden med navn i svaret. Listen
 
 Fra Norsk Lovtidend. Teksten i paragraffilene er gjeldende tekst; ny ordlyd står i filene under.
 
-- **Forskrift om endring i forskrift om høyere yrkesfaglig utdanning** (FOR-2026-10-26-2238). Trer i kraft 2027-01-01. Endrer: Forskrift om høyere yrkesfaglig utdanning (fagskoleforskriften) (2026). Ny tekst: `vedtatte-endringer/for-2026-10-26-2238.md`
+- **Forskrift om endring i forskrift om høyere yrkesfaglig utdanning** (FOR-2026-10-26-2238). Trer i kraft 2027-01-01. Endrer: § 9-1, § 9-2. Ny tekst: `vedtatte-endringer/for-2026-10-26-2238.md`
 
 ## Innhold
 

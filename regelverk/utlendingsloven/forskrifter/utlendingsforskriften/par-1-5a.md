@@ -2,6 +2,8 @@
 
 **Kilde:** Forskrift om utlendingers adgang til riket og deres opphold her (utlendingsforskriften) § 1-5A
 
+> **Vedtatt endring, ikke i kraft:** Endr. i utlendingsforskriften (FOR-2026-12-16-2883). Trer i kraft 2027-01-15. Ny ordlyd: `regelverk/utlendingsloven/vedtatte-endringer/for-2026-12-16-2883.md`
+
 **1. ledd**
 
 Personer som er unntatt fra kravet til oppholdstillatelse etter § 1-4 første og tredje ledd eller § 1-5 første ledd, kan utstedes oppholdskort (Residence Card Foreign Missions) med biometriske opplysninger, jf. lovens § 64a, § 100a og § 100b.

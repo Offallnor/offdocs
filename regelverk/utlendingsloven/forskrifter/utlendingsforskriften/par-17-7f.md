@@ -2,6 +2,8 @@
 
 **Kilde:** Forskrift om utlendingers adgang til riket og deres opphold her (utlendingsforskriften) § 17-7f
 
+> **Vedtatt endring, ikke i kraft:** Endr. i utlendingsforskriften (FOR-2026-12-10-2729). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/utlendingsloven/vedtatte-endringer/for-2026-12-10-2729.md`
+
 **1. ledd**
 
 Statens lånekasse for utdanning skal etter anmodning fra politiet, norsk utenriksstasjon, Utlendingsdirektoratet eller Utlendingsnemnda gi opplysninger om utdanningsstøtte til utlending eller referanseperson, herunder opplysninger om vedtak, støttebeløp og status på utbetalingene for støtteperioden, i sak om

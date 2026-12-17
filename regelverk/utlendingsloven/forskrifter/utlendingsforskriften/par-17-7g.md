@@ -2,6 +2,8 @@
 
 **Kilde:** Forskrift om utlendingers adgang til riket og deres opphold her (utlendingsforskriften) § 17-7g
 
+> **Vedtatt endring, ikke i kraft:** Endr. i utlendingsforskriften (FOR-2026-12-10-2729). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/utlendingsloven/vedtatte-endringer/for-2026-12-10-2729.md`
+
 **1. ledd**
 
 Arbeids- og velferdsforvaltningen skal etter anmodning, uten hinder av taushetsplikt i lov om arbeids- og velferdsforvaltningen § 7 og lov om sosiale tjenester i arbeids- og velferdsforvaltningen § 44 , i sak om

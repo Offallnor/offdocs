@@ -2,6 +2,8 @@
 
 **Kilde:** Forskrift til folkehøgskoleloven (folkehøgskoleforskriften) § 15
 
+> **Vedtatt endring, ikke i kraft:** Forskrift om endring i økonomiforskrift til privatskolelova, forskrift til privatskolelova kapittel 6A og forskrift til folkehøgskoleloven (folkehøgskoleforskriften) (FOR-2026-12-14-2806). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/folkehogskoleloven/vedtatte-endringer/for-2026-12-14-2806.md`
+
 **1. ledd**
 
 Skolene skal føre regnskap. Regnskapsføringen skal være i samsvar med reglene i regnskapsloven . Kontoplanen skal bygge på Norsk Standard 4102, med egen konto for statstilskudd.

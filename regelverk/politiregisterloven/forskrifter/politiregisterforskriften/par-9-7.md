@@ -2,6 +2,8 @@
 
 **Kilde:** Forskrift om behandling av opplysninger i politiet og påtalemyndigheten (politiregisterforskriften) § 9-7
 
+> **Vedtatt endring, ikke i kraft:** Endr. i politiregisterforskriften (FOR-2026-11-27-2508). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/politiregisterloven/vedtatte-endringer/for-2026-11-27-2508.md`
+
 **1. ledd**
 
 Etter politiregisterloven § 31 kan det blant annet utleveres opplysninger til:
