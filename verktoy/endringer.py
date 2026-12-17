@@ -2,8 +2,11 @@
 Vedtatte endringer som ikke er i kraft, hentet fra Norsk Lovtidend avd. I.
 
 Lovdatas åpne datasett har Lovtidend med alle kunngjorte endringslover og
-endringsforskrifter. Hver endring er merket med hvilket dokument og hvilken
-paragraf den gjelder (data-change-part o.l.), og med ny ordlyd.
+endringsforskrifter. Endringslovene er merket med hvilket dokument og hvilken
+paragraf hver endring gjelder (data-change-part o.l.), og med ny ordlyd.
+Endringsforskriftene er ikke merket. For dem leses paragrafene ut av instruksene
+i teksten («§ 4 nr. 1 skal lyde:», «Ny § 5a skal lyde:»), og hele endringsteksten
+for dokumentet tas med som ny ordlyd (_umerket).
 
 En endring regnes som tatt inn når den gjeldende teksten viser til endringsakten
 (lenke i «Endret ved» under paragrafen, eller i dokumenthodet når endringen ikke
@@ -16,6 +19,7 @@ eller mindre enn GRENSE_DAGER siden. «Kongen bestemmer» tas med til et
 ikraftsettingsvedtak finnes, og da etter samme regel som faste datoer.
 """
 
+import copy
 import json
 import re
 import shutil
@@ -121,6 +125,77 @@ def _render(node) -> list:
         else:
             for avsnitt in render_blandet(c):
                 ut += avsnitt + [""]
+    return ut
+
+
+DATONR = re.compile(r"(\d{1,2})\.?\s*([a-zæøå]+)\.?\s+(\d{4})\s+nr\.?\s*(\d+)", re.I)
+PARREF = re.compile(r"§\s*(\d+[A-Za-z]?(?:\s*-\s*\d+[A-Za-z]?)?)")
+IKKE_PAR = re.compile(r"(lovens|loven|lova|lova sin)\s+$", re.I)
+
+
+def _instruks_paragrafer(tekst: str) -> list:
+    """Paragrafer som en instruks endrer: «§ 4 nr. 1 skal lyde:», «Gjeldende § 18-7 oppheves.»
+    Bare teksten før kolon leses, så ny ordlyd i samme avsnitt ikke tas med, unntatt når
+    instruksen lister bestemmelser («I følgende bestemmelser endres …:»)."""
+    del_ = tekst if re.search(r"følgende\s+bestemmelse", tekst, re.I) else tekst.split(":", 1)[0]
+    ut = []
+    for m in PARREF.finditer(del_):
+        if IKKE_PAR.search(del_[:m.start()]):
+            continue
+        ut.append(slug_paragraf("§" + re.sub(r"\s+", "", m.group(1))))
+    return ut
+
+
+def _umerket(soup, refs: list) -> dict:
+    """
+    Endringsteksten i en akt uten merking, delt per dokument som akten endrer:
+    refid -> (Markdown-linjer, paragrafer). Et nytt dokument begynner ved en instruks
+    som viser til det («I forskrift 18. april 1997 nr. 337 … gjøres følgende endring:»).
+    Tekst før første slike instruks og etter siste endringsdel (ikrafttredelsen) går til alle.
+    """
+    hoved = soup.find("main") or soup.body
+    if not hoved:
+        return {}
+    noder = []
+    for sek in hoved.find_all("section", recursive=False) or [hoved]:
+        noder += [c for c in sek.children if not isinstance(c, NavigableString) or clean(str(c))]
+    gjeldende, rekke, paragrafer = None, [], {}
+    sett = set(refs)
+    for n in noder:
+        tekst = clean(n.get_text(" ")) if not isinstance(n, NavigableString) else clean(str(n))
+        er_instruks = not isinstance(n, NavigableString) and "defaultP" in (n.get("class") or [])
+        if er_instruks:
+            # «I økonomiforskrift 1. september 2018 nr. 1295 …»: typeordet kan stå i et sammensatt ord
+            datonr = {r.split("/", 1)[1] for r in _aktref("forskrift " + " forskrift ".join(
+                m.group(0) for m in DATONR.finditer(tekst.split(":", 1)[0])))}
+            treff = [r for r in refs if r.split("/", 1)[1] in datonr]
+            if treff:
+                gjeldende = treff[0]
+        if not isinstance(n, NavigableString) and n.name in ("h2", "h3") and gjeldende is not None:
+            # Ny del (II, III …): ikrafttredelse og overgangsregler gjelder alle dokumentene,
+            # til en instruks viser til et nytt dokument.
+            gjeldende = "*"
+        eier = refs[0] if len(sett) == 1 else gjeldende
+        rekke.append((eier, n))
+        if er_instruks and eier not in (None, "*"):
+            paragrafer.setdefault(eier, []).extend(_instruks_paragrafer(tekst))
+    # En overskrift (I, II …) hører til delen den innleder
+    neste = "*"
+    for i in range(len(rekke) - 1, -1, -1):
+        eier, n = rekke[i]
+        if not isinstance(n, NavigableString) and n.name in ("h2", "h3"):
+            rekke[i] = (neste, n)
+        else:
+            neste = eier
+    ut = {}
+    for ref in refs:
+        if len(sett) > 1 and not any(e == ref for e, _ in rekke):
+            continue
+        omslag = soup.new_tag("div")
+        for eier, n in rekke:
+            if eier in (ref, None, "*"):
+                omslag.append(copy.copy(n))
+        ut[ref] = (_render(omslag), list(dict.fromkeys(paragrafer.get(ref, []))))
     return ut
 
 
@@ -243,18 +318,24 @@ def finn_ventende(filer: list, maal: dict, idag: date) -> dict:
         sjekket += 1
         soup = BeautifulSoup(raa, "lxml")
         if not soup.find("article", class_="document-change"):
-            # Eldre akter er ikke merket per paragraf. Da regnes endringen som tatt inn
-            # hvis gjeldende tekst viser til akten et sted.
+            # Endringsforskrifter (og eldre lover) er ikke merket per paragraf. Da regnes endringen
+            # som tatt inn hvis gjeldende tekst viser til akten et sted. Ny ordlyd og paragrafene
+            # som endres, leses ut av instruksene i teksten («§ 4 nr. 1 skal lyde:»).
             hode = soup.find("dd", class_="changesToDocuments")
-            for mref in LI.findall(str(hode)) if hode else []:
+            refs = LI.findall(str(hode)) if hode else []
+            deler = _umerket(soup, refs)
+            for mref in refs:
                 if mref not in maal:
                     continue
                 if mref not in henv:
                     henv[mref] = _henvisninger(maal[mref])
                 if akt["ref"] not in henv[mref][1] and not _konsolidert(akt, henv[mref][2]):
-                    tekst = ["Endringsteksten er ikke merket per paragraf i Lovtidend. Les den på Lovdata: "
-                             + lovdata_url(akt), ""]
-                    ut.setdefault(mref, []).append(dict(akt, status=status, endringer=[{"paragraf": "", "linjer": tekst}]))
+                    linjer, paragrafer = deler.get(mref, ([], []))
+                    if not linjer:
+                        linjer = ["Endringsteksten er ikke merket per paragraf i Lovtidend. Les den på Lovdata: " + lovdata_url(akt), ""]
+                    endringer = [{"paragraf": "", "linjer": linjer}]
+                    endringer += [{"paragraf": par, "linjer": []} for par in paragrafer]
+                    ut.setdefault(mref, []).append(dict(akt, status=status, endringer=endringer))
             continue
         for dc in soup.find_all("article", class_="document-change"):
             mref = dc.get("data-document", "")
