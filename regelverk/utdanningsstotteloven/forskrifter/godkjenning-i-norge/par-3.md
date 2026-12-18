@@ -2,6 +2,8 @@
 
 **Kilde:** Forskrift om godkjenning for utdanningsstøtte i Norge § 3
 
+> **Vedtatt endring, ikke i kraft:** Forskrift om endring i forskrift om godkjenning for utdanningsstøtte i Norge (FOR-2026-12-16-2915). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/utdanningsstotteloven/vedtatte-endringer/for-2026-12-16-2915.md`
+
 **1. ledd**
 
 Videregående opplæring etter opplæringslova eller privatskolelova godkjennes for utdanningsstøtte.
@@ -26,4 +28,4 @@ Utdanning som tilsvarer universitets- og høyskoleutdanning ved offentlige utdan
 
 **Endringshistorikk:**
 
-- Endret ved forskrifter 24 mars 2021 nr. 1027 , 4 mars 2024 nr. 377 (i kraft 15 april 2024, med virkning fra 16 aug 2024).
+- Endret ved forskrifter 24 mars 2021 nr. 1027 , 4 mars 2024 nr. 377 (i kraft 15 april 2024, med virkning fra 16 aug 2024). Endres ved forskrift 16 des 2026 nr. 2915 (i kraft 1 jan 2027).

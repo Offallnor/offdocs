@@ -7,3 +7,9 @@
 **1. ledd**
 
 Forsettlig eller uaktsom overtredelse av denne forskriften eller vedtak gitt i medhold av denne, eller medvirkning til dette, er straffbart i henhold til arbeidsmiljøloven kapittel 19 .
+
+---
+
+**Endringshistorikk:**
+
+- Endres ved forskrift 15 des 2026 nr. 2865 (i kraft 1 jan 2027).

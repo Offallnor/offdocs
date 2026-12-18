@@ -20,4 +20,4 @@ Utenriksdepartementet kan utarbeide nærmere retningslinjer om utstedelse, oppbe
 
 **Endringshistorikk:**
 
-- Tilføyd ved forskrift 4 des 2013 nr. 1407 , endret ved forskrifter 2 juni 2025 nr. 907 , 12 juni 2026 nr. 1060 (i kraft 12 juni 2026 kl. 15.00).
+- Tilføyd ved forskrift 4 des 2013 nr. 1407 , endret ved forskrifter 2 juni 2025 nr. 907 , 12 juni 2026 nr. 1060 (i kraft 12 juni 2026 kl. 15.00). Endres ved forskrift 16 des 2026 nr. 2883 (i kraft 15 jan 2027).

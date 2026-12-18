@@ -81,7 +81,7 @@ Vet du allerede hvilken paragraf det gjelder, kan du gå rett til filen. `indeks
 | Studentsamskipnadsloven | `regelverk/studentsamskipnadsloven/VEIVISER.md` | 2026-01-01 |
 | Forskningsetikkloven | `regelverk/forskningsetikkloven/VEIVISER.md` | 2024-08-01 |
 | Yrkeskvalifikasjonsloven | `regelverk/yrkeskvalifikasjonsloven/VEIVISER.md` | 2021-08-01 |
-| Utdanningsstøtteloven | `regelverk/utdanningsstotteloven/VEIVISER.md` | 2026-08-01 |
+| Utdanningsstøtteloven | `regelverk/utdanningsstotteloven/VEIVISER.md` | 2026-08-01 · **vedtatte endringer venter** |
 | Politiloven | `regelverk/politiloven/VEIVISER.md` | 2026-10-01 · **vedtatte endringer venter** |
 | Politiregisterloven | `regelverk/politiregisterloven/VEIVISER.md` | 2026-10-01 · **vedtatte endringer venter** |
 | Barnevernsloven | `regelverk/barnevernsloven/VEIVISER.md` | 2026-07-01 · **vedtatte endringer venter** |

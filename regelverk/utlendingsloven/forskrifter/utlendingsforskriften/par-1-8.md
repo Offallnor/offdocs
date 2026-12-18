@@ -24,4 +24,4 @@ c. militært og sivilt personell i den amerikanske styrken og deres medfølgende
 
 **Endringshistorikk:**
 
-- Endret ved forskrift 27 feb 2023 nr. 258 .
+- Endret ved forskrift 27 feb 2023 nr. 258 . Endres ved forskrift 16 des 2026 nr. 2883 (i kraft 15 jan 2027).

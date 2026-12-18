@@ -7,3 +7,9 @@
 **1. ledd**
 
 Forskriften trer i kraft 1. januar 2026.
+
+---
+
+**Endringshistorikk:**
+
+- Endres ved forskrift 15 des 2026 nr. 2865 (i kraft 1 jan 2027).

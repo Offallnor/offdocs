@@ -24,4 +24,4 @@ Bestemmelsene i første ledd gjelder også for utlendinger som er hjelpepersonal
 
 **Endringshistorikk:**
 
-- Endret ved forskrift 11 sep 2011 nr. 924 (i kraft 1 des 2011).
+- Endret ved forskrift 11 sep 2011 nr. 924 (i kraft 1 des 2011). Endres ved forskrift 16 des 2026 nr. 2883 (i kraft 15 jan 2027).
