@@ -2,6 +2,8 @@
 
 **Kilde:** Diskrimineringsombudsloven § 5
 
+> **Vedtatt endring, ikke i kraft:** Endringslov til regnskapsloven mv. (LOV-2026-12-18-79). Ikrafttredelse: Kongen bestemmer. Satt i kraft ved FOR-2026-12-18-2979 (Ikraftsetting av lov 18. desember 2026 nr. 79 om endringer i regnskapsloven mv. (forenkling)): 2027-01-01. Ny ordlyd: `regelverk/diskrimineringsombudsloven/vedtatte-endringer/lov-2026-12-18-79.md`
+
 **1. ledd**
 
 Ombudet skal arbeide for å fremme reell likestilling og hindre diskriminering på alle samfunnsområder på grunn av kjønn, graviditet, permisjon ved fødsel og adopsjon, omsorgsoppgaver, etnisitet, religion, livssyn, funksjonsnedsettelse, seksuell orientering, kjønnsidentitet, kjønnsuttrykk og alder. Ombudet skal også arbeide for å fremme likebehandling i arbeidslivet, uavhengig av politisk syn og medlemskap i arbeidstakerorganisasjon.
@@ -30,4 +32,4 @@ Ombudet skal følge opp aktivitets- og redegjørelsesplikten etter likestillings
 
 **Endringshistorikk:**
 
-- Endret ved lov 21 juni 2019 nr. 57 (ikr. 1 jan 2020 iflg. res. 21 juni 2019 nr. 776 ).
+- Endret ved lov 21 juni 2019 nr. 57 (ikr. 1 jan 2020 iflg. res. 21 juni 2019 nr. 776 ). Endres ved lov 18 des 2026 nr. 79 (i kraft 1 jan 2027 iflg. res. 18 des 2026 nr. 2979 ).

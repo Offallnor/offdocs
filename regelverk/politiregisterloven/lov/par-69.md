@@ -2,7 +2,7 @@
 
 **Kilde:** Politiregisterloven § 69
 
-> **Vedtatt endring, ikke i kraft:** Endringslov til politiregisterloven og grenseloven mv. (LOV-2026-06-19-46). Ikrafttredelse: Kongen bestemmer. Satt i kraft ved FOR-2026-06-19-1283 (Delt ikraftsetting av lov 19. juni 2026 nr. 46 om endringer i politiregisterloven og grenseloven mv. (testing og utvikling av informasjonssystemer)): 2026-07-01. Bare deler av endringene er satt i kraft. Sjekk vedtaket for hvilke deler som gjelder. Ny ordlyd: `regelverk/politiregisterloven/vedtatte-endringer/lov-2026-06-19-46.md`
+> **Vedtatt endring, ikke i kraft:** Endringslov til politiregisterloven og grenseloven mv. (LOV-2026-06-19-46). Ikrafttredelse: Kongen bestemmer. Satt i kraft ved FOR-2026-06-19-1283 (Delt ikraftsetting av lov 19. juni 2026 nr. 46 om endringer i politiregisterloven og grenseloven mv. (testing og utvikling av informasjonssystemer)): 2026-07-01. Satt i kraft ved FOR-2026-12-18-3000 (Delt ikraftsetting av lov 19. juni 2026 nr. 46 om endringer i politiregisterloven og grenseloven mv. (testing og utvikling av informasjonssystemer)): 2027-01-01. Bare deler av endringene er satt i kraft. Sjekk vedtaket for hvilke deler som gjelder. Ny ordlyd: `regelverk/politiregisterloven/vedtatte-endringer/lov-2026-06-19-46.md`
 
 **1. ledd**
 
@@ -47,4 +47,4 @@ Kongen kan videre i forskrift gi nærmere regler om behandling av opplysninger s
 
 **Endringshistorikk:**
 
-- Endret ved lover 21 juni 2013 nr. 82 (ikr. 1 juli 2014 iflg. res. 27 sep 2013 nr. 1132 som endret ved res. 13 des 2013 nr. 1449 ), 21 juni 2017 nr. 94 (ikr. 6 mai 2018 iflg. res. 27 apr 2018 nr. 642 ), 21 juni 2019 nr. 50 (ikr. 1 juli 2019 iflg. res. 21 juni 2019 nr. 779 ), 11 juni 2021 nr. 72 (ikr. 11 juni 2021 iflg. res. 11 juni 2021 nr. 1873 ), 11 juni 2021 nr. 72 (ikr. 17 sep 2021 iflg. res. 17 sep 2021 nr. 2775 ), 29 april 2022 nr. 26 (i kraft 1 mai 2022 iflg. res. 29 april 2022 nr. 639 ), 20 juni 2025 nr. 96 (i kraft 1 jan 2026 iflg. res. 12 des 2025 nr. 2510 ). Endres ved lov 19 juni 2026 nr. 46 (i kraft fra den tid Kongen bestemmer).
+- Endret ved lover 21 juni 2013 nr. 82 (ikr. 1 juli 2014 iflg. res. 27 sep 2013 nr. 1132 som endret ved res. 13 des 2013 nr. 1449 ), 21 juni 2017 nr. 94 (ikr. 6 mai 2018 iflg. res. 27 apr 2018 nr. 642 ), 21 juni 2019 nr. 50 (ikr. 1 juli 2019 iflg. res. 21 juni 2019 nr. 779 ), 11 juni 2021 nr. 72 (ikr. 11 juni 2021 iflg. res. 11 juni 2021 nr. 1873 ), 11 juni 2021 nr. 72 (ikr. 17 sep 2021 iflg. res. 17 sep 2021 nr. 2775 ), 29 april 2022 nr. 26 (i kraft 1 mai 2022 iflg. res. 29 april 2022 nr. 639 ), 20 juni 2025 nr. 96 (i kraft 1 jan 2026 iflg. res. 12 des 2025 nr. 2510 ). Endres ved lov 19 juni 2026 nr. 46 (i kraft 1 jan 2027 iflg. res. 18 des 2026 nr. 3000 ).

@@ -13,6 +13,7 @@ Del av innholdslisten for Utlendingsloven. Stiene er relative til `regelverk/utl
 - § 84. Opplysningsplikt og unntak fra taushetsplikt for offentlige organer – `lov/par-84.md`
 - § 84 a. Utlevering av opplysninger til politiet – `lov/par-84a.md`
 - § 84 b. Opplysningsplikt og unntak fra taushetsplikt for opplysninger om beboere i mottak og omsorgssentre mv. – `lov/par-84b.md`
+- § 84 c. Opplysningsplikt og unntak fra taushetsplikt for opplysninger om utlendinger i utlendingsinternat – `lov/par-84c.md`
 - § 85. Vandelsopplysninger i sak om familieinnvandring, jf. § 40 femte og sjette ledd og § 48 – `lov/par-85.md`
 - § 85 a. Vandelsopplysninger mv. i sak om utestengelse fra au pair-ordningen – `lov/par-85a.md`
 - § 86. Vandelsopplysninger i sak om visum, jf. § 10 fjerde ledd – `lov/par-86.md`

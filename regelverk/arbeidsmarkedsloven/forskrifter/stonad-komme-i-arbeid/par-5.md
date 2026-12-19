@@ -2,6 +2,8 @@
 
 **Kilde:** Forskrift om stønader til dekning av utgifter knyttet til å komme i eller å beholde arbeid (tilleggsstønadsforskriften) § 5
 
+> **Vedtatt endring, ikke i kraft:** Forskrift om endring av satser (FOR-2026-12-17-2970). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/arbeidsmarkedsloven/vedtatte-endringer/for-2026-12-17-2970.md`
+
 **1. ledd**
 
 Stønad til reise etter § 3 og § 4 skal dekke kostnadene ved den billigste reisemåten med et rutegående transportmiddel.

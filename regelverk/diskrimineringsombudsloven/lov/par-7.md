@@ -22,4 +22,4 @@ Diskrimineringsnemnda skal ikke håndheve likestillings- og diskrimineringsloven
 
 **Endringshistorikk:**
 
-- Endret ved lover 19 des 2017 nr. 114 (ikr. 1 jan 2018 iflg. res. 19 des 2017 nr. 2155 ), 21 juni 2019 nr. 57 (ikr. 1 jan 2020 iflg. res. 21 juni 2019 nr. 776 ), 18 juni 2021 nr. 93 (ikr. 1 juli 2021 iflg. res. 18 juni 2021 nr. 1973 ), 11 juni 2021 nr. 77 (ikr. 1 jan 2022 iflg. res. 11 juni 2021 nr. 1910 ), 14 juni 2024 nr. 33 (i kraft 1 juli 2024 iflg. res. 14 juni 2024 nr. 961 ).
+- Endret ved lover 19 des 2017 nr. 114 (ikr. 1 jan 2018 iflg. res. 19 des 2017 nr. 2155 ), 21 juni 2019 nr. 57 (ikr. 1 jan 2020 iflg. res. 21 juni 2019 nr. 776 ), 18 juni 2021 nr. 93 (ikr. 1 juli 2021 iflg. res. 18 juni 2021 nr. 1973 ), 11 juni 2021 nr. 77 (ikr. 1 jan 2022 iflg. res. 11 juni 2021 nr. 1910 ), 14 juni 2024 nr. 33 (i kraft 1 juli 2024 iflg. res. 14 juni 2024 nr. 961 ). Endres ved lov 18 des 2026 nr. 79 (i kraft 1 jan 2027 iflg. res. 18 des 2026 nr. 2979 ).

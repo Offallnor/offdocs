@@ -2,7 +2,7 @@
 
 **Kilde:** Politiregisterloven § 65 a
 
-> **Vedtatt endring, ikke i kraft:** Endringslov til politiregisterloven og grenseloven mv. (LOV-2026-06-19-46). Ikrafttredelse: Kongen bestemmer. Satt i kraft ved FOR-2026-06-19-1283 (Delt ikraftsetting av lov 19. juni 2026 nr. 46 om endringer i politiregisterloven og grenseloven mv. (testing og utvikling av informasjonssystemer)): 2026-07-01. Bare deler av endringene er satt i kraft. Sjekk vedtaket for hvilke deler som gjelder. Ny ordlyd: `regelverk/politiregisterloven/vedtatte-endringer/lov-2026-06-19-46.md`
+> **Vedtatt endring, ikke i kraft:** Endringslov til politiregisterloven og grenseloven mv. (LOV-2026-06-19-46). Ikrafttredelse: Kongen bestemmer. Satt i kraft ved FOR-2026-06-19-1283 (Delt ikraftsetting av lov 19. juni 2026 nr. 46 om endringer i politiregisterloven og grenseloven mv. (testing og utvikling av informasjonssystemer)): 2026-07-01. Satt i kraft ved FOR-2026-12-18-3000 (Delt ikraftsetting av lov 19. juni 2026 nr. 46 om endringer i politiregisterloven og grenseloven mv. (testing og utvikling av informasjonssystemer)): 2027-01-01. Bare deler av endringene er satt i kraft. Sjekk vedtaket for hvilke deler som gjelder. Ny ordlyd: `regelverk/politiregisterloven/vedtatte-endringer/lov-2026-06-19-46.md`
 
 **1. ledd**
 
@@ -28,4 +28,4 @@ Kongen gir i forskrift nærmere regler om behandling av opplysninger etter denne
 
 **Endringshistorikk:**
 
-- Tilføyd ved lov 28 april 2023 nr. 11 (i kraft 1 juli 2025 iflg. res. 6 juni 2025 nr. 961 ). Endres ved lov 19 juni 2026 nr. 46 (i kraft fra den tid Kongen bestemmer).
+- Tilføyd ved lov 28 april 2023 nr. 11 (i kraft 1 juli 2025 iflg. res. 6 juni 2025 nr. 961 ). Endres ved lov 19 juni 2026 nr. 46 (i kraft 1 jan 2027 iflg. res. 18 des 2026 nr. 3000 ).

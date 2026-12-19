@@ -2,6 +2,8 @@
 
 **Kilde:** Forskrift om tiltakspenger mv. (tiltakspengeforskriften) § 3
 
+> **Vedtatt endring, ikke i kraft:** Forskrift om endring av satser (FOR-2026-12-17-2970). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/arbeidsmarkedsloven/vedtatte-endringer/for-2026-12-17-2970.md`
+
 **1. ledd**
 
 Tiltakspenger kan gis til tiltaksdeltakere som har fylt 18 år. Tiltakspengene utgjør 312 kroner per dag. Det gis et barnetillegg på 56 kroner per dag for hvert barn under 16 år som tiltaksdeltakeren forsørger.

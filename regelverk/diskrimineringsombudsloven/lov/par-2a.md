@@ -2,6 +2,8 @@
 
 **Kilde:** Diskrimineringsombudsloven § 2a
 
+> **Vedtatt endring, ikke i kraft:** Endringslov til regnskapsloven mv. (LOV-2026-12-18-79). Ikrafttredelse: Kongen bestemmer. Satt i kraft ved FOR-2026-12-18-2979 (Ikraftsetting av lov 18. desember 2026 nr. 79 om endringer i regnskapsloven mv. (forenkling)): 2027-01-01. Ny ordlyd: `regelverk/diskrimineringsombudsloven/vedtatte-endringer/lov-2026-12-18-79.md`
+
 **1. ledd**
 
 Nemnda kan fatte følgende vedtak:
@@ -33,4 +35,4 @@ c. Uttalelse om hvorvidt en tariffavtale eller en bestemmelse i tariffavtale som
 
 **Endringshistorikk:**
 
-- Tilføyd ved lov 18 juni 2021 nr. 93 (ikr. 1 juli 2021 iflg. res. 18 juni 2021 nr. 1973 ).
+- Tilføyd ved lov 18 juni 2021 nr. 93 (ikr. 1 juli 2021 iflg. res. 18 juni 2021 nr. 1973 ). Endres ved lov 18 des 2026 nr. 79 (i kraft 1 jan 2027 iflg. res. 18 des 2026 nr. 2979 ).

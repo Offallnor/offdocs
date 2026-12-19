@@ -2,7 +2,7 @@
 
 **Kilde:** Politiregisterloven § 40
 
-> **Vedtatt endring, ikke i kraft:** Endringslov til politiregisterloven og grenseloven mv. (LOV-2026-06-19-46). Ikrafttredelse: Kongen bestemmer. Satt i kraft ved FOR-2026-06-19-1283 (Delt ikraftsetting av lov 19. juni 2026 nr. 46 om endringer i politiregisterloven og grenseloven mv. (testing og utvikling av informasjonssystemer)): 2026-07-01. Bare deler av endringene er satt i kraft. Sjekk vedtaket for hvilke deler som gjelder. Ny ordlyd: `regelverk/politiregisterloven/vedtatte-endringer/lov-2026-06-19-46.md`
+> **Vedtatt endring, ikke i kraft:** Endringslov til politiregisterloven og grenseloven mv. (LOV-2026-06-19-46). Ikrafttredelse: Kongen bestemmer. Satt i kraft ved FOR-2026-06-19-1283 (Delt ikraftsetting av lov 19. juni 2026 nr. 46 om endringer i politiregisterloven og grenseloven mv. (testing og utvikling av informasjonssystemer)): 2026-07-01. Satt i kraft ved FOR-2026-12-18-3000 (Delt ikraftsetting av lov 19. juni 2026 nr. 46 om endringer i politiregisterloven og grenseloven mv. (testing og utvikling av informasjonssystemer)): 2027-01-01. Bare deler av endringene er satt i kraft. Sjekk vedtaket for hvilke deler som gjelder. Ny ordlyd: `regelverk/politiregisterloven/vedtatte-endringer/lov-2026-06-19-46.md`
 
 1. Med mindre annet er særskilt angitt i lov eller i forskrift gitt i medhold av lov, skal det utstedes ordinær politiattest.
 2. Med mindre annet fremgår av nr. 5, 6 eller 7, skal det i ordinær politiattest oppgis
@@ -42,4 +42,4 @@
 
 **Endringshistorikk:**
 
-- Endret ved lover 20 jan 2012 nr. 6 (ikr. 1 juli 2014 iflg. res. 13 juni 2014 nr. 721 ), 22 apr 2016 nr. 3 (ikr. 22 apr 2016 iflg. res. 22 apr 2016 nr. 407 ), 11 juni 2021 nr. 72 (ikr. 11 juni 2021 iflg. res. 11 juni 2021 nr. 1873 ), 18 juni 2021 nr. 97 (i kraft 1 jan 2023 iflg. res. 14 okt 2022 nr. 1739 ), 20 des 2023 nr. 110 (i kraft 1 sep 2024 iflg. res. 24 mai 2024 nr. 811 ). Endres ved lov 19 juni 2026 nr. 46 (i kraft fra den tid Kongen bestemmer).
+- Endret ved lover 20 jan 2012 nr. 6 (ikr. 1 juli 2014 iflg. res. 13 juni 2014 nr. 721 ), 22 apr 2016 nr. 3 (ikr. 22 apr 2016 iflg. res. 22 apr 2016 nr. 407 ), 11 juni 2021 nr. 72 (ikr. 11 juni 2021 iflg. res. 11 juni 2021 nr. 1873 ), 18 juni 2021 nr. 97 (i kraft 1 jan 2023 iflg. res. 14 okt 2022 nr. 1739 ), 20 des 2023 nr. 110 (i kraft 1 sep 2024 iflg. res. 24 mai 2024 nr. 811 ). Endres ved lov 19 juni 2026 nr. 46 (i kraft 1 jan 2027 iflg. res. 18 des 2026 nr. 3000 ).

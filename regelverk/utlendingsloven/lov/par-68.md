@@ -7,12 +7,12 @@
 En utlending som har permanent oppholdstillatelse kan utvises:
 
 a. når utlendingen for mindre enn fem år siden i utlandet har sonet eller er ilagt straff for et forhold som etter norsk lov kan føre til fengselsstraff i to år eller mer. Tilsvarende gjelder ved en ilagt særreaksjon som følge av et straffbart forhold som nevnt,
-b. når utlendingen for mindre enn ett år siden her i riket har sonet eller er ilagt straff eller særreaksjon for et forhold som kan føre til fengselsstraff i to år eller mer, eller for overtredelse av et av følgende straffebud i straffeloven:
+b. når utlendingen for mindre enn ett år siden her i riket har sonet eller er ilagt straff eller særreaksjon for et forhold som kan føre til fengselsstraff i to år eller mer, eller for overtredelse av et av følgende straffebud i straffeloven :
   - § 182 første ledd (opptøyer)
   - § 189 (ulovlig bevæpning på offentlig sted)
   - § 231 annet ledd (uaktsom narkotikaovertredelse)
   - § 237 fjerde ledd (grovt uaktsom smitteoverføring)
-  - § 262 første ledd (brudd på ekteskapsloven)
+  - § 262 første ledd (brudd på ekteskapsloven )
   - § 263 (trusler)
   - § 297 (seksuell handling uten samtykke)
   - § 298 (seksuelt krenkende atferd offentlig eller uten samtykke)

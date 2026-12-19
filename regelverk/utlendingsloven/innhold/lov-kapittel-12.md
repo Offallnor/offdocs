@@ -31,5 +31,13 @@ Del av innholdslisten for Utlendingsloven. Stiene er relative til `regelverk/utl
 - § 106 d. Fare for unndragelse – `lov/par-106d.md`
 - § 107. Utlendingsinternat – `lov/par-107.md`
 - § 107 a. Tilsynsrådet for tvangsreturer og utlendingsinternatet – `lov/par-107a.md`
+- § 107 b. Midlertidig fratakelse av gjenstander – `lov/par-107b.md`
+- § 107 c. Andre kontrolltiltak fra kriminalomsorgen – `lov/par-107c.md`
+- § 107 d. Fellesskap og utelukkelse fra fellesskap – `lov/par-107d.md`
+- § 107 e. Generelle vilkår for kriminalomsorgens bruk av makt og maktmidler – `lov/par-107e.md`
+- § 107 f. Kriminalomsorgens adgang til å bruke maktmidler – `lov/par-107f.md`
+- § 107 g. Overføring til sikkerhetscelle – `lov/par-107g.md`
+- § 107 h. Saksbehandlingsregler for kriminalomsorgen. Taushetsplikt – `lov/par-107h.md`
+- § 107 i. Kontrolltiltak fra politiet – `lov/par-107i.md`
 - § 108. Straff – `lov/par-108.md`
 - § 108 a. Straff for utilbørlig utnyttelse av utlendinger – `lov/par-108a.md`

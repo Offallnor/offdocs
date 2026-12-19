@@ -2,6 +2,8 @@
 
 **Kilde:** Forskrift om behandling av opplysninger i politiet og påtalemyndigheten (politiregisterforskriften) § 8-2
 
+> **Vedtatt endring, ikke i kraft:** Endr. i politiregisterforskriften (FOR-2026-12-18-2999). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/politiregisterloven/vedtatte-endringer/for-2026-12-18-2999.md`
+
 **1. ledd**
 
 Tilgang til opplysninger kan gis til formål som omfattes av politiregisterloven , jf. politiregisterloven § 21 første ledd , når det er nødvendig for

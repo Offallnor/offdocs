@@ -2,6 +2,8 @@
 
 **Kilde:** Diskrimineringsombudsloven § 1
 
+> **Vedtatt endring, ikke i kraft:** Endringslov til regnskapsloven mv. (LOV-2026-12-18-79). Ikrafttredelse: Kongen bestemmer. Satt i kraft ved FOR-2026-12-18-2979 (Ikraftsetting av lov 18. desember 2026 nr. 79 om endringer i regnskapsloven mv. (forenkling)): 2027-01-01. Ny ordlyd: `regelverk/diskrimineringsombudsloven/vedtatte-endringer/lov-2026-12-18-79.md`
+
 **1. ledd**
 
 Loven gir regler om organiseringen av og virksomheten til Likestillings- og diskrimineringsombudet (ombudet) og Diskrimineringsnemnda (nemnda).
@@ -38,4 +40,4 @@ Nemndas håndheving, jf. § 7 , omfatter ikke virksomheten til Stortinget, Riksr
 
 **Endringshistorikk:**
 
-- Endret ved lover 21 juni 2019 nr. 57 (ikr. 1 jan 2020 iflg. res. 21 juni 2019 nr. 776 ), 18 juni 2021 nr. 93 (ikr. 1 juli 2021 iflg. res. 18 juni 2021 nr. 1973 , se endringsloven for overgangsregel), 20 des 2022 nr. 115 , 16 juni 2023 nr. 64 (i kraft 1 jan 2024 iflg. res. 1 sep 2023 nr. 1379 ).
+- Endret ved lover 21 juni 2019 nr. 57 (ikr. 1 jan 2020 iflg. res. 21 juni 2019 nr. 776 ), 18 juni 2021 nr. 93 (ikr. 1 juli 2021 iflg. res. 18 juni 2021 nr. 1973 , se endringsloven for overgangsregel), 20 des 2022 nr. 115 , 16 juni 2023 nr. 64 (i kraft 1 jan 2024 iflg. res. 1 sep 2023 nr. 1379 ). Endres ved lov 18 des 2026 nr. 79 (i kraft 1 jan 2027 iflg. res. 18 des 2026 nr. 2979 ).

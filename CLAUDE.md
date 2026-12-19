@@ -44,18 +44,18 @@ Vet du allerede hvilken paragraf det gjelder, kan du gå rett til filen. `indeks
 | AFP-loven for medlemmer av Statens pensjonskasse | `regelverk/afp-loven/VEIVISER.md` | 2026-01-01 |
 | Aldersgrenseloven for statsansatte | `regelverk/aldersgrenseloven/VEIVISER.md` | 2026-01-01 |
 | Allmenngjøringsloven | `regelverk/allmenngjoringsloven/VEIVISER.md` | 2025-07-01 |
-| Arbeidsmarkedsloven | `regelverk/arbeidsmarkedsloven/VEIVISER.md` | 2024-12-20 |
+| Arbeidsmarkedsloven | `regelverk/arbeidsmarkedsloven/VEIVISER.md` | 2024-12-20 · **vedtatte endringer venter** |
 | Arbeidsmiljøloven | `regelverk/arbeidsmiljoloven/VEIVISER.md` | 2026-07-01 · **vedtatte endringer venter** |
 | Arbeidstvistloven | `regelverk/arbeidstvistloven/VEIVISER.md` | 2024-01-01 |
 | Arkivlova | `regelverk/arkivlova/VEIVISER.md` | 2026-01-01, Kongen fastset |
-| Diskrimineringsombudsloven | `regelverk/diskrimineringsombudsloven/VEIVISER.md` | 2026-01-01 |
+| Diskrimineringsombudsloven | `regelverk/diskrimineringsombudsloven/VEIVISER.md` | 2026-01-01 · **vedtatte endringer venter** |
 | Ferieloven | `regelverk/ferieloven/VEIVISER.md` | 2024-01-01 |
 | Folketrygdloven | `regelverk/folketrygdloven/VEIVISER.md` | 2026-10-01 · **vedtatte endringer venter** |
 | Forvaltningsloven | `regelverk/forvaltningsloven/VEIVISER.md` | 2026-01-01 · **vedtatte endringer venter** |
 | Forvaltningsloven 2025 (ny lov, ikke i kraft) | `regelverk/forvaltningsloven-2025/VEIVISER.md` | Ikke i kraft (Kongen bestemmer) |
 | Integreringsloven | `regelverk/integreringsloven/VEIVISER.md` | 2026-07-01 · **vedtatte endringer venter** |
 | Karanteneloven | `regelverk/karanteneloven/VEIVISER.md` | 2025-07-01 |
-| Likestillings- og diskrimineringsloven | `regelverk/likestillings-og-diskrimineringsloven/VEIVISER.md` | 2024-07-01 |
+| Likestillings- og diskrimineringsloven | `regelverk/likestillings-og-diskrimineringsloven/VEIVISER.md` | 2024-07-01 · **vedtatte endringer venter** |
 | Lov om Statens pensjonskasse | `regelverk/spk-loven/VEIVISER.md` | 2026-01-01 · **vedtatte endringer venter** |
 | Lønnsgarantiloven | `regelverk/lonnsgarantiloven/VEIVISER.md` | 2026-01-01 |
 | NAV-loven | `regelverk/nav-loven/VEIVISER.md` | 2026-01-01 |

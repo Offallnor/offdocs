@@ -55,7 +55,9 @@ Dette er ikke lov- eller forskriftstekst. Oppgi kilden med navn i svaret. Listen
 
 ## Vedtatte endringer som ikke er i kraft
 
-Ingen funnet i Norsk Lovtidend for regelverket i denne mappen.
+Fra Norsk Lovtidend. Teksten i paragraffilene er gjeldende tekst; ny ordlyd står i filene under.
+
+- **Forskrift om endring av satser** (FOR-2026-12-17-2970). Trer i kraft 2027-01-01. Endrer: § 3, § 5, § 9, § 13. Ny tekst: `vedtatte-endringer/for-2026-12-17-2970.md`
 
 ## Innhold
 

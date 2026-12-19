@@ -14,4 +14,4 @@ Nemnda kan enstemmig treffe vedtak om erstatning ved brudd på bestemmelsene nev
 
 **Endringshistorikk:**
 
-- Endret ved lov 18 juni 2021 nr. 93 (ikr. 1 juli 2021 iflg. res. 18 juni 2021 nr. 1973 ).
+- Endret ved lov 18 juni 2021 nr. 93 (ikr. 1 juli 2021 iflg. res. 18 juni 2021 nr. 1973 ). Endres ved lov 18 des 2026 nr. 79 (i kraft 1 jan 2027 iflg. res. 18 des 2026 nr. 2979 ).

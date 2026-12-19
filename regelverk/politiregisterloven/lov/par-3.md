@@ -2,7 +2,7 @@
 
 **Kilde:** Politiregisterloven § 3
 
-> **Vedtatt endring, ikke i kraft:** Endringslov til politiregisterloven og grenseloven mv. (LOV-2026-06-19-46). Ikrafttredelse: Kongen bestemmer. Satt i kraft ved FOR-2026-06-19-1283 (Delt ikraftsetting av lov 19. juni 2026 nr. 46 om endringer i politiregisterloven og grenseloven mv. (testing og utvikling av informasjonssystemer)): 2026-07-01. Bare deler av endringene er satt i kraft. Sjekk vedtaket for hvilke deler som gjelder. Ny ordlyd: `regelverk/politiregisterloven/vedtatte-endringer/lov-2026-06-19-46.md`
+> **Vedtatt endring, ikke i kraft:** Endringslov til politiregisterloven og grenseloven mv. (LOV-2026-06-19-46). Ikrafttredelse: Kongen bestemmer. Satt i kraft ved FOR-2026-06-19-1283 (Delt ikraftsetting av lov 19. juni 2026 nr. 46 om endringer i politiregisterloven og grenseloven mv. (testing og utvikling av informasjonssystemer)): 2026-07-01. Satt i kraft ved FOR-2026-12-18-3000 (Delt ikraftsetting av lov 19. juni 2026 nr. 46 om endringer i politiregisterloven og grenseloven mv. (testing og utvikling av informasjonssystemer)): 2027-01-01. Bare deler av endringene er satt i kraft. Sjekk vedtaket for hvilke deler som gjelder. Ny ordlyd: `regelverk/politiregisterloven/vedtatte-endringer/lov-2026-06-19-46.md`
 
 **1. ledd**
 
@@ -35,4 +35,4 @@ Loven gjelder også for Svalbard, Jan Mayen og de norske bilandene, med de endri
 
 **Endringshistorikk:**
 
-- Endret ved lover 11 juni 2021 nr. 72 (ikr. 17 sep 2021 iflg. res. 17 sep 2021 nr. 2775 ), 18 feb 2022 nr. 6 (i kraft 7 mars 2023 iflg. res. 10 feb 2023 nr. 173 ), 28 april 2023 nr. 11 (i kraft 1 sep 2023 iflg. res. 28 april 2023 nr. 614 ). Endres ved lov 19 juni 2026 nr. 46 (i kraft fra den tid Kongen bestemmer).
+- Endret ved lover 11 juni 2021 nr. 72 (ikr. 17 sep 2021 iflg. res. 17 sep 2021 nr. 2775 ), 18 feb 2022 nr. 6 (i kraft 7 mars 2023 iflg. res. 10 feb 2023 nr. 173 ), 28 april 2023 nr. 11 (i kraft 1 sep 2023 iflg. res. 28 april 2023 nr. 614 ). Endres ved lov 19 juni 2026 nr. 46 (i kraft 1 jan 2027 iflg. res. 18 des 2026 nr. 3000 ).

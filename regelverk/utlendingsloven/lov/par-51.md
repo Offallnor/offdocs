@@ -2,6 +2,8 @@
 
 **Kilde:** Utlendingsloven § 51
 
+> **Vedtatt endring, ikke i kraft:** Endringslov til utlendingsloven (LOV-2026-12-18-88). Ikrafttredelse: Kongen bestemmer, og tidspunktet er ikke fastsatt i Lovtidend ennå. Ny ordlyd: `regelverk/utlendingsloven/vedtatte-endringer/lov-2026-12-18-88.md`
+
 **1. ledd**
 
 Dersom det ville være i strid med forutsetningene for referansepersonens oppholdstillatelse å innvilge oppholdstillatelse til søkeren etter dette kapittelet, kan tillatelse nektes.
@@ -26,4 +28,4 @@ Kongen kan fastsette nærmere regler i forskrift, herunder unntak fra tredje led
 
 **Endringshistorikk:**
 
-- Endret ved lov 17 juni 2016 nr. 58 (ikr. 1 juli 2017 iflg. res. 2 juni 2017 nr. 680 ).
+- Endret ved lov 17 juni 2016 nr. 58 (ikr. 1 juli 2017 iflg. res. 2 juni 2017 nr. 680 ). Endres ved lov 18 des 2026 nr. 88 (i kraft fra den tid Kongen bestemmer).

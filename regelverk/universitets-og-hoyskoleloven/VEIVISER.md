@@ -49,6 +49,7 @@ Dette er ikke lov- eller forskriftstekst. Oppgi kilden med navn i svaret. Listen
 Fra Norsk Lovtidend. Teksten i paragraffilene er gjeldende tekst; ny ordlyd står i filene under.
 
 - **Endringslov til fagskoleloven mv** (LOV-2024-05-31-26). Ikrafttredelse: Kongen bestemmer. Satt i kraft ved FOR-2024-05-31-873 (Delt ikraftsetting av lov 31. mai 2024 nr. 26 om endringer i lov om fagskoler (institusjonsakkreditering for fagskoler mv.)): 2024-08-01, 2025-08-01. Bare deler av endringene er satt i kraft. Sjekk vedtaket for hvilke deler som gjelder. Endrer: § 4b (ny). Ny tekst: `vedtatte-endringer/lov-2024-05-31-26.md`
+- **Endringslov til regnskapsloven mv.** (LOV-2026-12-18-79). Ikrafttredelse: Kongen bestemmer. Satt i kraft ved FOR-2026-12-18-2979 (Ikraftsetting av lov 18. desember 2026 nr. 79 om endringer i regnskapsloven mv. (forenkling)): 2027-01-01. Endrer: § 6-6. Ny tekst: `vedtatte-endringer/lov-2026-12-18-79.md`
 - **Endr. i universitets- og høyskoleforskriften** (FOR-2026-12-13-2854). Trer i kraft 2027-01-01. Endrer: § 2-5, § 7-1. Ny tekst: `vedtatte-endringer/for-2026-12-13-2854.md`
 
 ## Innhold

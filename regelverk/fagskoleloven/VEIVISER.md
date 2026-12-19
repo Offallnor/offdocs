@@ -33,6 +33,7 @@ Dette er ikke lov- eller forskriftstekst. Oppgi kilden med navn i svaret. Listen
 
 Fra Norsk Lovtidend. Teksten i paragraffilene er gjeldende tekst; ny ordlyd står i filene under.
 
+- **Endringslov til regnskapsloven mv.** (LOV-2026-12-18-79). Ikrafttredelse: Kongen bestemmer. Satt i kraft ved FOR-2026-12-18-2979 (Ikraftsetting av lov 18. desember 2026 nr. 79 om endringer i regnskapsloven mv. (forenkling)): 2027-01-01. Endrer: § 33. Ny tekst: `vedtatte-endringer/lov-2026-12-18-79.md`
 - **Forskrift om endring i forskrift om høyere yrkesfaglig utdanning** (FOR-2026-10-26-2238). Trer i kraft 2027-01-01. Endrer: § 9-1, § 9-2. Ny tekst: `vedtatte-endringer/for-2026-10-26-2238.md`
 
 ## Innhold

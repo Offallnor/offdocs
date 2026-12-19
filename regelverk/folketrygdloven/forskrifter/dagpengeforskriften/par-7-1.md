@@ -2,6 +2,8 @@
 
 **Kilde:** Forskrift om dagpenger under arbeidsløshet § 7-1
 
+> **Vedtatt endring, ikke i kraft:** Forskrift om endring av satser (FOR-2026-12-17-2970). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/folketrygdloven/vedtatte-endringer/for-2026-12-17-2970.md`
+
 **1. ledd**
 
 Barnetillegg ytes med 38 kroner per dag for hvert barn, for fem dager i uka.

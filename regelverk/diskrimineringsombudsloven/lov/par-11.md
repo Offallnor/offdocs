@@ -18,4 +18,4 @@ I saker der det antas å medføre ulempe eller skadevirkning å avvente nemndas 
 
 **Endringshistorikk:**
 
-- Endret ved lover 18 juni 2021 nr. 93 (ikr. 1 juli 2021 iflg. res. 18 juni 2021 nr. 1973 ), 22 juni 2022 nr. 83 (i kraft 22 juni 2022 iflg. res. 22 juni 2022 nr. 1141 ).
+- Endret ved lover 18 juni 2021 nr. 93 (ikr. 1 juli 2021 iflg. res. 18 juni 2021 nr. 1973 ), 22 juni 2022 nr. 83 (i kraft 22 juni 2022 iflg. res. 22 juni 2022 nr. 1141 ). Endres ved lov 18 des 2026 nr. 79 (i kraft 1 jan 2027 iflg. res. 18 des 2026 nr. 2979 ).

@@ -2,6 +2,8 @@
 
 **Kilde:** Utlendingsloven § 43
 
+> **Vedtatt endring, ikke i kraft:** Endringslov til utlendingsloven (LOV-2026-12-18-88). Ikrafttredelse: Kongen bestemmer, og tidspunktet er ikke fastsatt i Lovtidend ennå. Ny ordlyd: `regelverk/utlendingsloven/vedtatte-endringer/lov-2026-12-18-88.md`
+
 **1. ledd**
 
 Søkere som er foreldre til barn under 18 år med opphold i riket etter §§ 28 eller 34 , har rett til opphold. Det er et vilkår at søkerne skal bo sammen med barnet. Dersom en av barnets foreldre har oppholdstillatelse i Norge, er det et vilkår at søkeren ikke er gift med eller skal bo sammen med denne forelderen. Dersom søkeren er enslig mor eller far, har den av foreldrene som hadde foreldreansvaret og som barnet bodde fast sammen med i hjemlandet, fortrinnsrett til opphold i Norge.
@@ -18,4 +20,4 @@ Dersom oppholdstillatelse vil føre til en situasjon der flere enn to personer l
 
 **Endringshistorikk:**
 
-- Endret ved lov 20 juni 2025 nr. 84 (i kraft 1 aug 2025 iflg. res. 20 juni 2025 nr. 1125 ).
+- Endret ved lov 20 juni 2025 nr. 84 (i kraft 1 aug 2025 iflg. res. 20 juni 2025 nr. 1125 ). Endres ved lov 18 des 2026 nr. 88 (i kraft fra den tid Kongen bestemmer).

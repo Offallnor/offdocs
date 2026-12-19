@@ -2,6 +2,8 @@
 
 **Kilde:** Forskrift om stønader til dekning av utgifter knyttet til å komme i eller å beholde arbeid (tilleggsstønadsforskriften) § 9
 
+> **Vedtatt endring, ikke i kraft:** Forskrift om endring av satser (FOR-2026-12-17-2970). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/arbeidsmarkedsloven/vedtatte-endringer/for-2026-12-17-2970.md`
+
 **1. ledd**
 
 Stønaden dekker faktiske kostnader oppad begrenset til 5 062 kroner per måned. De som av helsemessige årsaker har høyere utgifter til bolig på stedet der det arbeidsrettede tiltaket, utdanningen eller den arbeidsrettede utredningen gjennomføres enn andre i samme situasjon, får dekket de faktiske merutgiftene.

@@ -27,4 +27,4 @@ Vedtak og beslutning etter første, annet og tredje ledd kan fattes av nemndlede
 
 **Endringshistorikk:**
 
-- Endret ved lover 21 juni 2019 nr. 57 (ikr. 1 jan 2020 iflg. res. 21 juni 2019 nr. 776 ), 21 mai 2021 nr. 42 (ikr. 1 jan 2022 iflg. res. 21 mai 2021 nr. 1619 ), 16 juni 2023 nr. 64 (i kraft 1 jan 2024 iflg. res. 1 sep 2023 nr. 1379 ).
+- Endret ved lover 21 juni 2019 nr. 57 (ikr. 1 jan 2020 iflg. res. 21 juni 2019 nr. 776 ), 21 mai 2021 nr. 42 (ikr. 1 jan 2022 iflg. res. 21 mai 2021 nr. 1619 ), 16 juni 2023 nr. 64 (i kraft 1 jan 2024 iflg. res. 1 sep 2023 nr. 1379 ). Endres ved lov 18 des 2026 nr. 79 (i kraft 1 jan 2027 iflg. res. 18 des 2026 nr. 2979 ).

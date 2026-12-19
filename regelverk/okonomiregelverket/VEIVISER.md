@@ -24,7 +24,9 @@ Finn paragrafen eller kapitlet under «Innhold», og åpne filen før du svarer.
 
 ## Tolkningskilder i basen
 
-Ingen rundskriv, veiledere eller uttalelser til dette regelverket er i basen. Hovedtariffavtalen og EU-rettsaktene har egne veivisere.
+Dette er ikke lov- eller forskriftstekst. Oppgi kilden med navn i svaret. Listen lages fra mappene ved hvert bygg. Andre tolkningskilder til regelverket er ikke i basen. Hovedtariffavtalen og EU-rettsaktene har egne veivisere.
+
+- Finansdepartementets rundskriv til økonomiregelverket (13 filer) – start med `rundskriv/finansdepartementet/oversikt.md`
 
 ## Vedtatte endringer som ikke er i kraft
 
@@ -88,4 +90,12 @@ Ingen funnet i Norsk Lovtidend for regelverket i denne mappen.
 - 7 Utforming og forvaltning av stønadsordninger til privatpersoner – `forskrifter/bestemmelser/kapittel-7.md`
 - 8 Forvaltning av garantiordninger – `forskrifter/bestemmelser/kapittel-8.md`
 - 9 Ikrafttredelse – `forskrifter/bestemmelser/kapittel-9.md`
+
+## Andre kilder
+
+Dette er ikke lov- eller forskriftstekst.
+
+### Rundskriv
+
+- `rundskriv/finansdepartementet/` – 13 filer, start med `rundskriv/finansdepartementet/oversikt.md`
 <!-- AUTO-SLUTT -->
