@@ -1,5 +1,7 @@
 # Vedlegg II Fullmakter i henhold til bevilgningsreglementet (R-110), Finansdepartementets rundskriv av 20. juni 2023
 
+> **Utdatert utgave.** R-110 er endret siden. Gjeldende utgave ligger i `veiledere/budsjettrundskriv/faste/` (se `veiledere/budsjettrundskriv/oversikt.md`). Denne utgaven er bare med som en del av veilederen fra 2023.
+
 *Veileder i statlig budsjettarbeid. Finansdepartementet, juni 2023.*
 
 Finansdepartementets rundskriv av 20. juni 2023

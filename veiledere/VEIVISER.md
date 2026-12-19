@@ -1,6 +1,6 @@
 # Veiledere – veiviser
 
-Denne mappen har veiledere og retningslinjer for arbeidet i departementene. Statsministerens kontor har gitt ut retningslinjene for saker til statsrådet og regjeringskonferansen, og Finansdepartementet har gitt ut veilederen i statlig budsjettarbeid. Veilederne er verken lov eller forskrift. Heftene er offentlige og ligger på regjeringen.no. De legges inn for hånd. For veilederen i statlig budsjettarbeid leser nattbygget dokumentsiden på regjeringen.no og åpner en sak når siden oppgir en ny utgave. Digitaliseringsveilederne fra Digitaliseringsdirektoratet (Digdir) og digitaliseringsrundskrivet ligger i `veiledere/digitalisering/` og hentes automatisk hver uke, se eget avsnitt.
+Denne mappen har veiledere og retningslinjer for arbeidet i departementene. Statsministerens kontor har gitt ut retningslinjene for saker til statsrådet og regjeringskonferansen, og Finansdepartementet har gitt ut veilederen i statlig budsjettarbeid. Veilederne er verken lov eller forskrift. Heftene er offentlige og ligger på regjeringen.no. De legges inn for hånd. For veilederen i statlig budsjettarbeid leser nattbygget dokumentsiden på regjeringen.no og åpner en sak når siden oppgir en ny utgave. Finansdepartementets budsjettrundskriv ligger i `veiledere/budsjettrundskriv/` og hentes automatisk hver uke, se eget avsnitt. Digitaliseringsveilederne fra Digitaliseringsdirektoratet (Digdir) og digitaliseringsrundskrivet ligger i `veiledere/digitalisering/` og hentes automatisk hver uke, se eget avsnitt.
 
 ## Dokumenter
 
@@ -9,6 +9,7 @@ Denne mappen har veiledere og retningslinjer for arbeidet i departementene. Stat
 | Om Kongen i statsråd | Ajourført oktober 2026 | Statsministerens kontor | `veiledere/om-kongen-i-statsrad/` |
 | Om r-konferanser | Sist oppdatert 11. november 2026 | Statsministerens kontor | `veiledere/om-r-konferanser/` |
 | Veileder i statlig budsjettarbeid | Juni 2023 | Finansdepartementet | `veiledere/statlig-budsjettarbeid/` |
+| Budsjettrundskriv (hovedbudsjettskrivet, R-110 m.fl.) | Hentes hver uke | Finansdepartementet | `veiledere/budsjettrundskriv/` |
 | Digitaliseringsrundskrivet og Felles arkitektur for samhandling | Hentes hver uke | Digitaliseringsdirektoratet (rundskrivet utgis på regjeringen.no) | `veiledere/digitalisering/` |
 
 Teksten er gjengitt ordrett fra PDF- og Word-utgavene, én fil per kapittel og én fil per vedlegg. Punktnumrene er beholdt, slik at svar kan vise til for eksempel «Om Kongen i statsråd punkt 12.4». Innholdsfortegnelsen og sidetallene er tatt ut. Eksemplene i vedleggene står i en tekstblokk med den opprinnelige oppstillingen.
@@ -90,6 +91,16 @@ Finansdepartementets veileder om statsbudsjettet. Del I (kapittel 1–2) handler
 | `vedlegg-2-r-110-fullmakter.md` | Rundskriv R-110 Fullmakter i henhold til bevilgningsreglementet, 20. juni 2023 |
 | `vedlegg-3-forvaltningsbedrifter.md` | Føring av driftsresultat, avskriving og renter i forvaltningsbedrifter |
 
+## Finansdepartementets budsjettrundskriv
+
+Start i `veiledere/budsjettrundskriv/oversikt.md`. Den lister hvert rundskriv med nummer, tittel, dato og fil. Teksten er hentet automatisk fra PDF-ene på regjeringen.no hver uke (`verktoy/fin_rundskriv_hent.py`), med sidemerker `[Side N]` og `kilde:` (adressen til PDF-en) øverst i hver fil. Lenk til PDF-en med `#page=N` når svaret viser til en side.
+
+- **Årlige rundskriv** (`veiledere/budsjettrundskriv/ÅR/`) gjelder arbeidet med budsjettet eller regnskapet for ett år. Nummereringen begynner på nytt hvert år, og innholdet går igjen omtrent slik: R-1 rentesatser, R-2 overføring av ubrukt bevilgning, R-3 tilleggsbevilgninger og omprioriteringer om våren (revidert), R-4 **hovedbudsjettskrivet** (april, med budsjettkalenderen, rammebudsjettering, budsjetteringsprinsipper og krav til Gul bok og fagproposisjonene), bekreftelsesbrev og tekst til Gul bok (august), tilleggsbevilgninger om høsten og nysalderingen (september), årsavslutning av statsregnskapet, retningslinjer for materialet til marskonferansen om neste års budsjett, og rapportering til statsregnskapet. Numrene kan forskyves fra år til år, så finn rundskrivet på tittelen i oversikten. Inneværende og forrige år ligger inne, og i desember også neste år.
+- **Faste rundskriv** (`veiledere/budsjettrundskriv/faste/`) gjelder til de erstattes av en ny utgave med samme nummer: R-110 fullmakter etter bevilgningsreglementet, R-101 statens kontoplan for statsbudsjettet og statsregnskapet, R-108 statens prosjektmodell (store investeringsprosjekter), R-109 samfunnsøkonomiske analyser, R-112 gebyr- og avgiftsfinansiering og R-116 nettoføring av merverdiavgift. Bare nyeste utgave ligger inne.
+- **Rundskrivene om økonomistyring** (regnskap og kontoplan for virksomhetene, internrevisjon, fellesføringer i tildelingsbrev og årsrapport) er fastsatt med hjemmel i økonomiregelverket og ligger under det: `regelverk/okonomiregelverket/rundskriv/finansdepartementet/oversikt.md`.
+
+Rundskrivene er krav og retningslinjer fra Finansdepartementet til departementene, ikke lov eller forskrift. Si i svaret hvilket rundskriv svaret bygger på, med nummer og dato. Hovedbudsjettskrivet er skrevet på nynorsk, og flere av de andre veksler mellom bokmål og nynorsk. Siter ordrett.
+
 ## Digitaliseringsveiledere
 
 Start i `veiledere/digitalisering/oversikt.md`. Den lister hver veileder med antall sider, dato for henting og stien til veilederens egen `oversikt.md`, som har startsiden og listen over kapitler.
@@ -115,7 +126,8 @@ Hver fil har `kilde:` (adressen på digdir.no) og `hentet:` øverst. Lenk til ki
 - **Eksemplene er fiktive.** Eksemplene i heftene og vedleggene er laget for opplæring. Navn, datoer og saker i dem er ikke virkelige vedtak, og vedlegg XII er en virkelig resolusjon brukt som eksempel på retting.
 - **Avskrift av bilder.** Vedlegg XII til «Om Kongen i statsråd» og vedlegg 1 til «Om r-konferanser» er bilder i originalen og er skrevet av. Si det hvis svaret bygger på detaljer i dem.
 - **Prosess og form, ikke konkrete saker.** Heftene beskriver hvordan saker forberedes og utformes. R-notater og kongelige resolusjoner om konkrete saker er fortrolige før behandling, se «Om Kongen i statsråd» kapittel 6 og «Om r-konferanser» punkt 1.1 og 1.3. Svar på sakstypen, med skjelett og eksempler fra heftene. Be ikke om, skriv ikke og kontroller ikke r-notater eller kongelige resolusjoner om konkrete saker, og gjenta ikke saksopplysninger brukeren gir.
-- **Budsjettveilederen er fra juni 2023.** Bevilgningsreglementet og R-110 i vedleggene er versjonene fra juni 2023. Finansdepartementet oppdaterer rundskrivene oftere enn veilederen, og R-110 og de andre rundskrivene kan være endret siden. Si det når svaret bygger på R-110 eller et rundskriv veilederen viser til, og vis til Finansdepartementets rundskrivside på regjeringen.no. Tall og eksempler i veilederen (for eksempel beløpsgrenser) gjelder utgaven fra 2023.
+- **Budsjettveilederen er fra juni 2023.** Bevilgningsreglementet og R-110 i vedleggene er versjonene fra juni 2023. R-110 er endret siden (ny utgave 12. mai 2025). Bygg alltid på R-110 og de andre rundskrivene i `veiledere/budsjettrundskriv/`, som er de gjeldende utgavene, og ikke på vedlegg 2 i veilederen. Tall og eksempler i veilederen (for eksempel beløpsgrenser) gjelder utgaven fra 2023.
+- **Rundskrivene for et bestemt år.** Frister og krav i de årlige rundskrivene gjelder budsjettåret eller regnskapsåret i tittelen. Hovedbudsjettskrivet for 2027 (R-4/2026) gjelder arbeidet med 2027-budsjettet. Oppgi årstallet, og si fra hvis brukeren spør om et år der rundskrivet ennå ikke er kommet.
 - **Budsjettveilederen beskriver prosessen, ikke tallene.** Bevilgninger og forslag for et bestemt år står i statsbudsjettdokumentene (`budsjett/VEIVISER.md`).
 - **Bokmål.** Heftene er skrevet på bokmål. Vedlegg XIV har også eksempler på nynorsk. Siter ordrett.
 

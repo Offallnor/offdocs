@@ -4,7 +4,7 @@ Denne mappen har statsbudsjettdokumenter for arbeids- og inkluderingsområdet og
 
 ## Budsjettprosessen og bevilgningsreglementet
 
-Spørsmål om hvordan budsjettet lages og gjennomføres, og om reglene for bevilgninger, besvares fra Finansdepartementets *Veileder i statlig budsjettarbeid* (juni 2023). Den ligger i `veiledere/statlig-budsjettarbeid/` med bevilgningsreglementet og rundskriv R-110 som vedlegg. Start i `veiledere/VEIVISER.md`. Det gjelder for eksempel budsjettkonferansene, rammebudsjettering, stikkordene «kan overføres» og «overslagsbevilgning», merinntektsfullmakter, budsjettendringer i løpet av året og nysalderingen.
+Spørsmål om hvordan budsjettet lages og gjennomføres, og om reglene for bevilgninger, besvares fra Finansdepartementets *Veileder i statlig budsjettarbeid* (juni 2023). Den ligger i `veiledere/statlig-budsjettarbeid/` med bevilgningsreglementet og rundskriv R-110 som vedlegg. Finansdepartementets budsjettrundskriv, også hovedbudsjettskrivet og gjeldende utgave av R-110, ligger i `veiledere/budsjettrundskriv/` (start i `veiledere/budsjettrundskriv/oversikt.md`). Start i `veiledere/VEIVISER.md`. Det gjelder for eksempel budsjettkonferansene, rammebudsjettering, stikkordene «kan overføres» og «overslagsbevilgning», merinntektsfullmakter, budsjettendringer i løpet av året og nysalderingen.
 
 ## Kjente feller
 

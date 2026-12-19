@@ -1,0 +1,75 @@
+name: Hent Finansdepartementets rundskriv
+
+# Hver uke: ser etter nye og endrede R-rundskriv fra Finansdepartementet på regjeringen.no (PDF) og
+# legger teksten i veiledere/budsjettrundskriv/ og regelverk/okonomiregelverket/rundskriv/finansdepartementet/
+# (se verktoy/fin_rundskriv_hent.py). PDF-ene lagres ikke. Endringene går rett i main.
+on:
+  schedule:
+    - cron: "20 5 * * 3"
+  # Når skriptet endres på en claude/-gren, kjøres det der, så resultatet kan ses før det går i main.
+  push:
+    branches: ["claude/**"]
+    paths: ["verktoy/fin_rundskriv_hent.py", ".github/workflows/fin-rundskriv-hent.yml"]
+  workflow_dispatch:
+    inputs:
+      tving:
+        description: "Les alle på nytt (prøver alle år for de faste rundskrivene)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: fin-rundskriv
+  cancel-in-progress: false
+
+jobs:
+  hent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.ref_name }}
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Installer pdftotext
+        run: sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends poppler-utils
+
+      - name: Hent rundskrivene
+        env:
+          TVING: ${{ inputs.tving && '--tving' || '' }}
+        run: python3 verktoy/fin_rundskriv_hent.py $TVING
+
+      - name: Lagre
+        if: success() || failure()
+        run: |
+          melding="$RUNNER_TEMP/melding.txt"
+          if [ -f fin-rundskriv-rapport.txt ]; then mv fin-rundskriv-rapport.txt "$melding"
+          else echo "Finansdepartementets rundskriv: oppdatert status" > "$melding"; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A veiledere/budsjettrundskriv regelverk/okonomiregelverket/rundskriv
+          git diff --cached --quiet && exit 0
+          git commit -q -F "$melding"
+          for i in 1 2 3; do
+            git push origin "HEAD:$GITHUB_REF_NAME" && exit 0
+            git pull --rebase -q origin "$GITHUB_REF_NAME"
+          done
+          exit 1
+
+      - name: Vis resultatet
+        if: always()
+        run: cat "$RUNNER_TEMP/melding.txt" >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true
+
+      - name: Varsle om feil
+        if: failure() && github.ref_name == 'main'
+        uses: ./.github/actions/driftsvarsel
+        with:
+          tittel: "Henting av Finansdepartementets rundskriv: feil"
+          tekst: "den ukentlige hentingen av Finansdepartementets R-rundskriv fra regjeringen.no feilet, f.eks. fordi filnavnene har endret mønster. Se kjøringen, eller be Claude se på det."

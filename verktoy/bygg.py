@@ -323,6 +323,7 @@ def ekstra_kilder(mappe: Path, lovnavn: str, indeks: list) -> list:
 TOLKNINGSKILDER = {
     "arbeidstilsynet": "Arbeidstilsynets kommentarer til forskriftene",
     "dfo": "DFØs veiledning om anskaffelsesregelverket (anskaffelser.no)",
+    "finansdepartementet": "Finansdepartementets rundskriv til økonomiregelverket",
     "hkdir": "HK-dirs informasjon om opptak, godkjenning av utenlandsk utdanning og lovregulerte yrker",
     "hoyesterett": "Høyesteretts avgjørelser fra november 2021 (rettspraksis)",
     "imdi": "IMDis veiledere og rundskriv",
