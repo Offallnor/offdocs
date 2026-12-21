@@ -3,7 +3,7 @@ rundskriv: "Veileder til integreringsloven"
 utgiver: "IMDi"
 lov: "Integreringsloven"
 kilde: "https://www.imdi.no/regelverk/integreringsloven/veileder-til-integreringsloven/kapittel-12.-om-personopplysninger/"
-lagt_inn: "2026-11-05"
+lagt_inn: "2026-12-21"
 ---
 
 # Veileder til integreringsloven: 12. Om personopplysninger

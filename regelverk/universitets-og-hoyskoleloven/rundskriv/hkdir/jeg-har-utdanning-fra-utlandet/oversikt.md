@@ -3,12 +3,12 @@ rundskriv: "Jeg har utdanning fra utlandet"
 utgiver: "HK-dir"
 lov: "Universitets- og høyskoleloven"
 kilde: "https://hkdir.no/utdanning-fra-utlandet/jeg-har-utdanning-fra-utlandet/"
-lagt_inn: "2026-12-07"
+lagt_inn: "2026-12-21"
 ---
 
 # Jeg har utdanning fra utlandet
 
-Tekst fra HK-dir, hentet fra [hkdir.no](https://hkdir.no/utdanning-fra-utlandet/jeg-har-utdanning-fra-utlandet/) 2026-12-07. Den er veiledning og tolkning, ikke lov- eller forskriftstekst.
+Tekst fra HK-dir, hentet fra [hkdir.no](https://hkdir.no/utdanning-fra-utlandet/jeg-har-utdanning-fra-utlandet/) 2026-12-21. Den er veiledning og tolkning, ikke lov- eller forskriftstekst.
 
 For deg som har utdanning eller kvalifikasjon fra utlandet som du vil søke om godkjenning av. Les mer om godkjenningstjenestene våre, hvordan du søker om godkjenning og om regulerte yrker.
 
@@ -20,9 +20,9 @@ Søknadsportalen for godkjenning av utenlandsk utdanning har fått nytt design o
 
 Vi har samlet noen av spørsmålene vi får oftest om godkjenning av utenlandsk utdanning og satt sammen en side med nyttig informasjon for deg som skal eller har søkt.
 
-## Veiledningsskjema
+## Spør Godkjenning
 
-Har du spørsmål om godkjenning av utenlandsk utdanning? Bruk veiledningsskjemaet for å finne svar. Hvis du ikke finner svar her kan du sende oss spørsmål i skjemaet.
+Har du spørsmål om godkjenning av utenlandsk utdanning? Bruk chatboten vår for å finne svar. Hvis du ikke finner svar her kan du sende oss spørsmål i kontaktskjema.
 
 ## Innhold
 
@@ -35,6 +35,7 @@ Har du spørsmål om godkjenning av utenlandsk utdanning? Bruk veiledningsskjema
 - Jeg har fått svar på søknaden – `sok-godkjenning-av-fag-og-yrkesopplaering-jeg-har-fatt-svar.md`
 - Om godkjenning av fag- og yrkesopplæring – `sok-godkjenning-av-fag-og-yrkesopplaering-om-godkjenning-av-fag-og-yrkesopplaering.md`
 - Oversikt over land og fag – `sok-godkjenning-av-fag-og-yrkesopplaering-om-godkjenning-av-fag-og-yrkesopplaering-oversikt-over-land-og-fag.md`
+- Saksbehandling av søkere med utenlandsk fag- og svennebrev – `sok-godkjenning-av-fag-og-yrkesopplaering-saksbehandling-av-sokere-med-utenlandsk-fag-og-svennebrev.md`
 - Slik søker du om godkjenning av fag- og yrkesopplæring – `sok-godkjenning-av-fag-og-yrkesopplaering-slik-soker-du-om-godkjenning-av-fag-og-yrkesopplaering.md`
 - Sjekk status på søknad – `sok-godkjenning-av-fag-og-yrkesopplaering-svar-pa-soknad-fag-og-yrkesopplaering.md`
 - Søk godkjenning av fagskoleutdanning – `sok-godkjenning-av-fagskoleutdanning.md`

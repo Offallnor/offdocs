@@ -3,7 +3,7 @@ rundskriv: "Anskaffelsesprosedyrer"
 utgiver: "Direktoratet for forvaltning og økonomistyring (DFØ)"
 lov: "Anskaffelsesloven"
 kilde: "https://www.anskaffelser.no/anskaffelsesregelverk/anskaffelsesprosedyrer/innovasjonspartnerskap/utviklingsprosessen-i-et-innovasjonspartnerskap/"
-lagt_inn: "2026-11-23"
+lagt_inn: "2026-12-21"
 ---
 
 # Anskaffelsesprosedyrer: Utviklingsprosessen i et innovasjonspartnerskap
@@ -93,10 +93,6 @@ DFØ
 
 ## Se også
 
-Kravspesifisering av IT-systemer
-
-Når du skal anskaffe et IT-system, må du lage en kravspesifikasjon. Hvordan den skal utformes, avhenger av om du ønsker å kjøpe et ferdig system eller få det utviklet for deg.
-
 Oppdatert: 21. januar  2026
 
 ## Kontakt
@@ -106,4 +102,4 @@ Sparretelefonen
 - [404 34 830](tel:404 34 830) (kl. 9–12)
 - [Kontaktskjema](https://anskaffelser.no/form/kontaktskjemaet)
 
-- Magne Hareide [90 74 51 13](tel:90745113) [[email protected]](https://www.anskaffelser.no/cdn-cgi/l/email-protection#f994989e979cd791988b9c909d9cb99d9f96d79796)
+- Magne Hareide [90 74 51 13](tel:90745113) [[email protected]](https://www.anskaffelser.no/cdn-cgi/l/email-protection#721f13151c175c1a1300171b16173216141d5c1c1d)

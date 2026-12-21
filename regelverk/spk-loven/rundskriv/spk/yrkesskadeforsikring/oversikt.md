@@ -3,18 +3,18 @@ rundskriv: "Yrkesskadeforsikring for deg som jobber i staten"
 utgiver: "Statens pensjonskasse"
 lov: "Lov om Statens pensjonskasse"
 kilde: "https://www.spk.no/yrkesskadeforsikring/"
-lagt_inn: "2026-11-30"
+lagt_inn: "2026-12-21"
 ---
 
 # Yrkesskadeforsikring for deg som jobber i staten
 
-Tekst fra Statens pensjonskasse, hentet fra [spk.no](https://www.spk.no/yrkesskadeforsikring/) 2026-11-30. Den er veiledning og tolkning, ikke lov- eller forskriftstekst.
+Tekst fra Statens pensjonskasse, hentet fra [spk.no](https://www.spk.no/yrkesskadeforsikring/) 2026-12-21. Den er veiledning og tolkning, ikke lov- eller forskriftstekst.
 
 SYK ELLER SKADET
 
-Yrkesskadeforsikringen kan gi deg erstatning for økonomiske tap når du blir skadet på jobb, eller får en sykdom eller skade som skyldes skadelig påvirkning i arbeid. Forsikringen kan også gi erstatning hvis du får en varig og betydelig funksjonsnedsettelse som følge av skaden.
+Yrkesskadeforsikringen kan gi deg erstatning for økonomisk tap når du blir skadet på jobb, eller får en sykdom eller skade som skyldes skadelig påvirkning i arbeid. Forsikringen kan også gi deg erstatning hvis du får en varig og betydelig funksjonsnedsettelse som følge av skaden.
 
-### Hvem har yrkesskadeforsikring i SPK?
+### Hvem har yrkesskadeforsikring?
 
 - Statsansatte og lærlinger i staten
 - Tjenestepliktige i Forsvaret og Sivilforsvaret
@@ -36,17 +36,17 @@ Som hovedregel er du ikke forsikret når du reiser til og fra ditt vanlige arbei
 
 ## Hva kan jeg få erstatning for?
 
-Hvis du i en periode får lavere inntekt som følge av yrkesskade eller yrkessykdom, kan du få erstattet inntektstapet ditt. Ved varig arbeidsuførhet kan du få erstatning for fremtidig inntektstap. Du kan få dekket rimelige og nødvendige merutgifter, for eksempel utgifter til tilpasning av hjemmet eller nødvendig utstyr som trengs i en ny hverdag. Du kan også få erstatning for visse behandlingsutgifter utover det som dekkes av Nav, Helfo og Pasientreiser. Ved varig og betydelig skade kan du få menerstatning for tapt livsutfoldelse og redusert livskvalitet. Den medisinske invaliditetsgraden må være minst 15 prosent for at du skal ha rett til menerstatning. Størrelsen på erstatningen avhenger av de helsemessige og økonomiske konsekvensene skaden gir. Det er en individuell vurdering i hver enkelt sak.
+Hvis du i en periode får lavere inntekt som følge av yrkesskade eller yrkessykdom, kan du få erstattet inntektstapet ditt. Ved varig arbeidsuførhet kan du få erstatning for fremtidig inntektstap. Du kan få dekket rimelige og nødvendige merutgifter, for eksempel utgifter til tilpasning av hjemmet eller nødvendig utstyr som trengs i en ny hverdag. Du kan også få erstatning for visse behandlingsutgifter utover det som dekkes av Nav, Helfo og Pasientreiser. Ved varig og betydelig skade kan du få menerstatning for tapt livsutfoldelse og redusert livskvalitet. Den medisinske invaliditetsgraden må være minst 15 prosent for at du skal ha rett til menerstatning.
 
-Du kan ikke få erstatning for tort og svie (oppreisning).
+Erstatning for tort og svie (oppreisning) dekkes ikke av yrkesskadeforsikringen. Størrelsen på erstatningen avhenger av de helsemessige og økonomiske konsekvensene skaden gir. Det er en individuell vurdering i hver enkelt sak.
 
-## Forholdet mellom SPK og Nav i yrkesskadesaker
+## Yrkesskade: sammenheng mellom SPK og Nav
 
-Yrkesskadeforsikring i SPK kommer i tillegg til yrkesskadeordningen i Nav. Alle arbeidsgivere i Norge har plikt til å ha yrkesskadeforsikring for sine ansatte. Dermed oppstår det et tosporet system for behandling av krav i yrkesskadesaker.
+Yrkesskadeforsikring kommer i tillegg til yrkesskadeordningen i Nav. Alle arbeidsgivere i Norge har plikt til å ha yrkesskadeforsikring for sine ansatte. Dermed oppstår det et tosporet system for behandling av krav i yrkesskadesaker.
 
 Navs avgjørelser og vurderinger i yrkesskadesaker er ikke bindende for SPK. Vi vurderer hver enkelt sak opp mot vårt regelverk.
 
-Du må søke om ytelsene du kan ha krav på fra Nav før du kan kreve erstatning fra oss. Med ytelser fra Nav menes blant annet sykepenger, arbeidsavklaringspenger, uføretrygd og hjelpemidler. Arbeidsgiver skal melde skaden til Nav. Du melder skaden til SPK.
+Du må søke om ytelsene du kan ha krav på fra Nav, før du kan kreve erstatning fra oss. Med ytelser fra Nav menes blant annet sykepenger, arbeidsavklaringspenger, uføretrygd og hjelpemidler. Arbeidsgiver skal melde skaden til Nav. Du melder skaden til SPK.
 
 ## Meld skade
 

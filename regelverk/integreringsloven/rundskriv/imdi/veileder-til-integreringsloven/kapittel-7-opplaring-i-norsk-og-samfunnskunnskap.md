@@ -3,7 +3,7 @@ rundskriv: "Veileder til integreringsloven"
 utgiver: "IMDi"
 lov: "Integreringsloven"
 kilde: "https://www.imdi.no/regelverk/integreringsloven/veileder-til-integreringsloven/kapittel-7-opplaring-i-norsk-og-samfunnskunnskap/"
-lagt_inn: "2026-11-05"
+lagt_inn: "2026-12-21"
 ---
 
 # Veileder til integreringsloven: 7. Opplæring i norsk og samfunnskunnskap
@@ -146,9 +146,12 @@ En deltaker kan få innvilget utsatt oppstart dersom hen kan dokumentere at hen 
 
 Kommunen skal treffe vedtak om og sørge for opplæring i norsk og samfunnskunnskap til personer i målgruppen som er folkeregistrert i kommunen. Se integreringsloven [§ 30](https://lovdata.no/lov/2020-11-06-127/§30).
 
-Bosettingskommunen skal gi tilbud om opplæring i norsk og samfunnskunnskap så snart som mulig, og senest innen tre måneder etter folkeregistrering i kommunen, eller etter at krav om deltakelse blir fremsatt. Kommunen har ikke ansvaret for å ta initiativ til å igangsette opplæring i norsk og samfunnskunnskap overfor personer som kun har en plikt til slik opplæring. Disse personene må altså selv ta initiativ overfor kommunen til å starte opplæringen. Overfor personer som kun har plikt til opplæring i norsk og samfunnskunnskap, gjelder kommunens plikt til å gi tilbud om opplæring så snart som mulig og senest innen tre måneder fra tidspunktet krav om deltakelse blir fremsatt. Kommunen har imidlertid et veiledningsansvar overfor gruppen *(B**rev fra Arbeids- og inkluderingsdepartementet datert 27. mai 2025)*.
+Bosettingskommunen skal gi tilbud om opplæring i norsk og samfunnskunnskap så snart som mulig, og senest innen tre måneder etter folkeregistrering i kommunen, eller etter at krav om deltakelse blir fremsatt.
 
-Fristen på tre måneder gjelder også for personer i målgruppen som bor midlertidig på asylmottak i vertskommunen i påvente av bosetting. Vertskommunen får automatisk utbetalt tilskudd til opplæring norsk og samfunnskunnskap for denne gruppen.
+Fristen på tre måneder gjelder også for personer i målgruppen som bor midlertidig på asylmottak i påvente av bosetting. Vertskommunen får utbetalt tilskudd til opplæring norsk og samfunnskunnskap for denne gruppen.  
+Kommunen har ikke ansvaret for å ta initiativ til å igangsette opplæring i norsk og samfunnskunnskap overfor personer som kun har en plikt til slik opplæring. Disse personene må altså selv ta initiativ overfor kommunen til å starte opplæringen. For denne gruppen gjelder kommunens plikt til å gi tilbud om opplæring så snart som mulig og senest innen tre måneder fra tidspunktet krav om deltakelse blir fremsatt. Kommunen har imidlertid et veiledningsansvar overfor gruppen. *(B**rev fra Arbeids- og inkluderingsdepartementet datert 27. mai 2025)*
+
+Dersom en person avviser tilbud om opplæring eller avbryter sin deltakelse i opplæringen, vil kommunens plikter ikke lengre gjelde overfor personen. Se integreringsloven [§ 3](https://lovdata.no/lov/2020-11-06-127/%C2%A73). Du kan lese mer om avbrudd og avvisning under [punkt 9.2.](https://www.imdi.no/regelverk/integreringsloven/veileder-til-integreringsloven/kapittel-9.-felles-regler-for-opplaring-i-mottak-introduksjonsprogram-og-opplaring-i-norsk-og-samfunnskunnskap#6120)
 
 ### 7.4.1 Opplæring i norsk og samfunnskunnskap som er eller har vært en del av introduksjonsprogrammet
 
@@ -315,7 +318,9 @@ Integreringsloven åpner ikke for behovsprøvd utvidelse av det maksimale timean
 
 ### 7.7.3 Konsekvenser av å ikke oppnå norskmålet sitt innen tidsfristen
 
-Det følger ingen sanksjoner av integreringsloven dersom deltakeren ikke oppnår norskmålet sitt innen opplæringsfristen (18 måneder eller 3 år). Å ikke bestå norskprøve eller unnlatelse av å gå opp til prøve får heller ingen direkte konsekvenser for deltaker etter integreringsloven. Å nå norskmålet og bestå prøve er imidlertid viktig for den enkelte av andre grunner, for eksempel hvis hen senere ønsker å søke om permanent oppholdstillatelse eller norsk statsborgerskap. Du kan lese mer om kravene til personer som søker om permanent oppholdstillatelse på [UDI sine nettsider](https://www.udi.no/skal-soke/permanent-opphold/permanent-oppholdstillatelse/?g=1&c=eri#link-1491).
+Det følger ingen sanksjoner av integreringsloven dersom deltakeren ikke oppnår norskmålet sitt innen opplæringsfristen (18 måneder eller 3 år). Å ikke bestå norskprøve eller unnlatelse av å gå opp til prøve får heller ingen direkte konsekvenser for deltaker etter integreringsloven.
+
+Å nå norskmålet og bestå prøve kan imidlertid være viktig for den enkelte av andre grunner, for eksempel når hen skal søke jobb eller hvis hen senere ønsker å søke om permanent oppholdstillatelse eller norsk statsborgerskap. På UDI sine nettsider kan du lese mer om hvilke krav som gjelder når man søker om [permanent oppholdstillatelse](https://www.udi.no/skal-soke/permanent-opphold/) og [norsk statsborgerskap](https://www.udi.no/skal-soke/statsborgerskap/).
 
 ### 7.7.4 Omfanget av opplæringen
 
@@ -385,7 +390,8 @@ Deltakere i opplæring i samfunnskunnskap etter integreringsloven kan ikke følg
 
 Reglene om prøver finner vi i integreringsloven [§ 37](https://lovdata.no/lov/2020-11-06-127/§37) og integreringsforskriften [kapittel 8](https://lovdata.no/forskrift/2020-12-15-2912/§34).
 
-Avsluttende prøve i samfunnskunnskap skal gjennomføres innen ett år fra datoen deltakeren har fått tilbud om oppstart av opplæringen, med tillegg av godkjent permisjon. Denne fristen gjelder ikke når fylkeskommunen har ansvar for opplæringen i samfunnskunnskap. Se integreringsloven [§ 37](https://lovdata.no/lov/2020-11-06-127/§37) andre ledd. Det er ikke gitt en frist for gjennomføring av prøven i norsk.
+Avsluttende prøve i samfunnskunnskap skal gjennomføres innen ett år fra datoen deltakeren har fått tilbud om oppstart av opplæringen, med tillegg av godkjent permisjon. Denne fristen gjelder ikke når fylkeskommunen har ansvar for opplæringen i samfunnskunnskap. Se integreringsloven [§ 37](https://lovdata.no/lov/2020-11-06-127/§37) andre ledd.  
+Det er ikke gitt en tilsvarende frist for gjennomføring av prøven i norsk. Retten til en gratis norskprøve er en del av opplæringen i norsk og utgjør ikke en selvstendig og ubegrenset rett til gratis prøve. Samtidig må deltakere som har rett til en gratis prøve få en reell mulighet til å avlegge prøven. Dette betyr at i tilfeller hvor prøveavviklingen først gjennomføres en stund etter at perioden med maksimalt tre år eller 18 måneders opplæring er avsluttet, vil deltaker fortsatt ha rett til gratis prøve. *(Brev fra Arbeids- og inkluderingsdepartementet datert 12. oktober 2026)*.
 
 ### 7.11.1 Hvem har plikt til å ta avsluttende prøve?
 

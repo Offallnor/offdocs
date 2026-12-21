@@ -3,7 +3,7 @@ rundskriv: "Veileder til integreringsloven"
 utgiver: "IMDi"
 lov: "Integreringsloven"
 kilde: "https://www.imdi.no/regelverk/integreringsloven/veileder-til-integreringsloven/6.-introduksjonsprogram/"
-lagt_inn: "2026-11-05"
+lagt_inn: "2026-12-21"
 ---
 
 # Veileder til integreringsloven: 6. Introduksjonsprogram
@@ -101,7 +101,7 @@ Det er kun personer mellom 18 og 55 år som har rett og plikt til introduksjonsp
 
 Det er alderen på det tidspunktet oppholdstillatelsen ble innvilget som er avgjørende for om personen er i målgruppen, og det er datoen for vedtaket om oppholdstillatelse som legges til grunn for denne vurderingen. Se integreringsloven [§ 8](https://lovdata.no/dokument/NL/lov/2020-11-06-127/%C2%A78#%C2%A78) første ledd andre punktum. Dette betyr at en person ikke kan «vokse seg inn» i målgruppen for rett og plikt til introduksjonsprogram. En person som er 17 år på tidspunktet for innvilget oppholdstillatelse, kommer altså ikke inn i målgruppen på sin 18-årsdag *(Prop. 89 L (2019-2020), merknad til § 9)*.
 
-Det er heller ikke mulig å «vokse seg ut» av målgruppen for introduksjonsprogrammet. Aldersmessig er man i målgruppen frem til man fyller 56 år. Dette betyr at en person som er under 56 år når hen får innvilget oppholdstillatelse, men som fyller 56 år, fremdeles vil være i målgruppen for introduksjonsprogram.
+Det er heller ikke mulig å «vokse seg ut» av målgruppen for introduksjonsprogrammet. Dette betyr at en person som er under 56 år når hen får innvilget oppholdstillatelse, men som fyller 56 år, fremdeles vil være i målgruppen for introduksjonsprogram.
 
 I mange tilfeller vil det gå en viss tid mellom innvilget oppholdstillatelse og bosetting i en kommune. Selv om personen har fylt 56 år på tidspunktet for bosetting i kommunen *(Prop. 89 L (2019-2020) punkt 8.1.4.2)*, vil ikke dette påvirke personens rett til introduksjonsprogram, så lenge hen var under 56 år da oppholdstillatelsen ble gitt.
 
@@ -207,7 +207,7 @@ Det kan oppstå tilfeller hvor det er tvil eller uenighet om deltakeren har medb
 
 Hvis en deltaker med vilje holder tilbake informasjon eller oppgir uriktig informasjon om sin egen utdanning for å påvirke lengden på programmet, kan dette få konsekvenser for den enkelte. Det kan for eksempel føre til at deltakeren må tilbakebetale hele eller deler av introduksjonsstønaden. Du kan lese mer om introduksjonsstønad [under punkt 6.8](https://www.imdi.no/regelverk/integreringsloven/veileder-til-integreringsloven/6.-introduksjonsprogram#L6.8).
 
-Som hovedregel vil Direktoratet for høyere utdanning og kompetanse ha andre krav til dokumentasjon av videregående opplæring når de vurderer søknader om godkjenning av videregående opplæring, enn det som følger av integreringsloven. Dette betyr at en person kan få avslag på en eventuell søknad om godkjenning av videregående opplæring fra utlandet, men fortsatt skal vedkommende vurderes som å ha utdanning på videregående nivå eller høyere etter integreringsloven.
+Som hovedregel vil det være andre krav til dokumentasjon av videregående opplæring på andre områder enn det som følger av integreringsloven, for eksempel ved opptak til høyere utdanning. Dette betyr at en persons tidligere opplæring vil kunne bli underkjent som opplæring på videregående nivå på andre områder, men allikevel vurderes som utdanning på videregående nivå eller høyere etter integreringsloven.
 
 #### 6.4.2.2 Over 55 år
 
@@ -413,7 +413,7 @@ For deltakere med utdanningsrettede introduksjonsprogram skal programmet forbere
 
 Ordinære studier i seg selv kan ikke inngå i introduksjonsprogrammet. *(Prop. 81 L (2024-2025) punkt 3.4).*
 
-Kravene til opptak til høyere utdanning finner du på [Samordna opptak sine nettsider](https://www.samordnaopptak.no/info/opptak/). For gruppen av deltakere som planlegger å begynne eller fortsette på høyere utdanning er det særlig viktig å komme tidlig i gang med prosessen for å få godkjent formell kompetanse fra utlandet. Merk at det kan ta tid å få slik godkjenning, og denne prosessen bør derfor settes i gang så raskt som mulig. Det er viktig at deltakere i denne målgruppen kan bruke tiden i introduksjonsprogrammet på nødvendige forberedelser til høyere utdanning, slik at de får en god overgang til videre studier etter programtiden. [Les mer om godkjenning av formell kompetanse](https://introduksjonsprogrammet.imdi.no/kompetanseheving-verktoy-og-ressurser/kompetansepakker2/kompetansepakke-godkjenning-av-utenlandsk-utdanning/).
+Kravene til opptak til høyere utdanning finner du på [Samordna opptak sine nettsider](https://www.samordnaopptak.no/info/opptak/). For gruppen av deltakere som planlegger å begynne eller fortsette på høyere utdanning, og som trenger godkjenning av formell kompetanse fra utlandet, er det særlig viktig å komme tidlig i gang med godkjenningsprosessen. Merk at det kan ta tid å få slik godkjenning. Denne prosessen bør derfor settes i gang så raskt som mulig. Det er viktig at deltakere i denne målgruppen kan bruke tiden i introduksjonsprogrammet på nødvendige forberedelser til høyere utdanning, slik at de får en god overgang til videre studier etter programtiden. [Les mer om godkjenning av formell kompetanse](https://introduksjonsprogrammet.imdi.no/kompetanseheving-verktoy-og-ressurser/kompetansepakker2/kompetansepakke-godkjenning-av-utenlandsk-utdanning/).
 
 For deltakere med sluttmål knyttet til å forberede for yrkesfaglig rekvalifisering, er hensikten med programmet å styrke deltakerens forutsetninger for å gjennomføre et yrkesfaglig rekvalifiseringsløp og kan omfatte tiltak som:
 

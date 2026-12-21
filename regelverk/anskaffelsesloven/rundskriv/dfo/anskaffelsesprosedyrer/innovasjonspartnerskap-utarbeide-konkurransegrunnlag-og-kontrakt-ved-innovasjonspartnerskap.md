@@ -3,7 +3,7 @@ rundskriv: "Anskaffelsesprosedyrer"
 utgiver: "Direktoratet for forvaltning og økonomistyring (DFØ)"
 lov: "Anskaffelsesloven"
 kilde: "https://www.anskaffelser.no/anskaffelsesregelverk/anskaffelsesprosedyrer/innovasjonspartnerskap/utarbeide-konkurransegrunnlag-og-kontrakt-ved-innovasjonspartnerskap/"
-lagt_inn: "2026-11-23"
+lagt_inn: "2026-12-21"
 ---
 
 # Anskaffelsesprosedyrer: Utarbeide konkurransegrunnlag og kontrakt ved innovasjonspartnerskap
@@ -89,7 +89,7 @@ Bergen kommune har kunngjort innovasjonspartnerskapet 1000 bygg – 10 000 mulig
 
 Når du skal velge partnere som skal delta i innovasjonspartnerskapet, kan du bare velge tilbud på grunnlag av «beste forhold mellom pris eller kostnad og kvalitet».
 
-Hvis det er det satt en fastpris for gjennomføring av partnerskapet, så er det bare mulig å velge tilbud på bakgrunn av tilbudt kvalitet. Begrunnelsen blir da at forholdet pris er satt som en fast størrelse.
+Hvis det er satt en fastpris for gjennomføring av partnerskapet, så er det bare mulig å velge tilbud på bakgrunn av tilbudt kvalitet. Begrunnelsen blir da at forholdet pris er satt som en fast størrelse.
 
 **Husk å:**
 
@@ -174,8 +174,8 @@ Brukerhistorier for å formidle behov
 
 Brukerhistorier viser leverandørene hvem som skal bruke løsningen, hva de trenger å få gjort, og hvorfor. Det gir leverandørene et godt grunnlag for å foreslå...
 
-Oppdatert: 21. januar  2026
+Oppdatert: 15. desember  2026
 
 ## Kontakt
 
-- Magne Hareide [90 74 51 13](tel:90745113) [[email protected]](https://www.anskaffelser.no/cdn-cgi/l/email-protection#9df0fcfaf3f8b3f5fceff8f4f9f8ddf9fbf2b3f3f2)
+- Magne Hareide [90 74 51 13](tel:90745113) [[email protected]](https://www.anskaffelser.no/cdn-cgi/l/email-protection#a7cac6c0c9c289cfc6d5c2cec3c2e7c3c1c889c9c8)

@@ -1,12 +1,12 @@
 ---
-rundskriv: "regelverk-kvalifisering"
+rundskriv: "Generelle bestemmelser"
 utgiver: "IMDi"
 lov: "Integreringsloven"
 kilde: "https://www.imdi.no/regelverk/regelverk-kvalifisering/integreringsloven-norsk-og-samfunnskunnskap/"
-lagt_inn: "2026-11-05"
+lagt_inn: "2026-12-21"
 ---
 
-# regelverk-kvalifisering: Opplæring i norsk og samfunnskunnskap etter integreringsloven
+# Generelle bestemmelser: Opplæring i norsk og samfunnskunnskap etter integreringsloven
 
 stylus
 

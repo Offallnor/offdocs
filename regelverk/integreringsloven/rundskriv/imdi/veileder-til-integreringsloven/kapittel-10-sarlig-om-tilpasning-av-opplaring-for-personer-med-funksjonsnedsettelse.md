@@ -3,7 +3,7 @@ rundskriv: "Veileder til integreringsloven"
 utgiver: "IMDi"
 lov: "Integreringsloven"
 kilde: "https://www.imdi.no/regelverk/integreringsloven/veileder-til-integreringsloven/kapittel-10.-sarlig-om-tilpasning-av-opplaring-for-personer-med-funksjonsnedsettelse/"
-lagt_inn: "2026-11-05"
+lagt_inn: "2026-12-21"
 ---
 
 # Veileder til integreringsloven: 10. Særlig om tilpasning av opplæring for personer med funksjonsnedsettelse
@@ -46,7 +46,7 @@ Integreringsloven inneholder ingen bestemmelser som åpner for at kommunen kan a
 
 Alle deltakere skal ha et sluttmål. Kommunen skal fastsette et sluttmål, se integreringsloven §§ [13](https://lovdata.no/dokument/NL/lov/2020-11-06-127/%C2%A713#%C2%A713)og [14](https://lovdata.no/dokument/NL/lov/2020-11-06-127/%C2%A714#%C2%A714). Du kan lese mer om fastsettelse av sluttmål [under punkt 6.4](https://www.imdi.no/regelverk/integreringsloven/veileder-til-integreringsloven/6.-introduksjonsprogram#6091).
 
-For enkelte deltakere vil det ikke være realistisk å nå et sluttmål om for eksempel å kvalifisere til arbeid eller forberede til utdanning over videregående nivå. Disse deltakerne skal likevel ha et sluttmål, og fokuset bør være på å kvalifisere eller gjøre personen i bedre stand til å kunne komme i arbeid eller utdanning på et senere tidspunkt. Sluttmålet kan være et definert delmål på veien mot det mer langsiktige målet som fastsettes i integreringskontrakten. Det er altså ikke nødvendig at introduksjonsprogrammet alene gjør personen i stand til å jobbe eller studere.
+For enkelte deltakere vil det ikke være realistisk å nå et sluttmål om for eksempel å kvalifisere til arbeid eller forberede til utdanning over videregående nivå. Disse deltakerne skal likevel ha et sluttmål, og fokuset bør være på å kvalifisere eller gjøre personen i bedre stand til å kunne komme i arbeid eller utdanning på et senere tidspunkt. Sluttmålet kan være et definert delmål på veien mot det mer langsiktige målet som fastsettes i integreringsplanen. Det er altså ikke nødvendig at introduksjonsprogrammet alene gjør personen i stand til å jobbe eller studere.
 
 Generelt er det heller ikke et krav om at deltakeren faktisk må oppnå sluttmålet ved endt program, selv om dette skal være ambisjonen for alle deltakere, både de med og uten funksjonsnedsettelser. Sluttmålet for introduksjonsprogrammet skal være førende for hvilke elementer som skal inngå i introduksjonsprogrammet til den enkelte. Elementene skal bidra til at den enkelte når sitt sluttmål. Sluttmålet vil videre være viktig når kommunen skal vurdere om den skal forlenge et introduksjonsprogram etter § 14 fjerde ledd.
 

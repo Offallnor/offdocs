@@ -3,28 +3,24 @@ rundskriv: "Rettigheter for elever med nedsatt hørsel i grunnskolen og videreg�
 utgiver: "Utdanningsdirektoratet"
 lov: "Opplæringslova"
 kilde: "https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/rettigheter-for-elever-med-nedsatt-horsel-i-grunnskolen-og-videregaende-opplaring/"
-lagt_inn: "2026-12-14"
+lagt_inn: "2026-12-21"
 ---
 
 # Rettigheter for elever med nedsatt hørsel i grunnskolen og videregående opplæring
 
-Tekst fra Utdanningsdirektoratet, hentet fra [udir.no](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/rettigheter-for-elever-med-nedsatt-horsel-i-grunnskolen-og-videregaende-opplaring/) 2026-12-14. Den er veiledning og tolkning, ikke lov- eller forskriftstekst.
+Tekst fra Utdanningsdirektoratet, hentet fra [udir.no](https://www.udir.no/regelverk-og-tilsyn/skole-og-opplaring/rettigheter-for-elever-med-nedsatt-horsel-i-grunnskolen-og-videregaende-opplaring/) 2026-12-21. Den er veiledning og tolkning, ikke lov- eller forskriftstekst.
 
 Elever med nedsatt hørsel kan ha rett på ekstra tilrettelegging i skolen.
 
 ## Opplæring i og på tegnspråk
 
-Elever i grunnskolen med hørselshemming har rett til å få opplæring i og på norsk tegnspråk på skolen. Dette står i [opplæringsloven § 3-4.](https://www.udir.no/regelverkstolkninger/opplaring/lov-om-grunnskoleopplaringa-og-den-vidaregaande-opplaringa-opplaringslova/andre-del--grunnskoleopplaring/kapittel-3-val-av-skriftsprak-og-sarskilde-sprakrettar-i-grunnskoleopplaringa/-3-4-opplaring-i-og-pa-norsk-teiknsprak-i-grunnskolen/) Elever i videregående opplæring har rett til å få opplæring ved hjelp av tegnspråktolk, eller til å gå på en videregående skole som har opplæring i og på norsk tegnspråk.
+Elever med hørselshemming i grunnskolen har rett til opplæring i og på norsk tegnspråk. Dette står i [opplæringsloven § 3-4](https://www.udir.no/regelverkstolkninger/opplaring/lov-om-grunnskoleopplaringa-og-den-vidaregaande-opplaringa-opplaringslova/andre-del--grunnskoleopplaring/kapittel-3-val-av-skriftsprak-og-sarskilde-sprakrettar-i-grunnskoleopplaringa/-3-4-opplaring-i-og-pa-norsk-teiknsprak-i-grunnskolen/). Dersom eleven kun får opplæring i norsk tegnspråk, betyr det at eleven får opplæring i faget norsk tegnspråk, men ellers følger de ordinære læreplanene. Dersom eleven får opplæring i og på norsk tegnspråk, følger eleven læreplanene for tegnspråklige elever. I tillegg får eleven opplæring på tegnspråk i fag der det ikke finnes egne læreplaner for tegnspråklige elever.
 
-Elever med hørselshemming som går i ordinære videregående skoler og bruker tolk, skal ha rett til å kunne velge å få**opplæring i norsk tegnspråk**. Dette står i [opplæringsloven § 6-3](https://www.udir.no/regelverkstolkninger/opplaring/lov-om-grunnskoleopplaringa-og-den-vidaregaande-opplaringa-opplaringslova/tredje-del--vidaregaande-opplaring/kapittel-6-val-av-skriftsprak-og-sarskilde-sprakrettar-i-den-vidaregaande-opplaringa/-6-3-opplaring-i-og-pa-norsk-teiknsprak-i-den-vidaregaande-opplaringa/). Eleven kan velge om hen bare ønsker å få opplæring i norsk tegnspråk, eller både i og på norsk tegnspråk.
-
-Hvis eleven kun får opplæring i norsk tegnspråk betyr det at hen får opplæring i faget norsk tegnspråk, og ellers følger ordinære læreplaner.
-
-Hvis eleven får **opplæring i og på norsk tegnspråk**, følger hen alle læreplanene for elever med tegnspråk. I tillegg får hen opplæring på tegnspråk i de fagene der det ikke finnes egne læreplaner.
+Elever med hørselshemming i videregående opplæring kan velge mellom å få opplæring ved hjelp av tegnspråktolk ved en ordinær videregående skole eller å gå på en videregående skole som tilbyr opplæring i og på norsk tegnspråk. Elever som velger opplæring ved en ordinær videregående skole med tegnspråktolk, kan i tillegg velge å få opplæring i faget norsk tegnspråk. Dette står i [opplæringsloven § 6-3](https://www.udir.no/regelverkstolkninger/opplaring/lov-om-grunnskoleopplaringa-og-den-vidaregaande-opplaringa-opplaringslova/tredje-del--vidaregaande-opplaring/kapittel-6-val-av-skriftsprak-og-sarskilde-sprakrettar-i-den-vidaregaande-opplaringa/-6-3-opplaring-i-og-pa-norsk-teiknsprak-i-den-vidaregaande-opplaringa/).
 
 Kommunen og fylkeskommunen har ansvaret for å ha personell med relevant kompetanse som kan gi opplæringen eleven har krav på. Hvis skolen ikke har tegnspråkkompetanse selv, må skolen ha tegnspråktolk.
 
-[Det er utviklet læreplaner i fag for elever med tegnspråk.](https://www.udir.no/laring-og-trivsel/lareplanverket/kunnskapsloftet-elever-med-tegnsprak/)
+[Det er utviklet fire læreplaner i fag for elever med tegnspråk.](https://www.udir.no/laring-og-trivsel/lareplanverket/kunnskapsloftet-elever-med-tegnsprak/)
 
 ## Opplæring på annet sted enn nærskolen
 

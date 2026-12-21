@@ -3,7 +3,7 @@ rundskriv: "Veileder til integreringsloven"
 utgiver: "IMDi"
 lov: "Integreringsloven"
 kilde: "https://www.imdi.no/regelverk/integreringsloven/veileder-til-integreringsloven/4.-tiltak-i-mottak/"
-lagt_inn: "2026-11-05"
+lagt_inn: "2026-12-21"
 ---
 
 # Veileder til integreringsloven: 4. Tiltak i mottak
@@ -20,7 +20,7 @@ I dette kapitlet kan du lese mer om opplæring i mottak og om andre integrerings
 
 ## 4.2 Opplæring i mottak
 
-Reglene om opplæring i mottak står i integreringsloven [§ 5](https://lovdata.no/dokument/NL/lov/2020-11-06-127/%C2%A75#%C2%A75). Asylsøkere som bor i mottak og som er over 18 år, har som hovedregel plikt til å delta i opplæring i norsk og samfunnskunnskap. Opplæring i mottak er støtter opp om lovens formål om å legge til rette for at asylsøkere tidlig får kjennskap til norsk språk og samfunnsliv.
+Reglene om opplæring i mottak står i integreringsloven [§ 5](https://lovdata.no/dokument/NL/lov/2020-11-06-127/%C2%A75#%C2%A75). Asylsøkere som bor i mottak og som er over 18 år, har som hovedregel plikt til å delta i opplæring i norsk og samfunnskunnskap. Opplæring i mottak støtter opp om lovens formål om å legge til rette for at asylsøkere tidlig får kjennskap til norsk språk og samfunnsliv.
 
 ### 4.2.1 Målgruppe for opplæring i mottak
 

@@ -3,12 +3,12 @@ rundskriv: "Veileder til integreringsloven"
 utgiver: "IMDi"
 lov: "Integreringsloven"
 kilde: "https://www.imdi.no/regelverk/integreringsloven/veileder-til-integreringsloven/"
-lagt_inn: "2026-11-05"
+lagt_inn: "2026-12-21"
 ---
 
 # Veileder til integreringsloven
 
-Tekst fra IMDi, hentet fra [imdi.no](https://www.imdi.no/regelverk/integreringsloven/veileder-til-integreringsloven/) 2026-11-05. Den er veiledning og tolkning, ikke lov- eller forskriftstekst.
+Tekst fra IMDi, hentet fra [imdi.no](https://www.imdi.no/regelverk/integreringsloven/veileder-til-integreringsloven/) 2026-12-21. Den er veiledning og tolkning, ikke lov- eller forskriftstekst.
 
 Publisert
 
@@ -16,7 +16,7 @@ April 2025
 
 stylus
 
-Sist oppdatert: 24. august 2026
+Sist oppdatert: 15. desember 2026
 
 Veilederen til integreringsloven ble publisert på IMDi.no den 25. april 2025. Den erstatter tidligere veiledere til integreringsloven og integreringsforskriften. Veilederen vil bli oppdatert fortløpende ved endringer i integreringsloven og integreringsforskriften.
 
@@ -33,6 +33,7 @@ Veilederen til integreringsloven ble publisert på IMDi.no den 25. april 2025. D
 - 8. Midlertidige regler for personer som har fått oppholdstillatelse etter utlendingsloven § 34 – `8-midlertidige-regler-for-personer-som-har-fatt-oppholdstillatelse-etter-utlendingsloven-34.md`
 - 11. Saksbehandlingsregler – `11-saksbehandlingsregler.md`
 - 13. Tabeller – `13-tabeller.md`
+- Endringer i veilederen som følge av endringer i regelverket - oversikt fra 01.01.2026 – `endringer.md`
 - 1. Om denne veilederen – `kapittel-1-om-denne-veilederen.md`
 - 2. Om integreringsloven – `kapittel-2-om-integreringsloven.md`
 - 3. Hvem har ansvar for hva i integreringsloven – `kapittel-3.md`

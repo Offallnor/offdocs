@@ -4,4 +4,4 @@ Tekst fra HK-dir. Den er veiledning og tolkning, ikke lov- eller forskriftstekst
 
 | Dokument | Sider | Sti |
 |---|---|---|
-| Jeg har utdanning fra utlandet | 41 | `regelverk/universitets-og-hoyskoleloven/rundskriv/hkdir/jeg-har-utdanning-fra-utlandet/oversikt.md` |
+| Jeg har utdanning fra utlandet | 42 | `regelverk/universitets-og-hoyskoleloven/rundskriv/hkdir/jeg-har-utdanning-fra-utlandet/oversikt.md` |

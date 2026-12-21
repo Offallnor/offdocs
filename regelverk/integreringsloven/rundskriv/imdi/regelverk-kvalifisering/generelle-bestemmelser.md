@@ -1,12 +1,12 @@
 ---
-rundskriv: "regelverk-kvalifisering"
+rundskriv: "Generelle bestemmelser"
 utgiver: "IMDi"
 lov: "Integreringsloven"
 kilde: "https://www.imdi.no/regelverk/regelverk-kvalifisering/generelle-bestemmelser/"
-lagt_inn: "2026-11-05"
+lagt_inn: "2026-12-21"
 ---
 
-# regelverk-kvalifisering: Generelle bestemmelser
+# Generelle bestemmelser: Generelle bestemmelser
 
 stylus
 

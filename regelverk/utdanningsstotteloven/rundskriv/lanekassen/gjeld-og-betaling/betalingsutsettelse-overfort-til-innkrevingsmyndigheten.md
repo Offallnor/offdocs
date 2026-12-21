@@ -3,7 +3,7 @@ rundskriv: "Gjeld og betaling"
 utgiver: "Lånekassen"
 lov: "Utdanningsstøtteloven"
 kilde: "https://lanekassen.no/nb-NO/gjeld-og-betaling/betalingsutsettelse/overfort-til-innkrevingsmyndigheten/"
-lagt_inn: "2026-12-14"
+lagt_inn: "2026-12-21"
 ---
 
 # Gjeld og betaling: Overført til Innkrevingsmyndigheten
@@ -16,7 +16,7 @@ lagt_inn: "2026-12-14"
 
 Dersom du ikke betaler studielånet ditt og heller ikke søker om utsettelse, vil vi etter hvert si opp lånet ditt.
 
-Når lånet er oppsagt overtar Innkrevingsmyndigheten arbeidet med å kreve inn pengene på vegne av Lånekassen. Før 1.1.2026 var det Statens innkrevingssentral (SI) som gjorde dette arbeidet.
+Når lånet er oppsagt overtar Innkrevingsmyndigheten arbeidet med å kreve inn pengene på vegne av Lånekassen.
 
 ## Hva betyr det at lånet er oppsagt?
 
@@ -28,7 +28,7 @@ Dersom lånet blir overført til Innkrevingsmyndigheten, risikerer du tvangsinnk
 
 ## Hva er tvangsinnkreving?
 
-Tvangsinnkreving er at staten krever inn pengene du skylder når du ikke kan eller vil betale. Tvangsinnkreving kan blant annet føre til at det blir trukket et månedlig beløp direkte fra lønnen eller trygden din, at det blir tatt pant i eiendelene dine. Du kan også få betalingsanmerkninger, noe som gir deg problemer med å få lån andre steder.
+Tvangsinnkreving er at staten krever inn pengene du skylder når du ikke kan eller vil betale. Tvangsinnkreving kan blant annet føre til at det blir trukket et månedlig beløp direkte fra lønnen eller trygden din, eller at det blir tatt pant i eiendelene dine. Du kan også få betalingsanmerkninger, noe som gir deg problemer med å få lån andre steder.
 
 ## Andre konsekvenser av oppsagt lån
 

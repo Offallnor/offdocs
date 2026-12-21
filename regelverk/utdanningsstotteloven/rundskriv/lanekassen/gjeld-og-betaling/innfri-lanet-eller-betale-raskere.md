@@ -3,7 +3,7 @@ rundskriv: "Gjeld og betaling"
 utgiver: "Lånekassen"
 lov: "Utdanningsstøtteloven"
 kilde: "https://lanekassen.no/nb-NO/gjeld-og-betaling/innfri-lanet-eller-betale-raskere/"
-lagt_inn: "2026-12-14"
+lagt_inn: "2026-12-21"
 ---
 
 # Gjeld og betaling: Innfri lånet eller betale raskere

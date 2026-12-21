@@ -1,14 +1,14 @@
 ---
-rundskriv: "regelverk-kvalifisering"
+rundskriv: "Generelle bestemmelser"
 utgiver: "IMDi"
 lov: "Integreringsloven"
 kilde: "https://www.imdi.no/regelverk/regelverk-kvalifisering/"
-lagt_inn: "2026-11-05"
+lagt_inn: "2026-12-21"
 ---
 
-# regelverk-kvalifisering
+# Generelle bestemmelser
 
-Tekst fra IMDi, hentet fra [imdi.no](https://www.imdi.no/regelverk/regelverk-kvalifisering/) 2026-11-05. Den er veiledning og tolkning, ikke lov- eller forskriftstekst.
+Tekst fra IMDi, hentet fra [imdi.no](https://www.imdi.no/regelverk/regelverk-kvalifisering/) 2026-12-21. Den er veiledning og tolkning, ikke lov- eller forskriftstekst.
 
 ## Innhold
 

@@ -3,7 +3,7 @@ rundskriv: "Alderspensjon for offentlig ansatte"
 utgiver: "Statens pensjonskasse"
 lov: "Lov om Statens pensjonskasse"
 kilde: "https://www.spk.no/alderspensjon/saraldersgrense/saralderspensjon/inntekt-og-saralderspensjon/"
-lagt_inn: "2026-12-14"
+lagt_inn: "2026-12-21"
 ---
 
 # Alderspensjon for offentlig ansatte: Inntekt og særalderspensjon
@@ -17,7 +17,7 @@ Du kan ha arbeidsinntekt selv om du har gått av med særalderspensjon. Inntekt 
 Hvis du har inntekt fra en stilling i offentlig sektor som medfører medlemskap i en offentlig tjenestepensjonsordning, så påvirker det pensjonen fra Statens pensjonskasse. Når vi her skriver om inntekt fra offentlig sektor, så gjelder dette punktet ikke pensjonistlønn. Pensjonistlønn har egne vilkår. Se mer om dette lenger ned
 
 - **Kortere arbeidsforhold**  
-Enkeltstående arbeidsforhold som ikke varer lenger enn 29 dager i virksomheter tilknyttet Statens pensjonskasse, gir ikke medlemskap. Slike arbeidsforhold vil derfor ikke føre til reduksjon av pensjon. Vi teller i slike tilfeller antall kalenderdager fra du begynner i stillingen til du slutter i den, ikke hvor mange dager du har avtale om å jobbe mens arbeidsforholdet varer. [Vi viser til korttidsavtalen i statens personalhåndbok punkt 9.18](https://lovdata.no/dokument/SPH/sph-2023/KAPITTEL_9#KAPITTEL_9).
+Enkeltstående arbeidsforhold som ikke varer lenger enn 29 dager i virksomheter tilknyttet Statens pensjonskasse, gir ikke medlemskap. Slike arbeidsforhold vil derfor ikke føre til reduksjon av pensjon. Vi teller i slike tilfeller antall kalenderdager fra du begynner i stillingen til du slutter i den, ikke hvor mange dager du har avtale om å jobbe mens arbeidsforholdet varer. [Vi viser til punkt 23.1.1. i statens personalhåndbok](https://www.regjeringen.no/no/dokumenter/statens-personalhandbok/id3081747/?ch=23).
 - **Gå av med delvis særalderspensjon og fortsette i delvis stilling**Du kan gå av med delvis særalderspensjon fra oss og fortsette å jobbe deltid i offentlig sektor. Vi reduserer pensjonen etter forholdet mellom den gjennomsnittlige stillingsstørrelsen du har hatt i stillinger med rett til medlemskap i offentlige pensjonsordninger og stillingsstørrelsen du fortsetter å jobbe i.  
 Pensjonsgrad = (Gjennomsnittlig stillingsstørrelse – stillingsstørrelsen du fortsetter å jobbe i) / gjennomsnittlig stillingsstørrelse x 100  
 Hvis du endrer stillingsstørrelsen du fortsetter å jobbe i, kan særalderspensjonen din bli beregnet i flere uttak med litt forskjellig beregning for hvert uttak.

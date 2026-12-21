@@ -1,12 +1,12 @@
 ---
-rundskriv: "regelverk-kvalifisering"
+rundskriv: "Generelle bestemmelser"
 utgiver: "IMDi"
 lov: "Integreringsloven"
 kilde: "https://www.imdi.no/regelverk/regelverk-kvalifisering/kapittel-6a-midlertidige-regler-for-fordrevne-fra-ukraina/"
-lagt_inn: "2026-11-05"
+lagt_inn: "2026-12-21"
 ---
 
-# regelverk-kvalifisering: Kapittel 6A Midlertidige regler for fordrevne fra Ukraina
+# Generelle bestemmelser: Kapittel 6A Midlertidige regler for fordrevne fra Ukraina
 
 stylus
 

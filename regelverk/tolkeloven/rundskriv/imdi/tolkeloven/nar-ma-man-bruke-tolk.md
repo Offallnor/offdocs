@@ -3,7 +3,7 @@ rundskriv: "Tolkeloven"
 utgiver: "IMDi"
 lov: "Tolkeloven"
 kilde: "https://www.imdi.no/regelverk/tolkeloven/nar-ma-man-bruke-tolk/"
-lagt_inn: "2026-11-05"
+lagt_inn: "2026-12-21"
 ---
 
 # Tolkeloven: Når må man bruke tolk?

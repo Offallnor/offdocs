@@ -3,7 +3,7 @@ rundskriv: "Tolkeloven"
 utgiver: "IMDi"
 lov: "Tolkeloven"
 kilde: "https://www.imdi.no/regelverk/tolkeloven/krav-til-tolker-i-lov-og-forskrift/"
-lagt_inn: "2026-11-05"
+lagt_inn: "2026-12-21"
 ---
 
 # Tolkeloven: Krav til tolker i lov og forskrift
@@ -19,14 +19,6 @@ Her kan du lese mer om hva denne endringen betyr for deg som tolk. Offentlige tj
 Betydningen av tolkens taushetsplikt og krav om habilitet er nå vektlagt i egne paragrafer, § 15 og § 16. God tolkeskikk er definert i tolkeloven § 14, mens § 10 stiller krav om politiattest for utførelse av oppdrag for enkelte myndigheter.
 
 ## Taushetsplikt
-
-Reglene om taushetsplikt i [forvaltningsloven §§ 13](https://lovdata.no/lov/1967-02-10/%C2%A713) til [13 e](https://lovdata.no/lov/1967-02-10/%C2%A713e) gjelder tilsvarende for tolker.
-
-Bestemmelser om taushetsplikt i andre lover gjelder tilsvarende for tolken dersom de kommer til anvendelse på det enkelte tolkeoppdraget. Dersom fagpersonen i samtalen er bundet av strengere taushetsplikt enn det som følger av første ledd, gjelder taushetsplikten tilsvarende for tolken.
-
-Offentlige organer som bruker tolk, skal sørge for at tolken gjøres kjent med taushetsplikten. Organet kan kreve at tolken skriftlig bekrefter at innholdet i reglene om taushetsplikt er kjent.
-
-Dokumenter og annet materiale som inneholder taushetsbelagte opplysninger, skal oppbevares på en betryggende måte. Etter et tolkeoppdrag er fullført skal slikt materiale leveres tilbake til oppdragsgiver eller destrueres.
 
 Reglene om taushetsplikt i [forvaltningsloven §§ 13](https://lovdata.no/lov/1967-02-10/%C2%A713) til [13 e](https://lovdata.no/lov/1967-02-10/%C2%A713e) gjelder tilsvarende for tolker.
 

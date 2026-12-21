@@ -3,7 +3,7 @@ rundskriv: "Tolkeloven"
 utgiver: "IMDi"
 lov: "Tolkeloven"
 kilde: "https://www.imdi.no/regelverk/tolkeloven/brudd-pa-tolkelovens-krav-til-tolker/"
-lagt_inn: "2026-11-05"
+lagt_inn: "2026-12-21"
 ---
 
 # Tolkeloven: Varsle om tolkers brudd på tolkeloven
@@ -39,7 +39,7 @@ Privatpersoner kan varsle med fullt navn eller være anonym.
 Husk at tolken varselet gjelder har rett til innsyn i varselet, også når varsleren vil være anonym. Dersom du ønsker å varsle anonymt, må du derfor være oppmerksom på at e-postadresse, underskrift og måten du skriver på, kan gjøre at du blir gjenkjent.
 
 - Du kan sende inn varsel med fullt navn
-- Du kan fremstå med navn overfor IMDi, men be om at dette ikke gjøres kjent for parten i saken. Dersom du velger dette alternativet, vil anonymiteten kunne bli opphevet dersom det bes om innsyn.
+- Du kan fremstå med navn overfor IMDi, men be om at dette ikke gjøres kjent for parten i saken. Dersom du velger dette alternativet, vil anonymiteten kunne bli opphevet dersom tolken det er varslet om ber om innsyn.
 - Du kan velge å melde inn saken anonymt, slik at heller ikke IMDi vet hvem som melder. Dersom du velger å sende e-post må du være klar over at e-postadressen vil komm frem i headingen på e-posten, og IMDi vil da få kjennskap til navnet ditt. Da er du ikke lengre anonym.
 
 Anonyme varsler kan begrense IMDis mulighet til å undersøke saken. Det kan da bli behandlet som et tips, og vi vil vurdere hvordan vi kan følge opp videre.

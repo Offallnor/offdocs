@@ -3,7 +3,7 @@ rundskriv: "Anskaffelsesprosedyrer"
 utgiver: "Direktoratet for forvaltning og økonomistyring (DFØ)"
 lov: "Anskaffelsesloven"
 kilde: "https://www.anskaffelser.no/anskaffelsesregelverk/anskaffelsesprosedyrer/kommersielle-anskaffelser/utarbeide-konkurransegrunnlag-og-kontrakt/"
-lagt_inn: "2026-11-23"
+lagt_inn: "2026-12-21"
 ---
 
 # Anskaffelsesprosedyrer: Utarbeide konkurransegrunnlag og kontrakt

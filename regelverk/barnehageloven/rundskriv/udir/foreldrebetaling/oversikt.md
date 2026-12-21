@@ -3,24 +3,26 @@ rundskriv: "Foreldrebetaling for barnehageplass og moderasjonsordninger"
 utgiver: "Utdanningsdirektoratet"
 lov: "Barnehageloven"
 kilde: "https://www.udir.no/regelverk-og-tilsyn/barnehage/foreldrebetaling/"
-lagt_inn: "2026-11-12"
+lagt_inn: "2026-12-21"
 ---
 
 # Foreldrebetaling for barnehageplass og moderasjonsordninger
 
-Tekst fra Utdanningsdirektoratet, hentet fra [udir.no](https://www.udir.no/regelverk-og-tilsyn/barnehage/foreldrebetaling/) 2026-11-12. Den er veiledning og tolkning, ikke lov- eller forskriftstekst.
+Tekst fra Utdanningsdirektoratet, hentet fra [udir.no](https://www.udir.no/regelverk-og-tilsyn/barnehage/foreldrebetaling/) 2026-12-21. Den er veiledning og tolkning, ikke lov- eller forskriftstekst.
 
 Her finner du informasjon om makspris, søskenmoderasjon samt moderasjonsordninger for familier med lav inntekt.
 
 ## Makspris
 
-Foreldre skal ikke betale mer enn maksprisen for en barnehageplass. Fra 1. august 2025 er maksprisen til 1 200 kroner per måned.
+Foreldre skal ikke betale mer enn maksprisen for en barnehageplass.
 
-I de minst sentrale kommunene (kommuner som ligger i sentralitetssone 5 og 6 i sentralitetsindeksen til Statistisk sentralbyrå) var maksprisen 1 500 kroner fra 1. august 2024. Fra 1. august 2025 reduseres maksprisen her til 700 kroner.
+Fra 1. august 2025 er maksprisen 1 200 kroner per måned. I de minst sentrale kommunene (kommuner i sentralitetssone 5 og 6 i sentralitetsindeksen til Statistisk sentralbyrå) er maksprisen 700 kroner per måned.
+
+Fra 1. august 2027 reduseres maksprisen til 1 000 kroner per måned. I de minst sentrale kommunene reduseres maksprisen til 500 kroner per måned.
 
 I kommuner i tiltakssonen i Finnmark og Nord-Troms er barnehage gratis.
 
-Maksprisen gjelder alle typer barnehager, uavhengig om de er offentlige eller private. Grensen blir fastsatt av Stortinget. Kommunen kan tilby foreldrene en lavere pris enn maksprisen.
+Maksprisen gjelder alle typer barnehager, uavhengig om de er kommunale eller private. Grensen blir fastsatt av Stortinget. Kommunen kan tilby foreldrene en lavere pris enn maksprisen.
 
 Barnehagene kan kreve betaling for kost (matpenger) i tillegg til maksprisen.
 
@@ -48,7 +50,7 @@ Dette gjelder både kommunale og private barnehager. Kommunen har ansvaret.
 
 Alle 2-, 3-, 4- og 5-åringer, og barn med utsatt skolestart, som bor i husholdninger med lav inntekt, har rett til å få 20 timer gratis oppholdstid i barnehage per uke.
 
-Fra 1. august 2025 er inntektsgrensen 669 050 kroner. Fra 1. august 2026 er inntektsgrensen 692 465 kroner.
+Fra 1. august 2026 er inntektsgrensen 692 465 kroner. Fra 1. august 2027 øker inntektsgrensen til 718 780 kroner.
 
 Ordningen med gratis kjernetid gjelder uavhengig om du har deltids- eller heltidsplass. Det betyr at et barn med deltidsplass med rett til gratis kjernetid, har krav på 20 timer gratis oppholdstid uavhengig av størrelsen på plassen. Hvis noen velger kun å bruke de 20 timene, er tilbudet gratis.
 
@@ -70,11 +72,11 @@ Vi har lagt ut et regneark du kan bruke for å beregne foreldrebetalingen. Regne
 
 ## Beregning av foreldrebetaling
 
-### Barnehageåret 2025/2026
+### Barnehageåret 2026/2027
 
-For barnehageåret 2025/2026 er maksprisen totalt 13 200 kroner. Maksprisen skal ikke utgjøre mer enn seks prosent av husholdningens inntekter det siste året.
+For barnehageåret 2026/2027 er maksprisen totalt 13 200 kroner. Foreldrebetalingen skal ikke utgjøre mer enn seks prosent av husholdningens samlede inntekt.
 
-Det vil si at husholdninger med en inntekt på 220 000 kroner eller mindre i 2024 har krav på redusert foreldrebetaling. Det samme gjelder de med varig nedgang i inntekt inneværende år.
+Det vil si at husholdninger med en inntekt på 220 000 kroner eller mindre i 2025 har krav på redusert foreldrebetaling. Det samme gjelder husholdninger med varig nedgang i inntekten i inneværende år.
 
 ### Skal studielån beregnes som inntekt og tas med i grunnlaget?
 
@@ -86,7 +88,9 @@ Foreldrebetalingen skal beregnes ut fra husholdningens samlede skattepliktige ka
 
 ### Ny beregning av tilskudd til private barnehager
 
-Ettersom maksprisen for foreldrebetaling endres, må kommunene beregne tilskuddet til private barnehager på nytt. Som en følge av endringen i foreldrebetaling, er det også fastsatt nye nasjonale tilskuddssatser.
+Som følge av at maksprisen for foreldrebetaling reduseres fra 1. august 2027, må kommuner som har kommunale barnehager, fastsette nye satser for driftstilskudd til private barnehager. De nye satsene skal gjelde fra 1. august 2027, og fastsettes i kommunes lokale forskrift.
 
-Se Forskrift om tildeling av tilskudd til private barnehager: [§ 3 Driftstilskudd til ordinære barnehager](https://www.udir.no/regelverkstolkninger/barnehage/forskrift-om-tildeling-av-tilskudd-til-private-barnehager/-3.-driftstilskudd-til-ordinare-barnehager/) [§ 7 Tilskudd til familiebarnehager](https://www.udir.no/regelverkstolkninger/barnehage/forskrift-om-tildeling-av-tilskudd-til-private-barnehager/-7.-tilskudd-til-familiebarnehager/)
+Se Forskrift om tildeling av tilskudd til private barnehager:  
+[§ 3 Driftstilskudd til ordinære barnehager](https://www.udir.no/regelverkstolkninger/barnehage/forskrift-om-tildeling-av-tilskudd-til-private-barnehager/-3.-driftstilskudd-til-ordinare-barnehager/)  
+[§ 7 Tilskudd til familiebarnehager](https://www.udir.no/regelverkstolkninger/barnehage/forskrift-om-tildeling-av-tilskudd-til-private-barnehager/-7.-tilskudd-til-familiebarnehager/)
 

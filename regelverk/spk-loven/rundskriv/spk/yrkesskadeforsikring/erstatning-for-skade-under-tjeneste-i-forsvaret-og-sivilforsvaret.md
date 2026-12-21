@@ -3,7 +3,7 @@ rundskriv: "Yrkesskadeforsikring for deg som jobber i staten"
 utgiver: "Statens pensjonskasse"
 lov: "Lov om Statens pensjonskasse"
 kilde: "https://www.spk.no/yrkesskadeforsikring/erstatning-for-skade-under-tjeneste-i-forsvaret-og-sivilforsvaret/"
-lagt_inn: "2026-11-30"
+lagt_inn: "2026-12-21"
 ---
 
 # Yrkesskadeforsikring for deg som jobber i staten: Erstatning for skade under tjeneste i Forsvaret og Sivilforsvaret
@@ -15,12 +15,12 @@ Du kan ha rett til økonomisk erstatning hvis du skader deg eller blir syk når 
 ### Hvem kan få engangserstatning?
 
 - Personer i ordinær førstegangstjeneste
-- Personell på repetisjonsøvelse, årlig heimevernstjeneste eller i ekstraordinær tjeneste
-- Frivillige i Heimevernet
 - Tjenestepliktige under utdanning i Forsvaret
 - Tjenestepliktige i Sivilforsvaret
+- Frivillige i Heimevernet
+- Personell på repetisjonsøvelse, årlig heimevernstjeneste eller i ekstraordinær tjeneste
 
-### Skader som kan gi rett til erstatning
+### Hvilke skader kan gi rett til erstatning?
 
 - Skader påført i tjeneste
 - Sykdommer oppstått under tjenesten
@@ -28,7 +28,7 @@ Du kan ha rett til økonomisk erstatning hvis du skader deg eller blir syk når 
 
 ## Hva er forskjellen på engangserstatning og yrkesskadeerstatning?
 
-Under tjeneste i Forsvaret eller Sivilforsvaret kan du være omfattet av yrkesskadeforsikringen og engangserstatningsordningen. Når du melder skaden vil vi vurdere hvilke ordninger som gjelder for deg og om du har rett til erstatning. Du trenger kun sende én skademelding til oss per skade.  
+Under tjeneste i Forsvaret eller Sivilforsvaret kan du være omfattet av yrkesskadeforsikringen og engangserstatningsordningen. Når du melder skaden vil vi vurdere hvilke ordninger som gjelder for deg, og om du har rett til erstatning. Du trenger kun sende én skademelding til oss per skade.  
 Engangserstatningen dekker bare skader og sykdommer som medfører medisinsk invaliditet. Invaliditet betyr at du har er en varig fysisk eller psykisk skade/funksjonsnedsettelse. Graden av invaliditet vurderes ut fra skadens omfang, uavhengig av jobb og inntekt.  
 Om skaden eller sykdommen i tillegg påvirker inntektsevnen din, eller du har utgifter som ikke dekkes av Helfo eller Nav, vurderer vi om du har rett til yrkesskadeerstatning.
 

@@ -3,7 +3,7 @@ rundskriv: "Gjeld og betaling"
 utgiver: "Lånekassen"
 lov: "Utdanningsstøtteloven"
 kilde: "https://lanekassen.no/nb-NO/gjeld-og-betaling/betalingsutsettelse/varige-betalingsproblemer/"
-lagt_inn: "2026-12-14"
+lagt_inn: "2026-12-21"
 ---
 
 # Gjeld og betaling: Varige betalingsproblemer
@@ -22,7 +22,7 @@ Dersom betalingsproblemene skyldes at du har blitt ufør, kan du få hele eller 
 
 ## Er du ute av stand til å betale gjelden din?
 
-Dersom du har økonomiske vansker, kan du søke om å få en betalingsavtale, en gjeldsordning, eller å få slettet (ettergitt) hele eller en del av lånet. Det er Innkrevingsmyndigheten i Skatteetaten (IM) som behandler slike søknader på vegne av Lånekassen. Du må derfor sende søknaden til IM.
+Dersom du har økonomiske vansker, kan du søke om å få en betalingsavtale, en gjeldsordning, eller å få slettet (ettergitt) hele eller en del av lånet. Det er Innkrevingsmyndigheten i Skatteetaten (IM) som behandler slike søknader på vegne av Lånekassen. Du må derfor sende søknaden til Innkrevingsmyndigheten.
 
 Husk å legge ved dokumentasjon som viser din økonomiske situasjon.
 

@@ -1,12 +1,12 @@
 ---
-rundskriv: "regler-for-planlegging-og-gjennomforing-av-introduksjonsprogrammet"
+rundskriv: "Ressurser og Veiledning for Fylkeskommunene: Integrering og Bosetting"
 utgiver: "IMDi"
 lov: "Integreringsloven"
 kilde: "https://www.imdi.no/regelverk/regler-for-planlegging-og-gjennomforing-av-introduksjonsprogrammet/ressurser-og-veiledning-for-fylkeskommunene-integrering-og-bosetting/"
-lagt_inn: "2026-11-05"
+lagt_inn: "2026-12-21"
 ---
 
-# regler-for-planlegging-og-gjennomforing-av-introduksjonsprogrammet: Ressurser og Veiledning for Fylkeskommunene: Integrering og Bosetting
+# Ressurser og Veiledning for Fylkeskommunene: Integrering og Bosetting: Ressurser og Veiledning for Fylkeskommunene: Integrering og Bosetting
 
 stylus
 

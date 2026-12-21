@@ -3,7 +3,7 @@ rundskriv: "Veileder til integreringsloven"
 utgiver: "IMDi"
 lov: "Integreringsloven"
 kilde: "https://www.imdi.no/regelverk/integreringsloven/veileder-til-integreringsloven/kapittel-9.-felles-regler-for-opplaring-i-mottak-introduksjonsprogram-og-opplaring-i-norsk-og-samfunnskunnskap/"
-lagt_inn: "2026-11-05"
+lagt_inn: "2026-12-21"
 ---
 
 # Veileder til integreringsloven: 9. Felles regler for opplæring i mottak, introduksjonsprogram og opplæring i norsk og samfunnskunnskap
