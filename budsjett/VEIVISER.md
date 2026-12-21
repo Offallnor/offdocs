@@ -21,12 +21,12 @@ Spørsmål om hvordan budsjettet lages og gjennomføres, og om reglene for bevil
 
 ## Satser (`budsjett/satser/`)
 
-Satstabeller over flere år, lagt inn for hånd. Oppgi kilden og datoen når du bruker dem.
+Satstabeller over flere år. Oppgi kilden og datoen når du bruker dem, og les merknaden i raden. Rader med «regjeringens forslag i Prop. 1 S» er forslaget fra punkt 1 og 2 i forslaget til vedtak, ikke nødvendigvis satsen som gjaldt: står det ikke «kontrollert mot nav.no», si at tallet er forslaget. Nye år legges inn automatisk fra Prop. 1 S, og satsene for inneværende år kontrolleres hver uke mot nav.no (`verktoy/satser.py`). Ved avvik åpnes en sak, fordi satser som endres i løpet av året skal føres som gjennomsnitt for året.
 
 | Fil | Innhold | Kilde |
 |---|---|---|
-| `grunnstonad.tsv` | Årlige satser for grunnstønad (folketrygdloven § 6-3), sats 1–6, i nominelle kroner, 2021–2026 og regjeringens forslag for 2027 | Svar på spørsmål nr. 233 fra Senterpartiet til statsbudsjettet 2027 (tabell 1). Departementets kilder: Arbeids- og velferdsdirektoratet (vedlegg 1 til rundskrivet til folketrygdloven § 6-3) og Arbeids- og inkluderingsdepartementet. Lagt inn 19. oktober 2026. |
-| `hjelpestonad.tsv` | Årlige satser for hjelpestønad (folketrygdloven §§ 6-4 og 6-5), sats 1–4, i nominelle kroner, 2021–2026 og regjeringens forslag for 2027 | Svar på spørsmål nr. 232 fra Senterpartiet til statsbudsjettet 2027 (tabell 1). Departementets kilder: Arbeids- og velferdsdirektoratet (rundskrivet til folketrygdloven, vedlegg 2 til § 6-4 og vedlegg 3 til § 6-5) og Arbeids- og inkluderingsdepartementet. Lagt inn 19. oktober 2026. |
+| `grunnstonad.tsv` | Årlige satser for grunnstønad (folketrygdloven § 6-3), sats 1–6, i nominelle kroner, 2013–2027 | 2021–2026: svar på spørsmål nr. 233 fra Senterpartiet til statsbudsjettet 2027 (tabell 1). Departementets kilder: Arbeids- og velferdsdirektoratet (vedlegg 1 til rundskrivet til folketrygdloven § 6-3) og Arbeids- og inkluderingsdepartementet. Lagt inn 19. oktober 2026. Andre år: forslaget til vedtak i Prop. 1 S, se merknaden. |
+| `hjelpestonad.tsv` | Årlige satser for hjelpestønad (folketrygdloven §§ 6-4 og 6-5), sats 1–4, i nominelle kroner, 2019–2027 | 2021–2026: svar på spørsmål nr. 232 fra Senterpartiet til statsbudsjettet 2027 (tabell 1). Departementets kilder: Arbeids- og velferdsdirektoratet (rundskrivet til folketrygdloven, vedlegg 2 til § 6-4 og vedlegg 3 til § 6-5) og Arbeids- og inkluderingsdepartementet. Lagt inn 19. oktober 2026. Andre år: forslaget til vedtak i Prop. 1 S, se merknaden. |
 
 Feller:
 

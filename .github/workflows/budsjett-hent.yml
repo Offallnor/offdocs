@@ -2,6 +2,7 @@ name: Hent budsjettdokumenter fra regjeringen.no
 
 # Henter Prop. 1 S (departementene i budsjett.json), Gul bok med datagrunnlaget, Nasjonalbudsjettet,
 # tilleggene, revidert nasjonalbudsjett, nysalderingen og Meld. St. 3 når de mangler for de tre siste budsjettårene, og legger dem inn med budsjett_innboks.py.
+# Satsene for grunn- og hjelpestønad hentes fra Prop. 1 S og kontrolleres mot nav.no (satser.py).
 # Filene lagres aldri i repoet. Hver dag i oktober (budsjettet legges fram), ellers hver mandag.
 on:
   schedule:
@@ -59,6 +60,11 @@ jobs:
             [ -f "budsjett/innboks/$f.FEIL.txt" ] && { echo "Ikke lagt inn: $f"; cat "budsjett/innboks/$f.FEIL.txt"; }
             rm -f "budsjett/innboks/$f" "budsjett/innboks/$f.FEIL.txt"
           done < budsjett-hentet.txt
+
+      - name: Satser for grunn- og hjelpestønad
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 verktoy/satser.py --varsle
 
       - name: Lagre
         run: |
