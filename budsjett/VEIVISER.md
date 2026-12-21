@@ -138,7 +138,7 @@ Feller:
 
 ## Partienes alternative budsjetter (`budsjett/ÅR/alternative-budsjett/`)
 
-Opposisjonspartiene legger fram egne alternative statsbudsjetter i november, før budsjettforliket. Tabellene er hentet fra partienes egne PDF-dokumenter og lagt inn for hånd. Foreløpig gjelder det 2027, fra SV (side 56–85 i dokumentet), Senterpartiet (side 44–64) og MDG. Fra MDG er bare radene på Arbeids- og inkluderingsdepartementets kapitler og kap. 490 Utlendingsdirektoratet lagt inn (side 47–48). MDGs øvrige forslag står i partiets dokument. Partier som kommer til, legges inn for hånd i de samme filene. Alle beløp er endringer fra regjeringens forslag i Prop. 1 S, i millioner kroner.
+Opposisjonspartiene legger fram egne alternative statsbudsjetter i november, før budsjettforliket. Tabellene er hentet fra partienes egne PDF-dokumenter og lagt inn for hånd. Foreløpig gjelder det 2027, fra SV (side 56–85 i dokumentet), Senterpartiet (side 44–64) og MDG. Fra MDG er bare radene på Arbeids- og inkluderingsdepartementets kapitler og kap. 490 Utlendingsdirektoratet lagt inn (side 47–48). MDGs øvrige forslag står i partiets dokument. Partier som kommer til, legges inn for hånd i de samme filene. Lenkene til partienes dokumenter står i `kilder.tsv`. Den fylles av seg selv fra Stortingets oversikt over alternative statsbudsjetter, og det åpnes en sak når det kommer nye (`verktoy/alternative_budsjett_varsel.py`, daglig i oktober–desember). Alle beløp er endringer fra regjeringens forslag i Prop. 1 S, i millioner kroner.
 
 | Fil | Innhold |
 |---|---|
