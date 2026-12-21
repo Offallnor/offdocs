@@ -32,7 +32,7 @@ jobs:
           [[ "$AAR" =~ ^[0-9]{4}$ ]] || { echo "Ugyldig år"; exit 1; }
           mkdir -p "$RUNNER_TEMP/pdf"
           python3 - <<'PY'
-          import csv, os, re, subprocess
+          import csv, os, re, subprocess, time
           aar, valgt = os.environ["AAR"], {p.strip() for p in os.environ["PARTI"].split(",") if p.strip()}
           ut = os.path.join(os.environ["RUNNER_TEMP"], "pdf")
           with open(f"budsjett/{aar}/alternative-budsjett/kilder.tsv", encoding="utf-8") as f:
@@ -41,11 +41,15 @@ jobs:
                       continue
                   navn = re.sub(r"[^a-z0-9]+", "-", r["parti"].lower().replace("ø", "o").replace("å", "a").replace("æ", "ae")).strip("-")
                   mal = os.path.join(ut, f"{navn}.pdf")
-                  subprocess.run(["curl", "-sSfL", "--proto", "=https", "-m", "120", "-A", "Offallnor (+https://github.com/Offallnor)",
-                                  "-o", mal, r["lenke"]], check=True)
-                  print(r["parti"], os.path.getsize(mal))
+                  for forsok in range(4):
+                      ok = subprocess.run(["curl", "-sSfL", "--proto", "=https", "-m", "120", "-A", "Offallnor (+https://github.com/Offallnor)",
+                                           "-o", mal, r["lenke"]]).returncode == 0
+                      if ok:
+                          break
+                      time.sleep(30 * (forsok + 1))
+                  print(r["parti"], os.path.getsize(mal) if ok else "FEILET")
           PY
-          file "$RUNNER_TEMP"/pdf/*
+          file "$RUNNER_TEMP"/pdf/* || true
 
       - uses: actions/upload-artifact@v4
         with:
