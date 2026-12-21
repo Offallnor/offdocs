@@ -1,7 +1,7 @@
 name: Hent partienes alternative budsjetter (PDF)
 
 # Manuell jobb: laster ned PDF-ene som står i budsjett/ÅR/alternative-budsjett/kilder.tsv og legger
-# dem som et kortlivet artefakt i kjøringen (slettes etter én dag), så tabellene kan leses inn for hånd.
+# teksten (pdftotext -layout, side for side) i loggen, så tabellene kan leses inn for hånd.
 # PDF-ene lagres aldri i repoet.
 on:
   workflow_dispatch:
@@ -51,8 +51,12 @@ jobs:
           PY
           file "$RUNNER_TEMP"/pdf/* || true
 
-      - uses: actions/upload-artifact@v4
-        with:
-          name: pdf
-          path: ${{ runner.temp }}/pdf
-          retention-days: 1
+      - name: Tekst til loggen
+        shell: bash
+        run: |
+          command -v pdftotext >/dev/null || { sudo apt-get update -q && sudo apt-get install -y -q poppler-utils; }
+          for f in "$RUNNER_TEMP"/pdf/*.pdf; do
+            [ -s "$f" ] || continue
+            echo "=== FIL $(basename "$f") ($(pdfinfo "$f" | grep -E '^Pages' | tr -s ' '))"
+            pdftotext -layout "$f" - | awk -v RS='\f' '{print "=== SIDE " NR; print}'
+          done
