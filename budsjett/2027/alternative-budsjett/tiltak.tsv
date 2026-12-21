@@ -2140,3 +2140,369 @@ V	99	FIN	1620	1	Statistisk sentralbyrå	-41,1	-41,1		20: Stortinget, finansadmin
 V	99	FIN	5603	80	Statens Fond i Tromsø	-700	-700		20: Stortinget, finansadministrasjon mv.	Inntektskapittel: minus er økte inntekter. Rentekostnader. Fondet avvikles. Økte inntekter
 V	107	NFD	5656	85	Økt utbytte Argentum	-200	-200		22: Utbytte mv.	Inntektskapittel: minus er økte inntekter. Økte inntekter
 V	107	NFD	5656	85	Økt utbytte Statkraft	-750	-750		22: Utbytte mv.	Inntektskapittel: minus er økte inntekter. Økte inntekter
+R	40	DFD	1	1	Stanse økning av apanasje fra 2026 til 2027	-1,1			1: Statsforvaltningen	Rødt oppgir ikke departement; satt etter kapittelet
+R	40	DFD	1	50	Redusere bevilgning til Det kongelige hoff	-43			1: Statsforvaltningen	Rødt oppgir ikke departement; satt etter kapittelet
+R	40	FIN	21	1	Redusere godtgjørelsen for medlemmer av regjeringen	-11			1: Statsforvaltningen	Rødt oppgir ikke departement; satt etter kapittelet
+R	40	DFD	1500	21	Gjennomføre en ny maktutredning	50			1: Statsforvaltningen	Rødt oppgir ikke departement; satt etter kapittelet
+R	40	DFD	1515	1	Redusere regjeringens satsing på KI	-5			1: Statsforvaltningen	Rødt oppgir ikke departement; satt etter kapittelet
+R	40	DFD	1531	1,45	Redusere bevilgning til «Eiendommer til kongelige formål»	-30			1: Statsforvaltningen	Rødt oppgir ikke departement; satt etter kapittelet
+R	40	DFD	1540	21	Redusere regjeringens satsing på KI	-5			1: Statsforvaltningen	Rødt oppgir ikke departement; satt etter kapittelet
+R	40	DFD	1541	70	Øke støtten til Seniornett for å styrke den digitale kompetansen blant eldre	1			1: Statsforvaltningen	Rødt oppgir ikke departement; satt etter kapittelet
+R	40	DFD	1545	1	Styrke Datatilsynet for å redusere saksbehandlingstiden	4			1: Statsforvaltningen	Rødt oppgir ikke departement; satt etter kapittelet
+R	40	DFD	1546	1	Styrke Personvernnemda for å redusere saksbehandlingstiden	1			1: Statsforvaltningen	Rødt oppgir ikke departement; satt etter kapittelet
+R	40	KUD	351	70	Reversere kutt til Kilden informasjonssenter	0,4			2: Familie og forbruker	Rødt oppgir ikke departement; satt etter kapittelet
+R	40	BFD	800	1	Kutt i direktørlønningene i Norsk Tipping og NRK ned til nivå for statsrådsgodtgjørelse	-4			2: Familie og forbruker	Rødt oppgir ikke departement; satt etter kapittelet
+R	40	BFD	840	61	Øke tilskudd til incest- og voldtektssentre	5			2: Familie og forbruker	Rødt oppgir ikke departement; satt etter kapittelet
+R	40	BFD	840	70	Styrke tilskuddet til Krisesentersekretariatet	5			2: Familie og forbruker	Rødt oppgir ikke departement; satt etter kapittelet
+R	40	BFD	840	70	Styrke tilskuddet til Vold- og overgrepslinjen	1,5			2: Familie og forbruker	Rødt oppgir ikke departement; satt etter kapittelet
+R	40	BFD	840	70	Øke bevilgningen til forebygging av voldtekt og vold i nære relasjoner, herunder Alternativ til Vold og NKVTS	10			2: Familie og forbruker	Rødt oppgir ikke departement; satt etter kapittelet
+R	40	BFD	840	70	Reversere kutt til SEIF	2			2: Familie og forbruker	Rødt oppgir ikke departement; satt etter kapittelet
+R	40	BFD	845	70	Øke barnetrygden i tråd med prisutviklingen fra 1. februar	743			2: Familie og forbruker	Rødt oppgir ikke departement; satt etter kapittelet
+R	40	BFD	845	70	Øke utvidet barnetrygd for enslige med 500 kroner i måneden utover prisjustering (fra 1. feb)	747			2: Familie og forbruker	Rødt oppgir ikke departement; satt etter kapittelet
+R	40	BFD	846	72	Øke støtten til utstyrssentralene (BUA)	5			2: Familie og forbruker	Rødt oppgir ikke departement; satt etter kapittelet
+R	40	BFD	846	72	Øke støtten til frivillige ferietiltak for barn som Ferie for alle i regi av Røde Kors og Barnas Stasjon i regi av Blå Kors	15			2: Familie og forbruker	Rødt oppgir ikke departement; satt etter kapittelet
+R	40	BFD	846	72	Styrke barn og unges mulighet for deltakelse i idrett og annen fritidsaktivitet	15			2: Familie og forbruker	Rødt oppgir ikke departement; satt etter kapittelet
+R	40	BFD	846	72	Øke støtten til fritidsklubber	5			2: Familie og forbruker	Rødt oppgir ikke departement; satt etter kapittelet
+R	40	BFD	846	63	Styrke helsestasjoner og skolehelsetjenesten med 100 nye årsverk med helsesykepleiere	97			2: Familie og forbruker	Rødt oppgir ikke departement; satt etter kapittelet
+R	40	BFD	854	21	Opprette en varslingsenhet, en digitalisert og automatisk innrapportering samt etablere et felles kontrollsystem og regelverk for aktører innenfor barnevern for å stanse kriminelle aktører	10			2: Familie og forbruker	Rødt oppgir ikke departement; satt etter kapittelet
+R	40	BFD	855	1	Styrke det statlige barnevernet med 200 nye årsverk	200			2: Familie og forbruker	Rødt oppgir ikke departement; satt etter kapittelet
+R	40	BFD	855	1	Utvide kapasiteten i det statlige barnevernet	500			2: Familie og forbruker	Rødt oppgir ikke departement; satt etter kapittelet
+R	40	BFD	855	22	Droppe økning i kjøp av private barnevernstjenester	-500			2: Familie og forbruker	Rødt oppgir ikke departement; satt etter kapittelet
+R	41	BFD	856	1	Overføre enslige mindreårige asylsøkere mellom 15 og 16 år til barnevernet (fra 1. juli)	70			2: Familie og forbruker	Rødt oppgir ikke departement; satt etter kapittelet
+R	41	BFD	865	50	Sikre videreføring av SIFOs økonomiske trygghetsbarometer	1,4			2: Familie og forbruker	Rødt oppgir ikke departement; satt etter kapittelet
+R	41	BFD	2530	71	Reversere kutt i engangsstønaden	106			2: Familie og forbruker	Rødt oppgir ikke departement; satt etter kapittelet
+R	41	KUD	300	1	Utrede bedre løsninger for pensjonsopptjening og sykepenger for selvstendig næringsdrivende og frilansere	5			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	41	KUD	300	1	Kutte direktørlønningene ned til nivå for statsrådsgodtgjørelse	-0,4			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	41	KUD	315	60	Styrke Frivilligsentralene	30			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	41	KUD	315	73	Reversere regjeringens kutt til studieforbundene	37			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	41	KUD	315	78	Reversere kutt til Noregs Ungdomslag	0,9			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	41	KUD	320	55	Øke støtten til selvstendige kulturaktører, samt prosjektstøtte og arrangørstøtte til visuell kunst	10			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	41	KUD	320	55	Dekke kostnadene for 700 skoler som mottar kulturfondbøker over skolebibliotekordningen	32			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	41	KUD	320	55	Finansiere innkjøpsordning for samiskspråklig litteratur, utvikling av infrastruktur og styrking av samisk kulturutøvelse	10			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	41	KUD	320	71	Opprette 5 nye statsstipender for kunstnere	3,6			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	41	KUD	320	72	Opprette 50 nye arbeidsstipender for kunstnere	20			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	41	KUD	320	73	Opprette 30 nye langvarige stipender for kunstnere	12			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	41	KUD	320	74	Opprette kunstnerallianse for musikere	5			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	41	KUD	320	74	Øke støtten til skuespiller- og danseralliansen (SKUDA)	5			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	41	KUD	320	74	Støtte Davvi – Senter for scenekunst	1			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	41	KUD	320	75	Gi tilskudd til Litteraturhuset i Stavanger, og øke tilskuddene til de andre litteraturhusene	4			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	41	KUD	320	75	Gi tilskudd til litteraturbåten Epos	1,5			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	41	KUD	320	75	Støtte til Barnas Litteraturhus i Fredrikstad	1			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	41	KUD	320	75	Reversere kutt i Kloden teater	1			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	41	KUD	320	75	Øke støtten til Samovarteateret	3			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	41	KUD	320	75	Øke støtten til Kvääniteatteri	3			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	41	KUD	320	75	Tilskudd til Barnekunstmuseet	3,3			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	41	KUD	320	75	Reversere kutt i støtte til Protestfestivalen i Kristiansand	0,4			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	41	KUD	326	73	Øke støtten til Noregs mållag	1			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	41	KUD	328	70	Gi gratis inngang for barn på alle 61 museum som mottar driftstilskudd	22			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	41	KUD	334	78	Økt tilskudd til Internasjonalt Samisk Filminstitutt (ISFI)	3			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	41	KUD	335	71	Øke pressestøtten	15			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	42	KUD	335	74	Øke støtten til samisk og kvensk presse	3			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	42	KUD	337	71	Finansiering av norske og samiske språkmodeller i regi av Nasjonalbiblioteket og Kopinor	45			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	42	KUD	337	71	Beholde øremerking av utstillingshonorarer og styrke ordningen	10			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	42	KUD	350	1	Redusert saksbehandlingstid i Diskrimineringsnemnda for raskere behandling av saker om seksuell trakassering	4			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	42	KUD	351	70	Øke støtten til kvinneorganisasjoner	10			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	42	KUD	351	70	Reversere kutt til Norske Kvinners Sanitetsforening	0,5			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	42	KUD	351	72	Øke støtten til LHBTI-organisasjoner	5			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	42	KUD	351	72	Øke tilskudd til Rosa kompetanse barnevern	0,3			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	42	KUD	351	73	Styrke likestillingssentrene	5			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	42	KUD	351	73	Støtte Skeivt arkiv	1			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	42	KLD	1429	70	Gi tilskudd til automatisk fredede og arkeologiske kulturminner	3			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	42	KLD	1429	72	Gi tilskudd til tekniske og industrielle kulturminner	6			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	42	KLD	1429	79	Gi tilskudd til verdensarven	5			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	42	KUD	315, 325, 351, 352	21	Kutte i konsulentbruk	-2,8			3: Kultur	Rødt oppgir ikke departement; satt etter kapittelet
+R	42	UD	100	1	Redusere utenriksdepartementets driftsbudsjett	-100			4: Utenriks	Rødt oppgir ikke departement; satt etter kapittelet
+R	42	UD	116	70	Øke støtten til Den internasjonale straffedomstolen for å verne domstolen mot USAs sanksjoner	15			4: Utenriks	Rødt oppgir ikke departement; satt etter kapittelet
+R	42	UD	116	70	Øke støtten til Den internasjonale domstolen (ICJ)	15			4: Utenriks	Rødt oppgir ikke departement; satt etter kapittelet
+R	42	UD	118	72	Styrke regulering av autonome våpensystemer	25			4: Utenriks	Rødt oppgir ikke departement; satt etter kapittelet
+R	42	UD	118	72	Reetablere det humanitære initiativet med forskning og formidling om humanitære konsekvenser av atomvåpenbruk	50			4: Utenriks	Rødt oppgir ikke departement; satt etter kapittelet
+R	42	UD	118	72	Gi flerårige, øremerkede tilskudd til organisasjoner som jobber med kjernefysisk nedrustning	20			4: Utenriks	Rødt oppgir ikke departement; satt etter kapittelet
+R	42	UD	118	74	Øke tilskudd til Senter for studier av Holocaust og livssynsminoriteter og Falstadsenteret	3			4: Utenriks	Rødt oppgir ikke departement; satt etter kapittelet
+R	42	UD	118	74	Reversere kutt til Nei til EU og Europabevegelsen	3			4: Utenriks	Rødt oppgir ikke departement; satt etter kapittelet
+R	42	UD	118	75	Gjeninnføre støtte til fredsorganisasjoner	10			4: Utenriks	Rødt oppgir ikke departement; satt etter kapittelet
+R	42	UD	118	75	Gjenopprette og finansiere en egen post til opplysningsarbeid for fred i Norge	10			4: Utenriks	Rødt oppgir ikke departement; satt etter kapittelet
+R	42	UD	118	76	Gi støtte til norske miljøorganisasjoners arbeid med miljøutfordringer i Russland og Øst-Europa	10			4: Utenriks	Rødt oppgir ikke departement; satt etter kapittelet
+R	42	UD	140	21	Kutte i NORADs konsulentbruk	-20			4: Utenriks	Rødt oppgir ikke departement; satt etter kapittelet
+R	42	UD	150	70	Øke støtten til nødhjelp og humanitær bistand, som følge av amerikansk press	1000			4: Utenriks	Rødt oppgir ikke departement; satt etter kapittelet
+R	43	UD	151	70	Reversere kutt og øke innsats til Fred og konfliktløsning	50			4: Utenriks	Rødt oppgir ikke departement; satt etter kapittelet
+R	43	UD	151	71	Styrke støtte til globale sikkerhetsspørsmål og nedrustning	110			4: Utenriks	Rødt oppgir ikke departement; satt etter kapittelet
+R	43	UD	151	73	Øke tilskudd til FNs Fredsbyggingsfond og øke støtten til FNs reformarbeid	80			4: Utenriks	Rødt oppgir ikke departement; satt etter kapittelet
+R	43	UD	151	73	Gi flerårig rammeavtale til FN-sambandet	15			4: Utenriks	Rødt oppgir ikke departement; satt etter kapittelet
+R	43	UD	151	70	Kutt i støtte til tenketanker og sikkerhetspolitiske institutter	-75			4: Utenriks	Rødt oppgir ikke departement; satt etter kapittelet
+R	43	UD	159	70	Øremerke tilskudd til gjenoppbygging av Gaza	750			4: Utenriks	Rødt oppgir ikke departement; satt etter kapittelet
+R	43	UD	159	70	Øke humanitær hjelp gjennom UNRWA	100			4: Utenriks	Rødt oppgir ikke departement; satt etter kapittelet
+R	43	UD	159	71	Kutt i støtte til tenketanker og sikkerhetspolitiske institutter	-10			4: Utenriks	Rødt oppgir ikke departement; satt etter kapittelet
+R	43	UD	159	72	Reversere kutt til Afghanistan	35			4: Utenriks	Rødt oppgir ikke departement; satt etter kapittelet
+R	43	UD	159	75	Kutt i støtte til tenketanker og sikkerhetspolitiske institutter	-2,2			4: Utenriks	Rødt oppgir ikke departement; satt etter kapittelet
+R	43	UD	159	75	Reversere kutt til Afrika	676			4: Utenriks	Rødt oppgir ikke departement; satt etter kapittelet
+R	43	UD	160	70	Øke innsatsen på global helse	500			4: Utenriks	Rødt oppgir ikke departement; satt etter kapittelet
+R	43	UD	161	70	Reversere kutt på Utdanning	600			4: Utenriks	Rødt oppgir ikke departement; satt etter kapittelet
+R	43	UD	162	71	Reversere kutt i matsikkerhet, fisk og landbruk	750			4: Utenriks	Rødt oppgir ikke departement; satt etter kapittelet
+R	43	UD	163	70	Reversere kutt i miljø og klima	377			4: Utenriks	Rødt oppgir ikke departement; satt etter kapittelet
+R	43	UD	165	70	Flytte risikokapital til grunnfondskapital i utviklingsmandatet i Norfund	-390			4: Utenriks	Rødt oppgir ikke departement; satt etter kapittelet
+R	43	UD	165	71	Flytte risikokapital til kapitalpåfylling i Klimainvesteringsfondet i Norfund	-208			4: Utenriks	Rødt oppgir ikke departement; satt etter kapittelet
+R	43	UD	170	70	Øke støtten til sivilsamfunnsorganisasjoner, herunder kvinnebevegelse, fagforeninger, urfolk og skeives rettigheter	710			4: Utenriks	Rødt oppgir ikke departement; satt etter kapittelet
+R	43	UD	172	70	Redusere tilskudd til Verdensbanken	-318			4: Utenriks	Rødt oppgir ikke departement; satt etter kapittelet
+R	43	UD	172	71	Redusere tilskudd til de regionale utviklingsbankene og fond	-282			4: Utenriks	Rødt oppgir ikke departement; satt etter kapittelet
+R	43	JD	410	1	Midler til kompetanseheving i domstolene om seksuell vold, voldtekt og samtykkeloven	5			5: Justis	Rødt oppgir ikke departement; satt etter kapittelet
+R	43	JD	410	1	Øremerkede midler til å heve lønnen for dommerfullmektige	10			5: Justis	Rødt oppgir ikke departement; satt etter kapittelet
+R	43	JD	430	1	Styrke bemanningen i fengslene med 120 årsverk	120			5: Justis	Rødt oppgir ikke departement; satt etter kapittelet
+R	43	JD	430	1	Styrke aktivitetstilbudet til kvinner i fengsel	6			5: Justis	Rødt oppgir ikke departement; satt etter kapittelet
+R	43	JD	430	1	Etablere en ny Nasjonal Forsterket Fellesskapsavdeling (NFFA) ved et av kvinnefengslene i løpet av 2027	30			5: Justis	Rødt oppgir ikke departement; satt etter kapittelet
+R	43	JD	430	1	Styrke rusmestringsenhetene i kriminalomsorgen	15			5: Justis	Rødt oppgir ikke departement; satt etter kapittelet
+R	43	JD	430	1	Styrke aktivitetstilbudet for innsatte med to nye aktivitetsteam	12			5: Justis	Rødt oppgir ikke departement; satt etter kapittelet
+R	43	JD	430	70	Øke tilskudd til frivillige organisasjoner innenfor kriminalomsorgens virke	10			5: Justis	Rødt oppgir ikke departement; satt etter kapittelet
+R	43	JD	433	70	Styrke tilskuddsordningen for kriminalitetsforebyggende tiltak under Konfliktrådet	10			5: Justis	Rødt oppgir ikke departement; satt etter kapittelet
+R	43	JD	433	70	Øremerke tilskudd til ROSA	6			5: Justis	Rødt oppgir ikke departement; satt etter kapittelet
+R	43	JD	440	1	Midler til kompetanseheving i politi og påtalemyndighet om seksuell vold, voldtekt og samtykkeloven	10			5: Justis	Rødt oppgir ikke departement; satt etter kapittelet
+R	44	JD	440	1	Omprioritere driftsstøtten til Politiets Utlendingsenhet (PU)	-300			5: Justis	Rødt oppgir ikke departement; satt etter kapittelet
+R	44	JD	440	1	Styrke politiets driftsbudsjett	300			5: Justis	Rødt oppgir ikke departement; satt etter kapittelet
+R	44	JD	440	1	Styrke Økokrims arbeid med økonomisk kriminalitet og a-krim	12			5: Justis	Rødt oppgir ikke departement; satt etter kapittelet
+R	44	JD	440	1	Kutt i driftsbudsjettet til Politidirektoratet	-50			5: Justis	Rødt oppgir ikke departement; satt etter kapittelet
+R	44	JD	440	1	Øremerkede midler til å styrke politiets etterforskningsarbeid knyttet til vold i nære relasjoner og voldtekt	20			5: Justis	Rødt oppgir ikke departement; satt etter kapittelet
+R	44	JD	440	70	Styrke Rosa kompetanse i justissektoren	2			5: Justis	Rødt oppgir ikke departement; satt etter kapittelet
+R	44	JD	451	1	Styrke Sivilforsvaret med 750 tjenestepliktige	12			5: Justis	Rødt oppgir ikke departement; satt etter kapittelet
+R	44	JD	453	1	Styrke kapasiteten i Klareringsdirektoratet	5			5: Justis	Rødt oppgir ikke departement; satt etter kapittelet
+R	44	JD	455	71	Øke driftsstøtten til de frivillige redningsorganisasjonene	5			5: Justis	Rødt oppgir ikke departement; satt etter kapittelet
+R	44	JD	455	71	Økt tilskudd til frivillige organisasjoner innen mat- og måltidsberedskap, omsorgsberedskap og psykososial støtte	3			5: Justis	Rødt oppgir ikke departement; satt etter kapittelet
+R	44	JD	470	72	Reversere kutt og øke tilskudd til spesielle rettshjelpstiltak	40			5: Justis	Rødt oppgir ikke departement; satt etter kapittelet
+R	44	JD	471	73	Reversere kutt i Stortingets rettferdsvederlagsordning	19			5: Justis	Rødt oppgir ikke departement; satt etter kapittelet
+R	44	JD	490	71	Øke støtten til aktivitetstilbud til barn i asylmottak	5			6: Innvandring, regional utvikling og bolig	Rødt oppgir ikke departement; satt etter kapittelet
+R	44	KDD	553	63	Kutte støtten til det kommersielle sykkelrittet Arctic Race of Norway	-15			6: Innvandring, regional utvikling og bolig	Rødt oppgir ikke departement; satt etter kapittelet
+R	44	KDD	554	73	Reversere kutt i Merkur-ordningen	39			6: Innvandring, regional utvikling og bolig	Rødt oppgir ikke departement; satt etter kapittelet
+R	44	KDD	560	50	Øke overføringene til Sametinget	100			6: Innvandring, regional utvikling og bolig	Rødt oppgir ikke departement; satt etter kapittelet
+R	44	KDD	567	70	Gi tilskudd til nasjonale minoriteters kultur, språk og egenorganisering	5			6: Innvandring, regional utvikling og bolig	Rødt oppgir ikke departement; satt etter kapittelet
+R	44	KDD	581	70	Heve inntektsgrensen slik at alle mottakere av minsteytelser har rett på bostøtte	500			6: Innvandring, regional utvikling og bolig	Rødt oppgir ikke departement; satt etter kapittelet
+R	44	KDD	581	78	Gi tilskudd til bygging av 200 kommunale utleieboliger	92			6: Innvandring, regional utvikling og bolig	Rødt oppgir ikke departement; satt etter kapittelet
+R	44	AID	671	71	Øke støtten til integreringsarbeid i regi av frivillige organisasjoner	5			6: Innvandring, regional utvikling og bolig	Rødt oppgir ikke departement; satt etter kapittelet
+R	44	AID	671	73	Opprette ny tilskuddsordning for nasjonale kompetansemiljøer for antirasisme og minoriteters rettigheter	10			6: Innvandring, regional utvikling og bolig	Rødt oppgir ikke departement; satt etter kapittelet
+R	44	AID	671	flere	Følge anbefalingene fra FNs høykommissær for flyktninger og ta imot 5 000 kvoteflyktninger, herunder medisinsk evakuering fra Gaza	1156			6: Innvandring, regional utvikling og bolig	Rødt oppgir ikke departement; satt etter kapittelet
+R	44	AID	672	60	Øke antall norsktimer for beboere i asylmottak fra 175 til 225	12			6: Innvandring, regional utvikling og bolig	Rødt oppgir ikke departement; satt etter kapittelet
+R	44	KDD	2412	1	Styrke Husleietvistutvalget for å redusere saksbehandlingstiden	2			6: Innvandring, regional utvikling og bolig	Rødt oppgir ikke departement; satt etter kapittelet
+R	44	KDD	5615	80	Renteinntekter som følge av å øke lånerammen til Husbanken med 10 milliarder kroner	-11			6: Innvandring, regional utvikling og bolig	Rødt oppgir ikke departement; satt etter kapittelet. Inntektskapittel: minus er økte inntekter
+R	45	KUD	352	70	Øke støtten til funksjonshemmedes frivillige organisasjoner	2			7: Arbeid og sosial	Rødt oppgir ikke departement; satt etter kapittelet
+R	45	AID	605	1	Opprette 100 flere årsverk i Nav for å kutte saksbehandlingstiden og få flere i jobb	100			7: Arbeid og sosial	Rødt oppgir ikke departement; satt etter kapittelet
+R	45	AID	605	1	Kutte i den rådgivende legetjenesten i Nav	-84			7: Arbeid og sosial	Rødt oppgir ikke departement; satt etter kapittelet
+R	45	AID	605	1	Kutte 10 av 82 årsverk innen kommunikasjon i Nav	-10			7: Arbeid og sosial	Rødt oppgir ikke departement; satt etter kapittelet
+R	45	AID	621	70	Øke tilskuddet til brukerstyrte organisasjoner som Foreningen for Nav-skandalens ofre, Stiftelsen Rettferd, FØL og lignende	5			7: Arbeid og sosial	Rødt oppgir ikke departement; satt etter kapittelet
+R	45	AID	621	70	Øke tilskuddet til frivillige organisasjoner som deler ut mat	10			7: Arbeid og sosial	Rødt oppgir ikke departement; satt etter kapittelet
+R	45	AID	621	70	Etablere pilotprosjekt med kriseboliger for personer utsatt for arbeidslivskriminalitet	10			7: Arbeid og sosial	Rødt oppgir ikke departement; satt etter kapittelet
+R	45	AID	621	70	Gi økt støtte til organisasjoner som hjelper personer utsatt for arbeidslivskriminialitet	10			7: Arbeid og sosial	Rødt oppgir ikke departement; satt etter kapittelet
+R	45	AID	621	70	Redusere tilskudd til sosialt entreprenørskap	-4			7: Arbeid og sosial	Rødt oppgir ikke departement; satt etter kapittelet
+R	45	AID	634	77	Opprette 700 flere VTA-plasser	109			7: Arbeid og sosial	Rødt oppgir ikke departement; satt etter kapittelet
+R	45	AID	640	1	Opprette 20 nye stillinger i Arbeidstilsynet som skal arbeide med tilsyn av innleie og arbeidskriminalitet	25			7: Arbeid og sosial	Rødt oppgir ikke departement; satt etter kapittelet
+R	45	AID	640	21	Øke tilskuddet til Fair Play Bygg Norge	1			7: Arbeid og sosial	Rødt oppgir ikke departement; satt etter kapittelet
+R	45	AID	646	72	Gi driftsstøtte til Kielland-nettverket	2			7: Arbeid og sosial	Rødt oppgir ikke departement; satt etter kapittelet
+R	45	AID	647	70	Øke erstatningen til oljepionerene til 65 G	908			7: Arbeid og sosial	Rødt oppgir ikke departement; satt etter kapittelet
+R	45	AID	647	70	Gi 65 G i erstatning til Kielland-ofrene	1882			7: Arbeid og sosial	Rødt oppgir ikke departement; satt etter kapittelet
+R	45	AID	2650	70	Reversere regjeringens forslag om kutt i sykepenger og foreldrepenger for uføre	38			7: Arbeid og sosial	Rødt oppgir ikke departement; satt etter kapittelet
+R	45	AID	2650	70	Gi personer ansatt i VTA-bedrifter rett på sykepenger	5			7: Arbeid og sosial	Rødt oppgir ikke departement; satt etter kapittelet
+R	45	AID	2651	70	Øke minstesatsene i arbeidsavklaringspenger med 15 000 kr fra 1. mai	611			7: Arbeid og sosial	Rødt oppgir ikke departement; satt etter kapittelet
+R	45	AID	2651	70	Reversere kuttet for unge mottakere av arbeidsavklaringspenger (AAP) med tre årskull fra 1. mai	487			7: Arbeid og sosial	Rødt oppgir ikke departement; satt etter kapittelet
+R	45	AID	2655	70	Øke minstesatsene i uføretrygd med 15 000 kroner fra 1. mai	1737			7: Arbeid og sosial	Rødt oppgir ikke departement; satt etter kapittelet
+R	45	AID	2661	70	Stanse regjeringens dokumentasjonskrav for grunnstønad til barn med ADHD	57			7: Arbeid og sosial	Rødt oppgir ikke departement; satt etter kapittelet
+R	45	AID	2661	70	Stanse regjeringens kutt i støtte til personer med cøliaki	50			7: Arbeid og sosial	Rødt oppgir ikke departement; satt etter kapittelet
+R	45	AID	2661	79	Gi flere personer over 26 år aktivitetshjelpemidler	10			7: Arbeid og sosial	Rødt oppgir ikke departement; satt etter kapittelet
+R	45	AID	2670	70	Fryse levealdersjusteringen for pensjonister i 2027	1131			7: Arbeid og sosial	Rødt oppgir ikke departement; satt etter kapittelet
+R	45	AID	2670	70	Øke garantipensjonen med 15 000 kroner fra 1. mai, og endre regelverket slik at pensjonsalderen ikke økes	200			7: Arbeid og sosial	Rødt oppgir ikke departement; satt etter kapittelet
+R	45	AID	2670	73	Øke minste pensjonsnivå 15 000 kroner fra 1. mai	1359			7: Arbeid og sosial	Rødt oppgir ikke departement; satt etter kapittelet
+R	45	AID	2686	70	Stanse regjeringens kutt i gravferdstønad	87			7: Arbeid og sosial	Rødt oppgir ikke departement; satt etter kapittelet
+R	46	FD	1720	1	Etterbetale pensjon på ATF lenger tilbake i tid enn 2020	1000			8: Forsvar	Rødt oppgir ikke departement; satt etter kapittelet
+R	46	FD	1735	21	Stoppe drift av menneskerettsstridig masseovervåking (tilrettelagt innhenting)	-200			8: Forsvar	Rødt oppgir ikke departement; satt etter kapittelet
+R	46	FD	1700	53	Kutte innskudd av risikokapital i NATOs innovasjonsfond	-15			8: Forsvar	Rødt oppgir ikke departement; satt etter kapittelet
+R	46	FD	1700	78	Kutte tilskudd til NATOs internasjonale driftsbudsjetter	-855			8: Forsvar	Rødt oppgir ikke departement; satt etter kapittelet
+R	46	FD	1700	71	Kutte i støtten til tenketanker finansiert av USAs våpenindustri	-4,4			8: Forsvar	Rødt oppgir ikke departement; satt etter kapittelet
+R	46	FD	1700	71	Kutte bevilgning til Investinors forvaltning av deltakelse i NATOs innovasjonsfond	-1,8			8: Forsvar	Rødt oppgir ikke departement; satt etter kapittelet
+R	46	FD	1710	1	Kutte Forsvarsbyggs utgifter i forbindelse med baseavtalen med USA	-88			8: Forsvar	Rødt oppgir ikke departement; satt etter kapittelet
+R	46	FD	1710	1	Kutte konsulentbruk i Forsvarsbygg	-29			8: Forsvar	Rødt oppgir ikke departement; satt etter kapittelet
+R	46	FD	1720	1	Redusert ramme for bruk av eksterne konsulenter, se post for sivile stillinger	-200			8: Forsvar	Rødt oppgir ikke departement; satt etter kapittelet
+R	46	FD	1720	1	Kutte i militæroperasjoner i utlandet	-134			8: Forsvar	Rødt oppgir ikke departement; satt etter kapittelet
+R	46	FD	1720	1	Kutte utgifter tilknyttet forhåndslagring av amerikansk militært materiell i Norge	-193			8: Forsvar	Rødt oppgir ikke departement; satt etter kapittelet
+R	46	FD	1760	45	Kutte konsulentbruk i Forsvarsmateriell	-600			8: Forsvar	Rødt oppgir ikke departement; satt etter kapittelet
+R	46	FD	1760	75	Kutte tilskudd til NATOs investeringsprogram	-467			8: Forsvar	Rødt oppgir ikke departement; satt etter kapittelet
+R	46	FD	1700	1	Beredskapsøving og -opplæring av sivilt ansatte	20			8: Forsvar	Rødt oppgir ikke departement; satt etter kapittelet
+R	46	FD	1710	1	Bedre personellnære bygg, herunder brakker, kaserner og læresteder	300			8: Forsvar	Rødt oppgir ikke departement; satt etter kapittelet
+R	46	FD	1720	1	Innhente etterslep, dagsats for vernepliktige	64			8: Forsvar	Rødt oppgir ikke departement; satt etter kapittelet
+R	46	FD	1720	1	Styrking av personlig bekledning, utrustning, velferdstjenester og støttefunksjoner	150			8: Forsvar	Rødt oppgir ikke departement; satt etter kapittelet
+R	46	FD	1700	1	Styrke Forsvarets sentrale varslerenhet og FDs øvrige arbeid mot seksuell trakassering	22			8: Forsvar	Rødt oppgir ikke departement; satt etter kapittelet
+R	46	FD	1720	71	Økt støtte til veteranorganisasjoner og veteranforskning	30			8: Forsvar	Rødt oppgir ikke departement; satt etter kapittelet
+R	46	FD	1700	71	Økt tilskudd til sivile beredskapsorganisasjoner	60			8: Forsvar	Rødt oppgir ikke departement; satt etter kapittelet
+R	46	FD	1720	1	Økte stillingsrammer i våpengrenene	200			8: Forsvar	Rødt oppgir ikke departement; satt etter kapittelet
+R	46	FD	1720	1	Opprette 50 stillinger reservert til skadde veteraner	70			8: Forsvar	Rødt oppgir ikke departement; satt etter kapittelet
+R	46	FD	1720	1	Øke opptak til 3-årig spesialist- og offisersutdanning ved Forsvarets høgskole	150			8: Forsvar	Rødt oppgir ikke departement; satt etter kapittelet
+R	46	FD	1720	1	Ekstrabevilgning for å gjennomføre utstyrs- og droneløft for Heimevernet	100			8: Forsvar	Rødt oppgir ikke departement; satt etter kapittelet
+R	46	FD	1760	1	Oppbygging av beredskapslager	142			8: Forsvar	Rødt oppgir ikke departement; satt etter kapittelet
+R	46	FD	1760	1	Erstatte konsulenter med egne ansatte, FMA	479			8: Forsvar	Rødt oppgir ikke departement; satt etter kapittelet
+R	47	NFD	900	1	Medfinansiere og sikre statlig eierskap i beredskapsbutikker	5			9: Næring	Rødt oppgir ikke departement; satt etter kapittelet
+R	47	NFD	900	77	Gi tilskudd til økt sjømatkonsum	1			9: Næring	Rødt oppgir ikke departement; satt etter kapittelet
+R	47	NFD	904	45	Sikre offentlig innsyn i det nye samordnede aksjeeierregisteret (SAMOA)	19			9: Næring	Rødt oppgir ikke departement; satt etter kapittelet
+R	47	NFD	904	45	Styrket innsyn i register for reelle rettighetshavere gjennom bedret brukergrensesnitt	6			9: Næring	Rødt oppgir ikke departement; satt etter kapittelet
+R	47	NFD	909	73	Prisjustere makstaket i nettolønnsordningen for norske sjøfolk	51			9: Næring	Rødt oppgir ikke departement; satt etter kapittelet
+R	47	NFD	900	78	Ikke opprette tilskuddsordning for å styrke kompetansemiljøet for havvind	-10			9: Næring	Rødt oppgir ikke departement; satt etter kapittelet
+R	47	NFD	911	1	Reversere kutt og styrke Konkurransetilsynet	10			9: Næring	Rødt oppgir ikke departement; satt etter kapittelet
+R	47	NFD	2421	74	Avvikle Invest in Norway	-13			9: Næring	Rødt oppgir ikke departement; satt etter kapittelet
+R	47	NFD	910	1	Øremerke midler til drukningsforhindring	12			10: Fiskeri	Rødt oppgir ikke departement; satt etter kapittelet
+R	47	NFD	917	1	Sikre rydding av forlatt fiskeutstyr uavhengig av fiskeriforskningsavgiften	20			10: Fiskeri	Rødt oppgir ikke departement; satt etter kapittelet
+R	47	NFD	917	1	Styrke fiskerikontrollen i Fiskeridirektoratet	4			10: Fiskeri	Rødt oppgir ikke departement; satt etter kapittelet
+R	47	NFD	919	75	Innføre gratis sikkerhetsopplæring for fiskere	13			10: Fiskeri	Rødt oppgir ikke departement; satt etter kapittelet
+R	47	NFD	919	73	Kutte i CO2-kompensasjon for torsketrålere	-120			10: Fiskeri	Rødt oppgir ikke departement; satt etter kapittelet
+R	47	NFD	919	75	Videreføre tilskuddet til selfangst og mottak av selprodukter	1,5			10: Fiskeri	Rødt oppgir ikke departement; satt etter kapittelet
+R	47	NFD	919	75	Videreføre omstillingsmidler for fiskere i Oslofjorden	31			10: Fiskeri	Rødt oppgir ikke departement; satt etter kapittelet
+R	47	NFD	919	75	Gjeninnføre lineegnetilskudd	20			10: Fiskeri	Rødt oppgir ikke departement; satt etter kapittelet
+R	47	NFD	923	1	Styrke Havforskningsinstituttets uavhengige forskning og overvåking	6,5			10: Fiskeri	Rødt oppgir ikke departement; satt etter kapittelet
+R	47	NFD	928	21	Gjeninnføre Norsk nettverk for blå skog	5			10: Fiskeri	Rødt oppgir ikke departement; satt etter kapittelet
+R	48	LMD	1115	1	Reversere reelt kutt til Mattilsynet	15			11: Landbruk	Rødt oppgir ikke departement; satt etter kapittelet
+R	48	LMD	1135	50	Reversere innsparingskravet på Veterinærinstituttet	4			11: Landbruk	Rødt oppgir ikke departement; satt etter kapittelet
+R	48	LMD	1138	70	Reversere kutt og øke støtten til Matsentralen Norge og frivillige organisasjoner	10			11: Landbruk	Rødt oppgir ikke departement; satt etter kapittelet
+R	48	LMD	1138	72	Reversere kutt til Norsk senter for økologisk landbruk	4			11: Landbruk	Rødt oppgir ikke departement; satt etter kapittelet
+R	48	LMD	1138	75	Reversere kutt til Dyrsku'n	2			11: Landbruk	Rødt oppgir ikke departement; satt etter kapittelet
+R	48	LMD	1142	60	Reversere reelt kutt til veterinærdekning	9,5			11: Landbruk	Rødt oppgir ikke departement; satt etter kapittelet
+R	48	LMD	1142	83	Reversere kutt i tiltak for sameksistens mellom reindrift og jordbruk	6			11: Landbruk	Rødt oppgir ikke departement; satt etter kapittelet
+R	48	LMD	1149	73	Skog- klima- og energitiltak - tilskudd til omlegging til fleralderskogbruk	10			11: Landbruk	Rødt oppgir ikke departement; satt etter kapittelet
+R	48	LMD	1149	73	Redusere tilskudd til miljøskadelige skog-, klima- og energitiltak (gjødsling av skog, tettere planting)	-17			11: Landbruk	Rødt oppgir ikke departement; satt etter kapittelet
+R	48	LMD	1150	50	Støtte grovfôrproduksjon og utmarksbeite	200			11: Landbruk	Rødt oppgir ikke departement; satt etter kapittelet
+R	48	LMD	1150	50	Distriktstilskudd til melkebønder på Vestlandet og i Nord-Norge	200			11: Landbruk	Rødt oppgir ikke departement; satt etter kapittelet
+R	48	LMD	1150	50	Øke tilskudd til å forbedre og ta jord i bruk (drenering og istandsetting)	100			11: Landbruk	Rødt oppgir ikke departement; satt etter kapittelet
+R	48	LMD	1150	50	Bruke inntekter fra økt soyatoll til tilskudd for å ha dyr på utmarksbeite (10 øre/kg, heilårseffekt)	51			11: Landbruk	Rødt oppgir ikke departement; satt etter kapittelet
+R	48	LMD	1150	50	Gjeninnføre midler til bærekraftig matproduksjon i nord, gjeninnføre forsøket med teigbasert tilskudd	10			11: Landbruk	Rødt oppgir ikke departement; satt etter kapittelet
+R	48	LMD	1150	50	Støtte metodeutvikling og kartlegging av biologisk gammel skog	10			11: Landbruk	Rødt oppgir ikke departement; satt etter kapittelet
+R	48	LMD	1150	73	Kutte prisnedskrivingsordningen for korn (subsidier av kraftfôr)	-500			11: Landbruk	Rødt oppgir ikke departement; satt etter kapittelet
+R	48	LMD	1150	78	Forbedre velferdsordningene i jordbruket ved svangerskap, fødsel og sykdom	100			11: Landbruk	Rødt oppgir ikke departement; satt etter kapittelet
+R	48	LMD	1151	51	Kartlegge reindriftas areal- og ressursgrunnlag og gi juridisk bistand til reinbeitedistrikter slik sannhets- og forsoningskommisjonen har foreslått	10			11: Landbruk	Rødt oppgir ikke departement; satt etter kapittelet
+R	48	LMD	1152	81	Reversere kutt til næringsmiddelbedrifter i Troms og Finnmark	7			11: Landbruk	Rødt oppgir ikke departement; satt etter kapittelet
+R	48	ED	1800	60	Avvikle havvindsprosjektet Utsira Nord	-3			12: Olje og energi	Rødt oppgir ikke departement; satt etter kapittelet
+R	48	ED	1800	70	Melde Norge ut av Acer og kutte kontingentbetaling	-6,6			12: Olje og energi	Rødt oppgir ikke departement; satt etter kapittelet
+R	48	ED	1800	72	Redusere bevilgningen til nasjonalt kompetansesenter for landvind	-10			12: Olje og energi	Rødt oppgir ikke departement; satt etter kapittelet
+R	48	ED	1820	22	Styrke flom- og skredforebygging i regi av NVE	100			12: Olje og energi	Rødt oppgir ikke departement; satt etter kapittelet
+R	48	ED	1820	77	Fryse Norgespris på 40 øre	1200			12: Olje og energi	Rødt oppgir ikke departement; satt etter kapittelet
+R	48	ED	1850	50	Forberede pilot for karbonfangst- og lagring (CCS) på avfallsforbrenning i de største byene i Norge	150			12: Olje og energi	Rødt oppgir ikke departement; satt etter kapittelet
+R	48	ED	1850	73	Halvere støtte til forskning på petroleum og havbunnsmineraler	-142			12: Olje og energi	Rødt oppgir ikke departement; satt etter kapittelet
+R	48	ED	1825	60	Reversere regjeringens kutt i energieffektivisering	200			12: Olje og energi	Rødt oppgir ikke departement; satt etter kapittelet
+R	49	KLD	1400	76	Utsette finansielt bidrag til EU for CBAM	-25			13: Miljø	Rødt oppgir ikke departement; satt etter kapittelet
+R	49	KLD	1420	21	Etablere nasjonalt organ og helhetlig plan for vern og restaurering av norske fjorder	10			13: Miljø	Rødt oppgir ikke departement; satt etter kapittelet
+R	49	KLD	1420	21	Styrking av tiltak og forskning knyttet til forvaltning av villaksen	15			13: Miljø	Rødt oppgir ikke departement; satt etter kapittelet
+R	49	KLD	1420	30	Øke støtten til kommunene for oppkjøp av strandeiendommer og friluftsområder	10			13: Miljø	Rødt oppgir ikke departement; satt etter kapittelet
+R	49	KLD	1420	31	Reversere regjeringens kutt og øke støtten til naturrestaurering	150			13: Miljø	Rødt oppgir ikke departement; satt etter kapittelet
+R	49	KLD	1420	31	Styrke innsatsen for bevaring av villreinen	20			13: Miljø	Rødt oppgir ikke departement; satt etter kapittelet
+R	49	KLD	1420	32	Styrking av frivillig skogvern	350			13: Miljø	Rødt oppgir ikke departement; satt etter kapittelet
+R	49	KLD	1420	32	Gjennomføre nasjonal marin verneplan og utrede nye marine verneområder	20			13: Miljø	Rødt oppgir ikke departement; satt etter kapittelet
+R	49	KLD	1420	67	Øke tilskuddene til kommunene gjennom Klimasats og Natursats	150			13: Miljø	Rødt oppgir ikke departement; satt etter kapittelet
+R	49	KLD	1420	71	Reversere regjeringens kutt og forsterke sivilsamfunnets innsats mot marin forsøpling	40			13: Miljø	Rødt oppgir ikke departement; satt etter kapittelet
+R	49	KLD	1420	80	Økt støtte til restaureringstiltak i Oslofjorden	50			13: Miljø	Rødt oppgir ikke departement; satt etter kapittelet
+R	49	KLD	1420	80	Økt tilskudd til planlegging og prosjektering av nitrogenfjerning ved avløpsrenseanlegg langs Oslofjorden	50			13: Miljø	Rødt oppgir ikke departement; satt etter kapittelet
+R	49	KLD	1420	80	Utvide tilskuddsordning for planlegging og prosjektering av nitrogenfjerning av avløpsrenseanlegg til alle kommuner	100			13: Miljø	Rødt oppgir ikke departement; satt etter kapittelet
+R	49	KLD	1420	85	Øke støtten til besøkssentre for natur og verdensarv, herunder Runde Miljøsenter og Reisa villakssenter	5			13: Miljø	Rødt oppgir ikke departement; satt etter kapittelet
+R	49	KLD	1420	86	Øke grunntilskuddet til frivillige klima- og miljøorganisasjoner med 10 %	7			13: Miljø	Rødt oppgir ikke departement; satt etter kapittelet
+R	49	KLD	1428	50	Øke Enova-støtten til energieffektivisering for lavinntektshusholdninger	1000			13: Miljø	Rødt oppgir ikke departement; satt etter kapittelet
+R	49	KLD	1428	50	Øke Enova-støtten til utslippskutt i kraftforedlende industri	200			13: Miljø	Rødt oppgir ikke departement; satt etter kapittelet
+R	49	KLD	1428	50	Øke Enova-støtten til utslippsfrie laste- og varebiler	200			13: Miljø	Rødt oppgir ikke departement; satt etter kapittelet
+R	49	KLD	1428	50	Øke Enova-støtten til utslippsfrie byggeplasser og anleggsmaskiner	200			13: Miljø	Rødt oppgir ikke departement; satt etter kapittelet
+R	49	KLD	1428	50	Omdisponering av uforpliktede midler og havvind-støtte i Klima- og energifondet	-1600			13: Miljø	Rødt oppgir ikke departement; satt etter kapittelet
+R	49	KLD	1481	22	Inndekning grunnet lavere behov for bruk av kvotekjøp	-300			13: Miljø	Rødt oppgir ikke departement; satt etter kapittelet
+R	49	KLD	1481	25	Inndekning grunnet lavere behov for bruk av fleksible mekanismer i klimasamarbeidet med EU	-600			13: Miljø	Rødt oppgir ikke departement; satt etter kapittelet
+R	50	HOD	701	21	Redusere regjeringens satsing på KI	-5			15: Helse	Rødt oppgir ikke departement; satt etter kapittelet
+R	50	HOD	732	72-75	Styrke sykehusøkonomien og bedre bemanningen	1000			15: Helse	Rødt oppgir ikke departement; satt etter kapittelet
+R	50	HOD	732	72-75	Redusere konsulentbruk i helseforetakene og omprioritere til faste ansettelser	0			15: Helse	Rødt oppgir ikke departement; satt etter kapittelet. Uten beløp i dokumentet
+R	50	HOD	732	72-75	Kutte bruk av innleie fra bemanningsbyråer og omprioritere til økt grunnbemanning	0			15: Helse	Rødt oppgir ikke departement; satt etter kapittelet. Uten beløp i dokumentet
+R	50	HOD	732	72-75	Avvikle innsatsstyrt og resultatbasert finansiering og nøytral moms i helseforetakene, og omprioritere til basisbevilgning	0			15: Helse	Rødt oppgir ikke departement; satt etter kapittelet. Uten beløp i dokumentet
+R	50	HOD	732	72-75	Kutte toppledernes lønn ned på nivå med helseministerens, og omprioritere til kjerneoppgavene	0			15: Helse	Rødt oppgir ikke departement; satt etter kapittelet. Uten beløp i dokumentet
+R	50	HOD	732	72-75	Redusere sykehusenes renter med 0,5 prosentpoeng	260			15: Helse	Rødt oppgir ikke departement; satt etter kapittelet
+R	50	HOD	745	1	Reversere regjeringens kutt til Folkehelseinstituttet, og omprioritere midlene til implementering av Helsedataforordningen	50			15: Helse	Rødt oppgir ikke departement; satt etter kapittelet
+R	50	HOD	760	21	Opprettholde videreutdanning i palliasjon til barn og unge	5,4			15: Helse	Rødt oppgir ikke departement; satt etter kapittelet
+R	50	HOD	760	60	Styrke Senter for Samisk helseforskning	2			15: Helse	Rødt oppgir ikke departement; satt etter kapittelet
+R	50	HOD	760	60	Finansiere helsehjelp til papirløse	5			15: Helse	Rødt oppgir ikke departement; satt etter kapittelet
+R	50	HOD	760	60	Styrke grunnbemanningen i kommunale helse- og omsorgstjenester	1000			15: Helse	Rødt oppgir ikke departement; satt etter kapittelet
+R	50	HOD	760	62	Reversere kutt i vertskommunetilskudd (HVPU-reformen)	219			15: Helse	Rødt oppgir ikke departement; satt etter kapittelet
+R	50	HOD	760	63	Gi tilskudd til å bygge 1 000 nye sykehjemsplasser	231			15: Helse	Rødt oppgir ikke departement; satt etter kapittelet
+R	50	HOD	760	70	Øke tilskuddet til Pårørendealliansen	3			15: Helse	Rødt oppgir ikke departement; satt etter kapittelet
+R	50	HOD	760	70	Reversere kutt til Amathea, Livsglede for eldre, Camphill landsbystiftelse, Noklus, og Verdighetssenteret	28			15: Helse	Rødt oppgir ikke departement; satt etter kapittelet
+R	50	HOD	765	21	Styrke overdoseforebyggende arbeid	2			15: Helse	Rødt oppgir ikke departement; satt etter kapittelet
+R	50	HOD	765	21	Styrke helseoppfølgingen av personer utsatt for voldtekt og vold i nære relasjoner	10			15: Helse	Rødt oppgir ikke departement; satt etter kapittelet
+R	50	HOD	765	21	Pilotere hurtigspor for helhetlig ivaretakelse barn utsatt for vold og seksuelle overgrep	5			15: Helse	Rødt oppgir ikke departement; satt etter kapittelet
+R	50	HOD	765	60	Opprette pilotprosjekt med gjeldsrådgivere i Rask psykisk helsehjelp og DPS	10			15: Helse	Rødt oppgir ikke departement; satt etter kapittelet
+R	50	HOD	765	72	Gi tilskudd til organisasjonen Sendt bort – misjonærbarna	3			15: Helse	Rødt oppgir ikke departement; satt etter kapittelet
+R	50	HOD	765	72	Styrke selvmordsforebyggende arbeid	5			15: Helse	Rødt oppgir ikke departement; satt etter kapittelet
+R	50	HOD	765	72	Etablere flere Fontenehus, arbeidsfellesskap for mennesker som har eller har hatt psykiske problemer	5			15: Helse	Rødt oppgir ikke departement; satt etter kapittelet
+R	50	HOD	765	75	Opprettholde Helsetjenestetilbud ved overgrepsmottak - Nasjonalt kompetansesenter for legevaktmedisin	4			15: Helse	Rødt oppgir ikke departement; satt etter kapittelet
+R	50	HOD	2711	72	Innfase egenandelstak på 2 500 kroner med 40 % refusjon over dette beløpet for tannhelsetjenester	3000			15: Helse	Rødt oppgir ikke departement; satt etter kapittelet
+R	50	HOD	2711	72	Nødvendig tannregulering for alle opp til 18 år	400			15: Helse	Rødt oppgir ikke departement; satt etter kapittelet
+R	50	HOD	2752	72	Kutte prisen på medisiner og helsetjenester ved å redusere frikortgrensa til 2 500 kroner	1500			15: Helse	Rødt oppgir ikke departement; satt etter kapittelet
+R	50	HOD	2752	70	Innfase legemidler på blå resept for hormonbehandling i overgangsalderen	100			15: Helse	Rødt oppgir ikke departement; satt etter kapittelet
+R	50	HOD	2752	70	Vaksinere risikogrupper mot helvetesild	100			15: Helse	Rødt oppgir ikke departement; satt etter kapittelet
+R	51	HOD	2752	70	Forbedre vaksinasjonen mot HPV-relatert kreft og sykdom i barnevaksinasjonsprogrammet	24			15: Helse	Rødt oppgir ikke departement; satt etter kapittelet
+R	51	HOD	2752	72	Innføre egenandelsfritak for uføre	233			15: Helse	Rødt oppgir ikke departement; satt etter kapittelet
+R	51	HOD	2790	70	Gi gratis prevensjon til alle kvinner uten inntektsgivende arbeid	24			15: Helse	Rødt oppgir ikke departement; satt etter kapittelet
+R	51	KD	220	1	Kutte 5 av 15 kommunikasjonsårsverk i Utdanningsdirektoratet	-5			16: Utdanning	Rødt oppgir ikke departement; satt etter kapittelet
+R	51	KD	225	66	Reversere regjeringens kutt til holdningsskapende skoleturer	18			16: Utdanning	Rødt oppgir ikke departement; satt etter kapittelet
+R	51	KD	225	69	Styrke Fagbrev på jobb	5			16: Utdanning	Rødt oppgir ikke departement; satt etter kapittelet
+R	51	KD	225	75	Videreføre drift av Lille norske leksikon	7			16: Utdanning	Rødt oppgir ikke departement; satt etter kapittelet
+R	51	KD	225	75	Styrke bevilgningen til Rosa Kompetanse	1			16: Utdanning	Rødt oppgir ikke departement; satt etter kapittelet
+R	51	KD	226	21	Avvikle deltakelsen i internasjonale undersøkelser, som PISA og TIMSS	-37			16: Utdanning	Rødt oppgir ikke departement; satt etter kapittelet
+R	51	KD	226	21	Styrke prøveordninger med praksis i bedrift for en mer praktisk skole i grunnskolen	5			16: Utdanning	Rødt oppgir ikke departement; satt etter kapittelet
+R	51	KD	226	21	Øke støtten til samisk fjernundervisning og samiske læremiddel	5			16: Utdanning	Rødt oppgir ikke departement; satt etter kapittelet
+R	51	KD	226	62	Kjøpe et klassesett med bøker til alle offentlige grunnskoler	16			16: Utdanning	Rødt oppgir ikke departement; satt etter kapittelet
+R	51	KD	228	76	Øke tilskuddene til skoleskipene MS Gann og MS Lofoten, og gi tilskudd til nytt skoleskip for Nord-Norge	10			16: Utdanning	Rødt oppgir ikke departement; satt etter kapittelet
+R	51	KD	231	60	Toppe bemanningen ved å ansette ett ekstra årsverk til alle 2 500 barnehager med mer enn 50 barn fra høsten 2027	800			16: Utdanning	Rødt oppgir ikke departement; satt etter kapittelet
+R	51	KD	240	60	Reversere økningen i resultatbaserte midler til fagskoler og omfordele til økt grunnbevilgning	0			16: Utdanning	Rødt oppgir ikke departement; satt etter kapittelet. Uten beløp i dokumentet
+R	51	KD	254	70	Reversere kutt til studieforbundene	33			16: Utdanning	Rødt oppgir ikke departement; satt etter kapittelet
+R	51	KD	256	1	Kutte 3 av 9 kommunikasjonsårsverk i HK-dir	-3			16: Utdanning	Rødt oppgir ikke departement; satt etter kapittelet
+R	51	KD	257	70	Øke tilskudd til bransjeprogram innen industri og bygg, varehandel og Kompetansepluss	33			16: Utdanning	Rødt oppgir ikke departement; satt etter kapittelet
+R	51	KD	260	50	Kutte 20 % i universitetenes og høyskolenes budsjetter for reklame og profilering og alle PR-tjenester	-50			16: Utdanning	Rødt oppgir ikke departement; satt etter kapittelet
+R	51	KD	260	50	Kutte regjeringas romteknologisatsning	-40			16: Utdanning	Rødt oppgir ikke departement; satt etter kapittelet
+R	51	KD	260	50	Øke tilskuddet til samisk høgskole	5			16: Utdanning	Rødt oppgir ikke departement; satt etter kapittelet
+R	51	KD	260	50/70	Reversere økningen i resultatbaserte midler til universiteter og høyskoler og omfordele til økt grunnbevilgning	0			16: Utdanning	Rødt oppgir ikke departement; satt etter kapittelet. Uten beløp i dokumentet
+R	51	KD	270	75	Bygge 1 000 nye studentboliger	135			16: Utdanning	Rødt oppgir ikke departement; satt etter kapittelet
+R	51	KD	273	50	Kutte 3 av 8 kommunikasjonsårsverk i Sikt	-3			16: Utdanning	Rødt oppgir ikke departement; satt etter kapittelet
+R	51	KD	285	1	Kutte 7 av 22 kommunikasjonsårsverk i Forskningsrådet	-7			16: Utdanning	Rødt oppgir ikke departement; satt etter kapittelet
+R	51	KD	285	21	Bevare Kilden kjønnsforskning	3,4			16: Utdanning	Rødt oppgir ikke departement; satt etter kapittelet
+R	52	KD	2410	50	Øke studielån og stipend med 15 000 kroner i året fra studiestart høsten 2027	451			16: Utdanning	Rødt oppgir ikke departement; satt etter kapittelet
+R	52	KD	2410	50	Øke stipendandelen for elever på folkehøgskoler til 40 prosent	98			16: Utdanning	Rødt oppgir ikke departement; satt etter kapittelet
+R	52	KD	2410	70	Øke utstyrsstipendet for yrkesfagelever med 1 500 kroner	118			16: Utdanning	Rødt oppgir ikke departement; satt etter kapittelet
+R	52	KD	2410	70	Øke borteboerstipendet med 15 000 kroner i året fra studiestart høsten 2027	121			16: Utdanning	Rødt oppgir ikke departement; satt etter kapittelet
+R	52	SD	1320	28	Øke kontrollen av tunge kjøretøy for å stanse sosial dumping og farlige vogntog på veiene	10			17: Transport	Rødt oppgir ikke departement; satt etter kapittelet
+R	52	SD	1320	29	Kutte i overføringer til OPS-prosjekter som ikke er planlagt brukt i 2027	-400			17: Transport	Rødt oppgir ikke departement; satt etter kapittelet
+R	52	SD	1320	30	Styrke satsing på ras- og skredsikring av riksveier	500			17: Transport	Rødt oppgir ikke departement; satt etter kapittelet
+R	52	SD	1320	30	Kutte planlegging av E18 Ramstadsletta–Nesbru	-40			17: Transport	Rødt oppgir ikke departement; satt etter kapittelet
+R	52	SD	1320	30	Fullføre Nye Veiers prosjekter under bygging i regi av Statens vegvesen	5806			17: Transport	Rødt oppgir ikke departement; satt etter kapittelet
+R	52	SD	1320	73	Videreføre 33 pst. reduserte bompengetakster på Ryfast i hele 2027	141			17: Transport	Rødt oppgir ikke departement; satt etter kapittelet
+R	52	SD	1321	70	Legge ned Nye Veier AS og sette prosjekter på vent	-7257			17: Transport	Rødt oppgir ikke departement; satt etter kapittelet
+R	52	SD	1330	62	Opprettholde rimelige månedskort og reversere regjeringens prisøkning	1000			17: Transport	Rødt oppgir ikke departement; satt etter kapittelet
+R	52	SD	1352	72	Økt satsing på fornying av jernbanen	600			17: Transport	Rødt oppgir ikke departement; satt etter kapittelet
+R	52	SD	1352	73	Gi oppstartsbevilgning til nye kryssingsspor på Ofotbanen	120			17: Transport	Rødt oppgir ikke departement; satt etter kapittelet
+R	52	SD	1352	73	Videreføre planleggingen av effektpakke Vestfoldbanen Oslo–Skien, med dobbeltspor Stokke–Torp–Sandefjord	50			17: Transport	Rødt oppgir ikke departement; satt etter kapittelet
+R	52	SD	1352	73	Starte arbeid med kommunedelplan for Grenlandsbanen	20			17: Transport	Rødt oppgir ikke departement; satt etter kapittelet
+R	52	SD	1352	73	Omarbeide planene for Ringeriksbanen for å ivareta natur og miljø	18			17: Transport	Rødt oppgir ikke departement; satt etter kapittelet
+R	52	SD	1352	76	Ruste opp Tinnosbanen	30			17: Transport	Rødt oppgir ikke departement; satt etter kapittelet
+R	52	SD	1370	70	Reversere kuttet til Posten, sikre postombæring i hele landet og gjennomføre prøveprosjekt med en landsomfattende dørterskeltjeneste	491			17: Transport	Rødt oppgir ikke departement; satt etter kapittelet
+R	52	SD	1370	70	Videreføre avisombæring på lørdager	75			17: Transport	Rødt oppgir ikke departement; satt etter kapittelet
+R	53	KDD	571	60	Øke kommunenes frie inntekter. Av dette: Innbyggertilskudd	3000			18: Kommunal	Rødt oppgir ikke departement; satt etter kapittelet. Del av økningen i kommunenes frie inntekter (4 096 mill. i alt)
+R	53	KDD	571	61	Øke kommunenes frie inntekter. Av dette: Distriktstilskudd Sør-Norge	254			18: Kommunal	Rødt oppgir ikke departement; satt etter kapittelet. Del av økningen i kommunenes frie inntekter (4 096 mill. i alt)
+R	53	KDD	571	62	Øke kommunenes frie inntekter. Av dette: Distriktstilskudd Nord-Norge	746			18: Kommunal	Rødt oppgir ikke departement; satt etter kapittelet. Del av økningen i kommunenes frie inntekter (4 096 mill. i alt)
+R	53	KDD	571	62	Øke kommunenes frie inntekter. Av dette: Økt distriktstilskudd til sju kommuner i innsatssonen i Nord-Troms	96			18: Kommunal	Rødt oppgir ikke departement; satt etter kapittelet. Del av økningen i kommunenes frie inntekter (4 096 mill. i alt)
+R	53	KDD	572	60	Øke fylkeskommunenes frie inntekter	1000			18: Kommunal	Rødt oppgir ikke departement; satt etter kapittelet
+R	53	KDD	571	60	Etablering av tilskuddsordning til oppgradering og fornying av avløpsrenseanlegg	500			18: Kommunal	Rødt oppgir ikke departement; satt etter kapittelet
+R	53	KDD	571	60	Styrke det kommunale rusarbeidet	450			18: Kommunal	Rødt oppgir ikke departement; satt etter kapittelet
+R	53	KDD	571	60	Styrke det offentlige barnevernet i Oslo med 50 nye årsverk	50			18: Kommunal	Rødt oppgir ikke departement; satt etter kapittelet
+R	53	KDD	571	60	Styrke krisesenterøkonomien	50			18: Kommunal	Rødt oppgir ikke departement; satt etter kapittelet
+R	53	KDD	571	60	Innføre makspris i kulturskolen på 2 000 kroner i året fra høsten 2027	96			18: Kommunal	Rødt oppgir ikke departement; satt etter kapittelet
+R	53	KDD	571	60	Styrke bemanningen i folkebibliotekene for å forbedre tilbudet og tilgjengeligheten	50			18: Kommunal	Rødt oppgir ikke departement; satt etter kapittelet
+R	53	KDD	571	60	Ansette 700 ekstra årsverk i SFO for å følge opp barn med vedtak om sosial støtte	517			18: Kommunal	Rødt oppgir ikke departement; satt etter kapittelet
+R	53	KDD	571	60	Innfase gratis skolemat i grunnskolen	460			18: Kommunal	Rødt oppgir ikke departement; satt etter kapittelet
+R	53	KDD	571	60	Gi desemberbarna rett til barnehageplass	47			18: Kommunal	Rødt oppgir ikke departement; satt etter kapittelet
+R	53	KDD	572	60	Øke lærlingtilskuddet med 5 000 kroner	122			18: Kommunal	Rødt oppgir ikke departement; satt etter kapittelet
+R	53	KDD	572	60	Etablere prøveprosjekt med utstyrstrailer til yrkesfaglig utdanning i samarbeid med partene i arbeidslivet	5			18: Kommunal	Rødt oppgir ikke departement; satt etter kapittelet
+R	53	KDD	572	60	Videreføre ekstraordinært tilskudd til vedlikehold av fylkesveier	1000			18: Kommunal	Rødt oppgir ikke departement; satt etter kapittelet
+R	53	KDD	573	60	Kutte støtte for å insentivere kommunesammenslåinger	-70			18: Kommunal	Rødt oppgir ikke departement; satt etter kapittelet
+R	53	KDD	575	60	Reversere regjeringens kutt til ressurskrevende tjenester i kommunene	153			18: Kommunal	Rødt oppgir ikke departement; satt etter kapittelet
+R	54	FIN	2309	1	Redusere lederlønnsnivået i staten til statsrådnivå	-29			19: Tilfeldige utgifter og inntekter	Rødt oppgir ikke departement; satt etter kapittelet
+R	54	FIN	41	1	Redusere godtgjørelse for stortingsrepresentanter	-48			20: Statsforvaltningen	Rødt oppgir ikke departement; satt etter kapittelet
+R	54	FIN	1600	71	Gi tilskudd til organisasjoner som jobber med skatt og åpenhet som Tax Justice Norge, Publish What You Pay Norge, Transparency International Norge	5			20: Statsforvaltningen	Rødt oppgir ikke departement; satt etter kapittelet
+R	54	FIN	1618	1	Styrke Skatteetaten for å gjennomføre flere kontroller og bekjempe skatteundragelse og økonomisk kriminalitet	100			20: Statsforvaltningen	Rødt oppgir ikke departement; satt etter kapittelet
+R	54	NFD	5656	85	Økt utbytte fra Nysnø	-1000			22: Utbytte mv.	Rødt oppgir ikke departement; satt etter kapittelet. Inntektskapittel: minus er økte inntekter
+R	54	NFD	5656	85	Økt utbytte fra Statkraft	-1200			22: Utbytte mv.	Rødt oppgir ikke departement; satt etter kapittelet. Inntektskapittel: minus er økte inntekter
+R	39	FD	1700	90	Kutte kapitalinnskudd i NATOs innovasjonsfond	-28		Lånetransaksjoner		Lånetransaksjon (under streken), ikke med i budsjettbalansen. Rødt oppgir ikke departement; satt etter kapittelet
+R	39	KD	2410	90	Øke studielån med 15 000 kr/året fra studieåret 2027/2028	1588		Lånetransaksjoner		Lånetransaksjon (under streken), ikke med i budsjettbalansen. Rødt oppgir ikke departement; satt etter kapittelet
+R	39	KDD	2412	90	Øke lånerammen for Husbanken med 10 mrd. kroner	502		Lånetransaksjoner		Lånetransaksjon (under streken), ikke med i budsjettbalansen. Rødt oppgir ikke departement; satt etter kapittelet
+R	39	KDD	5312	90	Øke avdrag på lån til Husbanken	-3		Lånetransaksjoner		Lånetransaksjon (under streken), ikke med i budsjettbalansen. Rødt oppgir ikke departement; satt etter kapittelet
+R	39	UD	165	90	Flytte risikokapital til grunnfondskapital i utviklingsmandatet i Norfund	390		Lånetransaksjoner		Lånetransaksjon (under streken), ikke med i budsjettbalansen. Rødt oppgir ikke departement; satt etter kapittelet
+R	39	UD	165	91	Flytte risikokapital til kapitalpåfylling i Klimainvesteringsfondet i Norfund	208		Lånetransaksjoner		Lånetransaksjon (under streken), ikke med i budsjettbalansen. Rødt oppgir ikke departement; satt etter kapittelet

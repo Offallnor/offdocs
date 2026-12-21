@@ -248,3 +248,30 @@ V	106	Avgifter	Øvrige avgifter	5565	70	Fjerne dokumentavgift for førstegangskj
 V	106	Avgifter	Øvrige avgifter	5565	70	Fritak for dokumentavgift ved transformasjon fra næringsbygg til bolig	-300	-300	Anslag basert på at omfanget av transformasjon utgjør 20 pst av omfang av nyoppførte bygninger. Stimulerer til sirkulærøkonomi. Dersom næringsbygg rives og det bygges nye boliger betales det kun dokumentavgift for tomten, men ikke dersom eksisterende bygg endres
 V	106	Avgifter	Øvrige avgifter	5568	75	Avvikle kinoavgiften	-29	-29	
 V	106	Avgifter	Øvrige avgifter	5700	72	Økte grenser for å betale arbeidsgiveravgift for frivillige organisasjoner	-2,5	-3	Økes fra 800 000 totalt/80 000 per person til 1 000 000 totalt/ 100 000 per person
+R	38	Skatter	Skatt	5501	70	Innføre mer progressiv trinnskatt og endringer i fradrag (samlet effekt)	8993	8618	Samlet effekt beregnet med SSBs skattemodell. Av dette (isolert bokført effekt): øke reisefradraget (-500 mill.), sette tak på rentefradrag (+1 850 mill.), prisjustere sjøfolk-, fisker- og jordbruksfradraget (-30 mill.)
+R	38	Skatter	Skatt	5501	70	Øke utbytteskatten	8630	8630	
+R	38	Skatter	Skatt	5501	70	Fjerne skjermingsfradraget og innføre et bunnfradrag på 10 000 kroner for aksjeutbytte	0	2000	Ingen bokført effekt i 2027
+R	38	Skatter	Skatt	5501	70	Gjøre formuesskatten mer progressiv (økt bunnfradrag, færre rabatter, nytt trinn)	16420	16420	
+R	38	Skatter	Skatt	5501	70	Fjerne formuesskatterabatten for akvakulturtillatelser	290	290	
+R	38	Skatter	Skatt	5501	70	Avvikle forsøksordning med arbeidsfradrag for unge	510	510	
+R	38	Skatter	Skatt	5501	74	Øke skatten på selskapsoverskudd fra 22 til 23 %	0	4990	Ingen bokført effekt i 2027
+R	38	Skatter	Skatt	5501	74	Øke finansskatten på overskudd fra 3 til 4 %	0	1180	Ingen bokført effekt i 2027
+R	38	Skatter	Skatt	5501	74	Øke inntektsføringen i fritaksmetoden fra 3 til 5 %	0	430	Ingen bokført effekt i 2027
+R	38	Skatter	Skatt	5501	74	Fjerne 24-månedersgrensa for pendlere	-105	-420	
+R	38	Avgifter	Avgifter	5511	70	Innføre toll på import av soyamel til kraftfôr- og fiskefôrproduksjon på 10 øre/kg	51	61	
+R	38	Avgifter	Avgifter	5511	70	Reversere foreslått kutt i tekstiltollen	625	675	
+R	38	Avgifter	Avgifter	5541	70	Øke elavgift på datasentre til svensk nivå på 34 øre/kWh	768	838	
+R	38	Avgifter	Avgifter	5521	70	Innføre merverdiavgift på 15 % på korttidsutleie fra 1. juli	200	600	
+R	38	Avgifter	Avgifter	5521	70	Redusere merverdiavgift på mat fra 15 til 10 % fra 1. juli	-3550	-10600	
+R	38	Avgifter	Avgifter	5521	70	Fjerne merverdiavgift på reparasjoner av klær, sko, husholdnings- og fritidsvarer og elektronikk fra 1. juli	-200	-600	
+R	38	Avgifter	Avgifter	5536	72	Kutte trafikkforsikringsavgiften med 25 % fra 1. mars	-400	-800	
+R	38	Avgifter	Avgifter	5538	70	Kutte i veibruksavgift for bensin - om lag 1,7 kroner lavere pumpepris enn regjeringa	-1190	-1300	
+R	38	Avgifter	Avgifter	5538	71	Kutte i veibruksavgift for diesel og biodiesel - om lag 1,7 kroner lavere pumpepris enn regjeringa	-3170	-3460	
+R	38	Avgifter	Avgifter	5543	70	Redusere regjeringens forslag om økt CO2-avgift for veksthus	-21	-23	
+R	39	Avgifter	Avgifter	5555	70	Innføre omsetningsavgift på 25 % på private helseforsikringer fra 1. juli	775	1550	Ny post
+R	39	Avgifter	Avgifter	5559	72	Øke miljøavgiften på drikkevareemballasje av plast	25	30	
+R	39	Avgifter	Avgifter	5561	70	Innføre progressiv flyavgift for reiser mellom de største byene, samt utenlandsreiser utover en årlig feriereise fra 1. mars	1125	1250	
+R	39	Avgifter	Klimarabatt	5543	70	Øke CO2-avgiften (26 % økning utover prisstigning fra 2026-nivå)	1725	2025	Betales tilbake som klimarabatt
+R	39	Avgifter	Klimarabatt	5543	70	Reversere kutt i CO2-avgift for kvotepliktig innenriks luftfart	440	480	Betales tilbake som klimarabatt
+R	39	Skatter	Klimarabatt	5501	70	Tilbakebetale fra økte klimaavgifter til alle med inntekt under 500 000 kroner, med barne- og distriktstillegg	-2165	-2505	Klimarabatt
+R	39	Avgifter	Sokkel	5508	70	Øke CO2-avgiften på sokkelen med 50 % fra 2026-nivå (nettoeffekt)	900		Overføres til Statens pensjonsfond utland og påvirker ikke balansen. Rødt oppgir ett beløp
