@@ -91,3 +91,160 @@ SP	64	Skatter og avgifter	Skjerpelser	5511	70	Ikke redusere tollavgifter på kl�
 SP	64	Skatter og avgifter	Skjerpelser	5511	70	Innføre småpakketoll på varer som importeres direkte fra utenlandsk nettbutikk	400	400	
 SP	64	Skatter og avgifter	Skjerpelser	5541	70	Økt elavgift datasenter til 34 øre/kWh (svensk nivå)	1227	1227	
 SP	64	Skatter og avgifter	Skjerpelser	Ny		Eksportavgift på som eksporteres i likestrømskablene til utlandet	3300,8	3300,8	
+H	10	Skatter	Inntektsskatt			Arbeidsfradrag (7700 kr)		-21200	Høyre oppgir bare påløpt beløp
+H	10	Skatter	Inntektsskatt			Pensjonsfradrag (2000 kr)		-1890	Høyre oppgir bare påløpt beløp
+H	10	Skatter	Inntektsskatt			Omprioritere regjeringens forslag til skattelette		5970	Høyre oppgir bare påløpt beløp
+H	10	Skatter	Inntektsskatt			Fagforeningsfradrag mv. på Solberg-regjeringens nivå		1060	Høyre oppgir bare påløpt beløp
+H	10	Skatter	Inntektsskatt			Utflyttingsskatt («exitskatt»). Justeringer i tråd med Høyres politikk		-100	Høyre oppgir bare påløpt beløp
+H	10	Skatter	Inntektsskatt			Boligsparing for ungdom. Åpnes for fondsplassering, som IPS		0	Høyre oppgir bare påløpt beløp
+H	10	Skatter	Formuesskatt			Formuesskatten reduseres med 1/4. Grensen for høy verdsetting av primærbolig økes til 20 mill. kroner		-9630	Høyre oppgir bare påløpt beløp
+H	10	Skatter	Øvrig næringsskatt			Opsjonsskatt oppstartsbedrifter. Heve grenser til svensk nivå		-20	Høyre oppgir bare påløpt beløp
+H	10	Skatter	Øvrig næringsskatt			Skattefunn. Øke grensen fra 25 til 75 mill. kroner for konsern		-90	Høyre oppgir bare påløpt beløp
+H	10	Skatter	Øvrig næringsskatt			Havbruksskatt. 15 pst. sats og avvikling av bunnfradraget. Netto proveny		-970	Høyre oppgir bare påløpt beløp
+H	10	Avgifter	Avgifter			Avvikle CO2-avgiften på fiskeflåten		-950	Høyre oppgir bare påløpt beløp
+H	10	Avgifter	Avgifter			Elavgift. Alminnelig sats 0 øre for næringsliv om vinteren (jan., feb., mar.). Avgrenset mot jordbruk, som har strømstøtte		-720	Høyre oppgir bare påløpt beløp
+H	10	Avgifter	Avgifter			CO2-avgift for virksomheter med kjemiske og metallurgiske prosesser. Avvente innføring i påvente av ETS2		-36	Høyre oppgir bare påløpt beløp
+H	10	Avgifter	Avgifter			CO2-avgift for LPG og naturgass til veksthusnæringen holdes uendret		-23	Høyre oppgir bare påløpt beløp
+H	10	Avgifter	Avgifter			Avgift på lavverdiforsendelser («Temu-avgift»)		500	Høyre oppgir bare påløpt beløp
+H	10	Avgifter	Avgifter			Mva.-fritak på bøker		1200	Høyre oppgir bare påløpt beløp
+H	10	Avgifter	Avgifter			Tobakksavgift (utenom snus) økes 15 pst		730	Høyre oppgir bare påløpt beløp
+H	10	Avgifter	Avgifter			Øke registreringsgrensen for merverdiavgift til 200 000 kroner		180	Høyre oppgir bare påløpt beløp
+H	10	Avgifter	Avgifter			Avvikle fritak i svovelavgift for kull, koks og utslipp fra raffinering		60	Høyre oppgir bare påløpt beløp
+H	10	Avgifter	Andre endringer			Avgift til Handelens miljøfond omdisponeres til lavere skatt f.o.m. 2027		1285	Høyre oppgir bare påløpt beløp
+FrP	62	Avgifter	Merverdiavgift			Merverdiavgift mat, halveres fra 1. april		-11925	FrP oppgir bare påløpt beløp
+FrP	62	Avgifter	Merverdiavgift			Økte mva.inntekter som følge av 15% reduserte grensehandel		425	FrP oppgir bare påløpt beløp
+FrP	62	Avgifter	Motorvognavgifter			Fjerne Vektkomponenten (Gammel)		-360	FrP oppgir bare påløpt beløp
+FrP	62	Avgifter	Motorvognavgifter			Tak i engangsavgiften på 200 000 kr for personbil, 150 000 kr for varebil og bobil samt nedtrapping og avgiftsfrihet etter 15 år.		-30	FrP oppgir bare påløpt beløp
+FrP	62	Avgifter	Motorvognavgifter			Trafikkforsikringsavgift for MC settes til 50% av personbiltakst. Virkning fra 1.juli		-20	FrP oppgir bare påløpt beløp
+FrP	62	Avgifter	Motorvognavgifter			Trafikkforsikringsavgift , lav sats for veterankjøretøy, traktor, moped, snøscooter og motorredskap avvikles med virkning fra 1 juli.		-15	FrP oppgir bare påløpt beløp
+FrP	62	Avgifter	Veibruksavgiften fjernes			Bensin		-1800	FrP oppgir bare påløpt beløp
+FrP	62	Avgifter	Veibruksavgiften fjernes			Diesel		-3000	FrP oppgir bare påløpt beløp
+FrP	62	Avgifter	Veibruksavgiften fjernes			Bioetanol		-430	FrP oppgir bare påløpt beløp
+FrP	62	Avgifter	Veibruksavgiften fjernes			Biodiesel		-460	FrP oppgir bare påløpt beløp
+FrP	62	Avgifter	Strøm			El-avgift i null for næringslivet nov-mars		-1000	FrP oppgir bare påløpt beløp
+FrP	62	Avgifter	CO2-avgifter			Reversere opptrapping av CO2-avgiften (nominelt uendret)		-2680	FrP oppgir bare påløpt beløp
+FrP	62	Avgifter	CO2-avgifter			Fjerne CO2-avgift for fiskeflåten		-950	FrP oppgir bare påløpt beløp
+FrP	62	Avgifter	CO2-avgifter			Reversere økning i redusert CO2-avgift for kvotepliktig innenriks sjøfart		-166	FrP oppgir bare påløpt beløp
+FrP	62	Avgifter	CO2-avgifter			Reversere innføring av redusert sats for kvotepliktige offshorefartøy		-105	FrP oppgir bare påløpt beløp
+FrP	62	Avgifter	CO2-avgifter			Reversere innføring av CO2-avgift for virksomheter med kjemiske og metallurgiske prosesser		-36	FrP oppgir bare påløpt beløp
+FrP	62	Avgifter	CO2-avgifter			Reversere økning i CO2-avgiften for LPG og naturgass til veksthusnæringen		-24	FrP oppgir bare påløpt beløp
+FrP	62	Skatter	Skatt			Personfradrag på 130 000 kr		-8410	FrP oppgir bare påløpt beløp
+FrP	62	Skatter	Skatt			Fjerne trinn 1 i trinnskatten		-6220	FrP oppgir bare påløpt beløp
+FrP	62	Skatter	Skatt			Redusere trinn 2 med 0,5 prosentpoeng		-5330	FrP oppgir bare påløpt beløp
+FrP	62	Skatter	Skatt			Formuesskatten settes til 0,9% med bunnfradrag 3 mill. kr		-10060	FrP oppgir bare påløpt beløp
+FrP	62	Skatter	Skatt			Verdsette primærbolig til 25% (Avvikle 14. mill grensen)		-600	FrP oppgir bare påløpt beløp
+FrP	62	Skatter	Skatt			Verdsettelsesrabatt på 20 prosent på sekundærbolig		-850	FrP oppgir bare påløpt beløp
+FrP	62	Skatter	Skatt			Frikortgrense 150 000 kr		-1080	FrP oppgir bare påløpt beløp
+FrP	62	Skatter	Skatt			Oppheve 12 årsregelen i Exitskatten		-100	FrP oppgir bare påløpt beløp
+FrP	62	Skatter	Skatt			Fjerne fagforeningsfradrag		2250	FrP oppgir bare påløpt beløp
+FrP	62	Skatter	Skatt			Fjerne Stoltenbergs skattelotteri		510	FrP oppgir bare påløpt beløp
+FrP	62	Skatter	Skatt			Grunnrenteskatten på havbruk settes til 15 prosent		-1200	FrP oppgir bare påløpt beløp
+FrP	63	Skatter	Diverse			Reversere avgrensing i fratrekksretten i grunnrenteskatten på havbruk		-30	FrP oppgir bare påløpt beløp
+FrP	63	Avgifter	Diverse			Regjeringens foreslåtte innstramming i SkatteFUNN gjennomføres ikke i 2027		0	FrP oppgir bare påløpt beløp. Uten beløp i dokumentet
+FrP	63	Skatter	Diverse			Innføre svensk opsjonsskatteordning i Norge, til erstatning for dagens ordning		-20	FrP oppgir bare påløpt beløp
+FrP	63	Avgifter	Diverse			Redusere bøtesatsene til 2020-nivå		-310	FrP oppgir bare påløpt beløp. Ikke skatt eller avgift, men regnet med i FrPs sum for avgifter
+KrF	21	Skatter		5501	72	Inntektsskatt: Gå imot regjeringens generelle lettelse	6045	6045	
+KrF	21	Skatter		5501	72	Inntektsskatt: Arbeidsfradrag for alle på 12 700 kr, i stedet for regjeringens forsøk	-7545	-7545	
+KrF	21	Skatter		5501	70	Formuesskatt: Red. verdsettelse fra 80 til 60 pst. på aksjer og næringseiendom	-5840	-5840	
+KrF	21	Skatter		5501	72	Foreldrefradrag: 50 000 barn 1,2; 100 000 barn 3 og videre	-7200	-6400	
+KrF	21	Skatter		5501	72	Grønt håndverksfradrag (dansk modell), 14 000 kr	-400	-500	
+KrF	21	Skatter		5501	72	Gavefradrag: 100 000 for privatpersoner og næringsdrivende	0	-170	
+KrF	21	Skatter		5501	72	Bolisparing for unge (BSU). Øke fradrag til 20 pst.	-320	-420	
+KrF	21	Skatter		5501	74	SkatteFUNN: Økt grense til 75 mill for konsern	0	-90	
+KrF	21	Skatter		5501	74	Selskskapsskatt: Redusere effektiv sats i grunnrenteskatten på havbruk til 20 pst.	0	-800	
+KrF	21	Avgifter		5521	70	Fjerne mva-fritaket for elbiler	3150	3800	
+KrF	21	Avgifter		5526	70	Alkoholavgift: Særavgiftsutvalgets forslag 10 pst. økning i 2008, prisjustert	1400	1550	
+KrF	21	Avgifter		5526	70	Alkoholavgift: Halvering av innførselskvoten	800	900	
+KrF	21	Avgifter		5531	70	Avgift på tobakksvarer, 10 pst. økning	650	710	
+KrF	21	Avgifter		5536	71	Engangsavgift, en fjerdedels vektkomponent for elbiler sml bil m. forbrenningsmotor	7000	7500	
+KrF	21	Avgifter		5555	70	Avgift på sjokolade og sukkervarer, gjeninnføring, 2020-satser	1750	1975	
+KrF	21	Avgifter		5556	70	Avgift på sukkerholdige alkoholfrie drikkevarer, Solberg-regjeringens forslag RNB 2021	850	925	
+KrF	21	Avgifter		5541	70	El-avgift datasentre, 34 øre per kwh	1227	1227	
+KrF	21	Avgifter		5538	70	Veibruksavgift, bensin (og bioetanol). Fritak til 1. april 2027	-512,5	-557,5	
+KrF	21	Avgifter		5538	71	Veibruksavgift, mineralolje (diesel, biodiesel). Fritak til 1. april 2027	-792,5	-865	
+KrF	21	Avgifter		5538	72	Veibruksavgift, naturgass og LPG. Fritak til 1. april 2027	-0,3	-0,3	
+KrF	21	Avgifter		5543	70	CO2-avgift, merket diesel (anleggsdiesel og marin diesel). Halvering til 1. april 2027	-1275	-1400	
+KrF	21	Avgifter		5543	70	C02-avgift, fritak for fiskeri	-880	-950	
+KrF	21	Avgifter		5543	70	CO2-avgift, kjemisk reduksjon mv. Går imot regjeringens foreslåtte innføring	-36	-36	
+KrF	21	Avgifter		5543	70	CO2-avgift, veksthusnæringen. Går imot regjeringens foreslåtte økning	-22	-24	
+V	100	Skatter	Personbeskatning	5501	72	Jobbskattefradrag på 22 727 kroner	-13730	-13730	Medfører 5 000 kroner i lik skattelette for alle inntekter over 223 000 kroner
+V	100	Skatter	Personbeskatning	5501	72	Jobbskattefradrag for personer over 70 år	-585	-585	Det innføres et eget inntektsuavhengig fradrag i arbeidsinntekt på 34 000 kroner for eldre over 70 år (tilsvarende en skattelette på 7 500 kroner). Hensikten er å stimulere folk til å jobbe lenger
+V	100	Skatter	Personbeskatning	5700	71	Øke frikortgrensen til 200 000 kroner	-2920	-2920	
+V	100	Skatter	Personbeskatning	5501	70	Øke frikortgrensen til 200 000 kroner	135	135	
+V	100	Skatter	Personbeskatning	5501	72	Øke frikortgrensen til 200 000 kroner	185	185	
+V	100	Skatter	Personbeskatning	5501	72	Øke det maksimale fradraget for pensjonssparing til 40 000	-80	-285	Økes fra 25 000 til 40 000 kroner
+V	100	Skatter	Personbeskatning	5501	72	Gjeninnføre ordning med skattefri fordel ved ansattes kjøp av aksjer	-370	-370	Maksimal fordel = 25 000 kroner
+V	100	Skatter	Personbeskatning	5501	72	Heve grensen for fradrag for pensjonssparing for selvstendig næringsdrivende	-5	-5	Likestilles med øvrige arbeidsgivere slik at også selvstendig næringsdrivende kan spare inntil 18,1 pst av lønn mellom 7,1 og 12G
+V	100	Skatter	Personbeskatning	5501	72	Heve grensen for skattefradrag for gaver til frivillige	-120	-120	Heves fra 25 000 til 50 000 kroner
+V	100	Skatter	Personbeskatning	5501	72	Redusert firmabilbeskatning for el-biler	-175	-175	Skattlegges tilsvarende 90 pst av sats for fossile biler
+V	100	Skatter	Personbeskatning	5501	72	Skattefri inntektsgrense, frivillige org.	-15	-15	Skattefri inntektsgrense for lønn/ vederlag fra frivillige org. heves fra 10 000 kroner til 15 000 kroner
+V	100	Skatter	Personbeskatning	5501	72	Redusert reisefradrag	640	800	Justeres tilsvarende forslaget fra Solberg-regjeringen 2022
+V	100	Skatter	Personbeskatning	5501	72	Avvikle det særskilte skattefritaket for fri kost for sjøfolk, fiskere og ansatte på kontinentalsokkelen.	100	100	Ingen grunn til å særfordele disse gruppene i skattesystemet, særlig med tanke på at de samme har egen skattefradrag på toppen av ordinære
+V	100	Skatter	Personbeskatning	5501	72	Avvikle det særskilte skattefradraget for sjøfolk	330	330	Trippel skattesubsidiering. Ingen selskapsskatt for rederi. Nettlønnsordning som kompenserer for lønn (skatt) og eget skattefradrag
+V	101	Skatter	Personbeskatning	5501	72	Unnta forbrukslån og kredittkortgjeld fra rentefradraget	3000	3000	Anslag basert på rentebærende forbruksgjeld = 137,2 mrd. kroner, med en snittrente 10 pst
+V	101	Skatter	Personbeskatning	5501	72	Øke aldersgrensen for pensjonsskattefradrag til 65 år.	855	855	I tråd med anbefalingen fra Skattekommisjonen. Stimulerer til å stå lenger i arbeid
+V	101	Skatter	Personbeskatning	5501	72	Erstatte forsøksordning/skattelotteri med arbeidsfradrag for unge med eget fradrag for alle	510	510	Omprioriteres til generelt arbeidsfradrag for alle
+V	101	Skatter	Personbeskatning	5501	72	Videreføre Finnmarksfradraget på 2025-nivå	175	175	Fradraget var på 15 500 kroner i 2022 og er økt til 45 000 kroner nå. 2025-nivå = 30 000 kroner
+V	101	Skatter	Utbytte- og formuesbeskatning	5501	70	Redusert utbytteskatt	-590	-590	Redusert oppjusteringsfaktor i utbytteskatten til 1,7
+V	101	Skatter	Utbytte- og formuesbeskatning	5501	70	Redusert formuesskatt på «arbeidende kapital»	-5810	-5810	Anslag. Nedtrapping. Verdsettelsesrabatt reduseres fra 80 til 60 pst
+V	101	Skatter	Utbytte- og formuesbeskatning	5501	70	Øke grensen for «dyr bolig» i formuesskatten til 20 mill. kr.	-495	-495	
+V	101	Skatter	Utbytte- og formuesbeskatning	5501	70	Fritak for formuesskatt for eiere i nystartede bedrifter	0	-200	Anslag ikke mulig å få svar. Vil uansett ikke ha proveny første år
+V	101	Skatter	Utbytte- og formuesbeskatning	5501	72	Exit-skatten	-100	-200	Oppheve 12årsregelen
+V	101	Skatter	Utbytte- og formuesbeskatning	5501	72	Styrke kapitalfunn-ordningen	0	-62	Grensene økes fra 1 til 3 mill. kroner per investor, fra 5 til 10 millioner per selskap, selskapets levetid utvides fra 6 til 7 år og grensen for driftsinntekter økes fra 40 til 60 mill. kr. I tillegg økes fratrekkssatsen fra 22 til 30 pst
+V	101	Skatter	Utbytte- og formuesbeskatning	5501	72	Innlemme Fintechselskaper i opsjonsskatteordningen	-2	-2	
+V	101	Skatter	Utbytte- og formuesbeskatning	5501	72	Forbedring i opsjonsskatteordningen	-50	-200	Følgende forbedringer gjøres: 1) Beskatning skjer først ved realisasjon for alle forhold og ikke bare oppstartselskap som i dag og grenser for balansesum og driftsinntekter økes tilsvarende svenske regler
+V	102	Skatter	Næringsbeskatning	5700	72	Redusert arbeidsgiveravgift for unge under 30 år med 1 prosentpoeng	-1650	-2000	Anslag basert på at det samlede lønnsgrunnlaget for ansatte under 30 år er 200 mrd. kroner
+V	102	Skatter	Næringsbeskatning	5700	72	Fjerne arbeidsgiveravgift for personer under 16 år	-40	-48	Anslag
+V	102	Skatter	Næringsbeskatning	5700	72	Fritak for arbeidsgiveravgift for nystartede bedrifter som har negativt skattemessig resultat	-400	-940	Anslag basert på at det gjelder nye selskaper opprettet etter 1.1.2027, og omfatter om lag 6 000 selskap, med 1,2 mill. kroner i samlet lønnssum i snitt og 13 prosent arbeidsgiveravgift
+V	102	Skatter	Næringsbeskatning	5501	74	Innføre "Kompetanse- FUNN"	0	-500	Fradrag på 20 pst for investeringer i ansattes kompetanse for utdanninger godkjent av Nokut. Anslag
+V	102	Skatter	Næringsbeskatning	5501	72	Innføre rett til minstefradrag til erstatning for faktiske utgifter/ fradrag for selvstendig næringsdrivende på 75 000 kroner	-500	-500	Anslag
+V	102	Skatter	Næringsbeskatning	5501	74	Bedre SkatteFunnordningen	0	-430	Støttesatsen økes til 20 pst, og maksimal grense for prosjekter økes til 40 mill. kroner og maksimal ramme for konsern økes til 75 mill. kr
+V	102	Skatter	Næringsbeskatning	5501	74	Øke avskrivningssatsen for elektriske varebiler, lastebiler og trekkvogner til 40 prosent	-10	-100	Anslag
+V	102	Skatter	Næringsbeskatning	5501	74	Innføre saldoavskriving for utleieboliger for profesjonelle eiendomsaktører	-100	-100	Stimulere til flere utleieboliger. Anslag
+V	102	Skatter	Næringsbeskatning	5501	74	Avvikle ordningen med direkte utgiftsføring av bygging og utbygging av skogsveier	110	130	
+V	102	Skatter	Næringsbeskatning	5501	74	Videreføre jordbrukskonto på 2025-nivå	240	240	
+V	102	Skatter	Næringsbeskatning	5501	74	Ikke støtte regjeringens forslag om å avgrense fratrekksrett i grunnrenteskatt	0	-30	
+V	103	Skatter	Næringsbeskatning	Ny	Ny	Lærlingefond etter britisk modell	0	0	Det innføres en lærlingeavgift på 0,5 pst av lønnskostnadene for bedrifter med samlede lønnskostnader på mer enn 50 mill. kroner/ år etter modell av den britiske Apprenticeship Levy-ordningen. Avgiften tilbakebetales til bedrifter som ansetter lærlinger med anslagsvis 147.000 kroner per lærling. Staten får ingen inntekter
+V	103	Avgifter	Merverdiavgift	5521	70	Momsfritak på frukt og grønt (både fersk og frossen)	-4400	-5500	Oppfølging av kostholdsråd og Venstres posisjon og politikk i «selvbergingsmeldingen»
+V	103	Avgifter	Merverdiavgift	5521	70	Full mva på kjøtt	3200	4000	Oppfølging av kostholdsråd og Venstres posisjon og politikk i «selvbergingsmeldingen»
+V	103	Avgifter	Merverdiavgift	5521	70	Innføre mva-fritak for solcelle-anlegg og varmepumper til husholdninger og boligsameier.	-20	-25	Anslag
+V	103	Avgifter	Merverdiavgift	5521	70	Innføre mva-fritak på kortidsutleie av el-biler	-80	-100	Anslag
+V	103	Avgifter	Merverdiavgift	5521	70	Innføre mva-fritak på reparasjon av klær, elektronikk og husholdnings- og fritidsvarer	-480	-600	Anslag
+V	103	Avgifter	Merverdiavgift	5521	70	Innføre mva-fritak på omsetning av brukte klær, elektronikk og husholdnings- og fritidsvarer	-320	-400	Anslag
+V	103	Avgifter	Merverdiavgift	5521	70	Gjøre momsfritaket for nyhetsmedier plattformnøytralt	-160	-200	Basert på modell fra MBL
+V	103	Avgifter	Merverdiavgift	5521	70	Avvikle ordningen med uttaksmerverdiavgift på gratis eller rabaterte billetter for kultursektoren	-10	-10	Anslag
+V	104	Avgifter	Merverdiavgift	5521	70	Heve grensen for registreringsplikt i mva-registeret til 100 000 kroner	-50	-62,5	Forenkling
+V	104	Avgifter	Merverdiavgift	5521	70	Heve innslagspunktet for momsfritak for el-biler til 200 000 kroner	-1050	-1300	Gradvis og forutsigbar utfasing over fire år
+V	104	Avgifter	Merverdiavgift	5521	70	Heve grensen for mva-omsetning for frivillige organisasjoner	-80	-150	Anslag. Heves fra 140 000 kroner til 250 000 kroner
+V	104	Avgifter	Merverdiavgift	5521	70	Innføre momsfritak for bygging av nye utleieboliger i regi av profesjonelle aktører	-63	-80	Det legges til grunn at det bare bygges 100 nye utleieboliger i 2027. Dette er et tiltak for å få fart på utbyggingen
+V	104	Avgifter	Merverdiavgift	5521	70	Ordinær mva-sats på gebyr på vann og avløp	3200	3900	Reversere regjeringens endringer som innebar at mva-satsen ble redusert til 15 pst fra 1.7. 25
+V	104	Avgifter	Merverdiavgift	5521	70	Avvikle fritaket for mva på elektrisk kraft for husholdninger i Nord- Norge	750	900	Ingen logikk i at området med lavest strømpriser i tillegg skal ha mva-fritak
+V	104	Avgifter	Merverdiavgift	5521	70	Innføre en kontantsstrømsbasert merverdiavgift for mindre bedrifter	0	0	Dansk og britisk modell. Betyr at bedriftene kun betaler inn merverdiavgift for innbetalinger de har mottatt, og ikke for fakturaer som er sendt. Vil medføre et marginalt rentetap det første året
+V	104	Avgifter	Bil- og miljøavgifter	5508	70	Øke CO2-avgift for petroleumsnæringen tilsvarende ordinær sats.	6145	6700	CO2-avgift på sokkelen: inntektene går til Statens pensjonsfond utland, ikke med i Venstres sum. Regjeringen foreslår at den holde CO2-avgiften på sokkelen uendret, mens det er en kraftig økning i den generelle CO2-avgiften. Inntekter overføres direkte til SPU
+V	104	Avgifter	Bil- og miljøavgifter	5536	71	Øke grensene i ny engangsavgift for biler med forbrenningsmotor	560	800	Vektavgiften økes med 20 pst for å opprettholde konkurransefordel for el-biler
+V	104	Avgifter	Bil- og miljøavgifter	5536	71	Sette CO2-komponenten i engangsavgiften for varebiler til 50 pst av personbiler	130	140	
+V	104	Avgifter	Bil- og miljøavgifter	5536	72	Redusert trafikkforsikringsavgift for el-biler	-315	-380	Lik avgift for elbiler og fossile biler. Innføres fra 1.3. av tekniske årsaker
+V	105	Avgifter	Bil- og miljøavgifter	5536	75	Avvikle omregistreringsavgiften for el-biler	-750	-750	
+V	105	Avgifter	Bil- og miljøavgifter	5538	70	Reversere lettelser i veibruksavgiften 2026	230	250	Gjelder bensin og mineralolje (diesel). Ikke bioetanol og bio-
+V	105	Avgifter	Bil- og miljøavgifter	5538	71	Reversere lettelser i veibruksavgiften 2026	1350	1500	Gjelder bensin og mineralolje (diesel). Ikke bioetanol og biodiesel
+V	105	Avgifter	Bil- og miljøavgifter	5538	70	Reversere lettelser i veibruksavgiften 2027	230	250	Gjelder bensin og mineralolje (diesel). Ikke bioetanol og biodiesel
+V	105	Avgifter	Bil- og miljøavgifter	5538	71	Reversere lettelser i veibruksavgiften 2027	850	925	
+V	105	Avgifter	Bil- og miljøavgifter	5541	70	Økt el-avgift med 1,87 øre/kWh	950	1320	Økes fra 7,13 til 9 øre kWh. Utgjør om lag 375 kroner for en husholdning med 16000 kWh forbruk/år
+V	105	Avgifter	Bil- og miljøavgifter	5542	70	Gjeninnføre grunnavgift på mineralolje	1840	2000	
+V	105	Avgifter	Bil- og miljøavgifter	5543	70	Trappe opp CO2-avgiften til 3000 kroner per tonn i 2030 (2020kroner)	2640	3110	Avgiftsnivået i 2027 = 2 239 per tonn. Om lag dobling av regjeringens forslag til økning
+V	105	Avgifter	Bil- og miljøavgifter	5543	70	Reversere fritak for CO2-avgift for kvotepliktige virksomheter	500	545	Gjelder kvotepliktig luftfart og kvotepliktig industri. Innført i 2026
+V	105	Avgifter	Bil- og miljøavgifter	5543	70	Ikke støtte regjeringens forslag om redusert sats for kvotepliktig offshorefartøy	275	-105	
+V	105	Avgifter	Bil- og miljøavgifter	5543	70	Innføre en ordning med negativ CO2-avgift	-380	-380	Anslag basert på 1 900 kroner per tonn fanget og lagret CO2, og at det omfatter 200 tusen tonn i 2026
+V	105	Avgifter	Bil- og miljøavgifter	5543	71	Oppheve fritaket i svovelavgift for kull, koks og utslipp fra raffinering	100	100	Anslag
+V	105	Avgifter	Bil- og miljøavgifter	5544	70	Avgift på mineralgjød- (ny) (ny) sel	280	280	Basert på en avgift på 10 pst av gjødselprisen. Kan justeres
+V	105	Avgifter	Bil- og miljøavgifter	5545	70	Deponiavgift (ny) (ny)	2000	3000	Det innføres en deponiavgift på 750 kroner per tonn (tilsvarende svensk ordning). Ordningen fullt innfaset vil ifølge ekspertgruppen for sirkulær-økonomi (som anbefaler dette) kunne gi 3 mrd. kroner i årlige inntekter. Innføres fra 1.5
+V	105	Avgifter	Bil- og miljøavgifter	5546	70	Økt avgift på avfallsforbrenning	690	755	Satsene økes til hhv 25 pst av CO2-avgift for kvotepliktig sektor og 100 pst for ikke-kvotepliktig sektor
+V	106	Avgifter	Bil- og miljøavgifter	5548	70	Trappe opp avgiften på HFK og PFK tilsvarende avgiften på CO2	90	95	Økes tilsvarende 2239 kroner/tonn
+V	106	Avgifter	Bil- og miljøavgifter	5549	70	Avvikle fritaket i NOX-avgiften for enheter omfattet av miljøavtale med staten om reduksjon av NOX-utslipp	630	840	Merproveny går til redusert formuesskatt. Fritaket går i det alt vesentlige til skipsfart som allerede er dobbeltsubsidiert gjennom fritak for ordinær skatt og nettolønnsordningen og olje og gass-installasjoner og rigger
+V	106	Avgifter	Bil- og miljøavgifter	5561	70	Videreføre flypassasjeravgiften på 2024-nivå	540	610	
+V	106	Avgifter	Øvrige avgifter	5511	70	Innføre «Temu-toll» etter modell fra EU	880	1175	Anslag basert på at dagens antall varer (78,3 mill.) reduseres med 50 pst gjennom toll på 30 kroner per varelinje. Innføres fra 1.4
+V	106	Avgifter	Øvrige avgifter	5531	70	Økt tobakksavgift	230	250	Økes med 5 pst. Gjelder ikke snus
+V	106	Avgifter	Øvrige avgifter	5565	70	Fjerne dokumentavgift for førstegangskjøpere av bolig	-1375	-1500	Anslag. Basert på at førstegangskjøper utgjør 30 pst av alle boligkjøp (par og enslige). Videre er det lagt til grunn at 50 pst av disse er ilagt dokumentavgift (altså ikke borettslag mv) og at snittprisen for førstegangskjøpere utgjør 3,7 mill. kr. Ikke mulig å få svar på budsjettspm
+V	106	Avgifter	Øvrige avgifter	5565	70	Fritak for dokumentavgift ved transformasjon fra næringsbygg til bolig	-300	-300	Anslag basert på at omfanget av transformasjon utgjør 20 pst av omfang av nyoppførte bygninger. Stimulerer til sirkulærøkonomi. Dersom næringsbygg rives og det bygges nye boliger betales det kun dokumentavgift for tomten, men ikke dersom eksisterende bygg endres
+V	106	Avgifter	Øvrige avgifter	5568	75	Avvikle kinoavgiften	-29	-29	
+V	106	Avgifter	Øvrige avgifter	5700	72	Økte grenser for å betale arbeidsgiveravgift for frivillige organisasjoner	-2,5	-3	Økes fra 800 000 totalt/80 000 per person til 1 000 000 totalt/ 100 000 per person

@@ -832,3 +832,1311 @@ MDG	48	AID	634	70	Oppskalering av ungdomsprogrammet i NAV	144			7: Arbeid og sos
 MDG	48	AID	634	77	Øke antall VTA-plasser med 700	109,2			7: Arbeid og sosial	
 MDG	48	AID	634	81	Forsøksordning med frivillig arbeidsår for ungdom over 15	100			7: Arbeid og sosial	
 MDG	48	AID	634	83	Forsøksordning med redusert arbeidstid	200			7: Arbeid og sosial	3-årig pilotprosjekt med redusert arbeidstid i kommunal sektor.
+H	25	UD	105	1	UD. Styrke DEKSAs driftsbudsjett for å redusere lang saksbehandlingstid for forsvarsindustrien	10				
+H	25	UD	118	72	UD. Ikke lyse ut prosjektmidler til organisasjoner som arbeider med nedrustning	-4				
+H	25	UD	144	70	Bistand. NOREC. Reduksjon i utvekslingsordningene	-25				
+H	25	UD	151	70	Bistand. Fred og konfliktløsning	-150				
+H	25	UD	151	71	Bistand. Globale sikkerhetsspørsmål og nedrustning	-50				
+H	25	UD	159	70	Bistand. Regionbevilgningen til Midtøsten og Nord-Afrika	-700				
+H	25	UD	159	72	Bistand. Regionbevilgningen til Afghanistan	-174				
+H	25	UD	159	75	Bistand. Regionbevilgningen til Afrika	-1112				
+H	25	UD	159	76	Bistand. Regionbevilgningen til Asia	-250				
+H	25	UD	159	77	Bistand. Regionbevilgningen til Latin-Amerika og Karibia	-55				
+H	25	UD	161	70	Bistand. Utdanning	150				
+H	25	UD	161	71	Bistand. Forskning	-25				
+H	25	UD	162	70	Bistand. Jobbskaping, næringsutvikling og handel	-25				
+H	25	UD	162	71	Bistand. Småskala landbruk mv.	-854				
+H	25	UD	163	71	Bistand. Hav og tiltak mot marin forsøpling	15				
+H	25	UD	165	71	Bistand. Norfunds klimainvesteringsfond (risikokapital)	138,3				
+H	25	UD	165	91	Bistand. Norfunds klimainvesteringsfond (lånemidler)	415				90-post (lånetransaksjon), utenfor budsjettbalansen
+H	25	UD	170	70	Bistand. Ikke opprette kunnskapssenter og redusere informasjonsstøtten til norske organisasjoner	-170				
+H	25	KD	201	21	Pilotering av redusert arbeidstid i barnehage	-30				
+H	25	KD	201	70	Etablere forskerskole og forskningssenter for kognitiv læringspsykologi og kognitiv vitenskap	87,9				
+H	25	KD	201	70	Omprioritering av forskningsmidler	-87,9				
+H	25	KD	225	61	Rentekompensasjonsordning avvikles. Omprioriteres til skolesatsing i kommunene	-40				
+H	25	KD	225	66	Tilskudd til skoleturer, jf. handlingsplan mot antisemittisme	18				
+H	25	KD	225	69	Pilotering av redusert kostnad kjøreopplæring	-10				
+H	25	KD	225	69	Fylkeskommunalt øremerket tilskudd (desentral opplæring). Innlemmes i fylkenes rammetilskudd	-15				
+H	25	KD	225	69	Fylkeskommunalt øremerket tilskudd (videregående opplæring). Innlemmes i fylkenes rammetilskudd	-112,617				
+H	25	KD	226	21	Fyrtårnsskoler	20				
+H	25	KD	226	21	Innføre obligatoriske kartleggingsprøver 1.-3. klasse	17,5				
+H	25	KD	226	21	Utvikle mer konkrete læreplaner og «konsentrasjon og utholdenhet» som grl. ferdighet	15				
+H	26	KD	226	21	Matematikkommisjon	2				
+H	26	KD	226	21	Midler fra Matematikksenteret omprioriteres til matematikkommisjon	-2				
+H	26	KD	226	21	Midler fra nasjonale sentre omprioriteres til fyrtårnsskoler	-8				
+H	26	KD	226	21	Omprioritere fra Udirs arbeid med endringer 1. og 2. trinn	-15				
+H	26	KD	226	22	Øremerke midler til videreutdanning for lærere i lesing, skriving, regning, matematikk, naturfag og norsk (økning)	786,256				
+H	26	KD	226	22	Øremerke kompetansetiltak til lesing, regning og kognitiv læringspsykologi	130				
+H	26	KD	226	22	Etter- og videreutdanning i kognitiv vitenskap/kognitiv læringspsykologi	20				
+H	26	KD	226	22	Øremerke til kompetansetiltak i lesing, regning og kognitiv læringspsykologi	-130				
+H	26	KD	226	22	Øremerke midler til videreutdanning for lærere i lesing, skriving, regning, matematikk, naturfag og norsk (innsparing)	-786,256				
+H	26	KD	226	62	Kommunalt øremerket tilskudd (skolebibliotek og bøker). Omprioriteres til fysiske lærebøker mv. i kommunene	-339,499				
+H	26	KD	226	63	Kommunalt øremerket tilskudd (utstyr). Omprioriteres til fysiske lærebøker mv. i kommunene	-208,175				
+H	26	KD	226	65	Øremerket kommunalt tilskudd (beredskapsteam og skolemiljøteam). Omprioriteres til skolesatsing i kommunene	-129,75				
+H	26	KD	226	71	Talentsenter på alle vitensentre	21				
+H	26	KD	231	60	Midler omprioriteres til barnehage- og skolesatsing i kommunene	-800				
+H	26	KD	257	70	KompetansePLUSS	15				
+H	26	KD	260	50	Konkurranseutsatt satsing på romteknologi	40				
+H	26	KD	260	50	Omprioritere til konkurranseutsatt satsing på romteknologi	-40				
+H	26	KD	271	1	Internasjonal gransking av kvalitet i lærerutdanningen	3,25				
+H	26	KD	271	1	Innføre en nasjonal leseeksamen i lærerutdanningene	3				
+H	26	KD	2410	73	Gjeldssletteordning sentralitetsindeks 5 og 6 utgår	-1161,8				
+H	26	KUD	320	55	Norsk kulturfond	-250				
+H	26	KUD	320	72	Færre kunstnerstipend	-60				
+H	26	KUD	320	73	Kunstnerstipend	-20				
+H	26	KUD	320	74	Lille norske leksikon	2				
+H	26	KUD	320	74	Tilskudd til organisasjoner og kompetansesentre mv.	-51				
+H	26	KUD	322	1	KORO, drift	-8,5				
+H	26	KUD	323	1	Riksteatret m.m.	-1,1				
+H	26	KUD	323	70	Dans	-10				
+H	27	KUD	325	1	Avvikle Kulturtanken	-58				
+H	27	KUD	325	60	Fylkeskommunalt øremerket tilskudd (regionale kulturfond). Innlemmes i fylkenes rammetilskudd	-70				
+H	27	KUD	325	71	Ibsen 2028 og Nasjonaljubileet 2030. Legge til rette for privat medfinansiering	30				
+H	27	KUD	325	85	Gjeninnføre gaveforsterkningsordningen. Halvårseffekt.	50				
+H	27	KUD	326	1	Nasjonalbiblioteket og Språkrådet	-28,8				
+H	27	KUD	327	70	Unge Viken Teater. Lavterskel teatertilbud for barn	4				
+H	27	KUD	328	70	Museene i Akershus. Ivaretakelse av kulturarv	10				
+H	27	KUD	328	78	Fortidsminneforeningens museumsvirksomhet	5,6				
+H	27	KUD	329	1	Nasjonalarkivet	-15,3				
+H	27	KUD	1530	36	KORO	-6,3				
+H	27	JD	400	1	JD. Administrasjon mv.	-4,4				
+H	27	JD	400	21	JD. Spesielle driftsutgifter, utredninger, m.m.	-6				
+H	27	JD	410	1	Hurtigspor mot ungdomskriminalitet til alle politidistrikter	30				
+H	27	JD	410	1	Domstolene. Dele fellesfunksjoner mellom flere jordskifte- og tingretter. Fremskynde DAs arbeid med å samlokalisere rettssteder	-10				
+H	27	JD	410	1	Gjeninnføre domstolsstruktur fra domstolsreformen. Nye tingretter legges ned	-28				
+H	27	JD	414	1	Forliksråd	-5				
+H	27	JD	430	1	Kriminalomsorgen. Utvikling av eget digitalt system for utdanning tas innenfor rammen	-10				
+H	27	JD	430	1	Omorganisere fra tre til to nivåer i Kriminalomsorgen	-14,5				
+H	27	JD	430	1	Økt fotlenkesoning	-52				
+H	27	JD	433	1	Én-til-én-oppfølging av unge	30				
+H	27	JD	433	70	Exit-program	5				
+H	27	JD	433	70	Exit-program dekkes innenfor rammen	-5				
+H	27	JD	433	79	Videreføre nasjonalt avhopperprogram i regi av KFUK/KFUM Forandringshuset	5				
+H	27	JD	433	79	Konfliktråd. Omprioritering	-5				
+H	27	JD	440	1	Politiet. Styrking av operativ kapasitet	500				
+H	27	JD	440	1	Forprosjekt for etablering av politihelikopter i Vest, Trøndelag og Troms politidistrikter	50				
+H	27	JD	440	1	Redusert byråkrati i Politidirektoratet	-50				
+H	27	JD	440	1	Omprioritere midler fra 18 nyopprettede politikontor til polititjenestepersoner	-100				
+H	27	JD	442	1	Politihøgskolen. 100 nye studieplasser	42,3				
+H	28	JD	443	1	Flere påtalejurister	45				
+H	28	JD	444	1	Politiets sikkerhetstjeneste styrkes	50				
+H	28	JD	480	50	Longyearbyen. Tilskudd til gratis SFO 1.-3. trinn og beboerrabatt på flyreiser	21				
+H	28	JD	3440	6	Lik gebyrsats for søknad om oppholdstillatelse for voksne og barn	-42				Inntektskapittel: minus er økte inntekter
+H	28	JD	3440	6	Gebyr for statsborgerskap hos voksne økes fra 6 500 kr til 0,1 G. Barn økes til 0,05 G	-190,186				Inntektskapittel: minus er økte inntekter
+H	28	KDD	553	60	Fylkeskommunale studiesentre	-77,512				
+H	28	KDD	553	61	Innovasjon Norge og Siva. Øremerkede fylkeskommunale midler	-793,553				
+H	28	KDD	553	65	Omstillingstiltak	-123,226				
+H	28	KDD	553	66	Bygdevekstavtaler utgår	-76,33				
+H	28	KDD	554	73	Merkur-ordningen for nærbutikker. Reversere kutt	35,7				
+H	28	KDD	571	60	Kommunene. Økt rammetilskudd. Kunnskapspakke (2250 mill. kr), frie midler (1000 mill. kr) og innlemming av øremerkede tilskudd (357,8 mill. kr)	3607,829				
+H	28	KDD	571	60	Pakkeforløp for demenssykdom. Forsøk	10				
+H	28	KDD	571	60	Kommunene. Tilskudd per skolebygg omprioriteres til frie inntekter (1 439 mill. kr)	0				
+H	28	KDD	571	60	Lik maksimal barnehagepris (utenom tiltakssonen)	-148				
+H	28	KDD	572	60	Fylkene. Samferdselspakke (1950 mill. kr), beredskapskurs (50 mill. kr) og innlemming av øremerkede tilskudd (215 mill. kr)	2214,917				
+H	28	KDD	572	60	Barnevern i Oslo. Anslag på likeverdig finansiering	106				
+H	28	KDD	572	60	Avvikle gratis ferge. Erstatte med lav pris	-265				
+H	28	KDD	572	60	Rabattert tannhelse for 21-28-åringer	-981				
+H	28	KDD	581	78	Boligtiltak, færre forsøk med utprøving. Beholder tilskudd til leieboerforeningen	-10				
+H	28	KDD	590	71	DOGA. Økt brukerfinansiering	-17,469				
+H	28	KDD	2412	90	Husbankens låneramme økes med 2 mrd. kroner (nye lån)	101				90-post (lånetransaksjon), utenfor budsjettbalansen
+H	28	KDD	5312	90	Husbankens låneramme økes med 2 mrd. kroner (avdrag)	-1				90-post (lånetransaksjon), utenfor budsjettbalansen. Inntektskapittel: minus er økte inntekter
+H	28	KDD	5615	80	Husbankens låneramme økes med 2 mrd. kroner (renter)	-2				Inntektskapittel: minus er økte inntekter
+H	28	AID	605	1	Jobbpakke. Gjøre Høyres arbeidsrettede ytelse for unge landsomfattende	60				
+H	28	AID	605	1	Jobbpakke. Gjenoppta forsøket med arbeidsorientert uføretrygd	50				
+H	28	AID	605	1	Jobbpakke. 700 nye plasser i varig tilrettelagt arbeid (VTA)	48				
+H	29	AID	605	1	Regjeringens forsøk «Et enklere Nav». Midler omprioriteres til en landsomfattende arbeidsrettet ytelse	-12,5				
+H	29	AID	605	1	Regjeringens ungdomsprogram. Midler omprioriteres til en landsomfattende arbeidsrettet ytelse	-49,5				
+H	29	AID	605	1	Nav. Regjeringens midler til tillitsreformen	-225				
+H	29	AID	605	22	Regjeringens ungdomsprogram. Midler omprioriteres til en landsomfattende arbeidsrettet ytelse	-1,5				
+H	29	AID	621	63	Kommunalt øremerket tilskudd (sosiale tjenester mv.). Innlemmes i kommunenes rammetilskudd med særskilt fordeling	-179,129				
+H	29	AID	634	70	Jobbpakke. Gjøre Høyres arbeidsrettede ytelse for unge landsomfattende	1024,5				
+H	29	AID	634	70	Regjeringens ungdomsprogram. Midler omprioriteres til en landsomfattende arbeidsrettet ytelse	-225				
+H	29	AID	634	76	Regjeringens ungdomsprogram. Midler omprioriteres til en landsomfattende arbeidsrettet ytelse	-8				
+H	29	AID	634	76	Innsparing i tiltakspenger ved å gjøre Høyres arbeidsrettede ytelse for unge landsomfattende	-82				
+H	29	AID	634	77	Jobbpakke. 700 nye plasser i varig tilrettelagt arbeid (VTA)	62				
+H	29	AID	640	1	Arbeidstilsynet. Regjeringens midler til oppfølging av nytt innleieregelverk	-9,1				
+H	29	AID	671	62	Fylkeskommunalt øremerket tilskudd (tilrettelagt fag- og yrkesopplæring for voksne innvandrere). Innlemmes i fylkenes rammetilskudd	-17,3				
+H	29	AID	671	62	Kommunalt øremerket tilskudd (utvikling av kvalifiserings- og integreringstiltak). Innlemmes i rammetilskudd med særskilt fordeling	-51,5				
+H	29	AID	2541	70	Innsparing i dagpenger ved å gjøre Høyres arbeidsrettede ytelse for unge landsomfattende	-82				
+H	29	AID	2541	70	Avvikle lang opptjeningsperiode for dagpenger	-770				
+H	29	AID	2541	70	Fjerne ferietillegg til dagpenger, som utbetales året etter. Ferie tas ut i dagpengeperioden	-1330				
+H	29	AID	2650	70	Sykepenger. Innsparing på grunn av økt kjøp av privat behandlingskapasitet for å få folk tilbake i jobb og utrulling av Rask psykisk helsehjelp	-337,5				
+H	29	AID	2650	75	Fjerne ferietillegg til dagpenger, som utbetales året etter. Ferie tas ut i dagpengeperioden	-80				
+H	29	AID	2651	70	Innsparing i AAP ved å gjøre Høyres arbeidsrettede ytelse for unge landsomfattende	-119				
+H	29	AID	2652	70	Regjeringens forsøk «Et enklere Nav». Midler omprioriteres til en landsomfattende arbeidsrettet ytelse	-277				
+H	29	AID	2655	70	Gjeninnføre harmoniseringen av minstesatser for gift/ samboende mottakere av uføretrygd som ble reversert 1. juli	-64				
+H	30	AID	2655	70	Forventet innsparing av færre uføretilfeller med Høyres avkortningsmodell for uføretrygd	-92				
+H	30	AID	2655	70	Gjeninnføre regelen om at summen av uføretrygd og barnetillegg ikke kan utgjøre mer enn 95 pst. av inntekt før uførhet	-258				
+H	30	AID	2655	70	Ny avkortningsmodell for uføretrygd. Gjeninnføre fribeløp på 0,4 G og innføre halvert avkortning opp til 1,2 G.	-282				
+H	30	AID	3640	85	Arbeidstilsynet. Økt tvangsmulkt ved manglende oppfølging av pålegg	-1,44				Inntektskapittel: minus er økte inntekter
+H	30	AID	3640	86	Arbeidstilsynet. Økt tvangsmulkt ved manglende oppfølging av pålegg	-12				Inntektskapittel: minus er økte inntekter
+H	30	HOD	700	1	Redusere årsverk knyttet til kommunikasjon i HOD og etatene med 20 prosent	-1,5				
+H	30	HOD	701	70	Ikke gjennomføre utprøving av kommunal nettlege	-2,5				
+H	30	HOD	714	74	Støtte til skolefrukt	-21,004				
+H	30	HOD	717	21	Hormonbehandling	50				
+H	30	HOD	732	70	Sykehusene	1000				
+H	30	HOD	732	70	Redusere årsverk knyttet til kommunikasjon i RHF og HF med 20 prosent	-65,8				
+H	30	HOD	760	21	Forsøksprosjekt innføring av pakkeforløp for demenssykdom og flere avlastningstilbud i kommunene	25				
+H	30	HOD	760	21	Beslutningstøtte for sykemeldere	-15				
+H	30	HOD	760	21	Ikke gjennomføre utprøving av kommunal nettlege	-26,9				
+H	30	HOD	760	21	Nytt omstillingstilskudd	-27,2				
+H	30	HOD	760	60	Tilskudd til Amathea	10				
+H	30	HOD	760	60	Tilskudd til Livsglede for Eldre	7,2				
+H	30	HOD	760	60	Videreføre tilskudd til Modellutvikling for klinisk ernæringsfysiolog som ressurs for helse- og omsorgstjenesten	6,1				
+H	30	HOD	760	60	Videreføre tilskudd til Helsetjenestetilbud ved overgrepsmottak (NKLM)	3,9				
+H	30	HOD	760	60	Ikke gjennomføre utprøving av kommunal nettlege	-66,6				
+H	30	HOD	760	60	Kommunalt øremerket tilskudd (helseteknologi). Innlemmes i kommunenes rammetilskudd	-127,2				
+H	30	HOD	760	63	Tilskudd til trygghetsboliger	100				
+H	30	HOD	760	63	Ny tilskuddsordning for trygghetsboliger opprettes innenfor tilskuddet for heldøgns omsorgsplasser	-100				
+H	30	HOD	765	60	Rask psykisk helsehjelp i alle landets kommuner.	30				
+H	30	HOD	765	60	Selvmordsforebyggingsprogrammet YAM inn i skolen.	10				
+H	31	HOD	765	60	ROS – Rådgiving om spiseforstyrrelser	5				
+H	31	HOD	770	21	Arbeid med tannhelsereform mv.	-3,506				
+H	31	HOD	770	70	Styrke TOO-ordningen og tannhelsetilbud for ruspasienter	30				
+H	31	HOD	2752	72	Ikke innføre egenandelsfritak for 16- og 17-åringer	-45				
+H	31	HOD	2752	72	Øke egenandelstaket med 100 kroner	-145				
+H	31	BFD	842	1	Familievernet	13				
+H	31	BFD	855	1	Bedre rettigheter og flere fosterhjem	30				
+H	31	NFD	900	1	Etablering av en spesialutsending for mat ved Norges ambassade i Beijing	4				
+H	31	NFD	900	75	NFD. Tilskudd til særskilte prosjekter	-7				
+H	31	NFD	917	23	Prisråd for havbruk	-20,107				
+H	31	NFD	920	70	Næringsrettet forskning: Innovasjonsprosjekt i næringslivet (IPN)	375				
+H	31	NFD	924	70	Nasjonal medfinansieringsordning for prosjekter i EUs DIGITAL-program	15				
+H	31	NFD	940	70	NFD. Eksportfremmetiltak	-20				
+H	31	NFD	952	50	Investinor Fond i fond (risikokapital)	70				
+H	31	NFD	952	95	Investinor Fond i fond (lånemidler)	130				90-post (lånetransaksjon), utenfor budsjettbalansen
+H	31	NFD	2421	50	Innovasjon Norge. Forenkling av drift og reduksjon av virkemidler	-200				
+H	31	NFD	2421	50	Innovasjon Norge. Innovasjonstilskudd batteriprosjekter mv.	-200				
+H	31	NFD	2421	70	Innovasjon Norge. Basiskostnader, blant annet nasjonal og regional politikkutforming	-43				
+H	31	NFD	2421	74	Innovasjon Norge. Øremerkede midler for å lokke utenlandske datasentre til Norge	-3				
+H	31	NFD	2421	74	Innovasjon Norge. Business Norway	-100				
+H	31	NFD	2421	78	Innovasjon Norge. Reduksjon i midler til reiseliv	-50				
+H	31	NFD	3953	70	Nysnø. Tilbakeføre ubrukte midler	-140				Inntektskapittel: minus er økte inntekter
+H	31	NFD	5325	54	Grønn industrifinansiering, ubrukt tapsavsetting	-622,5				Inntektskapittel: minus er økte inntekter
+H	31	NFD	5326	54	Siva. Gjennomføre nedsalg av deler av eiendomsporteføljen	-1000				Inntektskapittel: minus er økte inntekter
+H	31	NFD	5656	85	Statkraft. Øke utbytteandel fra 35 til 50 pst. for utenlandsdelen	-750				Inntektskapittel: minus er økte inntekter
+H	31	LMD	1136	50	Plantearven-prisen, administrative kostnader	-0,025				
+H	31	LMD	1137	71	Kulturlandskapsprisen	-0,1				
+H	32	LMD	1138	70	Redusert støtte til organisasjoner. Unntak for: Matsentralen, Stiftelsen Geitmyra matkultursenter for barn og Mat og helse i skolen	-5,311				
+H	32	LMD	1138	72	Stiftelsen Norsk senter for økologisk landbruk	-1,3				
+H	32	LMD	1138	73	Nasjonalt senter for fjellandbruk	-4,519				
+H	32	LMD	1142	21	Beredskapslagring av såkorn hos private aktører	6				
+H	32	LMD	1142	70	Tilskudd til fjellstuer	-0,913				
+H	32	LMD	1150	50	Presisjonsjordbruk	4				
+H	32	LMD	1150	50	Bedriftsutviklingsprisen i landbruket	-1,4				
+H	32	LMD	1150	50	Landbrukets økoløft	-3				
+H	32	LMD	1150	50	Fjellandbruk	-4				
+H	32	LMD	1150	50	Jordbruksavtalen. Utviklingstiltak innen økologisk landbruk	-7,35				
+H	32	LMD	1150	50	Investeringer i setre med melkeproduksjon	-11				
+H	32	LMD	1150	50	Jordbruksavtalen. Redusere, forenkle og avvikle enkelte tilskudd	-49				
+H	32	LMD	1150	50	Tiltak i beiteområder	-52				
+H	32	LMD	1150	50	Jordbruksavtalen. Redusere, forenkle og avvikle diverse tilskudd	-201				
+H	32	LMD	1150	73	Pristilskudd grønt	100				
+H	32	LMD	1150	73	Pristilskudd melk	-100				
+H	32	LMD	1150	73	Pristilskudd kjøtt	-200				
+H	32	LMD	1150	74	Jordbruksavtalen. Tilskudd til økologisk	-84				
+H	32	LMD	1150	74	Overføringer til jordbruk	-2000				
+H	32	LMD	1152	70	Bionova avvikles	-205				
+H	32	SD	916	30	Kystverket. Borg havn	30				
+H	32	SD	1315	71	Avinor. Redusert tilskuddsbehov som følge av effektivisering i avd. for bærekraft og kommunikasjon	-3				
+H	32	SD	1320	22	SVV. Vedlikeholdsmidler omprioriteres til Nye Veier	-200				
+H	32	SD	1320	22	SVV. Omprioritering av midler fra riksveg til fylkesveg	-500				
+H	32	SD	1320	30	SVV. Utbedring Rv. 7 Ørgenvika-Kittilsvik	50				
+H	32	SD	1320	30	SVV. Planlegging og fremdriftsmidler. E39 Hordfast, E39 Storehaugen-Førde, E18 Retvet-Vinterbro, E39 Bjerkeset- Astad, E6 Olderdalen-Langslett, Rv. 22 Glommakryssingen, E10 Nappstraumen-Å, Rv. 15 Strynefjellet, E134 Dagslett-E18, E39 Fløyfjellstunnelen og E18 Vestkorridoren.	50				
+H	32	SD	1320	30	SVV. Oppstart E39 Figgjo-Ålgård	30				
+H	32	SD	1320	30	SVV. Oppstart E16 Hylland-Slæn	17,5				
+H	33	SD	1320	30	SVV. Oppstart Rv. 291 Holmenbrua	11				
+H	33	SD	1320	30	SVV. Oppstart Rv. 94 Saragammen-Rypefjord	10				
+H	33	SD	1320	30	SVV. Planlegging E39 Klakegg-Byrkjelo	-5				
+H	33	SD	1320	30	SVV. Planlegging Rv. 4 Grua-Roa	-10				
+H	33	SD	1320	30	SVV. Planlegging E16 Nymoen-Eggemoen	-10				
+H	33	SD	1321	70	Nye Veier. Ringeriksporteføljen FRE16	200				
+H	33	SD	1321	70	Nye Veier. Vedlikeholdsmidler omprioriteres fra SVV	200				
+H	33	SD	1330	62	Tilskudd til lavere kollektivpriser. Midlene omprioriteres til fylkenes rammetilskudd	-620				
+H	33	SD	1330	76	Entur. Effektivisering av drift	-10				
+H	33	SD	1332	66	Utvikling av fylkeskommunale billettapper	-37				
+H	33	SD	1352	1	Jernbanedirektoratet. Effektivisering av drift	-20				
+H	33	SD	1352	21	Utredning av nye jernbaneprosjekter	-20				
+H	33	SD	1352	70	Reduserte utgifter knyttet til direktetildeling av togtrafikken på Sørlandsbanen og Østlandet	-2,5				
+H	33	SD	1352	71	Bane NOR. Konkurranseutsette drift og vedlikehold mv.	-230				
+H	33	SD	1352	73	Bane NOR. Ofotbanen	120				
+H	33	SD	1352	73	Bane NOR. Hamar stasjon	100				
+H	33	SD	1352	73	Bane NOR. Planlegging Stokke-Sandefjord	30				
+H	33	SD	1352	73	Bane NOR. Planlegging Oslo-Fredrikstad (Råde-Seut)	-100				
+H	33	SD	1352	73	Bane NOR. Lavere tilskuddsbehov som følge av god likviditet	-200				
+H	33	SD	1370	70	Avislevering lørdager fra 1. juli (halvårseffekt)	75				
+H	33	SD	4320	4	Gratis ferge erstattes med halv takst	-8,3				Inntektskapittel: minus er økte inntekter
+H	33	SD	5611	85	Salg av Vy Buss	-850				Inntektskapittel: minus er økte inntekter
+H	33	SD	5672	85	Bane NOR Eiendom. Starte nedsalg av kommersiell virksomhet	-600				Inntektskapittel: minus er økte inntekter
+H	33	SD	5672	86	Bane NOR. Driftskreditt avvikles	-500				Inntektskapittel: minus er økte inntekter
+H	33	KLD	1420	32	Frivillig skogvern	130				
+H	33	KLD	1420	61	Tiltak for skogplanting	25				
+H	33	KLD	1420	66	Oslofjorden. Redusert tilskudd for tilgang til fjorden	-3,321				
+H	33	KLD	1420	71	Tiltak mot marin forsøpling	23,5				
+H	33	KLD	1420	73	Reduserte tilskudd til felling av rovvilt	-5				
+H	33	KLD	1420	22	Oslofjorden. Oppfølging av tiltaksplan for fjorden	3,321				
+H	33	KLD	1428	50	Enova. Punktutslippsprogram	1000				
+H	33	KLD	1428	50	Enova. ENØK	300				
+H	34	KLD	1428	50	Enova. Auksjonsbasert støtte til solkraft	200				
+H	34	KLD	1428	50	Enova. Solceller med batteri for husholdninger	200				
+H	34	KLD	1428	50	Enova. Omprioritering innenfor Klima- og energifondet	-1700				
+H	34	KLD	1428	50	Enova. Redusert overføring	-2650				
+H	34	KLD	1429	1	Riksantikvaren	-5,462				
+H	34	KLD	1432	50	Norsk kulturminnefond	-5				
+H	34	KLD	1481	22	Kjøp av klimakvoter under FNs artikkel 6	-400				
+H	34	KLD	1482	73	Redusert bistand til klima og skog	-155				
+H	34	DFD	1510	1	Departementsakademiet	-7,17				
+H	34	DFD	1510	1	Departementenes fellestjenester	-26,7				
+H	34	DFD	1515	1	Departementenes digitaliseringsorganisasjon	-26,8				
+H	34	DFD	1520	1	Statsforvalterne	-144,3				
+H	34	DFD	1540	21	Opprette StartOff	5				
+H	34	DFD	2309	1	Statsbygg. Gjennomgang og reforhandling av leiekontrakter. Samme arealnorm som RKV	-246				
+H	34	DFD	2445	24	Statsbygg. 3 pst. effektiviseringskrav	-90				
+H	34	DFD	5447	40	Salg av Bankplassen 4, Oslo fengsel og Victoria terrasse	-3900				Inntektskapittel: minus er økte inntekter
+H	34	FIN	41	1	Stortinget. Innsparing i drift	-50				
+H	34	FIN	51	1	Riksrevisjonen. Innsparing i drift	-50				
+H	34	FIN	1618	1	Skatteetaten. Midler til økt kontroll	65				
+H	34	FIN	1650	89	Statens fond i Tromsø avvikles. Lavere rentekostnader	-700				
+H	34	FIN	2309	1	ABE-reformen. 1 % effektiviseringskrav. Medregnet ordinær tilbakeføring til helseforetakene	-3700				
+H	34	FIN	5501	72	Skatteetaten. Gevinst av økt kontroll	-500				Inntektskapittel: minus er økte inntekter
+H	34	FD	1720	1	Forsvaret	755				
+H	34	FD	1720	22	Totalberedskapsordningen	100				
+H	34	ED	1800	72	ED. Tilskudd til energiklynge	3				
+H	34	ED	1800	72	ED. Tilskudd til kompetansebygging og formidling	-3				
+H	34	ED	1820	77	Norgespris på 41 øre	1000				
+H	34	ED	4810	1	Gjennomføre 26. konsesjonsrunde	-10				Inntektskapittel: minus er økte inntekter
+H	34	ED	5582	75	Havindustritilsynet. Innføre en sektoravgift etter tilsvarende modell som sektoravgiften for Finanstilsynet	-184				Inntektskapittel: minus er økte inntekter
+FrP	62				Norgespris 50 øre/kWh inkl. mva	1200		Strøm		FrP oppgir ikke departement, kapittel eller post. Står blant skatt og avgift i dokumentet (påløpt), men er en utgift
+FrP	63				Innvandring	-6700		Sentrale inndekninger		FrP oppgir ikke departement, kapittel eller post
+FrP	63				Effektiviseringskutt (ABE) 2,5%	-5200		Sentrale inndekninger		FrP oppgir ikke departement, kapittel eller post
+FrP	63				Uttak Argentum	-1000		Sentrale inndekninger		FrP oppgir ikke departement, kapittel eller post
+FrP	63				Økt utbytte Statkraft	-1098		Sentrale inndekninger		FrP oppgir ikke departement, kapittel eller post
+FrP	64				Nødhjelp og humanitær bist	2500		Satsinger Utenriks og Forsvar		FrP oppgir ikke departement, kapittel eller post
+FrP	64				Utenriksdepartementet, driftsutgifter. Nedprioritere deltakelse i intenasjonale pro- gram miljø	-249,841		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	64				Spesielle driftsutgifter.	-3		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	64				Større utstyrsanskaffelser	-107,918		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	64				Driftsutgifter	-4,5		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	64				Spesielle driftsutgifter	-25		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	64				Spesielle driftsutgifter	-9		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	64				Klima miljø og hav	-7,931		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	64				Forskn, dialog og menneskeretigheter	-21,322		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	64				Norges forskningsråd	-48		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	64				Spesielle driftsutgifter.	-50		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	64				Direktoratet for utviklingssamarbeid (Norad), driftsutgifter. Reduksjon i portefølge	-23,118		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	64				Spesielle driftsutgifter.	-9,501		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	64				Norec. Driftsutgifter. Kutt i omfang av virksomhet	-40		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	64				Spesielle driftsutgifter.	-10		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	64				Norec. Utvekslingsordninger. Kutt i omfang av virksomhet	-100,44		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	64				Rekrutering int. org.	-63,349		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	64				Fred og konfliktløsning	-250		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	64				Globale sikkerhetsspørsmål	-70		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	64				FNs innsats for reform	-166,697		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	64				Menneskerettigheter.	-558,194		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	64				FNs høykommissær for menneskerettigheter (OHCHR).	-157,6		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	64				Midtøsten og Nord-Afrika	-925,933		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	64				Europa og Sentral-Asia.	-313,817		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	64				Afghanistan.	-316,241		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	64				Afrika.	-1043,274		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	64				Asia.	-300,503		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	64				Latin-Amerika.	-88		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	64				Verdens helseorganisasjon (WHO).	-38,25		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	64				Forskning.	-47		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	64				Styresett.	-628,363		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	64				Norges forskningsråd	-110		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	64				Bærekraftig jobbskaping	-95,402		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	64				Fornybar energi	-969,358		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	64				Miljø og klima.	-1243,811		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	64				Likestilling.	-245,987		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	64				UN Women.	-105,225		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	64				UNFPA. FNs befolkningsprogram.	-472		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	64				Sivilt samfunn.	-2313,599		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	65				FNs utviklingsprogram (UNDP).	-318,96		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	65				FN og multilateralt samarb.	-11,2		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	65				Verdensbanken.	-600		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	65				Regionale banker og fond.	-571,55		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	65				Gjeldslette.	-492,03		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	65				Spesielle drifts utg (ODA)	-2432,822		Kutt utenriks		FrP oppgir ikke departement, kapittel eller post
+FrP	65				Eldreomsorg: Tilskudd til 4000 heldøgns omsorgsplasser, hvorav 3000 til netto tilvekst.	519,75		Satsinger Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	65				Eldreomsorg: Øke investeringstilskuddet til å utgjøre 60 pst av den faktiske kostnaden per heldøgns omsorgsplass.	300		Satsinger Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	65				Eldreomsorg: Styrke eldreomsorgen i kommunene	1000		Satsinger Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	65				Eldreomsorg: Tilskudd lavterskeltilbud for personer med demens	5		Satsinger Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	65				Eldreomsorg: Tiltak for å bekjempe vold og overgrep mot eldre	50		Satsinger Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	65				Eldreomsorg: Gjenninnføre det nasjonale eldreombudet	5		Satsinger Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	65				Økt driftsstøtte til Pårørendealliansen	1,9		Satsinger Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	65				Reversere regjeringens nedtrekk til Livsglede for eldre	7,2		Satsinger Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	65				Reversere regjeringens nedtrekk til Verdighets-senteret	1		Satsinger Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	65				Sykehus: Dekke sykehusenes renteforpliktelser. Rentebetaling: Rentebetalingen anslås fordelt med 900 mill. kroner for Helse Sør-Øst, 700 mill. kroner for Helse Vest, 300 mill. kroner for Helse Midt-Norge og 240 mill. kroner for Helse Nord. Av de frigjorte midlene i helseforetakene, øremerkes følgende beløp til følgende formål: kr 500 mill. til kjøp av privat kapasitet, 250 mill. til å øke antall intensivplasser, 350 mill. til flere døgnplasser og overgangsboliger, 100 mill. til ACT/FACT-team og ambulante tjenester, 100 flere LIS-stillinger og 75 millioner til antistoff RS til barn født januar-april 2027 i regi av helseforetakene.	2140		Satsinger Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	65				Fra reperasjon til forebygging: Skolehelsetjenesten og helsestasjoner	51,5		Satsinger Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	65				Fra reperasjon til forebygging: Gjeninnføre refusjon for kiropraktorene	250		Satsinger Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	65				Fra reparasjon til forebygging: Økt driftsstøtte til Rådgivning om spiseforsstyrrelser (ROS)	4,8		Satsinger Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	65				Trygge helsetjenester i kommunene: Reversere kutt i tilskudd til vertskommunene etter HVPU-reformen	218,8		Satsinger Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	65				Økt tilskudd til aktiv rehabilitering (Sunnaasstiftelsens programmer)	7,2		Satsinger Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	65				Fontenehuset	18		Satsinger Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	65				Ikke prisjustere egenandelstaket	192		Satsinger Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	65				Legemidler: Vaksine mot helvetesild - innføring	60		Satsinger Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	65				Legemidler: Kjøp av medisiner og vaksiner	100		Satsinger Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	65				Innføre livmorhalskreftprogram etter modell fra Sverige	50		Satsinger Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	65				Kommunal nettlege	-66,6		Kutt Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	65				Kommunal nettlege	-16,9		Kutt Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	65				Redusert bevilgning Norsk Helsenett SF, jf. Kommunal nettlege	-2,5		Kutt Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	65				Avvikle ordningen for skolefrukt	-21,004		Kutt Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	66				Reduksjon i bevilning til WHO	-14,663		Kutt Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	66				Reduksjon i driftsutgifter til internasjonalt arbeid	-10,219		Kutt Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	66				Kutte heroinassistert behandling	-67,3		Kutt Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	66				Redusert konsulentbruk Helse Sør Øst	-105,5		Kutt Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	66				Redusert konsulentbruk Helse Vest	-34,25		Kutt Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	66				Redusert konsulentbruk Helse Midt	-74		Kutt Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	66				Redusert konsulentbruk Helse Nord	-32,75		Kutt Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	66				Kutt i årsverk til oppfølging av alkoholregelverket	-2,6		Kutt Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	66				Kutt sekretariatet for Nasjonalt råd for prioritering og bærekraft i helse- og omsorgstjenesten	-1		Kutt Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	66				Avvikle Helse Sør-Øst	-98,75		Kutt Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	66				Avvikle Helse Vest	-35		Kutt Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	66				Avvikle Helse Midt	-40,17		Kutt Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	66				Avvikle Helse Nord	-44,175		Kutt Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	66				Reduserte utgifter til tolking	-80		Kutt Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	66				Redusert bevilgning sentral helseforvaltning	-100		Kutt Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	66				Reduksjon spesielle driftsutgifter	-11,5		Kutt Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	66				Redusert bevilgning HOD	-34		Kutt Helse		FrP oppgir ikke departement, kapittel eller post
+FrP	66				Tilskudd til incest- og voldtektssentre	34,5		Satsinger Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	66				Tilskudd til voldsforebyggende tiltak mv.	40		Satsinger Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	66				Tilskudd til senter for voldsutsatte barn	30		Satsinger Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	66				Styrking av spesialiserte fosterhjem	70		Satsinger Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	66				Tilskudd til godtgjørelse og pensjon for fosterforeldre	30		Satsinger Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	66				Frivillighetstiltak	30		Satsinger Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	66				Idrettstiltak	25		Satsinger Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	66				Gaveforsterkningsordning	100		Satsinger Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	66				Tilskudd til fartøyvern	5		Satsinger Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	66				Tilskudd til fartøyvernsentrene	5		Satsinger Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	66				Norges forskningsråd (Barne- og familiedepartementet)	-5		Kutt Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	66				Driftstilskudd (Stiftelsen Miljømerking i Norge)	-3		Kutt Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	66				Rammetilskudd til Den norske kirke	-1427,7		Kutt Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	66				Tilskudd til tros- og livssynssamfunn	-684,352		Kutt Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	66				Nasjonaljubileet 2030	-3		Kutt Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	66				Tilskudd til priser og konkurranser m.m.	-6,255		Kutt Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	66				Til disposisjon (Kultur- og likestillingsdepartementet)	-11,42		Kutt Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	66				Norsk kulturfond	-500		Kutt Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	66				Kunstnerstipend m.m.	-94		Kutt Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	67				Tilskudd til organisasjoner og kompetansesentre m.m.	-400		Kutt Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	67				Tilskudd til litteraturhus, kunstscener og kompanier m.m.	-359,915		Kutt Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	67				Kunst i offentlige rom	-10		Kutt Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	67				Landsdelsmusikerordningen i Nord-Norge	-28,185		Kutt Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	67				Musikk- og scenekunstinstitusjoner	-500		Kutt Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	67				Driftsutgifter (Allmenne kulturformål)	-25		Kutt Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	67				Forskning, utredning og spesielle driftsutgifter	-14,12		Kutt Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	67				Kultursamarbeid i nordområdene	-16,59		Kutt Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	67				Nobels Fredssenter	-20		Kutt Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	67				Arkivtiltak	-9,725		Kutt Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	67				Filmfondet	-150		Kutt Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	67				Regionale filmvirksomheter	-31		Kutt Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	67				Film- og dataspilltiltak	-8		Kutt Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	67				Driftsutgifter (Medieformål)	-46		Kutt Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	67				Mediestøtte	-320		Kutt Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	67				Medietiltak	-43,435		Kutt Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	67				Tilskudd til lokale lyd- og bildemedier	-12,807		Kutt Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	67				Norsk rikskringkasting AS - NRK	-4000		Kutt Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	67				Forskning, utredning og spesielle driftsutgifter	-15		Kutt Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	67				Tilskudd til likestilling	-35		Kutt Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	67				Kjønns- og seksualitetsmangfold	-45,455		Kutt Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	67				Kutt til TV2	-75		Kutt Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	67				Likestillingssentrene	-30,39		Kutt Familie og kultur		FrP oppgir ikke departement, kapittel eller post
+FrP	67				En trygg alderdom: Øke minste pensjonsnivå med 8 000 kr fra 1. mai	703		Satsinger Arbeid og sosial		FrP oppgir ikke departement, kapittel eller post
+FrP	67				Flere i arbeid: 700 VTA-plasser utover regjeringens forslag	109,2		Satsinger Arbeid og sosial		FrP oppgir ikke departement, kapittel eller post
+FrP	67				Flere i arbeid: 300 AFT-plasser	80		Satsinger Arbeid og sosial		FrP oppgir ikke departement, kapittel eller post
+FrP	67				Flere i arbeid: Funksjonsassistanse i utdanning	30		Satsinger Arbeid og sosial		FrP oppgir ikke departement, kapittel eller post
+FrP	67				Trygt arbeidsliv: Nav-ombud	5		Satsinger Arbeid og sosial		FrP oppgir ikke departement, kapittel eller post
+FrP	67				Trygt arbeidsliv: Stiftelsen Rettferd	3		Satsinger Arbeid og sosial		FrP oppgir ikke departement, kapittel eller post
+FrP	67				Trygt arbeidsliv: Arbeidstilsynet	12,3		Satsinger Arbeid og sosial		FrP oppgir ikke departement, kapittel eller post
+FrP	67				Styrking av NAV kontroll	20		Satsinger Arbeid og sosial		FrP oppgir ikke departement, kapittel eller post
+FrP	67				Aktivitetshjelpemidler for personer med nedsatt funksjonsevne over 26 år.	18		Satsinger Arbeid og sosial		FrP oppgir ikke departement, kapittel eller post
+FrP	67				Kutt i supplerende stønad - pensjon	-475		Kutt Arbeid og sosial		FrP oppgir ikke departement, kapittel eller post
+FrP	67				Avvikle overgangsstønad for de som er i ordningen fra 1. juli 2027.	-550		Kutt Arbeid og sosial		FrP oppgir ikke departement, kapittel eller post
+FrP	67				Fjerne adgang til rett på tilleggsytelser til overgangsstønad	-1		Kutt Arbeid og sosial		FrP oppgir ikke departement, kapittel eller post
+FrP	67				Arbeidsmarkedstiltak i egenregi/Nav	-100		Kutt Arbeid og sosial		FrP oppgir ikke departement, kapittel eller post
+FrP	67				Kutte ordningen med automatisk trekk av fagforeningskontingent.	-6		Kutt Arbeid og sosial		FrP oppgir ikke departement, kapittel eller post
+FrP	68				Reduksjon i driftsutgifter under Arbeids- og velferdsetaten som følge av forslaget med arbeidsmarkedstiltak i egenregi.	-6		Kutt Arbeid og sosial		FrP oppgir ikke departement, kapittel eller post
+FrP	68				Reduksjon i driftsutgifter knyttet til VTA-oppfølging i egenregi i Arbeids- og velferdsetaten.	-9		Kutt Arbeid og sosial		FrP oppgir ikke departement, kapittel eller post
+FrP	68				Spesielle driftsutgifter	-5		Kutt Arbeid og sosial		FrP oppgir ikke departement, kapittel eller post
+FrP	68				Tilskudd	-3,45		Kutt Arbeid og sosial		FrP oppgir ikke departement, kapittel eller post
+FrP	68				Nedtrekk i tilskudd til Norges forskningsråd	-2,5		Kutt Arbeid og sosial		FrP oppgir ikke departement, kapittel eller post
+FrP	68				Mindreutgifter SPK ved økt minstepensjonsnivå	-23		Kutt Arbeid og sosial		FrP oppgir ikke departement, kapittel eller post
+FrP	68				Gjeninnføre regelen om at sum av uføretygd og barnetillegg ikke kan utgjøre med enn 95 prosent av tidligere lønn	-258		Kutt Arbeid og sosial		FrP oppgir ikke departement, kapittel eller post
+FrP	68				Arbeidstilsynet: Kutt i ressurser til oppfølging av regjeringens innstramminger i innleieregelverket	-11,3		Kutt Arbeid og sosial		FrP oppgir ikke departement, kapittel eller post
+FrP	68				Reduserte feilutbetalinger som følge av økt kontroll	-200		Kutt Arbeid og sosial		FrP oppgir ikke departement, kapittel eller post
+FrP	68				Tre politihelikoptre: utløs opsjonen og start forprosjekt.	140		Satsinger Justis		FrP oppgir ikke departement, kapittel eller post
+FrP	68				Politibemanning og drift	2000		Satsinger Justis		FrP oppgir ikke departement, kapittel eller post
+FrP	68				Fengsler: styrk bemanning, kapasitet og drift.	350		Satsinger Justis		FrP oppgir ikke departement, kapittel eller post
+FrP	68				PST: styrk kapasiteten til å håndtere sikkerhetstrusler.	150		Satsinger Justis		FrP oppgir ikke departement, kapittel eller post
+FrP	68				Rettferdsvederlag: reverser den foreslåtte avviklingen og tilbakefør kuttet	18,457		Satsinger Justis		FrP oppgir ikke departement, kapittel eller post
+FrP	68				Våpengebyr: reverser inntektsøkningen. Negativ sum er lavere inntekt. Politiets drifts- ramme beholdes.	90,8		Satsinger Justis		FrP oppgir ikke departement, kapittel eller post
+FrP	68				KFUK-KFUM: sikre avhopperprogrammet gjennom et øremerket tilskudd..	5		Satsinger Justis		FrP oppgir ikke departement, kapittel eller post
+FrP	68				Sivilforsvaret: generell oppbemannig og oppgradering av tilfluktsrom.	50		Satsinger Justis		FrP oppgir ikke departement, kapittel eller post
+FrP	68				Økt opptak til PHS utdanning.	42,3		Satsinger Justis		FrP oppgir ikke departement, kapittel eller post
+FrP	68				Økt opptakk til Høgskolen for kriminalomsorg	60		Satsinger Justis		FrP oppgir ikke departement, kapittel eller post
+FrP	68				Økt satsing på politijurist bemaning og drift.	50		Satsinger Justis		FrP oppgir ikke departement, kapittel eller post
+FrP	68				Teknisk Utstyr i Domstolene	50		Satsinger Justis		FrP oppgir ikke departement, kapittel eller post
+FrP	68				Økt satsing mot ungdoms- og gjengkrim	125		Satsinger Justis		FrP oppgir ikke departement, kapittel eller post
+FrP	68				Driftsutgifter - øremerket oppstart av prosess ny kullgruve Svalbard	10		Satsinger Justis		FrP oppgir ikke departement, kapittel eller post
+FrP	68				Driftsutgifter – øremerket utreding gasskraft/biogass på Svalbard	2		Satsinger Justis		FrP oppgir ikke departement, kapittel eller post
+FrP	68				Driftsutgifter - øremerket kartlegging av mineral- berg og gassforekomster og nye områder for utvinning av naturressurser på og ved Svalbard	5		Satsinger Justis		FrP oppgir ikke departement, kapittel eller post
+FrP	68				Reversering av kuttet i tilskuddsordningen for politiforeninger	5		Satsinger Justis		FrP oppgir ikke departement, kapittel eller post
+FrP	68				Rettshjelp: ytterligere reduksjon i tilskudd til særskilte rettshjelpstiltak.	-30		Kutt Justis		FrP oppgir ikke departement, kapittel eller post
+FrP	68				Kutt i politibyråkrati (POD)	-50		Kutt Justis		FrP oppgir ikke departement, kapittel eller post
+FrP	68				Starte avvikling av ordningen med statlig finansiert prøveløslatelse fra forvaring	-100		Kutt Justis		FrP oppgir ikke departement, kapittel eller post
+FrP	68				Statens sivilrettsforvaltning, tilsynsråd kriminalomsorgen	-12,5		Kutt Justis		FrP oppgir ikke departement, kapittel eller post
+FrP	68				Merkurprogrammet	32		Satsinger Kommunal		FrP oppgir ikke departement, kapittel eller post
+FrP	68				Likestille innsatssonen i Nord-Troms over tre år	33		Satsinger Kommunal		FrP oppgir ikke departement, kapittel eller post
+FrP	68				Tilskudd til kommunene for nitrogenrensing i Oslofjorden	150		Satsinger Kommunal		FrP oppgir ikke departement, kapittel eller post
+FrP	68				Ressurskrevende tjenester	150		Satsinger Kommunal		FrP oppgir ikke departement, kapittel eller post
+FrP	69				Avvikle tilskudd til Internasjonalt Reindriftssenter	3,4		Satsinger Kommunal		FrP oppgir ikke departement, kapittel eller post
+FrP	69				Øke gebyr i utlendingssaker	-822,504		Satsinger Kommunal		FrP oppgir ikke departement, kapittel eller post
+FrP	69				Avvilke bygdevekstavtaler	-76,3		Kutt Kommunal		FrP oppgir ikke departement, kapittel eller post
+FrP	69				Avvikle sametinget	-260		Kutt Kommunal		FrP oppgir ikke departement, kapittel eller post
+FrP	69				Avvikle tilskudd til Internasjonalt Reindriftssenter	-7,211		Kutt Kommunal		FrP oppgir ikke departement, kapittel eller post
+FrP	69				Avvikle tilskudd til Internasjonalt Reindriftssenter	-3,502		Kutt Kommunal		FrP oppgir ikke departement, kapittel eller post
+FrP	69				Avvike tilskudd til nasjonale minoriteter	-12,893		Kutt Kommunal		FrP oppgir ikke departement, kapittel eller post
+FrP	69				Avvikle produksjon av valgmateriell på fremmedspråk	-1,75		Kutt Kommunal		FrP oppgir ikke departement, kapittel eller post
+FrP	69				Avvikle FutureBuilt	-5,19		Kutt Kommunal		FrP oppgir ikke departement, kapittel eller post
+FrP	69				Avvikle DOGA-tilskudd	-52,9		Kutt Kommunal		FrP oppgir ikke departement, kapittel eller post
+FrP	69				Kunstnerisk utsmykking	-31,366		Kutt Kommunal		FrP oppgir ikke departement, kapittel eller post
+FrP	69				Departementetsakademiet	-7,17		Kutt Kommunal		FrP oppgir ikke departement, kapittel eller post
+FrP	69				Avvikle redusert egenandel i tannhelsetilbudet for 21-28-åringer	-981		Kutt Kommunal		FrP oppgir ikke departement, kapittel eller post
+FrP	69				Kutt i utgifter til yoga- og treningsinstruktør i regjeringskvartalet pluss div driftsutgifter	-5		Kutt Kommunal		FrP oppgir ikke departement, kapittel eller post
+FrP	69				Kutt i Statsforvalteren	-215		Kutt Kommunal		FrP oppgir ikke departement, kapittel eller post
+FrP	69				Kutt - Fylkeskommunene	-1700		Kutt Kommunal		FrP oppgir ikke departement, kapittel eller post
+FrP	69				Tilskudd til rovvilttiltak	28,087		Satsinger Næring		FrP oppgir ikke departement, kapittel eller post
+FrP	69				Tilskudd for nærinsmiddelindustrien i Troms og Finnmark	7		Satsinger Næring		FrP oppgir ikke departement, kapittel eller post
+FrP	69				Tilskudd til selfangst og havpattedyr	5		Satsinger Næring		FrP oppgir ikke departement, kapittel eller post
+FrP	69				Styrke mattilsynet*	5		Satsinger Næring		FrP oppgir ikke departement, kapittel eller post
+FrP	69				Nyanlegg og større vedlikehold (Kystverket)	254		Satsinger Næring		FrP oppgir ikke departement, kapittel eller post
+FrP	69				Tilskudd til fiskerihavner	100		Satsinger Næring		FrP oppgir ikke departement, kapittel eller post
+FrP	69				Tilskudd til sysselsetting av sjøfolk, prisjustering fra 2022 til 2027	303		Satsinger Næring		FrP oppgir ikke departement, kapittel eller post
+FrP	69				Tapsavsetning lånegarantiordningen for små og mellomstore bedrifter	-337		Kutt Næring		FrP oppgir ikke departement, kapittel eller post
+FrP	69				Tilbakeføring av tilgjengelig kapital i Nysnø	-640		Kutt Næring		FrP oppgir ikke departement, kapittel eller post
+FrP	69				Tilbakeføring av tilgjenglig kapital (ubudne midler) i Investinor	-91		Kutt Næring		FrP oppgir ikke departement, kapittel eller post
+FrP	69				Tilbakeføring av ubrukte tapsavsetninger til Grønn industrifinansiering	-622		Kutt Næring		FrP oppgir ikke departement, kapittel eller post
+FrP	69				Avvikle Bionova	-205		Kutt Næring		FrP oppgir ikke departement, kapittel eller post
+FrP	69				Tilskudd til Nofima AS, salg av det statlige eierskapet i det nasjonale torskeavlsprogrammet	-38,295		Kutt Næring		FrP oppgir ikke departement, kapittel eller post
+FrP	69				Halvere tilskuddet til reiseliv	-89,7		Kutt Næring		FrP oppgir ikke departement, kapittel eller post
+FrP	69				Avvikle Grønn plattform	-266,922		Kutt Næring		FrP oppgir ikke departement, kapittel eller post
+FrP	69				Halvere tilskuddet til basiskostnader	-94,558		Kutt Næring		FrP oppgir ikke departement, kapittel eller post
+FrP	69				Halvere tilskuddet til etablerere og bedrifter, inkl. tapsavsetninger	-573,803		Kutt Næring		FrP oppgir ikke departement, kapittel eller post
+FrP	69				Tilbakeføring av statens bevilgning til jordbruksavtalen til 2026-nivå	-3237		Kutt Næring		FrP oppgir ikke departement, kapittel eller post
+FrP	69				Tilbakeføring av statens bevilgning til reindriftsavtalen til 2026-nivå	-50		Kutt Næring		FrP oppgir ikke departement, kapittel eller post
+FrP	69				Avvikle omstillingstiltak for fiskere i Oslofjorden, fjerne nullfiskeområder	-5		Kutt Næring		FrP oppgir ikke departement, kapittel eller post
+FrP	69				Kutte i tilskudd til organisasjoner	-26,674		Kutt Næring		FrP oppgir ikke departement, kapittel eller post
+FrP	70				Halvere tilskudd til klimaordninger i Landbrukets Utviklingsfond (LUF)	-469		Kutt Næring		FrP oppgir ikke departement, kapittel eller post
+FrP	70				Reverese bevilgningen på 20 millioner kr til Mattilsynet for å følge opp EØS-avtalen	-20		Kutt Næring		FrP oppgir ikke departement, kapittel eller post
+FrP	70				Tiltak i verneområder, tiltak for villrein og naturrestaurering	-150		Kutt Næring		FrP oppgir ikke departement, kapittel eller post
+FrP	70				Statlig erverv, vern av naturområder (Frivillig vern av skog)	-250		Kutt Næring		FrP oppgir ikke departement, kapittel eller post
+FrP	70				Økt proveny - fjerne særregler for ambulerende virksomhet	-90		Kutt Næring		FrP oppgir ikke departement, kapittel eller post
+FrP	70				Avvikle normprisrådet i tråd med Stortingets vedtak fra 01.01.2027	-20,1		Kutt Næring		FrP oppgir ikke departement, kapittel eller post
+FrP	70				Avvikle CO2-kompensasjonsordningen for CO2-avgift på fiskeflåten	-475		Kutt Næring		FrP oppgir ikke departement, kapittel eller post
+FrP	70				Selge deler av Sivas eiendomsportefølje	-750		Kutt Næring		FrP oppgir ikke departement, kapittel eller post
+FrP	70				Store prosjekter	500		Satsinger Transport		FrP oppgir ikke departement, kapittel eller post
+FrP	70				Underkjøringshinder MC	10		Satsinger Transport		FrP oppgir ikke departement, kapittel eller post
+FrP	70				Bil og MC forsterket vegoppmerking	80		Satsinger Transport		FrP oppgir ikke departement, kapittel eller post
+FrP	70				Beredskapsportefølje	400		Satsinger Transport		FrP oppgir ikke departement, kapittel eller post
+FrP	70				Skred- og rassikring	100		Satsinger Transport		FrP oppgir ikke departement, kapittel eller post
+FrP	70				Døgnåpne hvile- og rasteplasser	22		Satsinger Transport		FrP oppgir ikke departement, kapittel eller post
+FrP	70				Tilskudd fylkesveier vedlikehold	1500		Satsinger Transport		FrP oppgir ikke departement, kapittel eller post
+FrP	70				Tilskudd skoleveier	45		Satsinger Transport		FrP oppgir ikke departement, kapittel eller post
+FrP	70				Utbedring Tømmertransport	35		Satsinger Transport		FrP oppgir ikke departement, kapittel eller post
+FrP	70				Riksveivedlikehold	700		Satsinger Transport		FrP oppgir ikke departement, kapittel eller post
+FrP	70				Tilskuddsordning lavere bompengetakster	1300		Satsinger Transport		FrP oppgir ikke departement, kapittel eller post
+FrP	70				Bompenger Mandal-Kristiansand E39	240		Satsinger Transport		FrP oppgir ikke departement, kapittel eller post
+FrP	70				Bompenger rv.13 Ryfast	160		Satsinger Transport		FrP oppgir ikke departement, kapittel eller post
+FrP	70				Nye Veier utbygging	800		Satsinger Transport		FrP oppgir ikke departement, kapittel eller post
+FrP	70				Nye Veier Fellesprosjekt E16/Ringeriksbanen	150		Satsinger Transport		FrP oppgir ikke departement, kapittel eller post
+FrP	70				Nye Veier drift	400		Satsinger Transport		FrP oppgir ikke departement, kapittel eller post
+FrP	70				Program for bytransport	1000		Satsinger Transport		FrP oppgir ikke departement, kapittel eller post
+FrP	70				Jernbanevedlikehold	350		Satsinger Transport		FrP oppgir ikke departement, kapittel eller post
+FrP	70				Jernbane fornying	500		Satsinger Transport		FrP oppgir ikke departement, kapittel eller post
+FrP	70				Hamar Stasjon	45		Satsinger Transport		FrP oppgir ikke departement, kapittel eller post
+FrP	70				Jernbaneinvestering Stokke-Torp-Sandefjord	50		Satsinger Transport		FrP oppgir ikke departement, kapittel eller post
+FrP	70				Fullverdig Taxfreeordning	100		Satsinger Transport		FrP oppgir ikke departement, kapittel eller post
+FrP	70				Driftsutgifter	-35		Kutt Transport		FrP oppgir ikke departement, kapittel eller post
+FrP	70				Tilskudd internasjonale organisasjoner	-17		Kutt Transport		FrP oppgir ikke departement, kapittel eller post
+FrP	70				Utslippsfire anleggsplasser	-29,5		Kutt Transport		FrP oppgir ikke departement, kapittel eller post
+FrP	70				Forskning	-40		Kutt Transport		FrP oppgir ikke departement, kapittel eller post
+FrP	70				Norges forskningsråd	-17		Kutt Transport		FrP oppgir ikke departement, kapittel eller post
+FrP	70				Tilskudd innovasjon Norge	-3,2		Kutt Transport		FrP oppgir ikke departement, kapittel eller post
+FrP	70				Elfly subsidier	-41,5		Kutt Transport		FrP oppgir ikke departement, kapittel eller post
+FrP	71				Drift	-1200		Kutt Transport		FrP oppgir ikke departement, kapittel eller post
+FrP	71				Reduksjon Klimakrav	-900		Kutt Transport		FrP oppgir ikke departement, kapittel eller post
+FrP	71				Trafikant og kjøretøy	-500		Kutt Transport		FrP oppgir ikke departement, kapittel eller post
+FrP	71				Tilskudd til byområder	-1250		Kutt Transport		FrP oppgir ikke departement, kapittel eller post
+FrP	71				Jernbanedirektoratet legges ned	-250		Kutt Transport		FrP oppgir ikke departement, kapittel eller post
+FrP	71				Utredninger	-85		Kutt Transport		FrP oppgir ikke departement, kapittel eller post
+FrP	71				Salg av Vy Buss	-1000		Kutt Transport		FrP oppgir ikke departement, kapittel eller post
+FrP	71				Utbytte BaneNor Eiendom	-750		Kutt Transport		FrP oppgir ikke departement, kapittel eller post
+FrP	71				Øke kapitaltilskuddet til private skoler med 5 prosent	4,2		Satsinger Utdanning		FrP oppgir ikke departement, kapittel eller post
+FrP	71				Opptrappingsplan studiestøtte	275		Satsinger Utdanning		FrP oppgir ikke departement, kapittel eller post
+FrP	71				Øke utstyrsstipend i vgs. med 10 prosent	56		Satsinger Utdanning		FrP oppgir ikke departement, kapittel eller post
+FrP	71				Beholde øremerkede midler til maritim utdanning	10		Satsinger Utdanning		FrP oppgir ikke departement, kapittel eller post
+FrP	71				Realfagssatsing	22,8		Satsinger Utdanning		FrP oppgir ikke departement, kapittel eller post
+FrP	71				Tekniske og maritime fagskoleplasser	20		Satsinger Utdanning		FrP oppgir ikke departement, kapittel eller post
+FrP	71				Pensjonstilskudd til private barnehager	280		Satsinger Utdanning		FrP oppgir ikke departement, kapittel eller post
+FrP	71				Alternative opplæringsarenaer (Øremerket)	1000		Satsinger Utdanning		FrP oppgir ikke departement, kapittel eller post
+FrP	71				Innkjøp av lærebøker i grunnskolen (Øremerket)	700		Satsinger Utdanning		FrP oppgir ikke departement, kapittel eller post
+FrP	71				Utvikling og innkjøp i vgs - yrkesfaglige utdanninger	300		Satsinger Utdanning		FrP oppgir ikke departement, kapittel eller post
+FrP	71				Samiskopplæring i grunnskole og vgs, samt andrespråksopplæring i kvensk/finsk i grunnskole og vgs.	-5		Kutt Utdanning		FrP oppgir ikke departement, kapittel eller post
+FrP	71				Reduksjon i grunntilskudd	-37		Kutt Utdanning		FrP oppgir ikke departement, kapittel eller post
+FrP	71				Karriereutvikling, stor post, kutter 5 prosent	-100		Kutt Utdanning		FrP oppgir ikke departement, kapittel eller post
+FrP	71				Kavliprisen, Holbergprisen og Abelprisen, kutter 15 prosent	-9,146		Kutt Utdanning		FrP oppgir ikke departement, kapittel eller post
+FrP	71				Fjerne ordningen med gjeldsslette	-1162		Kutt Utdanning		FrP oppgir ikke departement, kapittel eller post
+FrP	71				Statlige universiteter og høyskoler.	-1835		Kutt Utdanning		FrP oppgir ikke departement, kapittel eller post
+FrP	71				De kommunale sameskolene i Snåsa og Målselv	-10		Kutt Utdanning		FrP oppgir ikke departement, kapittel eller post
+FrP	71				Tilskudd til opplæring i kvensk eller finsk	-11,429		Kutt Utdanning		FrP oppgir ikke departement, kapittel eller post
+FrP	71				Sørsamisk kunnskapspark og samiske vidaregåande skular	-19		Kutt Utdanning		FrP oppgir ikke departement, kapittel eller post
+FrP	71				Folkehøgskoler	-100		Kutt Utdanning		FrP oppgir ikke departement, kapittel eller post
+FrP	71				De nasjonale forskningsetiske komiteene (avvikling)	-23,454		Kutt Utdanning		FrP oppgir ikke departement, kapittel eller post
+FrP	71				Tilskudd til tiltak mot marin forsøpling	50		Satsinger Energi og miljø		FrP oppgir ikke departement, kapittel eller post
+FrP	71				Krisetiltak for bevaring av villaksen	25		Satsinger Energi og miljø		FrP oppgir ikke departement, kapittel eller post
+FrP	71				Påskoging og gjødsling	38		Satsinger Energi og miljø		FrP oppgir ikke departement, kapittel eller post
+FrP	71				Spesielle driftsutgifter, økt seismisk aktivitet og havbunnsmineraler	100		Satsinger Energi og miljø		FrP oppgir ikke departement, kapittel eller post
+FrP	71				Flaum- og skredførebygging	100		Satsinger Energi og miljø		FrP oppgir ikke departement, kapittel eller post
+FrP	71				Kielland-nettverket	1		Satsinger Energi og miljø		FrP oppgir ikke departement, kapittel eller post
+FrP	71				Kompensasjon til fjernvarme ved redusert elavgift, overslagsbevilgning	150		Satsinger Energi og miljø		FrP oppgir ikke departement, kapittel eller post
+FrP	72				Klima- og skoginitiativet	-3933,745		Kutt Energi og miljø		FrP oppgir ikke departement, kapittel eller post
+FrP	72				Kutt til Enova/Overføring til Klima- og energifondet	-3001,909		Kutt Energi og miljø		FrP oppgir ikke departement, kapittel eller post
+FrP	72				Spesielle driftsutgifter	-64,46		Kutt Energi og miljø		FrP oppgir ikke departement, kapittel eller post
+FrP	72				Støtte til nasjonale og internasjonale miljøtiltak	-60		Kutt Energi og miljø		FrP oppgir ikke departement, kapittel eller post
+FrP	72				Miljødata	-100		Kutt Energi og miljø		FrP oppgir ikke departement, kapittel eller post
+FrP	72				Grunnbevilgninger til miljøinstituttene under Norges forskningsråd	-100		Kutt Energi og miljø		FrP oppgir ikke departement, kapittel eller post
+FrP	72				Norges forskningsråd	-150		Kutt Energi og miljø		FrP oppgir ikke departement, kapittel eller post
+FrP	72				Driftsutgifter	-177,437		Kutt Energi og miljø		FrP oppgir ikke departement, kapittel eller post
+FrP	72				Spesielle driftsutgifter	-100		Kutt Energi og miljø		FrP oppgir ikke departement, kapittel eller post
+FrP	72				Tilskudd til klimatiltak, klimatilapsning og sirkulærøkonomi	-12		Kutt Energi og miljø		FrP oppgir ikke departement, kapittel eller post
+FrP	72				Langskip – fangst og lagring av CO2	-1300		Kutt Energi og miljø		FrP oppgir ikke departement, kapittel eller post
+FrP	72				Klima- og energifondet	-1100		Kutt Energi og miljø		FrP oppgir ikke departement, kapittel eller post
+FrP	72				Tilskudd til frivillige miljøorganisasjoner	-30		Kutt Energi og miljø		FrP oppgir ikke departement, kapittel eller post
+FrP	72				Fond for CO2-håndtering	-85		Kutt Energi og miljø		FrP oppgir ikke departement, kapittel eller post
+FrP	72				Utsira kommune - havvindutvikling	-3		Kutt Energi og miljø		FrP oppgir ikke departement, kapittel eller post
+FrP	72				Utlendingsdirektoratet	-244,326		Kutt Innvandring		FrP oppgir ikke departement, kapittel eller post
+FrP	72				Spesielle driftsutgifter, asylmottak	-832,5		Kutt Innvandring		FrP oppgir ikke departement, kapittel eller post
+FrP	72				Tilskudd til vertskommuner for asylmottak	-55,976		Kutt Innvandring		FrP oppgir ikke departement, kapittel eller post
+FrP	72				Stønader til beboere i asylmottak	-71,011		Kutt Innvandring		FrP oppgir ikke departement, kapittel eller post
+FrP	72				Tilskudd til opplæring av barn og unge som søker opphold i Norge	-35,814		Kutt Innvandring		FrP oppgir ikke departement, kapittel eller post
+FrP	72				Driftsutgifter Utlendingsnemnda	-51,131		Kutt Innvandring		FrP oppgir ikke departement, kapittel eller post
+FrP	72				IMDI, driftsutgifter	-59,973		Kutt Innvandring		FrP oppgir ikke departement, kapittel eller post
+FrP	72				Integreringstilskot	-2430,357		Kutt Innvandring		FrP oppgir ikke departement, kapittel eller post
+FrP	72				Særskilt tilskudd ved bosetting av enslige mindreårige asylsøkere	-112,275		Kutt Innvandring		FrP oppgir ikke departement, kapittel eller post
+FrP	72				Kommunale innvandrartiltak	-63,974		Kutt Innvandring		FrP oppgir ikke departement, kapittel eller post
+FrP	72				Tilskot til integreringsarbeid i regi av sivilsamfunn og frivillige organisasjonar	-41,313		Kutt Innvandring		FrP oppgir ikke departement, kapittel eller post
+FrP	72				Tilskot til opplæring i norsk og samfunnskunnskap for vaksne innvandrarar	-138,465		Kutt Innvandring		FrP oppgir ikke departement, kapittel eller post
+FrP	72				Norges institusjon for menneskerettigheter - Drift	-20		Finans og Kontroll		FrP oppgir ikke departement, kapittel eller post
+FrP	72				Reduserte rentekostnader som følge av avvikling av Statens fond i Tromsø	-500		Finans og Kontroll		FrP oppgir ikke departement, kapittel eller post
+KrF	15	BFD	840	73	Pilot tverrfaglige team, vold og overgrep mot barn	5				
+KrF	15	BFD	842	1	Familievern, drift	20				
+KrF	15	BFD	842	22	Familievern, spesielle driftsutgifter	20				
+KrF	15	BFD	842	70	Kirkens familievern	5				
+KrF	15	BFD	844	70	Kontantstøtte: 11 mnd, sats 15 000 kr fra 1.8.2027	470				
+KrF	15	BFD	845	70	Barnetrygden økes m. 100 kr i måneden (ny sats 2112 kr)	1300				
+KrF	15	BFD	848	70	Familiebilstøtte, store barnefamilier kjøp av ny syvseter	581				
+KrF	15	BFD	846	63	Helsestasjon- og skolehelsetjenesten	270				
+KrF	15	BFD	855	1	Fosterforeldre, økonomiske rettigheter	200				
+KrF	15	BFD	855	1	Barnevern, kvalitetsløft off. institusjoner	50				
+KrF	15	BFD	855	1	Barnevern, kvalitetsløft ideelle institusjoner	50				
+KrF	15	BFD	855	1	Nytt MST-team (Multisystemisk terapi av unge m. alvorlige adferdsvansker	8,5				
+KrF	15	BFD	855	22	Fosterhjem, flere spesialiserte hjem og rammeavtaler m. ideelle	200				
+KrF	15	BFD	881	77	Nasjonaljubileet	0,3				
+KrF	15	BFD	881	78	Norges kristne råd, innvilge mellomlegg	1,2				
+KrF	15	BFD	2530	70	Red. arbeidstid småbarnsforeldre, forsøk (jf. NOU 2026:2)	180				
+KrF	15	BFD	2530	70	Foreldrepenger på min. 3G for alle foreldre fra 1.7.2027	428				
+KrF	15	BFD	855	22	Barnevern: Red. enkeltkjøp av institusjonsplasser	-100				
+KrF	15	BFD	2530	70	Fjerne tredelingen av foreldrepermisjonen og ha fri fordeling (-148 mill. påløpt)	0				
+KrF	15	BFD	2530	71	Engangsstønaden erstattes av foreldrepenger m. minsteytelse på 3G fra 1.7.	-252				
+KrF	15	DFD	1530	36	Kunst i offentlige rom	-10				
+KrF	15	DFD	2445	30	Statsbygg: Droppe prosjektering Bygg E i regjeringskvartalet	-78,7				
+KrF	16	KUD	315	73	Studieforbund	37,2				
+KrF	16	KUD	315	86	Sykkelrittet Tour of Norway	15				
+KrF	16	KUD	320	55	Innkjøp trykte bøker, skolebibliotekene	20				
+KrF	16	KUD	320	55	Utdeling av bøker på helsestasjoner, pilot	2				
+KrF	16	KUD	320	55	Støtte til tidskrift og kritikk	15				
+KrF	16	KUD	320	70	VIGA, Vest-Agder-museet	5,5				
+KrF	16	KUD	320	74	Protestfestivalen	1				
+KrF	16	KUD	320	74	Noregs husflidslag	1,5				
+KrF	16	KUD	320	74	Ole Bull-senter, Voss	0,5				
+KrF	16	KUD	320	74	SKUDA	5				
+KrF	16	KUD	322	70	Jødiske museer, Oslo og Trondheim	6				
+KrF	16	KUD	322	70	Besøkssenter Gulating	10				
+KrF	16	KUD	322	70	Moster amfi	1				
+KrF	16	KUD	326	70	Det Norske Samlaget	1				
+KrF	16	KUD	326	70	Stiftelsen Hans Nielsen Hauge Senter	1				
+KrF	16	KUD	326	80	KABB	4,3				
+KrF	16	KUD	327	71	Regionale pilegrimssenter	1				
+KrF	16	KUD	327	71	Kystpilegrimsleia	1				
+KrF	16	KUD	328	78	Barnekunstmuseet	0,5				
+KrF	16	KUD	328	78	Frolands verk	6				
+KrF	16	KUD	335	73	Kristelig Pressekontor	0,6				
+KrF	16	KUD	320	55	Norsk kulturfond	-200				
+KrF	16	KUD	320	72	Kunstnerstipend	-70				
+KrF	16	KUD	320	73	Kunstnerstipend	-25				
+KrF	16	KUD	320	74	Organisasjoner mv.	-50				
+KrF	16	KUD	322	73	KORO	-4,2				
+KrF	16	KUD	328	70	Nasjonalt museumsnettverk	-50				
+KrF	16	KUD	329	78	Arbeiderbevegelsens arkiv og bibliotek	-9,7				
+KrF	16	KUD	334	50	Film- og dataspillformål Filmfondet	-47				
+KrF	16	KUD	334	78	Film- og dataspilltiltak	-5				
+KrF	16	KUD	335	71	Mediestøtte	-32,9				
+KrF	16	KUD	335	73	Medietiltak: Tenk - Senter for kildebevissthet	-20,6				
+KrF	16	KUD	335	79	NRK, skjerpet effektiviseringskrav	-600				
+KrF	16	KUD	351	72	Kjønns- og seksualitetsmanfold, nominell videreføring Solberg-regjeringens nivå	-20,3				
+KrF	16	KUD	351	72	Rosa kompetanse barnevern	-0,8				
+KrF	16	KUD	351	72	Chemfriendly	-0,1				
+KrF	16	UD	118	76	Russland. Sivilsamfunn og uavh. medier	15				
+KrF	16	UD	150	70	Nødhjelp og humanitær bistand	1000				
+KrF	16	UD	159	71	Europa og Sentral-Asia. Sivilsamfunn, russisk hybrid-krig	40				
+KrF	16	UD	160	70	Global helse	1000				
+KrF	16	UD	161	70	Utdanning	1000				
+KrF	16	UD	164	73	Sårbare grupper	200				
+KrF	16	UD	165	91	Norfund klimainvesteringsfond – kapitalinnskudd, under streken	5000				Under streken (stjerne i dokumentet), ikke med i KrFs sum for departementet
+KrF	16	UD	170	70	Sivilt samfunn	250				
+KrF	16	UD	171	71	UNICEF	100				
+KrF	16	UD	172	70	Verdensbankens utviklingsfond (IDA)	1500				
+KrF	16	UD	172	71	Det afrikanske utviklingsfondet (ADF)	500				
+KrF	16	UD	118	22	Interessefremme	-18,3				
+KrF	16	UD	118	73	Klima, miljø og hav mv	-2				
+KrF	16	UD	118	79	Interessefremme	-33,4				
+KrF	16	UD	151	70	Fred og konfliktløsning, vestlige tenketanker	-15				
+KrF	16	UD	159	70	Regionbevilgning Midtøsten, inkl. budsjettstøtte til Den palestinske selvstyremyndigheten	-350				
+KrF	16	UD	159	76	Regionbevilgning Asia	-150				
+KrF	16	UD	159	77	Regionbevilgning Latin-Amerika og Karibia	-50				
+KrF	16	UD	163	71	Bærekraftige hav og marin forsøpling	-232				
+KrF	16	UD	480	50	Svalbard: Red. etterspørsel e. barnehage pga. økt kontantstøtte	-0,1				
+KrF	17	JD	400	1	Jødisk museum, sikkerhetstiltak	4,5				
+KrF	17	JD	410	1	Kriminalomsorgen: Hurtigspor for straffesaker m. barn i alle politidistrikt	70				
+KrF	17	JD	430	1	Kriminalomsorgen, ressurser og bemanning	150				
+KrF	17	JD	430	1	Kriminalomsorgen, økt kapasitet ungdomsenhetene	86,5				
+KrF	17	JD	430	70	Kriminalomsorgen, frivillige org.	15				
+KrF	17	JD	433	1	Konfliktrådet, oppfølging av barn u. 15 år	15				
+KrF	17	JD	433	60	Voldelig ekstremisme og radikalisering, forebygging ved SLT-modellen	15				
+KrF	17	JD	433	70	Avhopperprogrammet ved KFUK/KFUM	15				
+KrF	17	JD	433	70	Kriminalietsforebygging, én-til-én-oppfølging av unge utvides til de 20 største kommunene	50				
+KrF	17	JD	433	70	Forebygging av msk. handel og prostitusjon	20				
+KrF	17	JD	440	1	Politiet, ressurser og bemanning	700				
+KrF	17	JD	440	1	Barnehusene, forebygge vold/overgrep mot barn	5				
+KrF	17	JD	440	1	Forebygge vold i nære relasjoner, dobling av innsats	20				
+KrF	17	JD	440	1	Antikke patronvåpen, løyve- og registreringsplikt	5				
+KrF	17	JD	442	1	Politihøgskolen, 100 flere plasser	42,3				
+KrF	17	JD	443	1	Påtalejurister, opptrappingsplan, 50 flere	89,6				
+KrF	17	JD	444	1	PST, ressurser og bemanning	185				
+KrF	17	JD	451	1	Sivilforsvaret, 500 flere tjenestepliktige	10				
+KrF	17	JD	455	71	Redningstjenesten, frivillige org.	5				
+KrF	17	JD	470	72	Fri rettshjelp, rette opp kutt	35				
+KrF	17	JD	470	73	Rettferdsvederlagsordningen, stanse avvikling	19,2				
+KrF	17	JD	470	73	Politiets pensjonistforening	1				
+KrF	17	JD	490	1	UDI, flere ressurser for kortere behandlingstid	25				
+KrF	17	JD	490	1	Øke tilbakevendingsstøtten til 50 000 kr	87,5				
+KrF	17	JD	430	1	Utvidet soning m/elektronisk kontroll (fotlenke) fra 6 til 12 mnd.	-47				
+KrF	17	JD	440	1	Dyrepoliti avvikles	-27				
+KrF	17	JD	3440	6	Statsborgerskapgebyr økes til 10 000 kr	-60				Inntektskapittel
+KrF	17	JD	3440	6	Lik gebyrsats søknad om oppholdstillatelse	-42				Inntektskapittel
+KrF	17	KDD	560	50	Tospråklighetstilskudd og samiske læremidler	10				
+KrF	17	KDD	567	72	Handlingsplan mot antisemittisme: Informasjonstilak, herunder Jødiske veivisere	15				
+KrF	17	KDD	571	60	Kvalitetsløft i skolen: Ekstraordinær lærerlønnsløkning. 50 000 kr ekstra fra 1.8.2027, 100 000 kr. o. 2 år	2375				
+KrF	17	KDD	571	60	Kvalitetsløft i skolen: To timer mer kontaktlærertid i uken i grunnskolen fra 1.8.2027	1834				
+KrF	17	KDD	571	60	Kommunene: Frie midler	4000				
+KrF	17	KDD	571	62	Likestille innsatssonen i Nord-Troms m. Finnmark fra 1.7.2027	47,5				
+KrF	17	KDD	572	60	Fylkeskommunene: Fylkesveier og rassikring	500				
+KrF	17	KDD	572	60	Barnevernet i Oslo, likestilles med nasjonalt barnevern	96				
+KrF	17	KDD	575	60	Ressurskrevende tjenester, toppfinansiering	152,7				
+KrF	17	KDD	581	70	Bostøtte, økt inntektstak 7 pst.	200				
+KrF	17	KDD	581	79	Tilskudd heis i hjemmet, tilsagnsramme 60 mill. kr	6				
+KrF	17	KDD	671	72	Jobbsjansen, 500 flere plasser	94,2				
+KrF	17	KDD	671	60	Overføringsflyktninger, 400 flere	94,3				
+KrF	17	KDD	671	71	Integreringsarbeid, frivillige/ideelle org.	20				
+KrF	17	KDD	2412	90	Husbanken, 10 mrd. kr i økt låneramme: Boliger for vanskeligstilte, eldre søke om lån, satsing trygghetsboliger, under streken	502				Under streken (stjerne i dokumentet), ikke med i KrFs sum for departementet
+KrF	17	KDD	553	61	Innovasjon Norge og Siva. Øremerkede fylkeskommunale midler utgår og omprioriteres til kommunene	-793,6				
+KrF	17	KDD	553	63	Interreg (ikke Arktis 2030)	-55,1				
+KrF	17	KDD	553	65	Omstillingstilskudd, omprioriteres til kommunene	-50				
+KrF	17	KDD	571	60	Kortere skoledag i grunnskolen til finsk nivå fra høsten 2027, SFO-tiden utvides	-2000				
+KrF	17	KDD	571	60	12 timer gratis SFO 1-3. trinn forbeholdes husholdninger m. inntekt u. 2 mill. kr	-1500				
+KrF	17	KDD	571	60	Barnehage: Red. makspris forbeholdes husholdninger m. inntekt u. 2 mill. kr	-426				
+KrF	17	KDD	571	60	Mindreutgift pga. økt pensjon enslige minstepensjonister	-17				
+KrF	17	KDD	571	60	Red. etterspørsel e. barnehage pga. økt kontantstøtte	-476				
+KrF	17	KDD	572	60	Tannhelse: Avvikle redusert egenandel for 21-28-åringer	-981				
+KrF	17	KDD	572	60	Tannhelse: Ikke-møtt-gebyr	-3				
+KrF	17	KDD	590	63	Futurebuilt	-5,2				
+KrF	17	KDD	590	71	DOGA	-15				
+KrF	17	KDD	5615	80	Husbanken, renter	-11				Inntektskapittel
+KrF	18	AID	352	70	TV Bra og URO (Utviklingshemming, Rus, Opplysning)	4,7				Står under Arbeids- og sosialdepartementet i dokumentet
+KrF	18	AID	605	1	Uføretrygd: Arbeidsmulighetsreform, forsøk	50				Står under Arbeids- og sosialdepartementet i dokumentet
+KrF	18	AID	605	1	VTA-plasser, 500 flere, adm	34				Står under Arbeids- og sosialdepartementet i dokumentet
+KrF	18	AID	605	1	Enslige minstepensjonister, økt pensjon, adm	2,5				Står under Arbeids- og sosialdepartementet i dokumentet
+KrF	18	AID	634	77	VTA-plasser, 500 flere	44				Står under Arbeids- og sosialdepartementet i dokumentet
+KrF	18	AID	2661	70	Brillestøtte barn. Sats 1 økes m 200 kr	6,2				Står under Arbeids- og sosialdepartementet i dokumentet
+KrF	18	AID	2670	70	Enslige minstepensjonister, økt pensjon m. 6000 kr	520				Står under Arbeids- og sosialdepartementet i dokumentet
+KrF	18	AID	605	1	NAV: Omprioritere fra tillitsreformen til VTA-plasser	-325				Står under Arbeids- og sosialdepartementet i dokumentet
+KrF	18	AID	612	1	Mindreutgift pga. økt pensjon enslige minstepensjonister	-17				Står under Arbeids- og sosialdepartementet i dokumentet
+KrF	18	AID	640	1	Oppfølging av nytt innleieregelverk som KrF er imot	-11,3				Står under Arbeids- og sosialdepartementet i dokumentet
+KrF	18	AID	671	71	Antirasistisk senter	-4,9				Står under Arbeids- og sosialdepartementet i dokumentet
+KrF	18	FD	1720	1	Forsvaret. Øving og trening	1050				
+KrF	18	NFD	2460	54	Tapsavsetning til risikoavlastningsordning for norsk eksport til Ukraina ifm. dobling av garantirammen fra 630 til 1260 mill. kr	126				
+KrF	18	NFD	900	75	Særskilte tiltak	-10				
+KrF	18	NFD	909	73	Tilskudd til sysselsetting av sjøfolk, Solberg-regjeringens modell	-285				
+KrF	18	NFD	917	23	Prisrådet for havbruk avvikles	-20,1				
+KrF	18	NFD	928	72	Nofima. Selge torskeavls-programmet	-38				
+KrF	18	NFD	940	70	NORWEP, omlegging til privat finansiering	-40				
+KrF	18	NFD	2421	50	Innovasjon Norge. Bl.a. ingen nye utbetalinger til batterisatsinger	-400				
+KrF	18	NFD	2421	70	Innovasjon Norge. Reduserte utgifter til basiskostnader	-70				
+KrF	18	NFD	2421	74	Internasjonaliseringstiltak	-250				
+KrF	18	NFD	2421	78	Reiseliv	-50				
+KrF	18	NFD	3953	70	Nysnø Klimainvesteringer AS avvikles	-140				Inntektskapittel
+KrF	18	NFD	5325	54	Ingen flere subsidierte lån (Grønn industrifinansiering), tilbakeføring av tapsavsetning	-622				Inntektskapittel
+KrF	18	NFD	5460	85	Lånegarantiordning, tilbakeføring av tapsavsetning	-500				Inntektskapittel
+KrF	18	NFD	5656	85	Statkraft, 50 pst. utbytte fra øvrig virksomhet	-750				Inntektskapittel
+KrF	18	ED	1800	1	Forberedelse av lovverk og prosedyrer for norsk kjernekraftutbygging	5				
+KrF	18	ED	1820	21	Norgespris, informasjonskampanje	5				
+KrF	18	ED	1820	75	Norgespris strøm, reduksjon til 41 øre/kWh ekskl. mva. (prisjustering)	1000				
+KrF	18	ED	1820	77	Norgespris fjernvarme, reduksjon til 41 øre/kWh ekskl. mva. (prisjustering)	65				
+KrF	18	ED	1820	26	RME, reduksjon	-25,4				
+KrF	18	ED	1820	71	Kompetansesenter landvind. Etablert teknologi	-5				
+KrF	18	ED	1850	21	Havvind og havbunnsmineraler, reduksjon utlysninger	-35				
+KrF	18	ED	1825	50	Klima- og energifondet: Reduksjon for mer effektiv bruk av midlene	-1100				
+KrF	18	ED	1850	73	Petroleums- og havbunnmineralsforskning	-300				
+KrF	18	ED	5582	72	Sokkeldirektoratet: Finansiere m. sektoravgift som Finanstilsynet	-400				Inntektskapittel
+KrF	18	ED	5582	75	Havindustritilsynet: Finansiere m. sektoravgift som Finanstilsynet	-184				Inntektskapittel
+KrF	18	KLD	1420	30	Friluftslivsområder, statlige erverv og bevaring, rette opp kutt	3,5				
+KrF	18	KLD	1420	32	Frivillig skogvern	100				
+KrF	18	KLD	1420	67	Klima- og natursats, rette opp kutt	42				
+KrF	18	KLD	1420	71	Marin forsøpling, rette opp kutt	15				
+KrF	18	KLD	1420	73	Tilskudd til rovvilttiltak	20				
+KrF	18	KLD	1420	80	Miljøtiltak i Oslofjorden	30				
+KrF	18	KLD	1420	85	Runde miljøsenter	2,5				
+KrF	18	KLD	1420	85	Kulturlandskapssenteret, Telemark	2				
+KrF	18	KLD	1432	50	Kulturmindefondet: Stavkirker	10				
+KrF	18	KLD	1410	73	Norges forskningsråd	-17				
+KrF	18	KLD	1420	74	CO2-kompensasjon: Støttetak på 200 mill. kr per bedrift	-2800				
+KrF	18	KLD	1428	50	Klima- og energifondet: Reduksjon for mer effektiv bruk av midlene	-3002				
+KrF	18	KLD	1481	1	Driftsutgifter, kjøp av klimakvoter	-3				
+KrF	18	KLD	1481	22	Kjøp av klimakvoter i FN	-100				
+KrF	18	KLD	1481	25	Kjøp av klimakvoter i EU	-600				
+KrF	18	KLD	1482	73	Internasjonale skogtiltak, omprioritering til nasjonalt skogvern	-100				
+KrF	19	LMD	1137	70	Matsentralen	10				
+KrF	19	LMD	1138	70	4H	0,6				
+KrF	19	LMD	1138	72	NORSØK (Norsk senter for økologisk landbruk)	10,4				
+KrF	19	LMD	1138	75	Dyrsku’n	3				
+KrF	19	LMD	1142	60	Veterinærtjenesten, veterinærvakt og stimuleringstilskudd	50				
+KrF	19	KD	225	66	Hvite busser. Går imot regjeringens forslag om innlemming i kommunerammen. Halverering av skoleklassenes egenbetaling	35,1				
+KrF	19	KD	225	75	Lille norske leksikon	5				
+KrF	19	KD	226	21	Kvalitetsløft i skolen: Innkjøp av trykte lærebøker	1000				
+KrF	19	KD	226	21	Stiftelsen Lenken	4				
+KrF	19	KD	226	21	Barnehage og skole i Groruddalen og Oslo Sør	10,5				
+KrF	19	KD	226	21	Skoler i levekårsutsatte områder, økt bemanning	15,5				
+KrF	19	KD	226	62	Kvalitetsløft i skolen: Tilskudd til skolebibliotekene	100				
+KrF	19	KD	226	21	Seksualundervisning i lærerutdanningen	3				
+KrF	19	KD	226	21	Dembra: Kurstilbud til lærerstud., lærere, skoleledere mv. om antisemittisme	10				
+KrF	19	KD	228	70/71	Tilskuddet til friskoler økes m. 4 pst. for å dekke adm. utgifter	329,3				
+KrF	19	KD	228	72	Yrkesrettede vid. skoler (bibelskoler, kunstskoler mv.), rette opp kutt	27,4				
+KrF	19	KD	228	76	Skoleskipene Gann og Maritim vgs	6				
+KrF	19	KD	228	82	Kapital- og husleietilskudd, friskoler	20				
+KrF	19	KD	253	70	Folkehøgskoletilbud til unge utenfor arbeid og utdanning	20				
+KrF	19	KD	253	70	Hans Nielsen Hauge Folkehøgskole, Skien, fra 1.8.2027	3				
+KrF	19	KD	254	70	Studieforbund	32,5				
+KrF	19	KD	260	50	40 studieplasser i nukleære fag	1				
+KrF	19	KD	260	50	UiO, Teologisk fakultet, professorat jødiske studier	1,5				
+KrF	19	KD	285	71	Kjernekraftforskning	30				
+KrF	19	KD	2410	70	Studiestøtte: Reversere forslag om å red. omgjøring til stipend fra 40 til 15 pst. av lån for folkehøgskolestudenter	98,1				
+KrF	19	KD	2410	70	Stipendordning for studenter utenfor EU/EØS, fra 1.8.2026. 100 mill. kr helårseffekt	41,7				
+KrF	19	KD	225	75	Rosa kompetanse skole og barnehage, Sex og Politikks seksualundervisning, Faktisk.no	-11,2				
+KrF	19	SD	1311	71	Notodden lufthavn	5				
+KrF	19	SD	1320	30	E39 Mandal-Kristiansand, red. bompenger	200				
+KrF	19	SD	1320	30	E134 Arm til Husøy havn (Husøyvegen)	20				
+KrF	19	SD	1352	72	Fornying Sørlandsbanen, Jærbanen	50				
+KrF	19	SD	1352	73	Planleggingsmidler dobbeltspor, Stokke-Sandefjord	30				
+KrF	19	SD	1301	70	Utslippsfrie anleggsplasser	-29,5				
+KrF	19	SD	1301	72	Norges forskningsråd, nominell videreføring	-8,2				
+KrF	19	SD	1320	22	Riksveier drift og vedlikehold, omprioritering til kollektiv og rassikring	-500				
+KrF	19	SD	1330	76	Entur, effektivisering	-5				
+KrF	19	SD	1332	76	Billett-app-utvikling i fylkene	-15				
+KrF	19	SD	1352	71	Bane Nor, gevinst konkurranseutsetting	-200				
+KrF	19	SD	5672	86	Bane Nors driftskreditt avvikles	-500				Inntektskapittel
+KrF	19	FIN	1610	1	Tolleetaten: Økte ressurser mot smugling av narkotika, våpen	50				
+KrF	19	FIN	1610	1	Tolletaten: Nytt patruljefartøy mv.	30				
+KrF	19	FIN	1610	45	Tolletaten: En ny mobil skanner	40				
+KrF	19	FIN	1618	1	Skatteetaten: Økt kontroll	75				
+KrF	19	FIN	1650	89	Statens fond Tromsø avvikles	-700				
+KrF	19	FIN	2309	1	ABE-reform 1,5 pst. Sykehusene og kriminalomsorg skjermes. Ekstraordinært kutt e. mange år u. effektiviseringskrav	-4800				
+KrF	19	FIN	2309	1	Statlige leiekostnader gitt regjeringskvartalets arealnorm	-240				
+KrF	19	FIN	5447	40	Salg av statlig eiendom i Oslo	-1000				Inntektskapittel
+KrF	19	FIN	5501	70	Skattetaten, økte inntekter pga. økt kontroll	-300				Inntektskapittel
+KrF	20	HOD	708	1	Gjenopprette Eldreombudet	8,5				
+KrF	20	HOD	714	70	Rus og spill, forebygging i regi av frivillige org.	5				
+KrF	20	HOD	732	72-75	Regionale helseforetak, drift	2140				
+KrF	20	HOD	732	78	Barnedemens, forskning	5				
+KrF	20	HOD	760	21	Barnepalliasjon, videreutdanning	5,9				
+KrF	20	HOD	760	21	Mitt livs ABC	7,1				
+KrF	20	HOD	760	21	Pårørende	0,8				
+KrF	20	HOD	760	60	Palliasjon, kompetansehevende tiltak	13,9				
+KrF	20	HOD	760	60	Personer m. utviklingshemming: Kompetansehevende tiltak	9				
+KrF	20	HOD	760	60	Klinisk ernæringsfysiologi	6,1				
+KrF	20	HOD	760	62	Vertskommunetilskudd	218,8				
+KrF	20	HOD	760	63	2000 flere sykehjemsplasser, inkl. trygghetsboliger	510				
+KrF	20	HOD	760	70	Barnepalliasjon, kunnskap og informasjon	2,4				
+KrF	20	HOD	760	70	Pårørende og deres organisasjoner	20				
+KrF	20	HOD	760	70	Livsglede for eldre, rette opp kutt	7,2				
+KrF	20	HOD	760	70	Verdighetssenteret	1				
+KrF	20	HOD	765	21	Innsats mot overdoser	1				
+KrF	20	HOD	765	71	Sendt bort	3				
+KrF	20	HOD	765	72	Rusomsorg, ideelle organisasjoner	50				
+KrF	20	HOD	765	72	Livslosen (selvmordsforebygging), Oslo og Tromsø	8,3				
+KrF	20	HOD	765	75	Overgrepsmottak, nasjonalt komp. senter for legevaktmedisin	5				
+KrF	20	HOD	770	70	Tannhelsetilbud personer utsatt for tortur, overgrep eller som har odontofobi	13,5				
+KrF	20	HOD	781	21	Kvinnehelse: Forskning og likepersonsarbeid	100				
+KrF	20	HOD	781	79	Barn og unge som er pårørende, lavterskeltilbud	4				
+KrF	20	HOD	2755	72	Hjemmebesøk av jordmor innen en uke etter fødsel	36				
+KrF	20	HOD	701	21	KI-tjeneste	-20				
+KrF	20	HOD	701	70	Nettlege, pilot avvikles	-2,5				
+KrF	20	HOD	732	70	Heroinassistert behandling avvikles	-67,3				
+KrF	20	HOD	732	72-75	Øke ikke møtt-gebyret m. 30 pst. Ikke psykisk helsevern og rus	-42,3				
+KrF	20	HOD	732	72-75	Regionale helseforetak: Skjerpet effektiviseringskrav administrasjon. Skal ikke gå ut over pasientbehandling	-240				
+KrF	20	HOD	732	76	Reversere deler av ny bioteknologilov	-237				
+KrF	20	HOD	746	1	DMPs terapigjennomganger, reduksjon	-12				
+KrF	20	HOD	760	21	Nettlege, pilot avvikles	-26,9				
+KrF	20	HOD	760	60	Nettlege, pilot avvikles	-86				
+KrF	20	HOD	760	60	Omstillingstilskudd	-52,5				
+KrF	20	HOD	760	70	Chemfriendly	-0,6				
+KrF	20	HOD	2752	72	Økte egenandeler	-220,4				
+V	None	DFD	1500	22	1 000 nye traineestillinger i statsforvaltningen	500	640		1: Statsforvaltning mv.	Basert på gjennomsnittlig lønn for stillingene førstekonsulenter og rådgivere i alderen 25–29 år. Neppe fullt operativt før 1.5
+V	None	DFD	1540	21	Videreføre StartOffordningen	7,5	7,5		1: Statsforvaltning mv.	Program for innovative offentlige anskaffelser, spesielt rettet mot oppstartselskaper. Avviklet av regjeringen i 2023
+V	None	DFD	1540	25	Medfinansieringsordningen for digitaliseringsprosjekter	100	100		1: Statsforvaltning mv.	Ordningen utvides til å gjelde kommunesektoren og avvikle krav til gevinstrealisering
+V	None	DFD	1540	23	KI-verksted for offentlig forvaltning etter modell fra Sverige	20	20		1: Statsforvaltning mv.	
+V	None	DFD	1540	28	KI-Norge	10	10		1: Statsforvaltning mv.	Inkl. oppstartsmidler til utvikling av KI-verksted for offentlig forvaltning etter svensk modell
+V	None	DFD	1540	30	Medfinansieringsordning (ny) for KI-prosjekter i offentlig sektor (inkl. kommunesektoren)	100	100		1: Statsforvaltning mv.	Tiltak for å stimulere til økt bruk av KI i offentlig sektor og ressursbesparing på sikt
+V	None	DFD	1540	31	Digitale tjenestetilbydere i kommunene	25	25		1: Statsforvaltning mv.	Pilotprosjekter for kommuner som vil teste ut alternative løsninger til amerikansk bigtech m.m
+V	None	DFD	1541	22	Digital sikkerhet i kommunene	25	25		1: Statsforvaltning mv.	25 mill. kr. til KommuneCERT og 25 mill. kr. til KS Digital
+V	None	DFD	1541	61	Digital sikkerhet i kommunene	25	25		1: Statsforvaltning mv.	
+V	None	DFD	1542	70	Norsk deltakelse i europeisk nærings- og teknologisamarbeid innenfor KI (IPCEI)	0	300		1: Statsforvaltning mv.	Første mulige deltakelse er fra 1.1.2028 gitt nødvendig notifisering i løpet av 2027
+V	None	DFD	1542	71	Statlig medfinansieringsordning, DIGITAL	20	20		1: Statsforvaltning mv.	Dobling i forhold til regjeringens forslag
+V	None	DFD	1545	1	Datatilsynet	20	20		1: Statsforvaltning mv.	Økt saksmengde
+V	None	DFD	1	50	Det kongelige hoff	-15,9	-15,9		1: Statsforvaltning mv.	5 pst effektiviseringskutt ut over ABE
+V	None	DFD	1510	1	Departementenes sikkerhets- og serviceorganisasjon	-44,4	-44,4		1: Statsforvaltning mv.	5 pst effektiviseringskutt ut over ABE
+V	69	DFD	1515	1	Departementenes digitaliseringsorganisasjon	-26,8	-26,8		1: Statsforvaltning mv.	5 pst effektiviseringskutt ut over ABE
+V	69	DFD	1520	1	Statsforvalterne	-320	-320		1: Statsforvaltning mv.	Nominell videreføring på 2026nivå
+V	69	DFD	1540	1	Digitaliseringsdirektoratet	-9,3	-9,3		1: Statsforvaltning mv.	5 pst effektiviseringskutt ut over ABE
+V	69	DFD	1543	1	Nasjonal kommunikasjonsmyndighet	-16,2	-16,2		1: Statsforvaltning mv.	5 pst effektiviseringskutt ut over ABE
+V	69	DFD	2445	24	Statsbygg	-146,8	-146,8		1: Statsforvaltning mv.	5 pst effektiviseringskutt ut over ABE
+V	69	DFD	2445	31	Oppstart, byggetrinn 2, del II nytt regjeringskvartal	-700	-700		1: Statsforvaltning mv.	Utsettes
+V	69	BFD	845	70	Barnetrygd	743	810		2: Familie, forbruker, kirke og trossamfunn	Prisjustering (fra 1.2.). Ca 600 kroner mer per år
+V	69	BFD	846	62	Avlastningstilbud for enslige forsørgere	5	5		2: Familie, forbruker, kirke og trossamfunn	Tilskuddsordning til drift av avlastningstilbud i regi av ideelle som Rødhette m.m
+V	69	BFD	846	62	Foreldrestøttende tiltak	10	10		2: Familie, forbruker, kirke og trossamfunn	Home-Start m.m
+V	69	BFD	846	72	Tiltakspakke for barn og unges deltakelse i idretts- og fritidsaktivitet	400	400		2: Familie, forbruker, kirke og trossamfunn	Fattigdomstiltak. Fordeles til hhv. lokale fritidskasser, aktivitetsguide og utstyrssentraler
+V	69	BFD	846	72	Gratis sommeraktivitet for barn og unge	20	20		2: Familie, forbruker, kirke og trossamfunn	Gir deltakelse for 24 000 ekstra barn
+V	69	BFD	855	1	Barnevern, Oslo	106	106		2: Familie, forbruker, kirke og trossamfunn	Økonomisk likebehandling med øvrig barnevern
+V	69	BFD	2530	70	Selvstendig uttaksrett fedre og medmødre	0	315		2: Familie, forbruker, kirke og trossamfunn	Innføres fra 1.1.2027
+V	70	BFD	2530	70	Økt rett til foreldrepenger til gründere	0	75		2: Familie, forbruker, kirke og trossamfunn	Anslag. Det innføres en ordning der enkeltpersonsforetak/gründere som tar ut lite eller ingen lønn fra foretaket i oppstartsperioden, begrenset til de første tre årene, har rett på foreldrepenger begrenset til 4G. Innføres fra 1.1.2027
+V	70	BFD	2530	71	Engangsstønad ved fødsel og adopsjon (reversering av kutt)	108	200		2: Familie, forbruker, kirke og trossamfunn	Regjeringen foreslår at engangsstønaden kuttes fra 92 648 kroner til 67 100 kroner. Rammer f.eks. studenter som får barn
+V	70	BFD	844	70	Kontantstøtte	-739	-739		2: Familie, forbruker, kirke og trossamfunn	Ordningen avvikles
+V	70	BFD	845	70	Finnmarkstillegg i barnetrygd	-100	-100		2: Familie, forbruker, kirke og trossamfunn	
+V	70	BFD	858	1	Barne- og ungdoms- og familiedirektoratet	-36,4	-36,4		2: Familie, forbruker, kirke og trossamfunn	5 pst effektiviseringskutt ut over ABE
+V	70	BFD	860	50	Forbrukerrådets markedsportaler	-35,4	-35,4		2: Familie, forbruker, kirke og trossamfunn	Finansportalen.no og strømpris. no legges ned
+V	70	BFD	868	1	Forbrukertilsynet	-7,3	-7,3		2: Familie, forbruker, kirke og trossamfunn	5 pst effektiviseringskutt ut over ABE
+V	70	BFD	880	70	Redusert støtte til den norske kirke	-427,5	-427,5		2: Familie, forbruker, kirke og trossamfunn	Redusert med 15 prosent
+V	70	BFD	880	71	Redusert støtte til øvrige trossamfunn	-85,6	-85,6		2: Familie, forbruker, kirke og trossamfunn	Redusert med 15 prosent
+V	70	BFD	883	60	Restaurering av kirkebygg	-300	-300		2: Familie, forbruker, kirke og trossamfunn	Posten har økt fra 105 til 527 mill. på to år
+V	71	KUD	315	60	Frivilligsentraler	20	20		3: Kultur og likestilling mv.	Inkl. reversering av kutt til lavterskel-møteplasser for eldre
+V	71	KUD	315	73	Studieforbund	37,2	37,2		3: Kultur og likestilling mv.	Reversering av kutt (se også forslag om reversering av kutt på ramme 16)
+V	71	KUD	315	86	Tour of Norway. Kvinne- og herreritt på sykkel	15	15		3: Kultur og likestilling mv.	
+V	71	KUD	315	86	Utøverstipend	20,1	20,1		3: Kultur og likestilling mv.	Flytte utøverstipend fra spillemiddelordningen til statsbudsjettet for å gi rom til breddesatsinger over spillemidlene
+V	71	KUD	315	87	Mellomfinansieringsordning, idrettsanlegg	40	71,5		3: Kultur og likestilling mv.	Rentestøtteordning. Differanse mellom søknadsbeløp og faktisk tildelt i 2026 er 1,3 mrd. kroner. Med en rente på 5,5 prosent utgjør det 71,5 mill. kroner full innfaset. I første år vil utbetalingsprofil skje gjennom hele året
+V	71	KUD	320	51	Fond for lyd og bilde	5	5		3: Kultur og likestilling mv.	
+V	71	KUD	320	55	Norsk kulturfond - arrangørstøtte til barnefestivaler	5	5		3: Kultur og likestilling mv.	Økt arrangørstøtte til barnefestivaler
+V	71	KUD	320	74	Norsk barneblad	1,5	1,5		3: Kultur og likestilling mv.	Lesesatsing
+V	71	KUD	320	74	Det norske Samlaget	2	2		3: Kultur og likestilling mv.	Lesesatsing
+V	71	KUD	320	74	Lille norske leksikon	7	7		3: Kultur og likestilling mv.	Lille norske leksikon har vært privatfinansiert fram til nå
+V	71	KUD	320	74	SKUDA	6	6		3: Kultur og likestilling mv.	Videreføring av støtte fra nysaldering
+V	71	KUD	320	74	Nitja. Senter for samtidskunst	3	3		3: Kultur og likestilling mv.	
+V	71	KUD	320	75	Litteraturhus	4	4		3: Kultur og likestilling mv.	Lesesatsing. Økt bevilgning med 500 000 kroner til alle eksisterende, + 1 mill. kroner til Stavanger
+V	71	KUD	320	75	Protestfestivalen, Kristiansand	0,4	0,4		3: Kultur og likestilling mv.	
+V	71	KUD	320	75	Kvääniteatteri	3	3		3: Kultur og likestilling mv.	
+V	71	KUD	320	75	Teater Ibsen	5	5		3: Kultur og likestilling mv.	
+V	71	KUD	320	75	Papirhuset teater	1	1		3: Kultur og likestilling mv.	
+V	71	KUD	320	75	Kloden teater	1	1		3: Kultur og likestilling mv.	
+V	71	KUD	320	75	Drammen Teater	6	6		3: Kultur og likestilling mv.	
+V	71	KUD	322	70	Griegkvartalet	10	10		3: Kultur og likestilling mv.	
+V	72	KUD	322	70	Samlokalisering av Rogaland Teater og Museum Stavanger på Kannikhøyden i Stavanger	10	10		3: Kultur og likestilling mv.	
+V	72	KUD	322	70	Unge Viken Teater	6	6		3: Kultur og likestilling mv.	
+V	72	KUD	323	70	Opera Kristiansund, økt driftsstøtte	5	5		3: Kultur og likestilling mv.	
+V	72	KUD	323	70	Arktisk filharmoni	10	10		3: Kultur og likestilling mv.	
+V	72	KUD	325	78	Nasjonalboksjekk	56,8	56,8		3: Kultur og likestilling mv.	Et bokgavekort på 450 kroner for alle elever på 5. og 8. trinn
+V	72	KUD	325	78	Bøker til ettåringer	11	11		3: Kultur og likestilling mv.	Utdeling av en gratis bok og leseveiledning til alle 1-åringer og deres foreldre/foresatte på helsestasjon
+V	72	KUD	328	70	Viti/Andres Svor-museet	2,2	2,2		3: Kultur og likestilling mv.	
+V	72	KUD	326	73	Noregs mållag	1	1		3: Kultur og likestilling mv.	
+V	72	KUD	334	72	Insentivordningen for filmog serieproduksjoner	60	60		3: Kultur og likestilling mv.	
+V	72	KUD	334	73	Kortfilmfestivalen 50 år	1	1		3: Kultur og likestilling mv.	
+V	72	KUD	334	78	Dataspill	20	20		3: Kultur og likestilling mv.	15 til utvikling, 5 til formidling
+V	72	KUD	334	78	Noneda	1	1		3: Kultur og likestilling mv.	Reversering av kutt og litt økning
+V	72	KUD	351	70	Kilden: Nasjonalt kunnskapssenter for kjønnsperspektiv m.m. Reversere kutt	0,4	0,4		3: Kultur og likestilling mv.	Se også ramme 16
+V	72	KUD	351	72	Kjønns- og seksualitetsmangfold	5	5		3: Kultur og likestilling mv.	
+V	72	KLD	1429	71	Fredede kulturminner i privat eie	5	5		3: Kultur og likestilling mv.	
+V	72	KLD	1429	73	Bygningsvern	5	5		3: Kultur og likestilling mv.	
+V	72	KLD	1429	74	Fartøyvern	5	5		3: Kultur og likestilling mv.	
+V	72	KLD	1429	79	Verdensarvsentre	10	10		3: Kultur og likestilling mv.	
+V	72	KLD	1432	50	Gamle Brunsvikens Reperbane	4	4		3: Kultur og likestilling mv.	
+V	72	KUD	300	79	Til disp	-11,4	-11,4		3: Kultur og likestilling mv.	Posten avvikles. Det er ingen andre departement som har en «til disppost». KUD har i tillegg store beløp «til disp» gjennom tippemidlene
+V	72	KUD	320	1	Kulturdirektoratet	-11,6	-11,6		3: Kultur og likestilling mv.	5 pst effektiviseringskutt ut over ABE
+V	72	KLD	1429	1	Riksantikvaren	-8,8	-8,8		3: Kultur og likestilling mv.	5 pst effektiviseringskutt ut over ABE
+V	73	UD	100	21	EU-utredning	5	5		4: Utenriks	Utrede konsekvenser av norsk EU-medlemskap
+V	73	UD	118	22	Interessefremme	6,7	6,7		4: Utenriks	Totalt 25 mill. på posten
+V	73	UD	118	74	EU-opplysning	3	3		4: Utenriks	Reversering av kutt
+V	73	UD	118	74	Oslo Freedom Forum	4	4		4: Utenriks	Reversering av kutt + økt støtte
+V	73	UD	150	71	Verdens matvareprogram	50	50		4: Utenriks	
+V	73	UD	152	70	Menneskerettigheter	25	25		4: Utenriks	
+V	73	UD	159	70	Gaza	100	100		4: Utenriks	
+V	73	UD	159	71	Europa og Sentral-Asia	25	25		4: Utenriks	Reversering av kutt
+V	73	UD	159	75	Afrika	300	300		4: Utenriks	Reversering av kutt
+V	73	UD	161	70	Utdanning	100	100		4: Utenriks	Reversering av kutt
+V	73	UD	162	72	Fornybar energi	50	50		4: Utenriks	Reversering av kutt
+V	73	UD	163	70	Miljø og klima	300	300		4: Utenriks	Reversering av kutt
+V	73	UD	165	71	Klimainvesteringsfondet risikokapital	437,5	437,5		4: Utenriks	90-poster er under strek, men nngår i beregning av bistanens andel av BNI
+V	73	UD	165	91	Klimainvesteringsfondet kapitalinnskudd	1250	1250		4: Utenriks	90-post (under streken), ikke med i Venstres sum for rammeområdet
+V	73	UD	165	72	Ukraina-Fondet risikokapital	750	750		4: Utenriks	I tillegg til Nansenprogrammet. Fondet bidrar til gjenoppbygging av Ukraina og skal også bidra til mobilisering av privat kapital. 90-poster er under strek, men inngår i beregning av bistandens andel av BNI
+V	73	UD	165	92	Ukraina-Fondet kapitalpåfyll	750	750		4: Utenriks	90-post (under streken), ikke med i Venstres sum for rammeområdet
+V	73	UD	170	70	Sivilt samfunn	40	40		4: Utenriks	
+V	73	UD	172	70	Kjernestøtte til Verdensbankens fond for de fattigste (IDA)	175	175		4: Utenriks	En av de mest effektive kanalene for bistand. Går til de fattigste landene sør for Sahara. 1 krone inn tilsvarer 4 kroner til effektiv fattigdomsbekjempelse
+V	73	JD	480	50	Innføre samme ordning for nedskriving av studielån som Finnmark og Nord-Troms	20	20		4: Utenriks	
+V	74	JD	480	50	Innføre gratis deltidsplass på SFO etter nasjonal ordning	2	2		4: Utenriks	
+V	74	JD	480	50	Innføre en ordning med beboerrabatt på fly for fastboende på Svalbard (etter modell fra bl.a. Gotland i Sverige)	25	25		4: Utenriks	
+V	74	JD	480	50	UNIS Svalbard: Svalbardstipend	8	8		4: Utenriks	
+V	74	JD	480	50	UNIS Svalbard: Arctic Safey Centre	5,7	5,7		4: Utenriks	
+V	75	JD	410	1	Landsdekkende hurtigspor for unge lovbrytere	25	25		5: Justis	Utvide ordningen ut over Oslo
+V	75	JD	410	1	Økt saksbehandlingskapasitet, domstolene	50	50		5: Justis	
+V	75	JD	410	21	Økt digitalisering, domstolene	50	50		5: Justis	
+V	75	JD	430	1	Økt bemanning i norske fengsler	75	75		5: Justis	Bedre bemanningen i Kriminalomsorgen
+V	75	JD	430	1	Bedre psykisk helsehjelp i fengslene	50	50		5: Justis	Øke tilstedeværelsen av psykisk helsepersonell i fengslene
+V	75	JD	433	60	Tilskudd til tiltak mot radikalisering og voldelig ekstremisme	12,5	12,5		5: Justis	Gjøres IKKE om til frie inntekter og tilsvarende økning på post 571.60
+V	75	JD	440	1	Nasjonalt cyberkrimsenter (NC3)	50	50		5: Justis	Styrket innsats mot cybertrusler og cyberkrim
+V	75	JD	440	1	Dyrepoliti	9	9		5: Justis	10 nye årsverk
+V	75	JD	443	1	Dyrepoliti	9	9		5: Justis	
+V	75	JD	442	1	200 flere politistudenter	84,6	177		5: Justis	Fra høsten 2027
+V	75	JD	455	71	Frivillig beredskap	50	50		5: Justis	
+V	75	JD	470	72	Spesielle rettshjelptiltak	50	50		5: Justis	Reversering av kutt (35 mill) + økte bevilgninger til Jussbuss, Jurk, Gatejuristen, NOAS
+V	75	JD	440	1	2 000 kvoteflyktninger ekstra	41,8	41,8		5: Justis	Se også rammeområde 6
+V	75	JD	440	25	2 000 kvoteflyktninger ekstra	3,8	3,8		5: Justis	
+V	75	JD	444	1	2 000 kvoteflyktninger ekstra	0,6	0,6		5: Justis	
+V	75	JD	3440	6	Reduserte gebyr, utlendingssaker	20,9	20,9		5: Justis	Inntektskapittel: minus er økte inntekter. 25 pst reduksjon i gebyr knyttet til arbeidstillatelse, oppholdstillatelse for studier og for forskere. Gebyr reduseres med ca. 1.500 kroner i snitt
+V	75	JD	430	1	Mer soning med elektronisk kontroll (fotlenker)	-47	-47		5: Justis	Strafferammen for elektronisk kontroll utvides fra 6 til 12 mnd
+V	75	JD	430	1	Individuell vurdering av sikkerhetssoning for domfelte med fengselsstraff lenger enn to år.	-293	-293		5: Justis	Flere flyttes fra høysikkerhetsfengsel til lavsikkerhetsfengsel. Anslag basert på at det vil omfatte 20 pst av innsatte årlig
+V	75	JD	440	1	Politidirektoratet	-20,1	-20,1		5: Justis	5 pst effektiviseringskutt ut over ABE
+V	75	JD	453	1	Klareringsdirektoratet	-6,2	-6,2		5: Justis	5 pst effektiviseringskutt ut over ABE
+V	76	KDD	553	61	Inkubasjonsprogrammet	30	30		6: Innvandring, regional utvikling og bolig	Etablering av fem konsortier av inkubatorer innen forsvar og sikkerhet, havnæringer, helse, landbruk og kommersialisering av forskning
+V	76	KDD	553	69	Forregion	60,2	60,2		6: Innvandring, regional utvikling og bolig	Ordningen videreføres (foreslått kuttet av regjeringen)
+V	76	KDD	554	73	Merkur-ordningen	39,7	39,7		6: Innvandring, regional utvikling og bolig	Reversere kutt
+V	76	KDD	581	70	Styrket bostøtte	145	160		6: Innvandring, regional utvikling og bolig	Redusert avtrapping mot økende inntekt med 12 pst. (tilsvarer en heving av inntektsgrensen med ca. 5 pst)
+V	76	KDD	581	76	Tilskuddsordning for utleieboliger	225	480		6: Innvandring, regional utvikling og bolig	Gjeninnføre ordning. Tilsagnsramme 500 mill. kr. årlig
+V	76	KDD	590	65	Styrke områdesatsingene	124,5	124,5		6: Innvandring, regional utvikling og bolig	Øke bevilgningene til Fredrikstad, Gjøvik, Halden, Indre Østfold, Kristiansand, Larvik, Sarpsborg, Skien og Tromsø fra 5 til 10 mill. kr. og utvide ordningen til Sandefjord og Lillestrøm (10 mill. hver) + videreføring av ordningene i Oslo (59,5 mill.). Se også forslag om å styrke laget rundt elever i grunnskolen i levekårsutsatte områder, ramme 18
+V	76	AID	671	62	Jobbsjansen	47,1	47,1		6: Innvandring, regional utvikling og bolig	250 flere plasser
+V	76	AID	670	1	2 000 kvoteflyktninger ekstra	42,9	42,9		6: Innvandring, regional utvikling og bolig	Røde tall = økte inntekter. Nettosum = 396 mill. kr. Se også ramme 5
+V	76	AID	671	60	2 000 kvoteflyktninger ekstra	247,5	247,5		6: Innvandring, regional utvikling og bolig	
+V	76	AID	671	61	2 000 kvoteflyktninger ekstra	27,7	27,7		6: Innvandring, regional utvikling og bolig	
+V	76	AID	672	60	2 000 kvoteflyktninger ekstra	25,2	25,2		6: Innvandring, regional utvikling og bolig	
+V	76	JD	490	1	2 000 kvoteflyktninger ekstra	21,8	21,8		6: Innvandring, regional utvikling og bolig	
+V	76	JD	490	73	2 000 kvoteflyktninger ekstra	19	19		6: Innvandring, regional utvikling og bolig	
+V	76	JD	490	75	2 000 kvoteflyktninger ekstra	17,8	17,8		6: Innvandring, regional utvikling og bolig	
+V	76	JD	3490	3	2 000 kvoteflyktninger ekstra	-33	-33		6: Innvandring, regional utvikling og bolig	Inntektskapittel: minus er økte inntekter
+V	76	JD	3490	6	2 000 kvoteflyktninger ekstra	-19	-19		6: Innvandring, regional utvikling og bolig	Inntektskapittel: minus er økte inntekter
+V	76	AID	671	71	Tilskudd til integreringsarbeid i regi av sivilsamfunn og frivillige organisasjoner	25	25		6: Innvandring, regional utvikling og bolig	
+V	77	KDD	2412	90	Øke Husbankens låneramme med 20 mrd. kroner	1004	12166		6: Innvandring, regional utvikling og bolig	90-post (under streken), ikke med i Venstres sum for rammeområdet. Økning fordeles som følger: 5 mrd. kroner til lån til førsthjemsutbyggere, 5 mrd. kroner til lån til bygging av leieboliger, 7,5 mrd. kroner til startlån og førstegangsetablerere og 2,5 mrd. kroner til boligkvalitet. Under streken
+V	77	KDD	5312	90	Øke Husbankens låneramme med 20 mrd. kroner	6	756		6: Innvandring, regional utvikling og bolig	Inntektskapittel: minus er økte inntekter. 90-post (under streken), ikke med i Venstres sum for rammeområdet. Avdrag på Husbanklån. Under streken
+V	77	KDD	5615	80	Øke Husbankens låneramme med 20 mrd. kroner	-22	-750		6: Innvandring, regional utvikling og bolig	Inntektskapittel: minus er økte inntekter. Renter fra Husbanken (økte inntekter)
+V	77	KDD	2413	1	Nye hjem	10	10		6: Innvandring, regional utvikling og bolig	Opprettelse av et statlig boligutviklingsselskap «Nye hjem» som skal kjøpe og tilrettelegge tomter som selges til utbyggere for å bygge førstehjemsboliger
+V	77	KDD	2413	90	Nye hjem	1004	12166		6: Innvandring, regional utvikling og bolig	90-post (under streken), ikke med i Venstres sum for rammeområdet. Kapital til statlig boligutviklingsselskap «Nye hjem», fullmakt inntil 20 mrd. kroner. Under streken. Beløpet står likt med kap. 2412 post 90 i dokumentet
+V	77	JD	490	1	Utlendingsdirektoratet	-84,1	-84,1		6: Innvandring, regional utvikling og bolig	5 pst effektiviseringskutt ut over ABE
+V	77	KDD	553	63	Interreg	-28,5	-28,5		6: Innvandring, regional utvikling og bolig	Omfordeles til Forregion
+V	77	KDD	553	65	Omstilling og utvikling i områder med særlige distriktsutfordringer	-50	-50		6: Innvandring, regional utvikling og bolig	
+V	77	KDD	553	66	Bygdevekstavtaler	-38	-38		6: Innvandring, regional utvikling og bolig	Omfordeles til Forregion
+V	77	KDD	554	1	Kompetansesenter for distriktsutvikling	-2	-2		6: Innvandring, regional utvikling og bolig	5 pst effektiviseringskutt ut over ABE
+V	77	KDD	595	1	Statens kartverk	-58,7	-58,7		6: Innvandring, regional utvikling og bolig	5 pst effektiviseringskutt ut over ABE
+V	77	AID	670	1	Integrerings- og mangfoldsdirektoratet	-19,5	-19,5		6: Innvandring, regional utvikling og bolig	5 pst effektiviseringskutt ut over ABE
+V	78	AID	634	75	Varig lønnstilskudd	40	40		7: Arbeid og sosial	Dobling av regjeringens forslag til styrking av posten
+V	78	AID	634	76	Midlertidig lønnstilskudd	265	265		7: Arbeid og sosial	1000 flere personer omfattet av ordningen
+V	78	AID	634	76	Tilskudd til sommerjobb	28	28		7: Arbeid og sosial	1000 flere personer omfattet av den ordinære ordningen
+V	78	AID	634	76	Tilskudd til sommerjobb 15-18 år	50	50		7: Arbeid og sosial	Ny tilskuddsordning til kommuner som bidrar til sommerjobb for unge, inntil 25 000 kroner per deltaker. Tilsvarer 2 000 unge sommeren 2027
+V	78	AID	605	1	Flere VTA-plasser	22	22		7: Arbeid og sosial	500 flere plasser
+V	78	AID	634	77	Flere VTA-plasser	56	56		7: Arbeid og sosial	
+V	78	AID	2541	70	La selvstendig næringsdrivende beholde opptjente rettigheter til dagpenger i inntil to år	110	220		7: Arbeid og sosial	
+V	78	AID	2620	72	Stønad til barnetilsyn til enslig mor eller far	60	60		7: Arbeid og sosial	Videreføre ordningen slik den var før og øke stønadsgrad fra 64 til 80 pst av utgifter.Ordningen ble for alle praktiske formål avvikle ved at den bare skal gjelde for barn under 15 måneder eller for særlig tilsynskrevende barn fra 1.7.2026
+V	78	AID	2650	70	Innføre en rett til sykepenger for personer over 70 år som er i arbeid.	160	160		7: Arbeid og sosial	I dag har personer som er fylt 70 år ikke rett på sykepenger. Tiltak for å få flere til å stå i jobb lenger. Anslag basert på at det i dag er ca. 35 000 personer over 70 år som er i jobb og at disse har samme gjennomsnittlige årslønn og sykefravær som befolkningen for øvrig
+V	78	AID	2650	71	Sykelønnsordning, selvstendig næringsdrivende	193	193		7: Arbeid og sosial	Endres tilsvarende Venstres forslag til endringer i sykelønn. 100 pst. kompensasjon (fra dag 17. sykedag) i seks måneder, 80 pst. etter det. I dag er ordningen 80 pst fra dag 17
+V	78	AID	2651	70	Senket inngangskrav til arbeidsavklaringspenger til 40% av redusert arbeidsevne, som del av sykepengereform	55	165		7: Arbeid og sosial	Del av omlegging av sykelønnsordningen for ekspertgruppens anbefaling
+V	79	AID	2651	70	Reform av AAP-ordningen	715	1430		7: Arbeid og sosial	Kompensasjonsgraden i AAP-ordningen endres som følger: Kompensasjonsgraden i det første året økes fra 66 til 80 pst. I år to reduseres den til 70 prosent og i år tre til 66 prosent. Hensikten med omleggingen er1) nedtrapping fra sykelønn skal være mindre dramatisk 2) at omleggingen henger logisk sammen med det vi gjør på sykelønn, 3) at personer med stor sannsynlighet til å komme tilbake til arbeidslivet med et sykdomsforløp som varer ut over ett år (typisk kreft-behandling) beholder samme kompensasjon og ikke minst 4) et mye større insentiv til tidligere avklaring. Innføres for nye tilfeller fra 1.7.2027 (fordi NAV trenger tid til å håndtere denne type regelverksendringer.)
+V	79	AID	2651	70	Utvide ordningen med å beholde AAP mens du etablere egen virksomhet	2,5	4		7: Arbeid og sosial	Utvide perioden for å beholde AAP mens du etablere egen virksomhet i utviklingsfase fra 6 til 12 måneder og oppstartsfase fra 3 til 6 måneder
+V	79	AID	2661	79	Aktivitetshjelpemidler	70	70		7: Arbeid og sosial	Utsyr til para-utøvere mm. Økningen medfører at ca. 500 personer ekstra kan få støtte til hjelpemidler
+V	79	AID	666	70	AFP. Avvikle statstilskuddet for nye tilfeller.	-191	-191		7: Arbeid og sosial	
+V	79	AID	666	70	AFP. Innføre en regel om at staten ikke skal bidra med mer enn 1/3 av kostnadene	-910	-910		7: Arbeid og sosial	I tråd med intensjonen i avtalen
+V	79	AID	612	1	Øke avkortning av pensjon for gifte og samboende pensjonister	-8	-8		7: Arbeid og sosial	Økes fra 10 til 15 pst avkortning
+V	79	AID	2670	70	Øke avkortning av pensjon for gifte og samboende pensjonister	-2365	-2365		7: Arbeid og sosial	
+V	79	AID	2650	70	Reformere sykelønnsordningen	-7130	-7610		7: Arbeid og sosial	Modell som foreslått av ekspertgruppen til sysselsettingsutvalget
+V	79	AID	2650	71	Reformere sykelønnsordningen	-142	-44		7: Arbeid og sosial	2019
+V	79	AID	2650	75	Reformere sykelønnsordningen	-404	-431		7: Arbeid og sosial	
+V	79	AID	640	1	Arbeidstilsynets oppfølging av nytt innleieregelverk	-11,3	-11,3		7: Arbeid og sosial	
+V	79	AID	604	21	IKT-moderinsering i NAV, prosjekt 6	-79,5	-79,5		7: Arbeid og sosial	Gjelder forbedring i utbetalingssystemer. Regjeringen foreslår
+V	79	AID	604	45	IKT-moderinsering i NAV, prosjekt 6	-252,5	-252,5		7: Arbeid og sosial	oppstart i 2027. Utsettes til 2028
+V	80	ED	4860	1	Gebyrer, Havindustritilsynet	-335	-335		7: Arbeid og sosial	Inntektskapittel: minus er økte inntekter. Havindustritilsynet finansieres på samme måte som Finanstilsynet, gjennom gebyr for tilsynsvirksomhet. Økte inntekter
+V	80	FD	1720	1	10 ekstra øvingsdøgn, Brigade Nord	166,2	166,2		8: Forsvar	
+V	80	FD	1720	1	10 ekstra øvingsdøgn, panserbataljonen Fd 1720 1 10 ekstra øvingsdøgn, 24,8 24,8 ingeniørbataljonen	15	15		8: Forsvar	
+V	80	FD	1720	1	10 ekstra øvingsdøgn, ingeniørbataljonen	24,8	24,8		8: Forsvar	
+V	80	FD	1720	1	10 ekstra øvingsdøgn, artilleribataljonen	18	18		8: Forsvar	
+V	80	FD	1760	45	Tilrettelagt innhenting av grensekryssende elektronisk kommunikasjon	-220	-220		8: Forsvar	Anslag basert på oppgitte tall i 2026
+V	81	NFD	900	73	Tilskudd til entreprenørskapsfremme i ungdomsskolen	37	37		9: Næring	Ordningen utvides fra vgs til også å omfatte 8.-10. trinn
+V	81	NFD	904	1	Brønnøysundregistrene	15	15		9: Næring	Utvidet åpningstid, veiledningstjeneste for gründere + system for digital bærekraftsrapportering (forenkling)
+V	81	NFD	906	33	Fensfeltet. Forsknings- rettet og kunnskapsoppbygging	20	20		9: Næring	
+V	81	NFD	915	1	Regelrådet	10	10		9: Næring	Gjenoppretting av Regelrådet, med spissere mandat
+V	81	NFD	924	70	EU-program	40	40		9: Næring	Norsk deltakelse i InvestEU Advisory Hub fra 1.1. (30 mill. kr.). Deltakelse i virkemidlene knyttet til sosiale investeringer og humankapital i InvestEU-fondet fra 1.7. (10 mill. kr.)
+V	81	NFD	930	70	Doga	10	10		9: Næring	Videreføring av tilskudd. Foreslått avviklet av regjeringen
+V	81	NFD	940	71	Næringsfremme	10	10		9: Næring	
+V	81	NFD	952	50	Investinor	87,5	87,5		9: Næring	250 mill. kroner til tidligfasekapital (såkorn og venture) og
+V	81	NFD	952	90	Investinor	750	750		9: Næring	90-post (under streken), ikke med i Venstres sum for rammeområdet. 500 mill. kroner til fond-i-fond mandatet. Ordningen med tapstavsetning for fond-i-fond avskaffes (liten eller null risiko)
+V	81	NFD	2421	50	Tilskudd til etablerer og bedrifter	100	100		9: Næring	Reversering av kutt (40 mill.) og styrking av ordningen
+V	81	NFD	2421	71	Modne klynger og innovative næringsmiljøer	50	50		9: Næring	
+V	81	NFD	2421	75	Grønn plattform	44,5	44,5		9: Næring	Ikke pause i 2027, slik regjeringen har foreslått
+V	81	NFD	2421	76	Miljøteknologiordningen	250	250		9: Næring	Videreføring og styrking av ordningen. Foreslått avviklet av regjeringen
+V	81	NFD	2426	71	Katapultordning og testfasiliteter	200	200		9: Næring	Styrke den generelle ordningen, opprette en helsekatapult og opprette en mini-katapultordning
+V	81	NFD	902	1	Justervesenet	-8,6	-8,6		9: Næring	Utsettes ett år
+V	81	NFD	902	21	Nasjonalt tidstjeneste	-94	-94		9: Næring	5 pst effektiviseringskutt ut over ABE
+V	82	NFD	903	1	Norsk akkreditering	-4,7	-4,7		9: Næring	
+V	82	NFD	909	73	Nettolønnsordningen	-278	-417		9: Næring	Maksimalt tak i ordningen settes til 190.000 kroner per ansatt
+V	82	NFD	910	1	Sjøfartsdirektoratet	-28,2	-28,2		9: Næring	5 pst effektiviseringskutt ut over ABE
+V	82	NFD	911	1	Konkurransetilsynet	-7,8	-7,8		9: Næring	5 pst effektiviseringskutt ut over ABE
+V	82	NFD	935	1	Patentstyret	-19,1	-19,1		9: Næring	5 pst effektiviseringskutt ut over ABE
+V	82	NFD	2421	50	Ikke øremerke støtte til «innovasjonstilskudd rettet inn mot bedrifter med større batteriprosjekter»	-200	-200		9: Næring	Omfordeles til andre tiltak under Innovasjon Norge
+V	82	NFD	5325	55	Tilbakeføring av tapsavsetning «Grønn industrifinansiering»	-622,5	-622,5		9: Næring	Inntektskapittel: minus er økte inntekter. Økte inntekter
+V	82	NFD	5460	52	Tilbakeføring av tapsavsetning, lånegarantiordningen for bedrifter (pandemi) og midlertidig lånegarantiordning ifb høye strømpriser.	-500	-500		9: Næring	Inntektskapittel: minus er økte inntekter. Økte inntekter
+V	82	NFD	919	75	Omstillingstiltak for fiskerinæringen i Oslofjorden	15	15		10: Fiskeri	
+V	82	NFD	917	1	Fiskeridirektoratet	-27,6	-27,6		10: Fiskeri	5 pst effektiviseringskutt ut over ABE
+V	82	NFD	917	23	Prisrådet for havbruk	-20,1	-20,1		10: Fiskeri	Avvikles i tråd med Stortingets vedtak
+V	82	NFD	919	73	Kompensasjon for CO2-avgift for fiskeflåten	-328,2	-328,2		10: Fiskeri	Avvikles for havfiskeflåten
+V	83	LMD	1115	1	Mattilsynet	25	25		11: Landbruk	Øremerkes mattrygghet og dyrevelferd i landbruk og havbruk
+V	83	LMD	1138	70	Støtte til organisasjoner	10	10		11: Landbruk	Dyrevernalliansen (0,5 mill. kr.), NOAH (1 mill. kr), Matsentralen Norge (6 mill. kr), Geitmyra kultursenter (0,8 mill. kr.), Ungt Entreprenørskap (0,6 mill. kr), Vitenparken Campus Ås (0,5 mill. kr.), Økologisk Norge (0,6 mill. kr.)
+V	83	LMD	1138	72	NORSØK (reversering av kutt)	3,6	3,6		11: Landbruk	
+V	83	LMD	1150	74	Vannmiljøtiltak	100	100		11: Landbruk	Øremerket avrenning fra jordbruket til Oslofjorden
+V	83	LMD	1152	70	Biokull. Investeringsstøtte og teknologiutvikling.	75	75		11: Landbruk	Økt bruk av biokull i jordbruksjord og metallindustri. Dersom biokull erstatter fossilt kull i metallindustrien vil det medføre et utslippskutt på 300 000 tonn CO2
+V	83	LMD	1152	70	Bionova	50	50		11: Landbruk	Program for biogassproduksjon
+V	83	LMD	1142	1	Landbruksdirektoratet	-15,8	-15,8		11: Landbruk	5 pst effektiviseringskutt ut over ABE
+V	83	LMD	1142	75	Avvikle strømstøtteordningen for landbruket	-272,2	-272,2		11: Landbruk	Bør inngå som en del av grunnlaget for jordbruksavtalen. Likebehandling med øvrig næringsliv
+V	83	LMD	1150	73	Prisnedskrivingstilskudd for korn	-750	-750		11: Landbruk	I tråd med våre landbrukspolitiske prioriteringer
+V	83	LMD	1150	74	Heve bunnfradraget i produksjonstilskuddet til 15 000 kroner	-146	-146		11: Landbruk	Heves fra 11 000 kroner
+V	84	ED	1820	22	Økte midler til flom- og skredsikring	59	59		12: Olje og energi	Øker potten for flom- og skredsikring til 500 mill
+V	84	ED	1820	70	Kompensasjonsordning (ny) for fjernvarmeprodusenter	75	75		12: Olje og energi	
+V	84	ED	1825	50	Enova	500	500		12: Olje og energi	Reversering av kutt (200 mill. kr.) + økt satsing på energieffektiviseringstiltak, 150 mill. kr. øremerkes bedrifter i NO2
+V	84	ED	1850	50	Tilskuddsordning for planlegging av CCS ved avfallsanlegg ved de store byene	400	400		12: Olje og energi	Utrede karbonfangst- og lagring ved hvert av de enkelte avfallsanleggene i Trondheim, Bergen, Stavanger, Kristiansand, Fredrikstad, Ålesund, Gjøvik og Tromsø. 50 mill. kroner til hver by
+V	84	ED	1850	73	Fremtidsrettet forskning på klimavennlig teknologi	75	75		12: Olje og energi	Forskning på bl.a. CCS, hydrogen og fornybar energi
+V	84	NFD	954	70	Administrasjon Petoro	-471,3	-471,3		12: Olje og energi	Flyttes til SDØ og en del av kontantstrømsregnskapet
+V	84	ED	1810	1	Sokkeldirektoratet	-23,2	-23,2		12: Olje og energi	5 pst effektiviseringskutt ut over ABE
+V	84	ED	1810	1	Kartlegging av oljeressurser	-200	-200		12: Olje og energi	
+V	84	ED	1850	73	Petroleumsforskning	-200	-200		12: Olje og energi	Omprioriteres til annen forskning/ grønn omstilling
+V	84	ED	1820	77	Norgespris	-500	-500		12: Olje og energi	Tak i ordningen reduseres fra 5 000 til 3 000 kWh/måned
+V	84	NFD	5440	24	Administrasjon Petoro AS	471,3	471,3		12: Olje og energi	Inntektskapittel: minus er økte inntekter. Flyttes til SDØEs kontantstrøm, ikke med i Venstres sum. Flyttes til SDØEs kontantstrøm. Påvirker ikke budsjettbalansen
+V	85	KLD	1400	21	Uavhengig råd for klimaog energipolitikk	7,5	10		13: Miljø	Lavere kostnad i oppstartsåret- Basert på kostnader fra det finske klimapanelet
+V	85	KLD	1400	76	Grønt Landtransportprogram	2	2		13: Miljø	
+V	85	KLD	1400	76	Fortidsminneforeningen	10	10		13: Miljø	Reversering av kutt (5,7 mill.) + økning
+V	85	KLD	1410	23	Maraeno-programmet	50	50		13: Miljø	
+V	85	KLD	1410	71	Grunnbevilgning miljøinstitutt	13,4	13,4		13: Miljø	
+V	85	KLD	1420	21	Nasjonale restaureringsplaner	140	140		13: Miljø	Naturrestaureringspakke
+V	85	KLD	1420	21	Kantvegitasjon langs vassdrag	10	10		13: Miljø	Naturrestaureringspakke
+V	85	KLD	1420	31	Tiltak i verneområder og naturrestaurering	125	125		13: Miljø	Reversering av kutt (100 mill. kr.) + økt satsing
+V	85	KLD	1420	32	Frivillig skogvern	500	500		13: Miljø	Reversering av kutt (130 mill. kr.) + økt satsing
+V	85	KLD	1420	33	Tilskudd til vertskommu- (ny) ner med store nasjonale verneområder	15	15		13: Miljø	
+V	85	KLD	1420	39	Oppryddingstiltak i forurenset sjøbunn	200	200		13: Miljø	Prioriterte prosjekt: Vågen i Bergen, Galeivågen, Stavanger og Aspevågen i Borgundfjorden (Ålesund)
+V	85	KLD	1420	67	Tilskudd til klima- og natursatsprogram	250	250		13: Miljø	Gamle ordninger er samlet i en felles ordning. Reversering av kutt (114,3 mill. kr.) + økt satsing
+V	85	KLD	1420	71	Marin forsøpling	50	50		13: Miljø	Reversering av kutt (23,5 mill. kr.) + økt satsing
+V	85	KLD	1420	73	Rovviltdempende tiltak	20	20		13: Miljø	Reversering av kutt
+V	85	KLD	1420	75	Økt vrakpant	168	168		13: Miljø	Økes fra 3 000 til 5 000 kroner. Raskere utskifting av bilparken til mer miljøvennlige biler
+V	85	KLD	1420	78	Tilskudd til friluftsaktivitet	25	25		13: Miljø	Reversering av kutt (10,3 mill. kr.) + økning
+V	85	KLD	1420	80	Tiltak for å ivareta naturen	50	50		13: Miljø	Bl. a. ville pollinerende innsekter, truede naturtyper og arter, tiltak mot fremmedarter
+V	85	KLD	1420	80	Naturrestaurering	20	20		13: Miljø	Bl.a. tareskog og blå skog
+V	86	KLD	1420	80	Tilskudd til vannmiljøtiltak, kalking, anadrome laksefisk og bekjempelse av pukkellaks	67	67		13: Miljø	Reversering av kutt (17. mill) og økt satsing bl.a. til kalking av elver og vassdrag i Agder
+V	86	KLD	1420	80	«Oslofjord-dirigent»	25	25		13: Miljø	Nasjonal koordinatorfunksjon for å samordne tiltak på tvers av forvaltningsnivåer og kommunegrenser for å redde Oslofjorden
+V	86	KLD	1420	80	Toppfinansiering av moderne renseanlegg langs Oslofjorden	250	250		13: Miljø	Første avsetning til et fond som bidrar til nitrogenrensing og som premiere samarbeid, høy rensegrad og rask gjennomføring
+V	86	KLD	1420	85	Runde miljøsenter	2,5	2,5		13: Miljø	
+V	86	KLD	1428	50	Styrking av Enova	5000	5000		13: Miljø	Reversering av kutt (3,6 mrd. kroner) + styrking punktutslippsprogram, elektrifisering av vare- og nyttetransport m.m. (økte og utvidede tilskuddssatser for ladeinfrastruktur og innkjøp av elektriske kjøretøy)
+V	86	KLD	1420	74	CO2-kompensasjonsordningen	-7520,3	-7520,3		13: Miljø	Avvikles i sin helhet
+V	86	KLD	1481	22	Klimakvoter, Parisavtalen	-200	-200		13: Miljø	Videreføres på 2026-nivå
+V	86	KLD	1481	25	Klimakvoter, EU-samarbeid	-600	-600		13: Miljø	
+V	86	FIN	51	1	Riksrevisjonen	-34,4	-34,4		14: Kontroll og konstitusjon	5 pst. effektiviseringskutt ut over ABE
+V	87	HOD	701	73	Digitalisering i kommunale helse- og omsorgstjeneste		29,6		15: Helse	Bokført beløp mangler i dokumentet. Reversere kutt og styrke ordningen. Totalt 75 mill. i ordningen i 2027
+V	87	HOD	701	73	Tilskudd til digitale helsestasjoner for ungdom	20	20		15: Helse	
+V	87	HOD	702	70	Frivillig helseberedskap	20	20		15: Helse	Tilskudd til bl.a. Røde Kors, Norsk Folkehjelp og NKS
+V	87	HOD	710	23	Gratis vaksiner for personer med immunsupprimert	25	25		15: Helse	Forebygging. Gjelder vaksiner mot pneumokokk, influensa m.m. for personer med dårlig immunforsvar
+V	87	HOD	714	60	Psykisk helse i skolen	20	20		15: Helse	
+V	87	HOD	732	70	Tilbud om 1 time fysioterapi for alle kvinner etter fødsel	22	22		15: Helse	
+V	87	HOD	732	72	Flere jordmødre og styrket fødselsomsorg	60	60		15: Helse	100 flere jordmødre fordelt på helseregioner etter størrelse. Se også
+V	87	HOD	732	73	Flere jordmødre og styrket fødselsomsorg	22	22		15: Helse	forslag om flere studieplasser for
+V	87	HOD	732	74	Flere jordmødre og styrket fødselsomsorg	15,5	15,5		15: Helse	jordmødre, ramme 16
+V	87	HOD	732	75	Flere jordmødre og styrket fødselsomsorg	13,5	13,5		15: Helse	
+V	87	HOD	732	72	Flere døgnplasser i psykisk helsevern	88,6	88,6		15: Helse	30 flere plasser. 20 plasser for voksne og 10 plasser for barn/unge
+V	87	HOD	732	73	Flere døgnplasser i psykisk helsevern	32,5	32,5		15: Helse	Totalt 164 mill. kr
+V	87	HOD	732	74	Flere døgnplasser i psykisk helsevern	22,9	22,9		15: Helse	
+V	87	HOD	732	75	Flere døgnplasser i psykisk helsevern	20	20		15: Helse	
+V	87	HOD	732	75	Dagkirurgi, klinikk Alta	20	20		15: Helse	
+V	87	HOD	745	1	Hjernebiobank	20	20		15: Helse	Hjernehelse-satsing
+V	87	HOD	760	62	Narkotikaprogram med domstolskontroll	4,9	4,9		15: Helse	Ordningen videreføres (foreslått kuttet av regjeringen)
+V	87	HOD	760	70	Seksuell helse	1	1		15: Helse	Reversere kutt
+V	87	HOD	760	70	Hjernerådet	2,6	2,6		15: Helse	Hjernehelse-satsing
+V	87	HOD	760	70	Lindrende enheter	1,2	1,2		15: Helse	Reversering av kutt
+V	88	HOD	765	21	Rask psykisk helsehjelp (RPH)	157,3	157,3		15: Helse	Utvides til 50 nye kommuner, der staten dekker 50 pst. I dag mangler 271 kommuner RPH-tilbud, og finansieringen skjer av kommunene selv, mens staten henter ut store deler av gevinsten gjennom reduserte sykepenger, AAP og bevilgninger til spesialisthelsetjeneste. Folkehelseinstituttet har beregnet en samfunnsøkonomisk gevinstt på 5,26 kroner for hver kroner som brukes på RPH
+V	88	HOD	765	21	Rask psykisk helsehjelp	1	1		15: Helse	Reversere kutt
+V	88	HOD	765	21	Opptrappingsplanen for psykisk helse	1	1		15: Helse	Reversere kutt
+V	88	HOD	765	21	Arbeid mot overdoser	1	1		15: Helse	Reversere kutt
+V	88	HOD	765	21	Rådgivende enheter for russaker	1	1		15: Helse	Reversere kutt
+V	88	HOD	765	60	25 nye FACT (15) og FACT ung-team (10)	135	135		15: Helse	Oppsøkende og helhetlige tjenester til personer med alvorlige og sammensatte psykiske lidelser og/ eller rusproblemer. Statlig tilskudd = 5 mill. kr til FACT og ACT og 6 mill. kr. til FACT-ung
+V	88	HOD	765	60	Fast-psykolog	25	25		15: Helse	Prøveprosjekt i noen kommuner
+V	88	HOD	765	60	Overdoseforebygging	5	5		15: Helse	
+V	88	HOD	765	61	Tilskudd til samarbeid mellom BUP og kommunene	25	25		15: Helse	
+V	88	HOD	765	62	Brukerrom 2 i Oslo (NY)	20	20		15: Helse	
+V	88	HOD	765	71	Pårørendesenteret	9,5	9,5		15: Helse	Reversering av kutt. Regjeringen foreslår å fjerne hele tilskuddet
+V	88	HOD	765	72	Sendt Bort	3	3		15: Helse	Driftstilskudd
+V	88	HOD	765	73	Fontenehus	5	5		15: Helse	
+V	88	HOD	765	73	Rusmiddelanalysetjeneste i storbyene	5	5		15: Helse	
+V	88	HOD	765	75	Tiltak for forebygging av selvmord og selvskading	20	20		15: Helse	
+V	89	HOD	780	70	Forskning, misjonærbarn	5	5		15: Helse	Forskningstilskudd til NKVTS eller annet relevant forskningsmiljø for arbeid med oppfølging av tidligere misjonærbarn
+V	89	HOD	780	70	Forskning på kvinnehelse	40	40		15: Helse	
+V	89	HOD	780	70	Nasjonalt forskningsog innovasjonssenter, hjernehelse	20	20		15: Helse	Hjernehelse-satsing
+V	89	HOD	781	79	Kvinnehelsehus	20	20		15: Helse	Tilskudd til NKS til drift og utvidelse av tilbud
+V	89	HOD	2751	70	Menopausal hormonbehandling (overgangsalder) i blå reseptordningen	200	200		15: Helse	Anslag basert på at det i 2024 ble solgt hormonplaster m.m. for 300 mill. kroner, at noe av dette var omfattet av frikortgrense og at ikke alle preparater blir omfattet
+V	89	HOD	2752	72	Heve alle egenandeler med 10 prosent, men beholde egenandelstaket på samme nivå som regjeringens forslag	-340	-340		15: Helse	
+V	89	HOD	732	72	Helseforetakene	-302	-302		15: Helse	Reduserer regjeringens forslag til økning fra 2,56 mrd. til 2 mrd
+V	89	HOD	732	73	Helseforetakene	-112	-112		15: Helse	kroner. Omordeles annen
+V	89	HOD	732	74	Helseforetakene	-78	-78		15: Helse	helsesatsing
+V	89	HOD	732	75	Helseforetakene	-68	-68		15: Helse	
+V	89	HOD	740	1	Helsedirektoratet	-98,5	-98,5		15: Helse	5 pst effektiviseringskutt ut over ABE
+V	89	HOD	746	1	Direktoratet for medisinske produkter	-25,8	-25,8		15: Helse	5 pst effektiviseringskutt ut over ABE
+V	89	HOD	747	1	Direktoratet for strålevern og atomsikkerhet	-12,1	-12,1		15: Helse	5 pst effektiviseringskutt ut over ABE
+V	89	HOD	748	1	Statens helsetilsyn	-9,7	-9,7		15: Helse	5 pst effektiviseringskutt ut over ABE
+V	89	HOD	760	63	Investeringstilskuddet til heldøgns omsorgsplasser	-406,4	-406,4		15: Helse	Ingen økning i plasser i 2027. 2026-nivået videreføres
+V	90	KD	225	66	Tilskudd til skoleturer, handlingsplan mot antisemittisme	17,5	17,5		16: Utdanning og forskning	Regjeringen forslår at tilskuddet gjøres om til frie inntekter for kommunesektoren. Innebærer et tilsvarende kutt på kap 571, post 60 under rammeområde 18
+V	90	KD	225	69	Tiltak mot fravær/frafall vgs	150	150		16: Utdanning og forskning	
+V	90	KD	225	69	Produksjonsskoler i Bergen og Ulvik	2	2		16: Utdanning og forskning	En million kroner til hver
+V	90	KD	225	71	Individuell tilrettelagt opp- (ny) læring, barn og elever med store behov	200	200		16: Utdanning og forskning	
+V	90	KD	225	72	Tilskudd til skjermede, (ny) inkluderende læringsarenaer	100	100		16: Utdanning og forskning	Elever med store behov
+V	90	KD	225	74	Newton-rom	10	10		16: Utdanning og forskning	Tilrettelegging for flere
+V	90	KD	226	21	Tilskudd til kommuner for samarbeid mellom skolefritidsordning og kulturskole, idrett og frivillige organisasjoner	20	20		16: Utdanning og forskning	Regjeringen forslår at tilskuddet gjøres om til frie inntekter for kommunesektoren. Innebærer et tilsvarende kutt på kap 571, post 60 under rammeområde 18
+V	90	KD	226	21	Tilskudd til svømmeopplæring for nyankomne minoritetsspråklige elever	10	10		16: Utdanning og forskning	Regjeringen forslår at tilskuddet gjøres om til frie inntekter for kommunesektoren. Innebærer et tilsvarende kutt på kap 571, post 60 under rammeområde 18
+V	90	KD	226	21	Lærerspesialistordningen	30	60		16: Utdanning og forskning	1000 nye fra høsten 2027
+V	90	KD	226	21	Tiltakspakke for å redusere fraværet i grunnskolen	150	150		16: Utdanning og forskning	
+V	90	KD	226	21	Stiftelsen Lenken	3	3		16: Utdanning og forskning	Reversere kutt
+V	90	KD	226	22	Etterutdanning for lærere som underviser i grunnleggende ferdigheter og oppretting av kutt i generell videreutdanning av lærere	206,3	412,5		16: Utdanning og forskning	Bevilgningen vil gi 2 500 flere lærer få tilbud om videreutdanning tilsvarende 30 studiepoeng i studieåret 2026-2027. Regjeringen foreslår totalt videreutdanning for ca. 6 000 lærere
+V	90	KD	226	22	Stipend, praktiskpedagogisk utdanning for allmennfag	10	10		16: Utdanning og forskning	Videreføring av ordningen. Regjeringen har foreslått å avvikle den
+V	90	KD	226	62	Tilskudd til skolebibliotek og bøker	60	60		16: Utdanning og forskning	Økning ut over regjeringens forslag
+V	91	KD	226	63	Tilskuddsordningen til ustyr og læringsarenaer utvides til videregående opplæring, og styrkes i grunnskolen	50	120		16: Utdanning og forskning	Gjelder fra skolestart høsten 2027
+V	91	KD	226	64	Tilskudd til utflukt og eks- kursjon	25	25		16: Utdanning og forskning	Ny søknadsbasert tilskuddsordning 1.-10. trinn. Tilskudd til transportkostnader
+V	91	KD	226	65	Skolemiljø- og beredskapsteam	190	190		16: Utdanning og forskning	Innfri alle søknader om skolemiljøteam = 107 mill. kroner og dobling av antall kommuner som får beredskapsteam = 83 mill. kroner
+V	91	KD	226	71	Vitensenter	13	13		16: Utdanning og forskning	Økt bevilgning med 1 mill. kr per vitensenter. Gjelder følgende: Jærmuseet (Sandnes og Nærbø), Nordnorsk vitensenter (Tromsø), Vitensenteret i Oslo, Vilvite (Bergen), DuVerden (Porsgrunn), Vitensenteret i Trondheim, Vitensenteret Innlandet (Gjøvik), Inspiria Science Center (Sarpsborg), Sørlandet vitensenter (Arendal, Kristiansand og Kvinesdal), Vitenparken Campus Ås, Atlanterhavsparken (Ålesund), Vitensenter Nordland (Mo i Rana) og ViteMeir (Kaupanger)
+V	91	KD	226	71	Talentsenterordningen utvides til alle vitensentrene	9,8	9,8		16: Utdanning og forskning	Dagens ordning omfatter vitensentrene i Oslo, Bergen, Trondheim, Tromsø, Sandes og Ås
+V	91	KD	231	60	Toppet bemanning i barnehage	950	950		16: Utdanning og forskning	1 200 flere barnehagelærer. Omfordeles fra økt oppholdsbetaling
+V	91	KD	231	62	Tilskudd til tilrettelegging i barnehager for barn med store behov	100	100		16: Utdanning og forskning	
+V	91	KD	231	70	Svømmeopplæring i barnehager	80	80		16: Utdanning og forskning	Ordningen gjenopprettes på prisjustert 2026-nivå
+V	91	KD	253	70	Folkehøgskoler	40	40		16: Utdanning og forskning	Prisjustering av tilskudd
+V	91	KD	254	70	Studieforbund	33,1	33,1		16: Utdanning og forskning	Reversere kutt. Se også rammeområde 3
+V	91	KD	260	50	Skeivt arkiv, UiB	3	3		16: Utdanning og forskning	
+V	92	KD	260	50	Økt basisfinansiering UH-sektoren	237,5	237,5		16: Utdanning og forskning	
+V	92	KD	260	70	Økt basisfinansiering UH-sektoren	12,5	12,5		16: Utdanning og forskning	
+V	92	KD	260	50	Flere stipendiater innen STEM-fag	53,6	163,4		16: Utdanning og forskning	100 nye fra høsten 2027
+V	92	KD	260	70	Flere stipendiater innen STEM-fag	3	8,5		16: Utdanning og forskning	
+V	92	KD	260	50	KI-spesialiserte studieprogram på master- og bachelornivå	16,7	50,2		16: Utdanning og forskning	300 nye plasser
+V	92	KD	2410	50	KI-spesialiserte studieprogram på master- og bachelornivå	6	18,1		16: Utdanning og forskning	
+V	92	KD	2410	90	KI-spesialiserte studieprogram på master- og bachelornivå	19,8	59,6		16: Utdanning og forskning	90-post (under streken), ikke med i Venstres sum for rammeområdet
+V	92	KD	260	50	300 plasser jordmorutdanning	7,5	36,1		16: Utdanning og forskning	2-årig master for sykepleierutdannede
+V	92	KD	2410	50	300 plasser jordmorutdanning	3,7	14,6		16: Utdanning og forskning	
+V	92	KD	2410	90	300 plasser jordmorutdanning	9	36		16: Utdanning og forskning	90-post (under streken), ikke med i Venstres sum for rammeområdet
+V	92	KD	260	50	250 flere PPU-studieplasser (ettårig)	13,5	37,7		16: Utdanning og forskning	
+V	92	KD	2410	50	250 flere PPU-studieplasser (ettårig)	6,5	13		16: Utdanning og forskning	
+V	92	KD	2410	90	250 flere PPU-studieplasser (ettårig)	16	32		16: Utdanning og forskning	90-post (under streken), ikke med i Venstres sum for rammeområdet
+V	92	KD	260	50	50 nye studieplasser i psykologi	2,7	8,3		16: Utdanning og forskning	
+V	92	KD	2410	50	50 nye studieplasser i psykologi	1	3		16: Utdanning og forskning	
+V	92	KD	2410	90	50 nye studieplasser i psykologi	3,3	9,9		16: Utdanning og forskning	90-post (under streken), ikke med i Venstres sum for rammeområdet
+V	92	KD	260	50	Master i marin logisitkk, Høyskolen i Molde. 20 plasser	1,2	1,2		16: Utdanning og forskning	
+V	92	KD	270	74	Studentvelferd	25	25		16: Utdanning og forskning	Inkl. psykisk helsehjelp
+V	92	KD	272	71	Norskkunnskap i utlandet	10	10		16: Utdanning og forskning	Videreføring av ordningen på 2025-nivå. Regjeringen har foreslått utfasing over to år
+V	92	KD	275	70	Agder Vitenskapsakademi	2,3	2,3		16: Utdanning og forskning	
+V	92	KD	2410	50	Økt studiestøtte til 1,5G	490,4	1079,6		16: Utdanning og forskning	Innføres fra studieåret 2027/28. 3.200 kroner mer per
+V	92	KD	2410	72	Økt studiestøtte til 1,5G	23,7	52,1		16: Utdanning og forskning	måned
+V	92	KD	2410	90	Økt studiestøtte til 1,5G	1727	3799,6		16: Utdanning og forskning	90-post (under streken), ikke med i Venstres sum for rammeområdet
+V	92	KD	2410	50	Hevet inntektsgrense før avkortning i stipend	97,1	194,1		16: Utdanning og forskning	Inntektsgrensen heves til 260 000 kroner (fra 243 000
+V	92	KD	2410	70	Hevet inntektsgrense før avkortning i stipend	0	6,9		16: Utdanning og forskning	kroner)
+V	92	KD	2410	90	Hevet inntektsgrense før avkortning i stipend	0	-6,9		16: Utdanning og forskning	90-post (under streken), ikke med i Venstres sum for rammeområdet
+V	92	KD	2410	50	Innføre 12 mnd. Studiestøtte for studenter med barn	0	52,5		16: Utdanning og forskning	Innføres fra studieåret 2026/27
+V	92	KD	2410	70	Innføre 12 mnd. Studiestøtte for studenter med barn	0	22,8		16: Utdanning og forskning	
+V	92	KD	2410	90	Innføre 12 mnd. Studiestøtte for studenter med barn	0	162		16: Utdanning og forskning	90-post (under streken), ikke med i Venstres sum for rammeområdet
+V	93	KD	2410	1	Innføre en ordning med sletting av studiegjeld for barnehagelærere	0,5	0,5		16: Utdanning og forskning	Etter samme modell som gjelder for grunnskolelærere
+V	93	KD	2410	73	Innføre en ordning med sletting av studiegjeld for barnehagelærere	104,3	117,1		16: Utdanning og forskning	
+V	93	KD	2410	50	Stipend, folkehøyskoleelever	98,1	196,1		16: Utdanning og forskning	Reversering av regjeringens forslag om å reduseres stipendandelen fra 40 til 15 prosent for folkehøyskolestudenter
+V	93	KD	2410	71	Prøveordning: Gründerstipend	20	20		16: Utdanning og forskning	Prøveordning med et gründerstipend for nyutdannede som vil starte egen virksomhet etter fullført studieløp. Prøveordningen omfatter i første omgang 100 personer, med et stipend tilsvarende 200 000 kroner i 2027
+V	93	KD	273	70	Infrastruktur for tungregning	200	200		16: Utdanning og forskning	Utvide den nasjonale regneinfrastruktur for KI-trening og forskning, og gi bred tilgang til universiteter, forskningsinstitutt og bedrifter
+V	93	KD	285	21	Kilden: Nasjonalt kunnskapssenter for kjønnsperspektiv m.m. Reversering av kutt	3,4	3,4		16: Utdanning og forskning	Se også rammeområde 3
+V	93	KD	285	72	Grunnforskning	100	100		16: Utdanning og forskning	
+V	93	KD	285	73	Grunnbevilgning samfunnsvitenskapelige forskningsinstitutt	100	100		16: Utdanning og forskning	50 mill. kroner øremerkes til et nytt forskningssenter for næringsrettet digitalisering
+V	93	KD	285	74	Forskergründerprogram (NY)	200	200		16: Utdanning og forskning	Basert på Finlands R2B-program der Forskningsrådet bidrar med økonomisk støtte til forskere som vil forsøke seg som gründere basert på egen forskning. Det er lagt til grunn 50 prosjekter med en støtte på i snitt 4 mill. kroner
+V	93	KD	285	76	NARPA (NY)	25	25		16: Utdanning og forskning	Utredning og prosjektering av en norsk DARPA-løsning for å realisere store næringsog teknologiinnovasjoner gjennom tettere kobling mellom forskning, innovasjon og skalering
+V	93	NFD	920	70	Næringsrettet forskning/ IPN	250	250		16: Utdanning og forskning	100 mill. øremerkes tidligfase teknologioverføring (FOR- NY-programmet) og flere næringspHd-stillinger. 50 mill. øremerkes IPN-ordningen
+V	94	NFD	920	71	Grunnbevilgning teknisk-industrielle institutter	50	50		16: Utdanning og forskning	
+V	94	NFD	920	72	Marin og maritim forskning	50	50		16: Utdanning og forskning	Reversering av kutt (32 mill. kr.) + økning
+V	94	NFD	923	21	Havforskningsinstituttet	25	25		16: Utdanning og forskning	Øremerkes forskning på dyrevelferd (oppdrettsfisk) og sjømat
+V	94	LMD	1137	71	Forskning, dyrevelferd og økologisk matproduksjon	10	10		16: Utdanning og forskning	
+V	94	KD	201	21	Pilotstudie, redusert arbeidstid i barnehage	-30	-30		16: Utdanning og forskning	
+V	94	KD	220	1	Utdanningsdirektoratet	-23,2	-23,2		16: Utdanning og forskning	5 pst effektiviseringskutt ut over ABE
+V	94	KD	226	60	Smågruppeundervisning	-465,4	-1092		16: Utdanning og forskning	Omfordeles til annen skole- og lærersatsing
+V	94	KD	256	1	Direktoratet for høyere utdanning og kompetanse	-26	-26		16: Utdanning og forskning	5 pst effektiviseringskutt ut over ABE
+V	94	KD	271	1	Nasjonalt organ for kvalitet i utdanningen (NOKUT)	-7,9	-7,9		16: Utdanning og forskning	5 pst effektiviseringskutt ut over ABE
+V	94	KD	2410	1	Statens Lånekasse for utdanning	-24,8	-24,8		16: Utdanning og forskning	5 pst effektiviseringskutt ut over ABE
+V	94	KD	2410	73	Avvikle studielånssletting i sentraliseringsområde 5	-914,5	-914,5		16: Utdanning og forskning	Tilsvarende regjeringens opprinnelige forslag
+V	95	SD	1301	71	Forskning, miljøvennlig samferdsel	25	25		17: Samferdsel	
+V	95	SD	1315	72	Testarena og utviklingskontrakter for utslippsfri luftfart	20	20		17: Samferdsel	
+V	95	SD	1320	30	Nye høyytelseshubber for lading av tungtransport langs de viktigste transportkorridorene	100	100		17: Samferdsel	Tilsvarer 10 nye hubber
+V	95	SD	1320	74	Tilskudd til bompen- (ny) gefritak for elektriske vare- og lastebiler og tungtransport som går på biogass	230	230		17: Samferdsel	
+V	95	SD	1320	75	Pilot: Støtteordning for (ny) samkjøring	100	100		17: Samferdsel	Bompengereduksjoner m.m
+V	95	SD	1330	62	Reduserte månedskortpriser kollektivtransport og tog	1000	1000		17: Samferdsel	160 kr. reduksjon i månedskortpris for all fylkeskommunal kollektivtransport + togstrekninger med takstsamarbeid. Se også kap. 1352, post 70 (jernbane) = 1,1 mrd. kroner
+V	95	SD	1321	70	FRE16/Ringeriksbanen	100	100		17: Samferdsel	Planlegging og prosjektering. I tråd med Venstres NTP
+V	95	SD	1330	62	Innføre en ordning med varighet på minimum 90 minutter for enkeltbilletter på kollektivtransport	430	430		17: Samferdsel	Basert på et anslag om at endring medfører 10 prosent reduksjon i antall solgte enkeltbilletter
+V	95	SD	1332	63	Økt statlig andel store kollektivprosjekt i byene	160	160		17: Samferdsel	Økes til 75 pst
+V	95	SD	1332	66	Belønningsmidler til byvekstavtaler	150	150		17: Samferdsel	Nødvendig økning for å nå nullvekstmålet. Gjelder Oslo-området, Bergens-området, Trondheims-området og Nord-Jæren
+V	95	SD	1332	66	Tilskudd til klima- og miljøvennlig byutvikling	45	45		17: Samferdsel	Gjelder regionbyene Bodø, Ålesund, Haugesund, Arendal/ Grimstad og Vestfoldbyene (Tønsberg, Sandefjord og Larvik). Dobling av regjeringens forslag
+V	95	SD	1332	66	Tilskudd til tryggere skoleveier og nærmiljø	75	75		17: Samferdsel	Videreføres som et øremerket tilskudd (43 mill. kr.) (regjeringen foreslår å overføre tilskudd til frie inntekter for kommunene) og økes
+V	96	SD	1352	70	Reduserte månedskortpriser tog (i områder utenfor prissamarbeid)	90	90		17: Samferdsel	200 kr. reduksjon i månedskortpris for tog. Se også kap. 1330, post 62 (fylkeskommunal kollektivtransport) = 1,1 mrd. kroner
+V	96	SD	1352	71	Vedlikehold, jernbane	750	750		17: Samferdsel	Bl.a. Nordlandsbanen og Sørlandsbanen
+V	96	SD	1352	72	Ofotbanen	200	200		17: Samferdsel	«Kapasitetsøkende tiltak på Ofotbanen, som omfatter oppstart av bygging av ett kryssingsspor samt videre planlegging av ytterligere to kryssingsspor»
+V	96	SD	1352	72	Sarpsborg og Skien stasjoner	40	40		17: Samferdsel	Planlegging og oppgradering
+V	96	SD	1352	73	Planlegging jernbane	300	300		17: Samferdsel	Prosjekter som kan prioriteres: Vestfoldbanen (Stokke-Torp-Sandefjord), Rikstunnel Oslo, Godskonsept Oslo-Göteborg, Dobbeltspor Grenlandsbanen, Drammen-Hokksund, Skeiane-Nærbø og Sira-Egersund- Moi i Rogaland
+V	96	SD	4320	4	Halv pris på ferjer for store nullutslippskjøretøy	10	10		17: Samferdsel	Inntektskapittel: minus er økte inntekter. Reduserte inntekter. Se også rammeområde 18
+V	96	SD	4356	86	Driftskredittordningen (ny) (ny) til Bane NOR	-500	-500		17: Samferdsel	Inntektskapittel: minus er økte inntekter. Lite brukt ordning. Det er 500 mill. kr. på ordningen. Den er kun benyttet en gang siden 2017. Økte inntekter
+V	96	SD	1313	1	Luftfartstilsynet	-19,1	-19,1		17: Samferdsel	5 pst effektiviseringskutt ut over ABE
+V	96	SD	1320	30	Riksveiinvesteringer	-1000	-1000		17: Samferdsel	Deler omprioriteres til ladeinfrastruktur for tungtransport og kollektiv. Kutt tas primært i tunnelutbedringsprogrammet
+V	96	SD	4320	4	Ordningen med gratis ferge avvikles	-8,3	-8,3		17: Samferdsel	Inntektskapittel: minus er økte inntekter. Økte inntekter. Se også rammeområde 18
+V	96	SD	1320	73	Tilskudd for reduserte bompengektakster utenfor byområdene	-738,4	-738,4		17: Samferdsel	Ordningen avvikles
+V	96	SD	1352	71	Bane NOR. Gevinst av konkurranseutsetting	-150	-150		17: Samferdsel	I tråd med Venstres NTPopplegg
+V	97	KDD	571	60	Gratis fulltidsplass i barnehage for alle som faller inn under ordningen med 20 timer gratis kjernetid i barnehage, gjeldende fra 1. august 2027 og øke inntektsgrensen til 800 000 kr.	121	269		18: Rammeoverføring til kommunesektoren mv.	Regjeringens forslag til inntektsgrense = 718 780 fra 1.8
+V	97	KDD	571	60	Øke veiledende sosialhjelpsatser for barnefamilier med 15 pst.	285	285		18: Rammeoverføring til kommunesektoren mv.	
+V	97	KDD	571	60	Kontaktlærer	917	2200		18: Rammeoverføring til kommunesektoren mv.	En skoletime ekstra kontaktlærertid per uke for alle lærere 1.-10. trinn fra skolestart høsten 2027
+V	97	KDD	571	60	2 500 flere ansatte i skolen	1778	2510,9		18: Rammeoverføring til kommunesektoren mv.	Fordeles på 1500 lærere, 400 spesialpedagoger, 250 miljøarbeidere, 250 helsesykepleiere og 100 skolepsykologer. Det legges til grunn en gradvis innfasing i løpet av første halvår, og full økt bemanning fra skolestart høsten 2027. Opptrapping mot 5 000 flere
+V	97	KDD	571	60	Styrke laget rundt elever i levekårsutsatte områder	107	257		18: Rammeoverføring til kommunesektoren mv.	Laget rundt eleven styrkes med en miljøarbeider, en helsesykepleier og en spesialpedagog ekstra på alle grunnskole i levekårsutsatte områder i Oslo, Bergen, Drammen, Skien, Stavanger, Trondheim, Fredrikstad, Kristiansand, Gjøvik, Halden, Indre Østfold, Larvik, Sarpsborg, Tromsø, Sandefjord og Lillestrøm. Totalt 95 grunnskoler. Gjelder fra skolestart høsten 2027
+V	97	KDD	571	60	Videreføre ordning med (pliktig) leksehjelp	350	800		18: Rammeoverføring til kommunesektoren mv.	
+V	97	KDD	571	60	Rett til barnehageplass for desemberbarn	46,5	232,8		18: Rammeoverføring til kommunesektoren mv.	Retten til barnehageplass utvides for barn født i desember 2026
+V	97	KDD	571	60	Tilskudd til klimatilpasning i kommunene	200	200		18: Rammeoverføring til kommunesektoren mv.	
+V	97	KDD	572	60	Fullføringsreformen	200	200		18: Rammeoverføring til kommunesektoren mv.	
+V	97	KDD	572	60	Kollektivtransport i fylkene	1000	1000		18: Rammeoverføring til kommunesektoren mv.	Opprettholde og event. forsterke tilbud
+V	97	SD	572	60	Halv pris på ferjer for store nullutslippskjøretøy	10	10		18: Rammeoverføring til kommunesektoren mv.	Se også rammeområde 17
+V	98	KDD	572	60	Nullutslipp, nye hurtigbåtanbud og fergesamband	100	100		18: Rammeoverføring til kommunesektoren mv.	Kompensasjon for til fylkeskommuner for økte kostander ved krav til nullutslipp i nye anbud
+V	98	KDD	572	60	Fylkesveier	500	500		18: Rammeoverføring til kommunesektoren mv.	Opprustning, fornying og ras- og skredsikring
+V	98	KDD	572	60	Økt lærlingetilskudd	250	250		18: Rammeoverføring til kommunesektoren mv.	Tilskudd økes med 5 prosent og rammen utvides. Gir anslagsvis 2 000 flere lærlingeplasser
+V	98	KDD	571	60	Redusert timetall, grunnskolen	-890	-2100		18: Rammeoverføring til kommunesektoren mv.	Reduseres med en uketime for alle trinn (1.-7.) fra høsten 2027 for å frigjøre tid for å følge opp alle elever
+V	98	KDD	571	60	Grunnskoletilskuddet	-1439	-1439		18: Rammeoverføring til kommunesektoren mv.	Omfordeles til andre skole- og lærersatsinger
+V	98	KDD	571	60	Oppholdsbetaling i barnehage økes til 1 500 kroner i alle kommuner	-945,9	-1038,3		18: Rammeoverføring til kommunesektoren mv.	Omfordeles til økt bemanning
+V	98	KDD	571	60	Tilskudd til tiltak mot radikalisering og voldelig ekstremisme	-12,5	-12,5		18: Rammeoverføring til kommunesektoren mv.	Gjøres IKKE om til frie inntekter og tilsvarende kutt på post 433.60
+V	98	KDD	571	60	Tryggere skoleveier og nærmiljø	-43	-43		18: Rammeoverføring til kommunesektoren mv.	Gjøres IKKE om til frie inntekter og tilsvarende kutt på post 1320.66
+V	98	KDD	571	60	Tilskudd til skoleturer, handlingsplan mot antisemittisme	-17,5	-17,5		18: Rammeoverføring til kommunesektoren mv.	Gjøres ikke om til frie inntekter. Tilsvarende økning på post 225.66
+V	98	KDD	571	60	Tilskudd til kommuner for samarbeid mellom skolefritidsordning og kulturskole, idrett og frivillige organisasjoner	-20	-20		18: Rammeoverføring til kommunesektoren mv.	Gjøres ikke om til frie inntekter. Tilsvarende økning på post 226.21
+V	98	KDD	571	60	Tilskudd til svømmeopplæring for nyankomne minoritetsspråklige elever	-10	-10		18: Rammeoverføring til kommunesektoren mv.	Gjøres ikke om til frie inntekter. Tilsvarende økning på post 226.21
+V	98	KDD	572	60	Ordningen med gratis ferge avvikles	-265	-265		18: Rammeoverføring til kommunesektoren mv.	Se også rammeområde 17
+V	98	KDD	572	60	Avvikle rabatt i tannhele for aldersgruppen 21-28 år	-840	-840		18: Rammeoverføring til kommunesektoren mv.	Koster ca. 105 mill kroner per årstrinn
+V	98	KDD	572	60	Innføre et ikke-møtt gebyr på tannhelsetimer for aldresgruppen 21-28 år i tråd med Stortingets vedtak. Gebyr = 800 kroner	-1,6	-1,6		18: Rammeoverføring til kommunesektoren mv.	
+V	98	KDD	578	1	Valgdirektoratet	-5,6	-5,6		18: Rammeoverføring til kommunesektoren mv.	5 pst effektiviseringskutt ut over ABE
+V	99	FIN	2309	1	Effektiviseringskutt i drift, med unntak av helseforetak, kriminalomsorg og høyere utdanning	-2700	-2700		19: Tilfeldige utgifter og inntekter	1 pst. kutt bl.a. som følge av økt bruk av KI og digitaliseirng
+V	99	FIN	2309	1	Øke aldersgrensen for ekstra ferieuke til 65 år	-320	-320		19: Tilfeldige utgifter og inntekter	Gjelder for statlige virksomheter med unntakt av helseforetak
+V	99	FIN	1602	1	Etablere en egen fintech-avdeling og styrke veiledningstjenesten i Finanstilsynet.	15	15		20: Stortinget, finansadministrasjon mv.	Finanstilsynet er 100 pst. gebyrfinansiert. Økte utgifter motsvares derfor med økte gebyrer for foretak underlagt tilsyn (se ramme 21)
+V	99	FIN	41	1	Stortinget	-67,3	-67,3		20: Stortinget, finansadministrasjon mv.	5 pst effektiviseringskutt ut over ABE
+V	99	FIN	1605	1	DFØ	-66,1	-66,1		20: Stortinget, finansadministrasjon mv.	5 pst effektiviseringskutt ut over ABE
+V	99	FIN	1620	1	Statistisk sentralbyrå	-41,1	-41,1		20: Stortinget, finansadministrasjon mv.	5 pst effektiviseringskutt ut over ABE
+V	99	FIN	5603	80	Statens Fond i Tromsø	-700	-700		20: Stortinget, finansadministrasjon mv.	Inntektskapittel: minus er økte inntekter. Rentekostnader. Fondet avvikles. Økte inntekter
+V	107	NFD	5656	85	Økt utbytte Argentum	-200	-200		22: Utbytte mv.	Inntektskapittel: minus er økte inntekter. Økte inntekter
+V	107	NFD	5656	85	Økt utbytte Statkraft	-750	-750		22: Utbytte mv.	Inntektskapittel: minus er økte inntekter. Økte inntekter
