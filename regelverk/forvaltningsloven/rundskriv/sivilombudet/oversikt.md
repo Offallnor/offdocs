@@ -1,6 +1,6 @@
 # Sivilombudets uttalelser om forvaltningsloven
 
-862 uttalelser fra 2010 og senere der loven nevnes med paragraf, nyeste først. Kolonnen «Paragrafer» viser paragrafene i loven som nevnes i uttalelsen. Uttalelser som nevner denne loven oftere enn andre lover i basen, ligger her. Andre lover som nevnes, står i kolonnen «Også». Uttalelsene er ikke bindende, men tillegges stor vekt i forvaltningen.
+863 uttalelser fra 2010 og senere der loven nevnes med paragraf, nyeste først. Kolonnen «Paragrafer» viser paragrafene i loven som nevnes i uttalelsen. Uttalelser som nevner denne loven oftere enn andre lover i basen, ligger her. Andre lover som nevnes, står i kolonnen «Også». Uttalelsene er ikke bindende, men tillegges stor vekt i forvaltningen.
 
 Søk i tabellen etter paragraf eller stikkord i tittelen, og åpne filen før du bruker uttalelsen.
 
@@ -39,6 +39,7 @@ Søk i tabellen etter paragraf eller stikkord i tittelen, og åpne filen før du
 | 2026-05-19 | 2025/7239 | Statsforvalterens prøving av vedtak om omsorgsstønad | § 34 |  | `statsforvalterens-proving-av-vedtak-om-omsorgsstonad.md` |
 | 2026-05-13 | 2025/6368 | Avslag på krav om dekning av sakskostnader etter ny avgjørelse i innsynssak | § 36 | Offentleglova | `avslag-pa-krav-om-dekning-av-sakskostnader-etter-ny-avgjorelse-i-innsynssak.md` |
 | 2026-05-12 | 2025/8386 | Statsforvalterens klagebehandling av krav om brukerstyrt personlig assistanse (BPA) om natten | § 25, § 33, § 34 |  | `statsforvalterens-klagebehandling-av-krav-om-brukerstyrt-personlig-assistanse-bpa-om-natten.md` |
+| 2026-05-07 | 2025/4687 og 2025/4722 | Tvungen legeundersøkelse – klage og tilsyn | § 16, § 24, § 25, § 34 |  | `tvungen-legeundersokelse-klage-og-tilsyn.md` |
 | 2026-05-05 | 2025/5372 | Statsforvalterens behandling av en klage om tvangsmedisinering | § 1, § 32, § 33, § 34 |  | `statsforvalterens-behandling-av-en-klage-om-tvangsmedisinering.md` |
 | 2026-04-24 | 2025/6933 | Statsforvalterens behandling av henvendelse om forhold ved et sykehjem | § 11, § 34 |  | `statsforvalterens-behandling-av-henvendelse-om-forhold-ved-sykehjemmet-x.md` |
 | 2026-03-26 | 2026/347 | Intern klagebehandling i Trondheim kommune | § 19, § 25, § 28, § 33, § 34 |  | `intern-klagebehandling-i-trondheim-kommune.md` |
@@ -71,7 +72,6 @@ Søk i tabellen etter paragraf eller stikkord i tittelen, og åpne filen før du
 | 2025-11-26 | 2025/4117 | Foreldelse – krav om tilbakebetaling av for mye innbetalt renovasjonsgebyr | § 24, § 25, § 34 |  | `foreldelse-krav-om-tilbakebetaling-av-for-mye-innbetalt-renovasjonsgebyr.md` |
 | 2025-11-26 | 2025/2952 | Mangler ved utredningsplikten i en ansettelsessak | § 17 | Statsansatteloven | `mangler-ved-utredningsplikten-i-en-ansettelsessak.md` |
 | 2025-11-26 | 2025/1536 | Stavanger kommunes behandlingstid og orienteringer underveis ved søknader om vedtak etter boligsosialloven | § 11, § 11a, § 17, § 34 | Sosialtjenesteloven | `stavanger-kommunes-behandlingstid-og-orienteringer-underveis-ved-soknader-om-vedtak-etter-boligsosialloven.md` |
-| 2025-11-24 | 2025/3919 | Saksbehandlingen hos Tolletaten ved tilbakehold og beslag av varer | § 11, § 11a, § 15 |  | `saksbehandlingen-hos-tolletaten-ved-tilbakehold-og-beslag-av-varer.md` |
 | 2025-11-24 | 2025/4429 | Tilgang til Skatteetatens innloggede tjenester ved bruk av fremtidsfullmakt | § 11 |  | `tilgang-til-skatteetatens-innloggede-tjenester-ved-bruk-av-fremtidsfullmakt.md` |
 | 2025-11-06 | 2025/2637 | Statsforvalterens manglende klagebehandling av to klager over helsehjelp gitt med tvang etter pasient- og brukerrettighetsloven kapittel 4 A | § 11, § 32 |  | `statsforvalterens-manglende-klagebehandling-av-to-klager-over-helsehjelp-gitt-med-tvang-etter-pasient-og-brukerrettighet.md` |
 | 2025-10-31 | 2025/1947 | Kontrollkommisjonens vedtak om å innskrenke en pasients forbindelse med omverdenen | § 24, § 25, § 33, § 34, § 41 |  | `kontrollkommisjonens-vedtak-om-a-innskrenke-en-pasients-forbindelse-med-omverdenen.md` |
@@ -125,6 +125,7 @@ Søk i tabellen etter paragraf eller stikkord i tittelen, og åpne filen før du
 | 2024-12-20 | 2024/1117 | Mangelfull vurdering etter naturmangfoldloven – reguleringsplan for hytteutbygging på Kjelhovda | § 24, § 25, § 33, § 34, § 41 |  | `mangelfull-vurdering-etter-naturmangfoldloven-reguleringsplan-for-hytteutbygging-pa-kjelhovda.md` |
 | 2024-12-18 | 2024/2034 | Nav Klageinstans’ behandlingstid i saker om uføretrygd – sammenlegging av trygdetid | § 11a | Folketrygdloven | `nav-klageinstans-behandlingstid-i-saker-om-uforetrygd-sammenlegging-av-trygdetid.md` |
 | 2024-12-16 | 2024/2366 | Lang saksbehandlingstid i sak om uføretrygd – sammenlegging av trygdetid – berostillelse | § 11a | Folketrygdloven | `lang-saksbehandlingstid-i-sak-om-uforetrygd-sammenlegging-av-trygdetid-berostillelse.md` |
+| 2024-12-13 | 2024/5315 | Helsedirektoratets tidsbruk ved behandling av søknader om autorisasjon | § 11a, § 17 | Helsepersonelloven | `helsedirektoratets-tidsbruk-ved-behandling-av-soknader-om-autorisasjon.md` |
 | 2024-12-13 | 2024/4613 | Nav kontaktsenters behandling av krav om partsinnsyn | § 11a, § 18, § 36 | Offentleglova | `nav-kontaktsenters-behandling-av-krav-om-partsinnsyn.md` |
 | 2024-12-05 | 2024/3486 | Fellingstillatelser – beslutningsgrunnlag og ansvar for sakens opplysning | § 11, § 17, § 24, § 25, § 33 |  | `fellingstillatelser-beslutningsgrunnlag-og-ansvar-for-sakens-opplysning.md` |
 | 2024-12-05 | 2024/2886 | Skjønnsfastsettelse av inntekt når bidragspliktig er under utdanning – nye omstendigheter og klageinstansens prøving | § 2, § 11, § 34 |  | `skjonnsfastsettelse-av-inntekt-nar-bidragspliktig-er-under-utdanning-nye-omstendigheter-og-klageinstansens-proving.md` |
