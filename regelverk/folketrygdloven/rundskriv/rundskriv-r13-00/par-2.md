@@ -2,7 +2,7 @@
 rundskriv: "Rundskriv til ftrl kap 13 – Yrkesskadedekning"
 lov: "Folketrygdloven"
 kilde: "original/folketrygdloven-rundskriv-r13-00.html"
-lagt_inn: "2026-11-04"
+lagt_inn: "2026-12-21"
 paragraf: "§ 2"
 gjelder: "forskrift"
 ---

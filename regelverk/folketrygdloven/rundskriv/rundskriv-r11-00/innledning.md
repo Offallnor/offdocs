@@ -2,7 +2,7 @@
 rundskriv: "Rundskriv til ftrl kap. 11 – Arbeidsavklaringspenger"
 lov: "Folketrygdloven"
 kilde: "original/folketrygdloven-rundskriv-r11-00.html"
-lagt_inn: "2026-11-04"
+lagt_inn: "2026-12-21"
 ---
 
 # Rundskriv til ftrl kap. 11 – Arbeidsavklaringspenger
@@ -13,7 +13,7 @@ Myndighet: NAV – Arbeids- og velferdsetaten
 Dato: 2002-10-01  
 Doknr/publisert: R11-00  
 Sammendrag: Rundskriv til ftrl kap 11: Arbeidsavklaringspenger Henvisninger: Folketrygdloven (1997) kap 11 , §11-1 , §11-2 , §11-3 , §11-4 , §11-5 , §11-6 , §11-7 , §11-8 , §11-9 , §11-10 , §11-11 , §11-12 , §11-13 , §11-14 , §11-15 , §11-16 , §11-17 , §11-18 , §11-19 , §11-20 , §11-21 , §11-22 , §11-23 , §11-24 , §11-25 , §11-26 \| Forskrift om arbeidsavklaringspenger (2010)  
-Sist endret: 2026-09-23  
+Sist endret: 2026-12-17  
 
  
 
@@ -21,7 +21,7 @@ Utarbeidet desember 2017 av Arbeids- og velferdsdirektoratet, Ytelsesavdelingen,
 
 Gjelder fra 01.01.2018
 
-Sist endret 23.09.2026, s § 11-14 og avsnittet «Studenter med deltidsjobb»
+Sist endret 17.12.2026, se § 11-10 andre ledd og avsnittet «Krav om etterbetaling – klage»
 
 ## Generell del
 

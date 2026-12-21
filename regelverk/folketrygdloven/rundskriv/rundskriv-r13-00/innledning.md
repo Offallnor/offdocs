@@ -2,7 +2,7 @@
 rundskriv: "Rundskriv til ftrl kap 13 – Yrkesskadedekning"
 lov: "Folketrygdloven"
 kilde: "original/folketrygdloven-rundskriv-r13-00.html"
-lagt_inn: "2026-11-04"
+lagt_inn: "2026-12-21"
 ---
 
 # Rundskriv til ftrl kap 13 – Yrkesskadedekning
@@ -13,12 +13,12 @@ Myndighet: NAV – Arbeids- og velferdsetaten
 Dato: 1997-05-01  
 Doknr/publisert: R13-00  
 Sammendrag: Rundskriv til ftrl kap 13: Yrkesskadedekning Henvisninger: Folketrygdloven (1997) kap 13  
-Sist endret: 2026-04-17  
+Sist endret: 2026-12-17  
 Henvisninger i teksten: Forskrift om arbeidsgiveransvar, Svalbard (1928) §6 \| Lov om ulykkestrygd på Svalbard (1947) §4 \| Yrkesskadetrygdloven (1958) \| Folketrygdloven (1966) \| Yrkesskadeforsikringsloven (1989) \| Folketrygdloven (1997) §1-8 , §2-14 , §13-1 , §13-2 , §13-3 , §13-4 , §13-5 , §13-6 , §13-7 , §13-8 , §13-9 , §13-10 , §13-11 , §13-12 , §13-13 , §13-14 , §13-15 , §13-16 , §13-17 , kap8 \| Endringslov til folketrygdloven m.v. (1997) \| Opplæringslova (1998) \| Forsvarspersonelloven (2004) §3 \| Arbeidsmiljøloven (2005) §4-6 \| Sosialtjenesteloven (2009) \| Forsvarsloven (2016) §3  
 
  
 
-Sist endret 17.04.2026, se § 13-3 andre ledd - punkt 3.5 og overskriften «Fallulykker»
+Sist endret 17.12.2026, se § 13-4 første ledd. § 13-4 fjerde ledd er tilføyd
 
 ## Generell del – Kapittel 13
 

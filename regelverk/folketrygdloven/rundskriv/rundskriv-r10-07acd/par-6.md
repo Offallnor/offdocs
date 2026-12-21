@@ -2,7 +2,7 @@
 rundskriv: "Rundskriv til ftrl § 10-7 første ledd bokstavene a, c og d samt annet og tredje ledd"
 lov: "Folketrygdloven"
 kilde: "original/folketrygdloven-rundskriv-r10-07acd.html"
-lagt_inn: "2026-11-04"
+lagt_inn: "2026-12-21"
 paragraf: "§ 6"
 gjelder: "forskrift"
 ---
@@ -15,39 +15,59 @@ gjelder: "forskrift"
 
 ##### 1 Tilpasningskurs
 
-\[Endret 8/01, 5/03, 9/09, 10/13, 2/15, 9/16, 11/23\]
+\[Endret 8/01, 5/03, 9/09, 10/13, 2/15, 9/16, 11/23, 12/26\]
 
-Stønad til tilpasningskurs for bedring av funksjonsevnen i dagliglivet kan gis til synshemmede, hørselshemmede og kombinert syns- og hørselshemmede/døvblind*e.*
+Stønad til tilpasningskurs for bedring av funksjonsevnen i dagliglivet kan gis til synshemmede, hørselshemmede og kombinert syns- og hørselshemmede/døvblinde.
 
-*T*ilpasningskurset må være nødvendig for å styrke medlemmets funksjonsevne i dagliglivet eller arbeidslivet. Det må være sannsynlig at tilpasningskurset styrker medlemmets funksjonsevne.
+Tilpasningskurset må være nødvendig for å styrke medlemmets funksjonsevne i dagliglivet eller arbeidslivet. Det må være sannsynlig at tilpasningskurset styrker medlemmets funksjonsevne.
 
-*Arbeids- og velferdsdirektoratet kan bare godkjenne tilpasningskurs som er åpne for alle som oppfyller vilkårene for rett til stønad, uavhengig av hvor kursdeltakeren bor. Kursarrangøren må sørge for at deltakere på fysiske kurs får kost og overnatting.*
+Arbeids- og velferdsdirektoratet kan bare godkjenne tilpasningskurs som er åpne for alle som oppfyller vilkårene for rett til stønad, uavhengig av hvor kursdeltakeren bor. Kursarrangøren må sørge for at deltakere på fysiske kurs får kost og overnatting.
 
-*Liste over godkjente kurs følger som vedlegg 4, 5 og 6 til dette rundskrivet.*
+Liste over godkjente kurs følger som vedlegg 4, 5 og 6 til dette rundskrivet.
 
 Ved søknad om stønad til tilpasningskurs benyttes skjema NAV 10-07.18. Behovet for tilpasningskurs må dokumenteres av en eller flere fagpersoner med kompetanse på å vurdere sansetap, funksjonsevne og tiltak.
 
 For synshemmede og hørselshemmede kan det som hovedregel gis stønad til inntil tre tilpasningskurs med tilhørende suppleringskurs i et livsperspektiv. Det kan gjøres unntak fra denne regelen dersom det kan dokumenteres at flere kurs er nødvendig og hensiktsmessig. Det kan gis stønad til et nødvendig antall tilpasningskurs for kombinert syns- og hørselshemmede/døvblinde uten hensyn til hovedregelen over.
 
-NAV kan fatte vedtak om stønad til hele kursrekker. Kursrekken må da gjennomføres innenfor tidsperioden som fremgår av vedtaket. Det må fremgå tydelig av søknaden hvilke kurs som inngår i kursrekken.
+NAV kan fatte vedtak om stønad til hele kursrekker. Kursrekken må da gjennomføres innenfor tidsperioden som fremgår av vedtaket. Det må fremgå tydelig av søknaden hvilke kurs som inngår i kursrekke*n*.
 
-Til veiledning og opplæring av pårørende kan det gis tilskott til tilpasningskurs dersom dette anses nødvendig og hensiktsmessig for at den synshemmede, hørselshemmede eller kombinert syns- og hørselshemmede/døvblinde skal kunne bevare og utvikle sitt naturlige familienettverk slik at vedkommende kan være inkludert i egen familie. Som pårørende regnes nærmeste familie og slektninger. Som pårørende regnes også andre nærstående personer som har jevnlig kontakt med vedkommende og på den måten kan sies å ha en pårørendes funksjon. Med jevnlig menes så hyppig kontakt at denne må kunne anses som en vesentlig del av den synshemmedes, hørselshemmedes eller kombinert syns- og hørselshemmede/døvblindes dagligliv. Trygderetten har i forbindelse med en sak (TRR-2013-129) der det ble søkt om tilpasningskurs til medlemmets klassekamerater, venner, venners foreldre og representanter/lærere ved medlemmets skole, vurdert at disse personene ikke har en pårørendes funksjon. Trygderetten uttalte videre at disse faller utenfor en naturlig tolkning av retningslinjene. Det er likevel slik at hver enkelt sak må vurderes individuelt.
+*D*et kan gjøres unntak fra regelen og gis stønad til flere kurs utover syv uker dersom det foreligger dokumentasjon på at dette er nødvendig og hensiktsmessig.
 
-Til hørselshemmede barns pårørende og søsken gis som hovedregel til sammen syv uker tilpasningskurs. Disse kursene er en del av «Se mitt språk», et opplæringstilbud som regjeringen satte i gang i 1996. Dette tilbudet er totalt på førti uker hvorav syv uker gjennomføres som tilpasningskurs for familien. Statped har ansvar for de øvrige ukene. Når NAV godkjenner første tilpasningskurs, vil denne godkjenningen også gjelde for påfølgende kurs for samme personer inntil totalt syv ukers opplæring. NAV må imidlertid varsles i god tid før hvert kurs. Dersom andre/flere pårørende skal delta på de påfølgende kursene, må søknad fremsettes på skjema NAV 10-07.18.
+Sykepenger kan gis til medlem som må være borte fra arbeidet for å gjennomføre opplæringstiltak etter [§ 10-7](https://lovdata.no/nav/lov/1997-02-28-19/%C2%A710-7) tredje ledd, jf. folketrygdlovens § 8-4 bokstav *d*.
 
-Det kan gjøres unntak fra regelen og gis stønad til flere kurs utover syv uker dersom det foreligger dokumentasjon på at dette er nødvendig og hensiktsmessig.
-
-Sykepenger kan gis til medlem som må være borte fra arbeidet for å gjennomføre opplæringstiltak etter [§ 10-7](https://lovdata.no/nav/lov/1997-02-28-19/%C2%A710-7) tredje ledd, jf. folketrygdlovens § 8-4 bokstav d.
-
-På visse vilkår kan det gis opplæringspenger etter folketrygdlovens § 9-10 ved tilpasningskurs for medlem med omsorg for funksjonshemmet barn.
-
-For at undervisningen skal kunne ha maksimal effekt, er det satt et tak for antall deltakere på hvert kurs. Tilpasningskurs for synshemmede skal maksimalt ha 16 deltakere, tilpasningskurs for hørselshemmede maksimalt 18 deltakere.
+*F*or at undervisningen skal kunne ha maksimal effekt, er det satt et tak for antall deltakere på hvert kurs. Tilpasningskurs for synshemmede skal maksimalt ha 16 deltakere, tilpasningskurs for hørselshemmede maksimalt 18 deltakere.
 
 Det kan gis stønad til individuell oppfølging av brukere for tilrettelegging på arbeids- eller studiested i etterkant av tilpasningskurs dersom dette fremgår av vedlegg 4, 5 og 6 til dette rundskrivet. Det kan gis stønad til inntil tre dager individuell oppfølging per bruker. Det kan søkes om tilpasningskurs og individuell oppfølging samlet uten å angi datoer for individuell oppfølging.
 
 Tilpasningskursene for kombinert syns- og hørselshemmede/døvblinde skal maksimalt ha 8 døvblinde deltakere med hver sin ledsager. Ordningen med ledsager som er til stede under hele kurset er nødvendig fordi den kombinert syns- og hørselshemmede/døvblinde ikke anses som selvhjulpen uten permanent ledsagerhjelp.
 
 Døgnsatsen for tilpasningskursene for hørselshemmede og synshemmede blir fastsatt hvert år og skal betales for de dager som står oppført i kurslisten for de deltakerne som har deltatt på tilpasningskurset. For kombinert syns- og hørselshemmede/døvblinde dekkes utgiftene etter regning, jf. vedlegg 6. Regningene må være spesifisert slik at det blant annet fremgår hvilke brukere og kurs de gjelder.
+
+###### Til § 6 andre ledd
+
+\[Tilføyd 12/26\]
+
+Fra 1. november 2026 er det forskriftsfestet at pårørende kan delta på tilpasningskurs dersom dette er nødvendig og hensiktsmessig for å styrke den synshemmedes, hørselshemmedes eller døvblindes evne til å klare seg i dagliglivet. Bestemmelsen er en forskriftsfesting av langvarig og fast forvaltningspraksis.
+
+Adgangen til å delta på tilpasningskurs er ikke en selvstendig rett for den pårørende. Det er den synshemmede, hørselshemmede eller døvblinde som har rett til at pårørende deltar når dette er nødvendig og hensiktsmessig for å styrke hans/hennes evne til å klare seg i dagliglivet. At stønaden er begrenset til å avhjelpe evnen til å fungere i dagliglivet, følger direkte av ordlyden i forskriften og folketrygdloven.
+
+Hvorvidt vilkåret om at den pårørendes deltakelse må være nødvendig og hensiktsmessig for å styrke stønadsmottakerens evne til å klare seg i dagliglivet, beror på en konkret vurdering. Evnen til å kommunisere med familie og andre nærstående kan være en viktig forutsetning for økt selvstendighet i dagliglivet. Dette kan for eksempel gjelde evnen til å formidle beskjeder, koordinere praktiske gjøremål eller fordele oppgaver i hjemmet. Ved vurderingen av om det er nødvendig og hensiktsmessig at en pårørende deltar på tilpasningskurs, kan det blant annet legges vekt på hvilken rolle vedkommende har i stønadsmottakerens dagligliv, om deltakelsen kan bidra til bedre kommunikasjon mellom dem, og om stønadsmottakerens utbytte av kurset vil bli vesentlig redusert uten den pårørendes deltakelse.
+
+Med pårørende menes personer som gjennom ekteskap, samboerskap , slektskap eller annen tilknytning har en nær og varig relasjon til den personen som tilpasningskurset gjelder. Registrert partnerskap er likestilt med ekteskap, jf. [folketrygdloven § 1-5](https://lovdata.no/nav/lov/1997-02-28-19/%C2%A71-5). Se også § 1-5 for nærmere definisjon av “samboerskap”.
+
+Det er ikke et vilkår at den pårørende er i slekt med den synshemmede, hørselshemmede eller døvblinde. Dette følger av ordlyden, som åpner for at personer med «annen tilknytning» kan anses som pårørende dersom relasjonen er nær og varig. Dette kan for eksempel være personer som stønadsmottakeren har et langvarig og nært vennskap med. På den annen side er det ikke i seg selv tilstrekkelig at personen er i slekt med stønadsmottakeren, det må i tillegg foreligge en “nær og varig relasjon” mellom dem.
+
+Kravet om en nær og varig relasjon avgrenser personkretsen mot personer som kun har sporadisk eller tilfeldig kontakt med den hørselshemmede, synshemmede eller døvblinde. Vilkårene er kumulative. Det er derfor ikke tilstrekkelig at relasjonen enten er nær eller varig.
+
+Ved vurderingen av om en relasjon er nær, kan det blant annet legges vekt på hvor tett og personlig kontakten er, og om personen inngår som en naturlig del av den hørselshemmedes, synshemmedes eller døvblindes dagligliv. Ved vurderingen av om relasjonen er varig, kan det blant annet legges vekt på hvor lenge relasjonen har vart og om den anses som stabil og forventes å fortsette.
+
+Personer som yter helse- og/eller omsorgstjenester i kraft av sin yrkesutøvelse, til den hørselshemmede, synshemmede eller døvblinde, for eksempel kommunalt ansatte omsorgsarbeidere, anses ikke som pårørende etter bestemmelsen.
+
+Bestemmelsen oppstiller ingen uttrykkelig begrensning i hvor mange pårørende som kan delta på tilpasningskurs. Vilkårene om at den pårørendes deltakelse må være nødvendig og hensiktsmessig for å styrke den synshemmede, hørselshemmede eller døvblindes evne til å klare seg i dagliglivet, gjelder for hver enkelt person som ønskes tatt opp på kurset. Det må derfor foretas en konkret vurdering av om det er nødvendig og hensiktsmessig at flere pårørende deltar. Ved denne vurderingen kan det blant annet legges vekt på hvilken rolle de pårørende har i stønadsmottakerens dagligliv og omfanget av kontakten mellom dem.
+
+I TRR-2013-129 kom Trygderetten til at en gruppe bestående av 24 klassekamerater og deres foreldre ikke kunne anses som pårørende i denne sammenhengen. Kjennelsen ble avsagt før pårørendes adgang til å delta på tilpasningskurs ble forskriftsfestet. Forskriftsendringen innebærer imidlertid en kodifisering av gjeldende forvaltningspraksis, og Trygderettens vurderinger kan derfor fortsatt gi veiledning ved tolkningen av pårørendebegrepet.
+
+Til hørselshemmede barns pårørende og søsken gis som hovedregel til sammen syv uker tilpasningskurs. Disse kursene er en del av «Se mitt språk», et opplæringstilbud som regjeringen satte i gang i 1996. Dette tilbudet er totalt på førti uker hvorav syv uker gjennomføres som tilpasningskurs for familien. Statped har ansvar for de øvrige ukene. Når NAV godkjenner første tilpasningskurs, vil denne godkjenningen også gjelde for påfølgende kurs for samme personer inntil totalt syv ukers opplæring. NAV må imidlertid varsles i god tid før hvert kurs. Dersom andre/flere pårørende skal delta på de påfølgende kursene, må søknad fremsettes på skjema NAV 10-07.18.
 
 ##### 2 Reise- og oppholdsutgifter
 

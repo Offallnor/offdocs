@@ -2,7 +2,7 @@
 rundskriv: "Rundskriv – Utfyllende regler til Arbeids- og velferdsetatens anvendelse av forskrift om arbeidsmarkedstiltak"
 lov: "Arbeidsmarkedsloven"
 kilde: "original/arbeidsmarkedsloven-rundskriv-r76-12-01.html"
-lagt_inn: "2026-12-07"
+lagt_inn: "2026-12-21"
 paragraf: "§ 9-7"
 gjelder: "forskrift"
 ---
@@ -21,4 +21,4 @@ Personer som ansettes med lønnstilskudd kan ansettes midlertidig også når det
 
 ## Kapittel 10. Varig lønnstilskudd
 
-Sist endret 04.09.2025, se § 10-7 Tilskuddets størrelse
+Sist endret 18.12.2026, se § 10-3 Personkrets
