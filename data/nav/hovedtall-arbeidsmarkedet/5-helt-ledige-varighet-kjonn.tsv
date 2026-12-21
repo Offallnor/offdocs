@@ -1,36 +1,36 @@
 # Kilde: Nav
 # Tabell: Hovedtall om arbeidsmarkedet
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/hovedtall-om-arbeidsmarkedet
-# Lagt inn: 2026-11-30
+# Lagt inn: 2026-12-21
 # Ark: 5. Helt ledige varighet kjønn
-# Hovedtall om arbeidsmarkedet. November 2026
+# Hovedtall om arbeidsmarkedet. Desember 2026
 # 5. Helt ledige fordelt på kjønn og varighet som arbeidssøker/med nedsatt arbeidsevne
-# November 2026
+# Desember 2026
 gruppe	rad		Antall	Endring fra i fjor Antall	Endring fra i fjor Prosent
-	I alt		59078	-2932	-5
-	Under 4 uker		9993	-470	-4
-	4-12 uker		12370	-450	-4
-	13-25 uker		9633	-557	-5
-	26-51 uker		10778	-1173	-10
-	52-77 uker		6651	-716	-10
-	78-103 uker		4269	11	0
-	104 uker og mer		5384	423	9
+	I alt		60102	-2308	-4
+	Under 4 uker		10153	-422	-4
+	4-12 uker		12229	-175	-1
+	13-25 uker		10214	-601	-6
+	26-51 uker		10892	-897	-8
+	52-77 uker		6820	-725	-10
+	78-103 uker		4229	-67	-2
+	104 uker og mer		5565	579	12
 	Ukjent		*	*	*
-Kvinner	I alt kvinner		23314	-1822	-7
-Kvinner	Under 4 uker		3802	-238	-6
-Kvinner	4-12 uker		4742	-375	-7
-Kvinner	13-25 uker		3920	-457	-10
-Kvinner	26-51 uker		4139	-681	-14
-Kvinner	52-77 uker		2668	-369	-12
-Kvinner	78-103 uker		1640	7	0
-Kvinner	104 uker og mer		2403	291	14
+Kvinner	I alt kvinner		23416	-1348	-5
+Kvinner	Under 4 uker		3792	-149	-4
+Kvinner	4-12 uker		4523	-117	-3
+Kvinner	13-25 uker		4141	-457	-10
+Kvinner	26-51 uker		4205	-601	-13
+Kvinner	52-77 uker		2660	-366	-12
+Kvinner	78-103 uker		1645	-19	-1
+Kvinner	104 uker og mer		2450	361	17
 Kvinner	Ukjent		*	*	*
-Menn	I alt menn		35764	-1110	-3
-Menn	Under 4 uker		6191	-232	-4
-Menn	4-12 uker		7628	-75	-1
-Menn	13-25 uker		5713	-100	-2
-Menn	26-51 uker		6639	-492	-7
-Menn	52-77 uker		3983	-347	-8
-Menn	78-103 uker		2629	4	0
-Menn	104 uker og mer		2981	132	5
+Menn	I alt menn		36686	-960	-3
+Menn	Under 4 uker		6361	-273	-4
+Menn	4-12 uker		7706	-58	-1
+Menn	13-25 uker		6073	-144	-2
+Menn	26-51 uker		6687	-296	-4
+Menn	52-77 uker		4160	-359	-8
+Menn	78-103 uker		2584	-48	-2
+Menn	104 uker og mer		3115	218	8
 Menn	Ukjent		*	*	*

@@ -1,46 +1,46 @@
 # Kilde: Nav
 # Tabell: Hovedtall om arbeidsmarkedet, delvis ledige (HARB050)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/hovedtall-om-arbeidsmarkedet
-# Lagt inn: 2026-11-30
+# Lagt inn: 2026-12-21
 # Ark: 2b. Delvis ledige fylke kjønn
-# Hovedtall om arbeidsmarkedet delvis ledige. November 2026
+# Hovedtall om arbeidsmarkedet delvis ledige. Desember 2026
 # 2b. Delvis ledige fordelt på fylke¹ og kjønn
-# November 2026
+# Desember 2026
 # Kvinner
 gruppe	rad		Antall	Prosent av arbeidsstyrken	Endring fra i fjor Antall	Endring fra i fjor Prosent	Prosent av arbeidsstyrken i fjor
-	I alt kvinner		12240	0.9	-273	-2	0.9
-	Oslo - Oslove		1897	0.9	-6	0	0.9
-	Rogaland		1118	0.9	-3	0	0.9
-	Møre og Romsdal		574	0.9	-9	-2	0.9
-	Nordland - Nordlánnda		402	0.7	-4	-1	0.7
-	Østfold		762	1.1	-54	-7	1.2
-	Akershus		1542	0.8	-129	-8	0.9
-	Buskerud		605	0.9	-22	-4	1
-	Innlandet		791	0.9	-36	-4	0.9
-	Vestfold		589	1	-36	-6	1
-	Telemark		460	1.1	-20	-4	1.2
-	Agder		708	0.9	32	5	0.9
-	Vestland		1205	0.7	-31	-3	0.8
-	Trøndelag - Trööndelage		1098	0.9	69	7	0.9
-	Troms - Romsa - Tromssa		217	0.5	13	6	0.5
-	Finnmark - Finnmárku - Finmarkku		216	1.2	-33	-13	1.3
-	Svalbard og øvrige områder		4	*	0	0	*
-	Ukjent		52	*	-4	-7	*
-Menn	I alt menn		11856	0.7	738	7	0.7
-Menn	Oslo - Oslove		1948	0.9	149	8	0.9
-Menn	Rogaland		892	0.6	150	20	0.5
-Menn	Møre og Romsdal		465	0.6	7	2	0.6
-Menn	Nordland - Nordlánnda		428	0.7	40	10	0.6
-Menn	Østfold		703	0.9	11	2	0.9
-Menn	Akershus		1442	0.7	-21	-1	0.7
-Menn	Buskerud		538	0.7	-14	-3	0.7
-Menn	Innlandet		680	0.7	2	0	0.7
-Menn	Vestfold		627	0.9	38	6	0.9
-Menn	Telemark		446	1	59	15	0.8
-Menn	Agder		657	0.8	26	4	0.7
-Menn	Vestland		1102	0.6	12	1	0.6
-Menn	Trøndelag - Trööndelage		1125	0.8	136	14	0.7
-Menn	Troms - Romsa - Tromssa		290	0.6	56	24	0.5
-Menn	Finnmark - Finnmárku - Finmarkku		237	1.1	-31	-12	1.3
-Menn	Svalbard og øvrige områder		*	*	-4	-80	*
-Menn	Ukjent		275	*	122	80	*
+	I alt kvinner		12423	0.9	-57	0	0.9
+	Oslo - Oslove		1968	1	71	4	0.9
+	Rogaland		1090	0.9	-38	-3	0.9
+	Møre og Romsdal		625	1	43	7	0.9
+	Nordland - Nordlánnda		440	0.8	5	1	0.7
+	Østfold		799	1.1	-19	-2	1.2
+	Akershus		1567	0.8	-77	-5	0.9
+	Buskerud		610	0.9	0	0	0.9
+	Innlandet		817	0.9	-22	-3	1
+	Vestfold		636	1.1	39	7	1
+	Telemark		447	1.1	-46	-9	1.2
+	Agder		706	0.9	40	6	0.9
+	Vestland		1203	0.7	-47	-4	0.8
+	Trøndelag - Trööndelage		1052	0.9	28	3	0.9
+	Troms - Romsa - Tromssa		211	0.5	19	10	0.4
+	Finnmark - Finnmárku - Finmarkku		203	1.1	-43	-17	1.3
+	Svalbard og øvrige områder		4	*	2	100	*
+	Ukjent		45	*	-12	-21	*
+Menn	I alt menn		12463	0.8	1041	9	0.7
+Menn	Oslo - Oslove		1976	0.9	153	8	0.9
+Menn	Rogaland		941	0.7	159	20	0.5
+Menn	Møre og Romsdal		531	0.7	76	17	0.6
+Menn	Nordland - Nordlánnda		450	0.7	76	20	0.6
+Menn	Østfold		721	0.9	6	1	0.9
+Menn	Akershus		1584	0.8	92	6	0.7
+Menn	Buskerud		585	0.8	16	3	0.8
+Menn	Innlandet		745	0.7	51	7	0.7
+Menn	Vestfold		651	1	54	9	0.9
+Menn	Telemark		465	1	72	18	0.9
+Menn	Agder		692	0.8	17	3	0.8
+Menn	Vestland		1170	0.6	85	8	0.6
+Menn	Trøndelag - Trööndelage		1214	0.9	203	20	0.7
+Menn	Troms - Romsa - Tromssa		279	0.6	9	3	0.6
+Menn	Finnmark - Finnmárku - Finmarkku		225	1.1	-37	-14	1.2
+Menn	Svalbard og øvrige områder		*	*	0	0	*
+Menn	Ukjent		233	*	9	4	*

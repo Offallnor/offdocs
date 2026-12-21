@@ -1,42 +1,42 @@
 # Kilde: Nav
 # Tabell: Hovedtall om arbeidsmarkedet, delvis ledige (HARB050)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/hovedtall-om-arbeidsmarkedet
-# Lagt inn: 2026-11-30
+# Lagt inn: 2026-12-21
 # Ark: 3b. Delvis ledige yrke kjønn
-# Hovedtall om arbeidsmarkedet delvis ledige. November 2026
+# Hovedtall om arbeidsmarkedet delvis ledige. Desember 2026
 # 3b. Delvis ledige fordelt på yrke og kjønn
-# November 2026
+# Desember 2026
 # Kvinner
 gruppe	rad		Antall	Endring fra i fjor Antall	Endring fra i fjor Prosent
-	I alt kvinner		12240	-273	-2
-	Ledere		460	43	10
-	Ingeniør- og ikt-fag		426	15	4
-	Undervisning		783	56	8
-	Akademiske yrker		318	0	0
-	Helse, pleie og omsorg		1738	12	1
-	Barne- og ungdomsarbeid		1258	-139	-10
-	Meglere og konsulenter		285	-36	-11
-	Kontorarbeid		1000	28	3
-	Butikk- og salgsarbeid		1494	14	1
-	Jordbruk, skogbruk og fiske		125	-11	-8
-	Bygg og anlegg		100	22	28
-	Industriarbeid		766	86	13
-	Reiseliv og transport		939	15	2
-	Serviceyrker og annet arbeid		1590	-87	-5
-	Ingen yrkesbakgrunn eller uoppgitt		958	-291	-23
-Menn	I alt menn		11856	738	7
-Menn	Ledere		761	62	9
-Menn	Ingeniør- og ikt-fag		961	182	23
-Menn	Undervisning		438	65	17
-Menn	Akademiske yrker		186	-14	-7
-Menn	Helse, pleie og omsorg		553	18	3
-Menn	Barne- og ungdomsarbeid		294	-54	-16
-Menn	Meglere og konsulenter		298	8	3
-Menn	Kontorarbeid		760	51	7
-Menn	Butikk- og salgsarbeid		1010	46	5
-Menn	Jordbruk, skogbruk og fiske		191	12	7
-Menn	Bygg og anlegg		1485	90	6
-Menn	Industriarbeid		1625	277	21
-Menn	Reiseliv og transport		1313	129	11
-Menn	Serviceyrker og annet arbeid		1275	-39	-3
-Menn	Ingen yrkesbakgrunn eller uoppgitt		706	-95	-12
+	I alt kvinner		12423	-57	0
+	Ledere		479	51	12
+	Ingeniør- og ikt-fag		435	11	3
+	Undervisning		793	80	11
+	Akademiske yrker		317	-4	-1
+	Helse, pleie og omsorg		1743	68	4
+	Barne- og ungdomsarbeid		1250	-83	-6
+	Meglere og konsulenter		308	-4	-1
+	Kontorarbeid		998	-34	-3
+	Butikk- og salgsarbeid		1536	26	2
+	Jordbruk, skogbruk og fiske		124	-18	-13
+	Bygg og anlegg		103	17	20
+	Industriarbeid		747	62	9
+	Reiseliv og transport		988	60	6
+	Serviceyrker og annet arbeid		1622	-57	-3
+	Ingen yrkesbakgrunn eller uoppgitt		980	-232	-19
+Menn	I alt menn		12463	1041	9
+Menn	Ledere		838	101	14
+Menn	Ingeniør- og ikt-fag		1020	227	29
+Menn	Undervisning		447	69	18
+Menn	Akademiske yrker		204	-16	-7
+Menn	Helse, pleie og omsorg		551	16	3
+Menn	Barne- og ungdomsarbeid		279	-46	-14
+Menn	Meglere og konsulenter		311	6	2
+Menn	Kontorarbeid		799	62	8
+Menn	Butikk- og salgsarbeid		1091	135	14
+Menn	Jordbruk, skogbruk og fiske		212	14	7
+Menn	Bygg og anlegg		1600	88	6
+Menn	Industriarbeid		1611	162	11
+Menn	Reiseliv og transport		1379	221	19
+Menn	Serviceyrker og annet arbeid		1351	22	2
+Menn	Ingen yrkesbakgrunn eller uoppgitt		770	-20	-3

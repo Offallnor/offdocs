@@ -1,25 +1,25 @@
 # Kilde: Nav
 # Tabell: Hovedtall om arbeidsmarkedet, permitterte (HARB013)
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/hovedtall-om-arbeidsmarkedet
-# Lagt inn: 2026-11-30
+# Lagt inn: 2026-12-21
 # Ark: Yrke
-# Hovedtall om arbeidsmarkedet permitterte. November 2026
+# Hovedtall om arbeidsmarkedet permitterte. Desember 2026
 # Søkt eller vedtatt dagpenger under permittering
-# November 2026
+# Desember 2026
 rad		Antall permitterte	Permitterte som andel av arbeidsstyrken
-I alt		6064	0.200707
-Ledere		522	0.47929
-Ingeniør- og ikt-fag		837	0.277974
-Undervisning		26	0.012546
-Akademiske yrker		82	0.048514
-Helse, pleie og omsorg		76	0.017508
-Barne- og ungdomsarbeid		19	0.017174
-Meglere og konsulenter		199	0.145179
-Kontorarbeid		294	0.148532
-Butikk- og salgsarbeid		195	0.068621
-Jordbruk, skogbruk og fiske		77	*
-Bygg og anlegg		1356	0.581645
-Industriarbeid		1453	0.589488
-Reiseliv og transport		303	0.156411
-Serviceyrker og annet arbeid		346	0.147246
-Ingen yrkesbakgrunn eller uoppgitt		279	*
+I alt		6812	0.225465
+Ledere		576	0.528872
+Ingeniør- og ikt-fag		852	0.282956
+Undervisning		28	0.013511
+Akademiske yrker		76	0.044964
+Helse, pleie og omsorg		74	0.017047
+Barne- og ungdomsarbeid		15	0.013558
+Meglere og konsulenter		205	0.149556
+Kontorarbeid		334	0.168741
+Butikk- og salgsarbeid		217	0.076363
+Jordbruk, skogbruk og fiske		124	*
+Bygg og anlegg		1671	0.716761
+Industriarbeid		1563	0.634116
+Reiseliv og transport		401	0.207
+Serviceyrker og annet arbeid		381	0.162141
+Ingen yrkesbakgrunn eller uoppgitt		295	*

@@ -1,34 +1,34 @@
 # Kilde: Nav
 # Tabell: Hovedtall om arbeidsmarkedet
 # Kildeside: https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/hovedtall-om-arbeidsmarkedet
-# Lagt inn: 2026-11-30
+# Lagt inn: 2026-12-21
 # Ark: 11b. Tilgang næring
-# Hovedtall om arbeidsmarkedet. November 2026
+# Hovedtall om arbeidsmarkedet. Desember 2026
 # 11b. Tilgang: Antall nye registrerte arbeidssøkere i perioden fordelt på næring
-# November 2026
+# Desember 2026
 gruppe	rad	verdi
 I alt	Antall ansettelsesforhold per person	1.05
-Tilgang arbeidssøkere	I alt	14117
-Tilgang arbeidssøkere	Har akkurat fullført utdanning, militærtjeneste eller annet	710
-Tilgang arbeidssøkere	Har aldri vært i jobb	881
-Tilgang arbeidssøkere	Har ikke vært i jobb de siste 2 årene	801
-Tilgang arbeidssøkere	I alt har ikke hatt en jobb	2392
-Tilgang arbeidssøkere	Jordbruk, skogbruk og fiske	210
-Tilgang arbeidssøkere	Bergverksdrift og utvinning	83
-Tilgang arbeidssøkere	Industri	1029
-Tilgang arbeidssøkere	Elektrisitet-, vann og renovasjon	67
-Tilgang arbeidssøkere	Bygge- og anleggsvirksomhet	1532
-Tilgang arbeidssøkere	Varehandel, reparasjon av motorvogner	1310
-Tilgang arbeidssøkere	Transport og lagring	499
-Tilgang arbeidssøkere	Overnattings- og serveringsvirksomhet	994
-Tilgang arbeidssøkere	Informasjon og kommunikasjon	370
-Tilgang arbeidssøkere	Finansierings- og forsikringsvirksomhet	48
-Tilgang arbeidssøkere	Omsetning og drift av fast eiendom	110
-Tilgang arbeidssøkere	Faglig, vitenskapelig og teknisk tjenesteyting	503
-Tilgang arbeidssøkere	Forretningsmessig tjenesteyting	1178
-Tilgang arbeidssøkere	Off. adm., forsvar, sosialforsikring	111
-Tilgang arbeidssøkere	Undervisning	282
-Tilgang arbeidssøkere	Helse- og sosialtjenester	834
-Tilgang arbeidssøkere	Private tjenester ellers	494
-Tilgang arbeidssøkere	Ukjent	2071
-Tilgang arbeidssøkere	I alt har hatt en jobb	11725
+Tilgang arbeidssøkere	I alt	10922
+Tilgang arbeidssøkere	Har akkurat fullført utdanning, militærtjeneste eller annet	525
+Tilgang arbeidssøkere	Har aldri vært i jobb	536
+Tilgang arbeidssøkere	Har ikke vært i jobb de siste 2 årene	533
+Tilgang arbeidssøkere	I alt har ikke hatt en jobb	1594
+Tilgang arbeidssøkere	Jordbruk, skogbruk og fiske	161
+Tilgang arbeidssøkere	Bergverksdrift og utvinning	62
+Tilgang arbeidssøkere	Industri	963
+Tilgang arbeidssøkere	Elektrisitet-, vann og renovasjon	40
+Tilgang arbeidssøkere	Bygge- og anleggsvirksomhet	1334
+Tilgang arbeidssøkere	Varehandel, reparasjon av motorvogner	1029
+Tilgang arbeidssøkere	Transport og lagring	522
+Tilgang arbeidssøkere	Overnattings- og serveringsvirksomhet	805
+Tilgang arbeidssøkere	Informasjon og kommunikasjon	318
+Tilgang arbeidssøkere	Finansierings- og forsikringsvirksomhet	41
+Tilgang arbeidssøkere	Omsetning og drift av fast eiendom	80
+Tilgang arbeidssøkere	Faglig, vitenskapelig og teknisk tjenesteyting	397
+Tilgang arbeidssøkere	Forretningsmessig tjenesteyting	941
+Tilgang arbeidssøkere	Off. adm., forsvar, sosialforsikring	103
+Tilgang arbeidssøkere	Undervisning	198
+Tilgang arbeidssøkere	Helse- og sosialtjenester	563
+Tilgang arbeidssøkere	Private tjenester ellers	345
+Tilgang arbeidssøkere	Ukjent	1426
+Tilgang arbeidssøkere	I alt har hatt en jobb	9328
