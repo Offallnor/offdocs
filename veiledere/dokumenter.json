@@ -6,7 +6,8 @@
       "utgiver": "Statsministerens kontor",
       "utgitt": "2026-10-01",
       "mappe": "veiledere/om-kongen-i-statsrad",
-      "nettside": "https://www.regjeringen.no/no/dokumenter/om-kongen-i-statsrad/id2001400/",
+      "nettside": "https://www.regjeringen.no/no/dokumenter/om-statsrad/id593521/",
+      "utgave_paa_siden": "ajourført (\\w+ \\d{4})",
       "revideres": "årlig",
       "ventes_i": 10
     },
@@ -16,7 +17,8 @@
       "utgiver": "Statsministerens kontor",
       "utgitt": "2026-11-11",
       "mappe": "veiledere/om-r-konferanser",
-      "nettside": "https://www.regjeringen.no/omrkonf",
+      "nettside": "https://www.regjeringen.no/no/dokumenter/om-rkonf/id2470121/",
+      "utgave_paa_siden": "sist oppdatert (\\d+\\. \\w+ \\d{4})",
       "revideres": "årlig",
       "ventes_i": 11
     },

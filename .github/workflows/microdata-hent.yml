@@ -27,6 +27,7 @@ jobs:
 
       - name: Hent katalog og veiledning
         id: hent
+        shell: bash
         run: |
           python3 verktoy/microdata_hent.py | tee "$RUNNER_TEMP/rapport.txt"
         continue-on-error: true

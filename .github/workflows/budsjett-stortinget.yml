@@ -32,6 +32,7 @@ jobs:
           restore-keys: stortinget-
 
       - name: Hent og les vedtak
+        shell: bash
         run: python3 verktoy/stortinget_budsjett.py | tee "$RUNNER_TEMP/rapport.txt"
 
       - name: Oppdater nøkkelen over poststrukturen
