@@ -1,0 +1,54 @@
+name: Hent partienes alternative budsjetter (PDF)
+
+# Manuell jobb: laster ned PDF-ene som står i budsjett/ÅR/alternative-budsjett/kilder.tsv og legger
+# dem som et kortlivet artefakt i kjøringen (slettes etter én dag), så tabellene kan leses inn for hånd.
+# PDF-ene lagres aldri i repoet.
+on:
+  workflow_dispatch:
+    inputs:
+      aar:
+        description: "Budsjettår"
+        required: true
+      parti:
+        description: "Partier, skilt med komma (tomt = alle i kilder.tsv)"
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  hent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Last ned
+        shell: bash
+        env:
+          AAR: ${{ inputs.aar }}
+          PARTI: ${{ inputs.parti }}
+        run: |
+          [[ "$AAR" =~ ^[0-9]{4}$ ]] || { echo "Ugyldig år"; exit 1; }
+          mkdir -p "$RUNNER_TEMP/pdf"
+          python3 - <<'PY'
+          import csv, os, re, subprocess
+          aar, valgt = os.environ["AAR"], {p.strip() for p in os.environ["PARTI"].split(",") if p.strip()}
+          ut = os.path.join(os.environ["RUNNER_TEMP"], "pdf")
+          with open(f"budsjett/{aar}/alternative-budsjett/kilder.tsv", encoding="utf-8") as f:
+              for r in csv.DictReader(f, delimiter="\t"):
+                  if valgt and r["parti"] not in valgt:
+                      continue
+                  navn = re.sub(r"[^a-z0-9]+", "-", r["parti"].lower().replace("ø", "o").replace("å", "a").replace("æ", "ae")).strip("-")
+                  mal = os.path.join(ut, f"{navn}.pdf")
+                  subprocess.run(["curl", "-sSfL", "--proto", "=https", "-m", "120", "-A", "Offallnor (+https://github.com/Offallnor)",
+                                  "-o", mal, r["lenke"]], check=True)
+                  print(r["parti"], os.path.getsize(mal))
+          PY
+          file "$RUNNER_TEMP"/pdf/*
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pdf
+          path: ${{ runner.temp }}/pdf
+          retention-days: 1
