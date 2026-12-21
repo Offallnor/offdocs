@@ -1,6 +1,6 @@
 # Kilde: OECD, tabell OECD.WISE.INE,DSD_WISE_IDD@DF_IDD
 # Tabell: Inntektsfordeling og fattigdom: Gini og andel under fattigdomsgrensen
-# Tall endret: 2026-10-18 (datoen den ukentlige hentingen sist fant endrede tall hos OECD)
+# Tall endret: 2026-12-21 (datoen den ukentlige hentingen sist fant endrede tall hos OECD)
 # OECD-tittel: Income distribution database
 # Spørring: https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD/NOR+SWE+DNK+FIN+ISL+DEU+NLD+GBR+USA+OECD..INC_DISP_GINI+PR_INC_DISP......?startPeriod=2005&format=csvfilewithlabels
 # FREQ (lik for alle rader): A=Annual
@@ -13,19 +13,3 @@
 # DEFINITION: D_CUR=Current definition; D_PREV=Previous definition - with overlap year
 # POVERTY_LINE: PL_50=50% of the national median disposable income; PL_60=60% of the national median disposable income; _Z=Not applicable
 REF_AREA	MEASURE	UNIT_MEASURE	AGE	METHODOLOGY	DEFINITION	POVERTY_LINE	periode	flagg	betydning
-NLD	INC_DISP_GINI	0_TO_1	Y18T65	METH2012	D_CUR	_Z	2024	P	Provisional value
-NLD	INC_DISP_GINI	0_TO_1	Y_GT65	METH2012	D_CUR	_Z	2024	P	Provisional value
-NLD	INC_DISP_GINI	0_TO_1	_T	METH2012	D_CUR	_Z	2024	P	Provisional value
-NLD	PR_INC_DISP	PT_POP	Y18T25	METH2012	D_CUR	PL_50	2024	P	Provisional value
-NLD	PR_INC_DISP	PT_POP	Y18T65	METH2012	D_CUR	PL_50	2024	P	Provisional value
-NLD	PR_INC_DISP	PT_POP	Y18T65	METH2012	D_CUR	PL_60	2024	P	Provisional value
-NLD	PR_INC_DISP	PT_POP	Y26T40	METH2012	D_CUR	PL_50	2024	P	Provisional value
-NLD	PR_INC_DISP	PT_POP	Y41T50	METH2012	D_CUR	PL_50	2024	P	Provisional value
-NLD	PR_INC_DISP	PT_POP	Y51T65	METH2012	D_CUR	PL_50	2024	P	Provisional value
-NLD	PR_INC_DISP	PT_POP	Y66T75	METH2012	D_CUR	PL_50	2024	P	Provisional value
-NLD	PR_INC_DISP	PT_POP	Y_GE76	METH2012	D_CUR	PL_50	2024	P	Provisional value
-NLD	PR_INC_DISP	PT_POP	Y_GT65	METH2012	D_CUR	PL_50	2024	P	Provisional value
-NLD	PR_INC_DISP	PT_POP	Y_GT65	METH2012	D_CUR	PL_60	2024	P	Provisional value
-NLD	PR_INC_DISP	PT_POP	Y_LT18	METH2012	D_CUR	PL_50	2024	P	Provisional value
-NLD	PR_INC_DISP	PT_POP	_T	METH2012	D_CUR	PL_50	2024	P	Provisional value
-NLD	PR_INC_DISP	PT_POP	_T	METH2012	D_CUR	PL_60	2024	P	Provisional value

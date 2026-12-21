@@ -1,6 +1,6 @@
 # Kilde: OECD, tabell OECD.ELS.SAE,DSD_TUD_CBC@DF_CBC
 # Tabell: Tariffavtaledekning: lønnstakere omfattet av tariffavtale i prosent
-# Tall endret: 2026-10-18 (datoen den ukentlige hentingen sist fant endrede tall hos OECD)
+# Tall endret: 2026-12-21 (datoen den ukentlige hentingen sist fant endrede tall hos OECD)
 # OECD-tittel: Collective bargaining coverage
 # Spørring: https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_TUD_CBC@DF_CBC/NOR+SWE+DNK+FIN+ISL+DEU+NLD+GBR+USA+OECD..?startPeriod=2005&format=csvfilewithlabels
 # MEASURE (lik for alle rader): ERB=Employees with the right to bargain
@@ -9,6 +9,7 @@
 REF_AREA	periode	flagg	betydning
 NOR	2019	B	Time series break
 SWE	2022	B	Time series break
+NLD	2010	B	Time series break
 GBR	2005	B	Time series break
 OECD	2005	E	Estimated value
 OECD	2006	E	Estimated value
@@ -30,3 +31,4 @@ OECD	2021	E	Estimated value
 OECD	2022	E	Estimated value
 OECD	2023	E	Estimated value
 OECD	2024	E	Estimated value
+OECD	2025	E	Estimated value

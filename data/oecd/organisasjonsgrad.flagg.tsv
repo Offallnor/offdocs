@@ -1,14 +1,12 @@
 # Kilde: OECD, tabell OECD.ELS.SAE,DSD_TUD_CBC@DF_TUD
 # Tabell: Organisasjonsgrad: fagforeningsmedlemmer i prosent av lønnstakerne
-# Tall endret: 2026-10-18 (datoen den ukentlige hentingen sist fant endrede tall hos OECD)
+# Tall endret: 2026-12-21 (datoen den ukentlige hentingen sist fant endrede tall hos OECD)
 # OECD-tittel: Trade union density
 # Spørring: https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_TUD_CBC@DF_TUD/NOR+SWE+DNK+FIN+ISL+DEU+NLD+GBR+USA+OECD..?startPeriod=2005&format=csvfilewithlabels
 # MEASURE (lik for alle rader): TUD=Trade union density
 # UNIT_MEASURE (lik for alle rader): PT_SAL=Percentage of employees
 # REF_AREA: DEU=Germany; DNK=Denmark; FIN=Finland; GBR=United Kingdom; ISL=Iceland; NLD=Netherlands; NOR=Norway; OECD=OECD; SWE=Sweden; USA=United States
 REF_AREA	periode	flagg	betydning
-NOR	2019	B	Time series break
-FIN	2008	B	Time series break
 OECD	2005	E	Estimated value
 OECD	2006	E	Estimated value
 OECD	2007	E	Estimated value
@@ -29,3 +27,4 @@ OECD	2021	E	Estimated value
 OECD	2022	E	Estimated value
 OECD	2023	E	Estimated value
 OECD	2024	E	Estimated value
+OECD	2025	E	Estimated value
