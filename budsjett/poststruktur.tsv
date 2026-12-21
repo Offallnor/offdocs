@@ -4387,9 +4387,10 @@ aar	hendelse	kap	post	kapnavn	postnavn	departement	fra_kap	fra_post	fra_kapnavn	
 2026	borte	950	96	Forvaltning av statlig eierskap	Aksjer	Nærings- og fiskeridepartementet							
 2026	ny	951	72	Store Norske Spitsbergen Kulkompani AS	Tilskudd til opprydding kulldrift	Nærings- og fiskeridepartementet							
 2026	ny	951	96	Store Norske Spitsbergen Kulkompani AS	Aksjekapital	Nærings- og fiskeridepartementet							
-2026	borte	952	50	Investinor AS	Risikokapital	Nærings- og fiskeridepartementet							
+2026	nytt_postnavn	952	50	Investinor AS	(Ny) Risikokapital, bevilges med		952	50	Investinor AS	Risikokapital	Nærings- og fiskeridepartementet		
 2026	borte	952	51	Investinor AS	Tapsfond såkornkapital	Nærings- og fiskeridepartementet							
-2026	borte	952	95	Investinor AS	Kapitalinnskudd	Nærings- og fiskeridepartementet							
+2026	ny	952	52	Investinor AS	(Ny) Investeringer i fond rettet mot Ukrainsk forsvarsindustri, bevilges med								
+2026	nytt_postnavn	952	95	Investinor AS	(Ny) Kapitalinnskudd, bevilges med		952	95	Investinor AS	Kapitalinnskudd	Nærings- og fiskeridepartementet		
 2026	borte	1112	50	Veterinærinstituttet	Kunnskapsutvikling, formidling og beredskap	Landbruks- og matdepartementet							
 2026	ny	1135	50	Veterinærinstituttet	Kunnskapsutvikling, formidling og beredskap	Landbruks- og matdepartementet							
 2026	flyttet	1135	50	Veterinærinstituttet	Kunnskapsutvikling, formidling og beredskap	Landbruks- og matdepartementet	1112	50	Veterinærinstituttet	Kunnskapsutvikling, formidling og beredskap	Landbruks- og matdepartementet	sikker	
@@ -4444,11 +4445,10 @@ aar	hendelse	kap	post	kapnavn	postnavn	departement	fra_kap	fra_post	fra_kapnavn	
 2026	nytt_postnavn	1820	76	Norges vassdrags- og energidirektorat	Strømstønad for nærvarme	Energidepartementet	1820	76	Norges vassdrags- og energidirektorat	Stønad til husholdningskunder av nærvarmeanlegg	Energidepartementet		
 2026	nytt_postnavn	1825	50	Energieffektivisering og -omlegging	Klima- og energifondet	Energidepartementet	1825	50	Energieffektivisering og -omlegging	Klima- og energifondet, virkemidler for energieffektivisering	Energidepartementet		
 2026	nytt_departement	2309	01	Tilfeldige utgifter	Driftsutgifter	Finansdepartementet	2309	01	Tilfeldige utgifter	Driftsutgifter	Ymse		
-2026	nytt_postnavn	2315	01	Lønsregulering for arbeidstakarar i det statlege tariffområdet	Driftsutgifter, blir løyvd med		2315	01	Lønnsregulering for arbeidstakere i det statlige tariffområdet	Driftsutgifter			
-2026	borte	2440	31	Statens direkte økonomiske engasjement i petroleumsvirksomheten	Kjøp av eierandeler	Nærings- og fiskeridepartementet							
+2026	nytt_postnavn	2440	31	Statens direkte økonomiske engasjement i petroleumsvirksomheten	(Ny) Kjøp av eierandeler, bevilges med		2440	31	Statens direkte økonomiske engasjement i petroleumsvirksomheten	Kjøp av eierandeler	Nærings- og fiskeridepartementet		
 2026	borte	2460	54	Eksportfinansiering Norge	Tapsavsetning til risikoavlastningsordning for norsk eksport til Ukraina	Nærings- og fiskeridepartementet							
 2026	ny	2652	70	Et enklere Nav - forsøk med aktivitetspenger for unge	Forsøk med aktivitetspenger for unge	Arbeids- og inkluderingsdepartementet							
-2026	borte	2800	96	Statens pensjonsfond utland	Finansposter overført til fondet	Finansdepartementet							
+2026	nytt_postnavn	2800	96	Statens pensjonsfond utland	(Ny) Finansposter overført til fondet, bevilges med		2800	96	Statens pensjonsfond utland	Finansposter overført til fondet	Finansdepartementet		
 2026	ny	2800	97	Statens pensjonsfond utland	(Ny) Overføring, korreksjon for overskudd/underskudd i statsregnskapet,bevilges med								
 2026	borte	3100	06	Utenriksdepartementet	Tilbakebetaling ifm. avvikling av gjeldsbrevordningen	Utenriksdepartementet							
 2026	ny	3100	70	Utenriksdepartementet	(Ny) Tilbakebetaling av kapital fra INSTEX SAS, bevilges med								
@@ -4464,18 +4464,19 @@ aar	hendelse	kap	post	kapnavn	postnavn	departement	fra_kap	fra_post	fra_kapnavn	
 2026	borte	3634	85	Arbeidsmarkedstiltak	Innfordring av feilutbetalinger, arbeidsmarkedstiltak	Arbeids- og inkluderingsdepartementet							
 2026	borte	3635	01	Ventelønn mv.	Refusjon statlig virksomhet mv.	Arbeids- og inkluderingsdepartementet							
 2026	nytt_kapittelnavn	3858	01	Barne-, ungdoms- og familiedirektoratet	Diverse inntekter	Barne- og familiedepartementet	3858	01	Barne-, ungdoms- og familiedirektoratet og fellesfunksjoner i Barne-, ungdoms- og familieetaten	Diverse inntekter	Barne- og familiedepartementet		
+2026	nytt_postnavn	3883	50	Kirkebevaringsfondet	(Ny) Overført fra Kirkebevaringsfondet, bevilges med		3883	50	Kirkebevaringsfondet	Overført fra Kirkebevaringsfondet	Barne- og familiedepartementet		
 2026	borte	3902	04	Justervesenet	Oppdragsinntekter	Nærings- og fiskeridepartementet							
 2026	borte	3902	86	Justervesenet	Overtredelsesgebyr	Nærings- og fiskeridepartementet							
-2026	ny	3907	03	Norsk nukleær dekommisjonering	(Ny) Leieinntekter for tomt i Halden,bevilges med								
+2026	ny	3907	03	Norsk nukleær dekommisjonering	Leieinntekter for tomt i Halden								
 2026	ny	3910	05	Sjøfartsdirektoratet	Kystradiotjenesten	Nærings- og fiskeridepartementet							
-2026	borte	3952	50	Investinor AS	Tilbakeført kapital, pre-såkornfond m.m.	Nærings- og fiskeridepartementet							
-2026	borte	3952	90	Investinor AS	Tilbakeført kapital, såkorn- og koinvesteringsfond	Nærings- og fiskeridepartementet							
+2026	nytt_postnavn	3952	90	Investinor AS	(Ny) Tilbakeført kapital, såkornfond, bevilges med		3952	90	Investinor AS	Tilbakeført kapital, såkorn- og koinvesteringsfond	Nærings- og fiskeridepartementet		
 2026	borte	3952	91	Investinor AS	Tilbakeført kapital, investeringsfond for Nordvest-Russland og Øst-Europa	Nærings- og fiskeridepartementet							
 2026	borte	4136	30	Norsk institutt for bioøkonomi	Husleie	Landbruks- og matdepartementet							
 2026	nytt_postnavn	4300	90	Samferdselsdepartementet	(Ny) Tilbakebetaling av obligasjonslån,bevilges med		4300	90	Samferdselsdepartementet	Tilbakebetaling av obligasjonslån	Samferdselsdepartementet		
+2026	ny	4320	05	Statens vegvesen	(Ny) Renteinntekter fra forskuddsbetaling på ferje, bevilges med								
 2026	borte	4355	96	Flytoget AS	Tilbakebetaling av aksjekapital	Samferdselsdepartementet							
 2026	ny	4358	85	Norske tog AS	Gebyrer	Samferdselsdepartementet							
-2026	borte	4370	70	Posttjenester	Tilbakebetaling posttjenester	Samferdselsdepartementet							
+2026	nytt_postnavn	4370	70	Posttjenester	(Ny) Tilbakebetaling posttjenester, bevilges med		4370	70	Posttjenester	Tilbakebetaling posttjenester	Samferdselsdepartementet		
 2026	ny	4424	50	Statens villreinfond	(Ny) Overføring fra Statens villreinfond,bevilges med								
 2026	ny	4428	51	Enova SF	Tilbakeføring av bevilgninger til midlertidig energitilskuddsordning til næringslivet ifm. høye strømpriser	Klima- og miljødepartementet							
 2026	nytt_postnavn	4471	01	Norsk Polarinstitutt	Diverse inntekter	Klima- og miljødepartementet	4471	01	Norsk Polarinstitutt	Salgs- og utleieinntekter	Klima- og miljødepartementet		
@@ -4488,7 +4489,7 @@ aar	hendelse	kap	post	kapnavn	postnavn	departement	fra_kap	fra_post	fra_kapnavn	
 2026	borte	4700	02	Forsvarsdepartementet	IKT-virksomhet, inntekter	Forsvarsdepartementet							
 2026	borte	4700	85	Forsvarsdepartementet	Aksjeutbytte	Forsvarsdepartementet							
 2026	ny	4730	02	Forsvarshistorisk museum	(Ny) Gaver og donasjoner, inntekter,bevilges med								
-2026	nytt_postnavn	4810	03	Sokkeldirektoratet	(Ny) Salg av undersøkelsesmateriale,bevilges med		4810	03	Sokkeldirektoratet	Salg av undersøkelsesmateriale	Energidepartementet		
+2026	ny	4750	01	Militær støtte til Ukraina	(Ny) Driftsinntekter, bevilges med								
 2026	nytt_postnavn	5312	01	Husbanken	Gebyr utlån m.m.	Kommunal- og distriktsdepartementet	5312	01	Husbanken	Gebyrer m.m.	Kommunal- og distriktsdepartementet		
 2026	ny	5312	02	Husbanken	Gebyr husleietvister	Kommunal- og distriktsdepartementet							
 2026	ny	5325	52	Innovasjon Norge	Tilbakeføring av tapsavsetning til låneordning for lav- og nullutslippsskip	Nærings- og fiskeridepartementet							
@@ -4599,6 +4600,9 @@ aar	hendelse	kap	post	kapnavn	postnavn	departement	fra_kap	fra_post	fra_kapnavn	
 2027	ny	940	71	Internasjonaliseringstiltak	Tilskudd til næringsfremme	Nærings- og fiskeridepartementet							
 2027	borte	951	72	Store Norske Spitsbergen Kulkompani AS	Tilskudd til opprydding kulldrift	Nærings- og fiskeridepartementet							
 2027	borte	951	96	Store Norske Spitsbergen Kulkompani AS	Aksjekapital	Nærings- og fiskeridepartementet							
+2027	borte	952	50	Investinor AS	(Ny) Risikokapital, bevilges med								
+2027	borte	952	52	Investinor AS	(Ny) Investeringer i fond rettet mot Ukrainsk forsvarsindustri, bevilges med								
+2027	borte	952	95	Investinor AS	(Ny) Kapitalinnskudd, bevilges med								
 2027	ny	956	95	Nammo AS	Kapitaltilførsel - hybridkapital	Nærings- og fiskeridepartementet							
 2027	borte	1138	76	Støtte til organisasjoner m.m.	Rekruttering til mat- og måltidsbransjen	Landbruks- og matdepartementet							
 2027	borte	1142	78	Landbruksdirektoratet	Tilskudd til omstilling ved avvikling av pelsdyrhold	Landbruks- og matdepartementet							
@@ -4641,12 +4645,14 @@ aar	hendelse	kap	post	kapnavn	postnavn	departement	fra_kap	fra_post	fra_kapnavn	
 2027	borte	1825	60	Energieffektivisering og -omlegging	Tilskudd til energitiltak i kommunale bygg	Energidepartementet							
 2027	borte	1850	75	Klima, industri og teknologi	Norwegian Energy Partners	Energidepartementet							
 2027	nytt_departement	2309	01	Tilfeldige utgifter	Driftsutgifter	Ymse	2309	01	Tilfeldige utgifter	Driftsutgifter	Finansdepartementet		
-2027	borte	2315	01	Lønsregulering for arbeidstakarar i det statlege tariffområdet	Driftsutgifter, blir løyvd med								
+2027	borte	2315	01	Lønnsregulering for arbeidstakere i det statlige tariffområdet	Driftsutgifter								
 2027	nytt_kapittelnavn	2412	01	Husbanken - Bolig- og bygningsdirektoratet	Driftsutgifter	Kommunal- og distriktsdepartementet	2412	01	Husbanken	Driftsutgifter	Kommunal- og distriktsdepartementet		
 2027	omtalt	2412	45	Husbanken - Bolig- og bygningsdirektoratet	Større utstyrsanskaffelser og vedlikehold	Kommunal- og distriktsdepartementet	275	21	Tiltak for høyere utdanning og forskning	Spesielle driftsutgifter	Kunnskapsdepartementet	omtalt	budsjett/2027/prop-1-s-kd/kap-0275.md: «kroner flytta til kap. 2412, post 45 under Kommunal- og distriktsdepartementet sitt budsjett til modernisering av låne- og tilskotsforvaltninga i Husbanken»
 2027	nytt_postnavn	2421	74	Innovasjon Norge	Business Norway	Nærings- og fiskeridepartementet	2421	74	Innovasjon Norge	Reiseliv, profilering og kompetanse	Nærings- og fiskeridepartementet		
 2027	ny	2421	78	Innovasjon Norge	Reiseliv	Nærings- og fiskeridepartementet							
+2027	borte	2440	31	Statens direkte økonomiske engasjement i petroleumsvirksomheten	(Ny) Kjøp av eierandeler, bevilges med								
 2027	nytt_kapittelnavn	2655	70	Uføretrygd mv.	Uføretrygd	Arbeids- og inkluderingsdepartementet	2655	70	Uførhet	Uføretrygd	Arbeids- og inkluderingsdepartementet		
+2027	borte	2800	96	Statens pensjonsfond utland	(Ny) Finansposter overført til fondet, bevilges med								
 2027	borte	2800	97	Statens pensjonsfond utland	(Ny) Overføring, korreksjon for overskudd/underskudd i statsregnskapet,bevilges med								
 2027	ny	3041	40	Stortinget	Salg av leiligheter	Finansdepartementet							
 2027	borte	3061	03	Høyesterett	Diverse inntekter	Justis- og beredskapsdepartementet							
@@ -4670,16 +4676,20 @@ aar	hendelse	kap	post	kapnavn	postnavn	departement	fra_kap	fra_post	fra_kapnavn	
 2027	borte	3554	01	Diverse inntekter	Diverse inntekter	Kommunal- og distriktsdepartementet							
 2027	borte	3587	04	Direktoratet for byggkvalitet	Gebyrer	Kommunal- og distriktsdepartementet							
 2027	borte	3587	85	Direktoratet for byggkvalitet	Diverse inntekter	Kommunal- og distriktsdepartementet							
+2027	nytt_postnavn	3883	50	Kirkebevaringsfondet	Overført fra Kirkebevaringsfondet	Barne- og familiedepartementet	3883	50	Kirkebevaringsfondet	(Ny) Overført fra Kirkebevaringsfondet, bevilges med			
 2027	ny	3907	01	Norsk nukleær dekommisjonering	Inntekter fra mottak av radioaktivt avfall	Nærings- og fiskeridepartementet							
-2027	nytt_postnavn	3907	03	Norsk nukleær dekommisjonering	Leieinntekter for tomt i Halden	Nærings- og fiskeridepartementet	3907	03	Norsk nukleær dekommisjonering	(Ny) Leieinntekter for tomt i Halden,bevilges med			
 2027	borte	3917	13	Fiskeridirektoratet	Inntekter fra salg av oppdrettstillatelser	Nærings- og fiskeridepartementet							
 2027	borte	3950	50	Forvaltning av statlig eierskap	Tilbakeføring av tapsavsetning for lån til Norwegian Air Shuttle ASA	Nærings- og fiskeridepartementet							
 2027	ny	3950	52	Forvaltning av statlig eierskap	Fonds- og matchinginvesteringer i Nord-Norge								
 2027	borte	3950	90	Forvaltning av statlig eierskap	Avdrag på lån	Nærings- og fiskeridepartementet							
 2027	ny	3950	95	Forvaltning av statlig eierskap	Tilbakeføring av kapitalinnskudd	Nærings- og fiskeridepartementet							
+2027	borte	3952	50	Investinor AS	(Ny) Tilbakeført kapital, pre-såkornfond m.m., bevilges med								
+2027	borte	3952	90	Investinor AS	(Ny) Tilbakeført kapital, såkornfond, bevilges med								
 2027	borte	3955	96	Equinor ASA	Salg av aksjer	Nærings- og fiskeridepartementet							
 2027	nytt_postnavn	4300	90	Samferdselsdepartementet	Tilbakebetaling av obligasjonslån	Samferdselsdepartementet	4300	90	Samferdselsdepartementet	(Ny) Tilbakebetaling av obligasjonslån,bevilges med			
 2027	borte	4313	02	Luftfartstilsynet	Refusjon av diverse utgifter	Samferdselsdepartementet							
+2027	borte	4320	05	Statens vegvesen	(Ny) Renteinntekter fra forskuddsbetaling på ferje, bevilges med								
+2027	borte	4370	70	Posttjenester	(Ny) Tilbakebetaling posttjenester, bevilges med								
 2027	borte	4420	41	Miljødirektoratet	Salg av eiendom i verneområder, herunder makeskifte eiendommer og innløsning av festetomter	Klima- og miljødepartementet							
 2027	nytt_postnavn	4424	50	Statens villreinfond	Overføring fra Statens villreinfond	Klima- og miljødepartementet	4424	50	Statens villreinfond	(Ny) Overføring fra Statens villreinfond,bevilges med			
 2027	nytt_postnavn	4428	51	Enova	Tilbakeføring av ubenyttet bevilgning til strømstøtteordning for næringslivet		4428	51	Enova SF	Tilbakeføring av bevilgninger til midlertidig energitilskuddsordning til næringslivet ifm. høye strømpriser	Klima- og miljødepartementet		
@@ -4691,9 +4701,9 @@ aar	hendelse	kap	post	kapnavn	postnavn	departement	fra_kap	fra_post	fra_kapnavn	
 2027	borte	4550	85	Datatilsynet	Overtredelsesgebyr og tvangsmulkt	Digitaliserings- og forvaltningsdepartementet							
 2027	borte	4634	85	Kompensasjon for inntektssvikt som følge av virusutbruddet	Tilskudd til støtteberettigete virksomheter - tilbakebetaling	Finansdepartementet							
 2027	nytt_postnavn	4730	02	Forsvarshistorisk museum	Gaver og donasjoner, inntekter	Forsvarsdepartementet	4730	02	Forsvarshistorisk museum	(Ny) Gaver og donasjoner, inntekter,bevilges med			
-2027	ny	4750	01	Militær støtte til Ukraina	Driftsinntekter	Forsvarsdepartementet							
+2027	nytt_postnavn	4750	01	Militær støtte til Ukraina	Driftsinntekter	Forsvarsdepartementet	4750	01	Militær støtte til Ukraina	(Ny) Driftsinntekter, bevilges med			
 2027	borte	4800	10	Energidepartementet	Refusjon	Energidepartementet							
-2027	borte	4810	03	Sokkeldirektoratet	(Ny) Salg av undersøkelsesmateriale,bevilges med								
+2027	borte	4810	03	Sokkeldirektoratet	Salg av undersøkelsesmateriale								
 2027	borte	4810	10	Sokkeldirektoratet	Refusjoner	Energidepartementet							
 2027	borte	4820	03	Norges vassdrags- og energidirektorat	Salg av utstyr mv.	Energidepartementet							
 2027	borte	4820	10	Norges vassdrags- og energidirektorat	Refusjoner	Energidepartementet							

@@ -2195,3 +2195,666 @@ aar	fase	innstilling	type	kap	kapnavn	post	postnavn	belop	endring	fra	merknad
 2026	endring	Innst. 461 S (2025–2026)	utgift	560	Tariffavtalte avsetningar mv.	21	Særskilde driftsutgifter, kan overførast, kan nyttast under post 70, blir løyvd med	1000000			
 2026	endring	Innst. 461 S (2025–2026)	utgift	560	Tariffavtalte avsetningar mv.	70	Kompetanseutvikling mv., kan overførast, kan nyttast under post 21, blir løyvd med	19000000			
 2026	endring	Innst. 461 S (2025–2026)	utgift	560	Tariffavtalte avsetningar mv.	71	Opplæring og utvikling av tillitsvalde	279700000	17700000	262000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	20	Statsministerens kontor	1	Driftsutgifter	108507000	-15340000	123847000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	41	Stortinget	70	Tilskudd til partigruppene	262347000	-6000000	268347000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	100	Utenriksdepartementet	1	Driftsutgifter	5044070000	-17810000	5061880000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	100	Utenriksdepartementet	21	Spesielle driftsutgifter, kan overføres	16410000	-1000000	17410000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	103	Regjeringens representasjon	1	Driftsutgifter	21912000	2000000	19912000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	104	Kongefamiliens offisielle reiser til utlandet	1	Driftsutgifter	4790000	-4000000	8790000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	115	Næringsfremme, kultur og informasjon	71	Næringsfremme, kan overføres, kan nyttes under post 22	14886000	1950000	12936000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	116	Internasjonale organisasjoner	70	Pliktige bidrag	1734994000	-48000000	1782994000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	117	EØS-finansieringsordningene	79	EØS-finansieringsordningen 2021–2028, kan overføres	857000000	38000000	819000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	117	EØS-finansieringsordningene	80	Den norske finansieringsordningen 2021–2028, kan overføres	779000000	32000000	747000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	118	Utenrikspolitiske satsinger	21	Spesielle driftsutgifter, kan overføres, kan nyttes under post 71, 72, 73 og 76	73026000	-1950000	74976000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	118	Utenrikspolitiske satsinger	74	Forskning, dialog og menneskerettigheter mv.	38444000	1000000	37444000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	118	Utenrikspolitiske satsinger	77	Norges forskningsråd – utenriksområdet, kan overføres	55000000	-5000000	60000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	144	Norsk senter for utvekslingssamarbeid (Norec)	21	Spesielle driftsutgifter, kan overføres	6602000	-4000000	10602000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	150	Humanitær bistand	70	Nødhjelp og humanitær bistand, kan overføres	5496304000	659823000	4836481000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	151	Fred, sikkerhet og globalt samarbeid	73	FNs innsats for reform og fredsbygging, kan overføres	242138000	4000000	238138000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	151	Fred, sikkerhet og globalt samarbeid	74	Pliktige bidrag til FN-organisasjoner mv.	372423000	-19762000	392185000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	152	Menneskerettigheter	70	Menneskerettigheter, kan overføres	713993000	30000000	683993000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	159	Regionbevilgninger	70	Midtøsten og Nord-Afrika, kan overføres	1388815000	350000000	1038815000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	159	Regionbevilgninger	77	Latin-Amerika og Karibia, kan overføres	128432000	10000000	118432000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	161	Utdanning, forskning og offentlige institusjoner	74	Norges forskningsråd – utviklingsområdet, kan overføres	126500000	-40000000	166500000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	163	Klima, miljø og hav	70	Miljø og klima, kan overføres	1628811000	90000000	1538811000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	164	Likestilling	71	FNs organisasjon for kvinners rettigheter og likestilling (UN Women)	130300000	30000000	100300000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	165	Norfund	71	Risikokapital Klimainvesteringsfondet	750000000	500000000	250000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	165	Norfund	91	Kapitalpåfylling Klimainvesteringsfondet	2250000000	1500000000	750000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	172	Multilaterale finansinstitusjoner og gjeldslette	70	Verdensbanken, kan overføres	1270946000	-163000	1271109000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	172	Multilaterale finansinstitusjoner og gjeldslette	71	Regionale banker og fond, kan overføres	1137728000	-3672000	1141400000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	179	Flyktningtiltak i Norge	21	Spesielle driftsutgifter	2777364000	-580218000	3357582000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	200	Kunnskapsdepartementet	1	Driftsutgifter	435907000	2559000	433348000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	200	Kunnskapsdepartementet	45	Større utstyrsanskaffelser og vedlikehold, kan overføres	783000	-3000000	3783000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	201	Analyse og kunnskapsgrunnlag	21	Spesielle driftsutgifter	53265000	-30000000	83265000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	201	Analyse og kunnskapsgrunnlag	70	Norges forskningsråd – forskning om utdanning og forskning, kan overføres	148974000	-35960000	184934000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	220	Utdanningsdirektoratet	1	Driftsutgifter	442429000	639000	441790000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	220	Utdanningsdirektoratet	21	Spesielle driftsutgifter, kan nyttes under post 70	281766000	-473000	282239000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	222	Statlige skoler og fjernundervisningstjenester	1	Driftsutgifter	168545000	5588000	162957000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	225	Tiltak i grunnopplæringen	1	Driftsutgifter	32493000	1821000	30672000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	225	Tiltak i grunnopplæringen	21	Spesielle driftsutgifter	149233000	3024000	146209000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	225	Tiltak i grunnopplæringen	61	Rentekompensasjon for investeringer i læringsarenaer og større utstyr som bidrar til mer praktisk og variert opplæring	30000000	-10000000	40000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	225	Tiltak i grunnopplæringen	63	Tilskudd til samisk i grunnopplæringen	152072000	-4023000	156095000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	225	Tiltak i grunnopplæringen	64	Tilskudd til opplæring av barn og unge som søker opphold i Norge	276829000	26583000	250246000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	225	Tiltak i grunnopplæringen	65	Rentekompensasjon for skole- og svømmeanlegg	242000000	14000000	228000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	225	Tiltak i grunnopplæringen	67	Tilskudd til opplæring i kvensk eller finsk	9226000	-889000	10115000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	225	Tiltak i grunnopplæringen	68	Tilskudd til opplæring i kriminalomsorgen	382267000	-923000	383190000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	225	Tiltak i grunnopplæringen	74	Prosjekttilskudd	12647000	-765000	13412000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	228	Tilskudd til private skoler mv.	70	Private grunnskoler, overslagsbevilgning	4441414000	122238000	4319176000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	228	Tilskudd til private skoler mv.	71	Private videregående skoler, overslagsbevilgning	2585223000	141986000	2443237000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	228	Tilskudd til private skoler mv.	72	Diverse skoler som gir yrkesrettet opplæring, overslagsbevilgning	169589000	-8301000	177890000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	228	Tilskudd til private skoler mv.	73	Private grunnskoler i utlandet, overslagsbevilgning	167868000	-5770000	173638000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	228	Tilskudd til private skoler mv.	74	Private videregående skoler i utlandet, overslagsbevilgning	31661000	4237000	27424000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	228	Tilskudd til private skoler mv.	75	Private skoler med særskilt tilrettelagt opplæring for elever med dokumenterte behov, overslagsbevilgning	642742000	9120000	633622000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	228	Tilskudd til private skoler mv.	76	Andre private skoler, overslagsbevilgning	83191000	5409000	77782000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	228	Tilskudd til private skoler mv.	77	Den tysk-norske skolen i Oslo, overslagsbevilgning	44604000	-822000	45426000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	228	Tilskudd til private skoler mv.	78	Kompletterende undervisning	27825000	-691000	28516000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	228	Tilskudd til private skoler mv.	81	Elevutveksling til utlandet	508000	-2014000	2522000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	228	Tilskudd til private skoler mv.	82	Kapital- og husleietilskudd til private skoler	82950000	-319000	83269000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	228	Tilskudd til private skoler mv.	84	Redusert foreldrebetaling i skolefritidsordningen ved private skoler	121387000	-27000000	148387000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	240	Fagskoler	61	Utviklingsmidler for høyere yrkesfaglig utdanning, kan overføres	72611000	-5659000	78270000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	253	Folkehøyskoler	70	Tilskudd til folkehøyskoler	1141790000	-11423000	1153213000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	256	Direktoratet for høyere utdanning og kompetanse	1	Driftsutgifter	542558000	6681000	535877000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	256	Direktoratet for høyere utdanning og kompetanse	21	Spesielle driftsutgifter	20899000	5200000	15699000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	257	Kompetanseprogrammet	70	Tilskudd, kan overføres	253305000	10960000	242345000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	258	Tiltak for livslang læring	21	Spesielle driftsutgifter, kan overføres	44125000	-44780000	88905000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	270	Studentvelferd	74	Tilskudd til velferdsarbeid mv.	205138000	46000000	159138000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	270	Studentvelferd	75	Tilskudd til bygging av studentboliger	1355773000	108802000	1246971000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	273	Kunnskapssektorens tjenesteleverandør – Sikt	50	Virksomhetskostnader	220080000	-7659000	227739000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	275	Tiltak for høyere utdanning og forskning	21	Spesielle driftsutgifter, kan overføres, kan nyttes under post 70	36880000	-1206000	38086000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	284	De nasjonale forskningsetiske komiteene	1	Driftsutgifter	23981000	1206000	22775000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	285	Norges forskningsråd	1	Driftsutgifter	786021000	960000	785061000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	285	Norges forskningsråd	21	Spesielle driftsutgifter	110264000	-5000000	115264000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	285	Norges forskningsråd	71	Strategiske forskningsprioriteringer, kan overføres	2774296000	-556167000	3330463000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	285	Norges forskningsråd	72	Langsiktig, grunnleggende forskning, kan overføres	1379970000	-427620000	1807590000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	288	Internasjonale samarbeidstiltak	72	Internasjonale grunnforskningsorganisasjoner	463268000	-6398000	469666000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	288	Internasjonale samarbeidstiltak	73	EUs rammeprogram for forskning og innovasjon	3716462000	-99843000	3816305000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	288	Internasjonale samarbeidstiltak	74	EUs program for utdanning, opplæring, ungdom og idrett	1256811000	-27411000	1284222000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	315	Frivillighetsformål	70	Merverdiavgiftskompensasjon til frivillige organisasjoner, kan overføres	3149000000	70000000	3079000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	315	Frivillighetsformål	71	Strømstøtteordning for frivillige organisasjoner, kan overføres	130300000	1000000	129300000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	315	Frivillighetsformål	86	Idrettstiltak	149650000	100000000	49650000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	320	Kulturdirektoratet og Kulturrådet m.m.	1	Driftsutgifter	225740000	4300000	221440000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	320	Kulturdirektoratet og Kulturrådet m.m.	75	Tilskudd til litteraturhus, kunstscener og kompanier m.m.	342165000	200000	341965000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	322	Bygg og offentlige rom	21	Spesielle driftsutgifter, kan overføres	86879000	40000000	46879000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	323	Musikk og scenekunst	21	Spesielle driftsutgifter, kan overføres	65571000	-8945000	74516000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	325	Allmenne kulturformål	1	Driftsutgifter	76682000	-200000	76882000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	325	Allmenne kulturformål	21	Forskning, utredning og spesielle driftsutgifter, kan overføres	29600000	2400000	27200000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	325	Allmenne kulturformål	70	Norges forskningsråd, kan overføres	14300000	-6200000	20500000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	327	Nidaros domkirkes restaureringsarbeider mv.	21	Spesielle driftsutgifter	8032000	3000000	5032000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	328	Museer m.m.	78	Andre museums- og kulturverntiltak	91280000	-2400000	93680000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	329	Arkivformål	21	Spesielle driftsutgifter, kan overføres	1665000	-4400000	6065000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	335	Medieformål	21	Spesielle driftsutgifter	8245000	3300000	4945000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	335	Medieformål	74	Tilskudd til lokale lyd- og bildemedier, kan overføres	22300000	-2400000	24700000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	400	Justis- og beredskapsdepartementet	71	Tilskudd til internasjonale organisasjoner	21818000	-1000000	22818000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	400	Justis- og beredskapsdepartementet	73	Tilskudd til Norges forskningsråd, kan overføres	73417000	-20000000	93417000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	414	Forliksråd og andre domsutgifter	1	Driftsutgifter	408586000	2150000	406436000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	430	Kriminalomsorgen	1	Driftsutgifter	6736065000	62000000	6674065000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	430	Kriminalomsorgen	21	Spesielle driftsutgifter, kan overføres, kan nyttes under kap. 430 post 1	148500000	18000000	130500000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	430	Kriminalomsorgen	45	Større utstyrsanskaffelser og vedlikehold, kan overføres	23684000	-35000000	58684000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	433	Konfliktrådet	1	Driftsutgifter	214629000	-4950000	219579000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	433	Konfliktrådet	60	Tilskudd til kommuner	28620000	-6200000	34820000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	433	Konfliktrådet	70	Tilskudd, kan overføres	64104000	-50000	64154000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	440	Politiet	1	Driftsutgifter, kan nyttes under kap. 443 post 1	25939504000	-26300000	25965804000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	440	Politiet	21	Spesielle driftsutgifter – forskning og utvikling, kan overføres	5250000	-14000000	19250000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	440	Politiet	22	Søk etter antatt omkomne, kan overføres	9000000	4000000	5000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	440	Politiet	23	Sideutgifter i forbindelse med sivile gjøremål	38167000	8000000	30167000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	440	Politiet	25	Variable utgifter ved ankomst, mottak og retur i politiets utlendingsforvaltning	162120000	-40000000	202120000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	440	Politiet	48	Tildeling fra EUs grense- og visumfinansieringsordninger, kan overføres	154268000	-69839000	224107000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	440	Politiet	73	Internasjonale forpliktelser, mv., kan overføres	897777000	25000000	872777000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	443	Påtalemyndigheten i politiet	1	Driftsutgifter, kan nyttes under kap. 440 post 1	1856843000	25000000	1831843000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	444	Politiets sikkerhetstjeneste (PST)	1	Driftsutgifter	1947084000	29751000	1917333000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	444	Politiets sikkerhetstjeneste (PST)	45	Større utstyrsanskaffelser og vedlikehold, kan overføres	65296000	-17000000	82296000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	451	Direktoratet for samfunnssikkerhet og beredskap	1	Driftsutgifter	1706191000	6040000	1700151000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	451	Direktoratet for samfunnssikkerhet og beredskap	21	Spesielle driftsutgifter	47658000	19200000	28458000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	451	Direktoratet for samfunnssikkerhet og beredskap	22	Spesielle driftsutgifter – Nødnett, kan overføres	644443000	20000000	624443000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	451	Direktoratet for samfunnssikkerhet og beredskap	45	Større utstyrsanskaffelser og vedlikehold, kan overføres	237570000	19200000	218370000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	454	Redningshelikoptertjenesten	1	Driftsutgifter	1391145000	-34094000	1425239000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	454	Redningshelikoptertjenesten	45	Større utstyrsanskaffelser og vedlikehold, kan overføres	1048523000	-591243000	1639766000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	457	Nasjonal sikkerhetsmyndighet	1	Driftsutgifter	574535000	-12700000	587235000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	457	Nasjonal sikkerhetsmyndighet	45	Større utstyrsanskaffelser og vedlikehold, kan overføres	32358000	20000000	12358000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	466	Særskilte straffesaksutgifter m.m.	21	Spesielle driftsutgifter	954681000	-906853000	1861534000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	466	Særskilte straffesaksutgifter m.m.	70	(Ny) Juridisk bistand, bevilges med	1045319000			
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	470	Fri rettshjelp	21	Spesielle driftsutgifter	553863000	-367312000	921175000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	470	Fri rettshjelp	70	(Ny) Juridisk bistand, bevilges med	246112000			
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	470	Fri rettshjelp	72	Tilskudd til spesielle rettshjelptiltak	99988000	5000000	94988000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	471	Statens erstatningsansvar og Stortingets rettferdsvederlagsordning	72	Erstatning i anledning av straffeforfølging, overslagsbevilgning	250000000	50000000	200000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	471	Statens erstatningsansvar og Stortingets rettferdsvederlagsordning	73	Stortingets rettferdsvederlagsordning	32000000	-6332000	38332000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	473	Statens sivilrettsforvaltning	70	Erstatning til voldsofre, overslagsbevilgning	660000000	50000000	610000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	475	Bobehandling	1	Driftsutgifter, overslagsbevilgning	202189000	12481000	189708000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	475	Bobehandling	21	Spesielle driftsutgifter, kan overføres	14496000	4900000	9596000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	480	Svalbardbudsjettet	50	Tilskudd	573362000	-70000000	643362000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	490	Utlendingsdirektoratet	1	Driftsutgifter	1453867000	277000	1453590000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	490	Utlendingsdirektoratet	21	Spesielle driftsutgifter, asylmottak	2626688000	-136803000	2763491000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	490	Utlendingsdirektoratet	22	Spesielle driftsutgifter, tolk og oversettelse	14941000	-700000	15641000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	490	Utlendingsdirektoratet	30	Ombygginger, ankomstsenter for asylregistrering og mottak, kan overføres	6596000	1596000	5000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	490	Utlendingsdirektoratet	60	Tilskudd til vertskommuner for asylmottak	420953000	-30158000	451111000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	490	Utlendingsdirektoratet	70	Stønader til beboere i asylmottak	590017000	-85649000	675666000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	490	Utlendingsdirektoratet	72	Assistert retur og reintegrering i hjemlandet, kan overføres	76874000	-2576000	79450000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	490	Utlendingsdirektoratet	75	Reiseutgifter for flyktninger fra utlandet, kan overføres	1988000	-1893000	3881000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	500	Kommunal- og distriktsdepartementet	21	Spesielle driftsutgifter, kan overføres, kan nyttes under post 70	51991000	-2120000	54111000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	500	Kommunal- og distriktsdepartementet	70	Diverse formål, kan overføres, kan nyttes under post 21	6376000	3000000	3376000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	500	Kommunal- og distriktsdepartementet	72	Norges forskningsråd, kan overføres	73500000	-5235000	78735000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	571	Rammetilskudd til kommuner	60	Innbyggertilskudd	202300293000	149100000	202151193000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	572	Rammetilskudd til fylkeskommuner	60	Innbyggertilskudd	58712766000	490000000	58222766000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	575	Ressurskrevende tjenester	60	Toppfinansieringsordning, overslagsbevilgning	13728217000	-521728000	14249945000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	578	Valgdirektoratet	1	Driftsutgifter	80147000	1000000	79147000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	579	Valgutgifter	1	Driftsutgifter	6832000	-2000000	8832000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	581	Bolig- og bomiljøtiltak	70	Bostøtte, overslagsbevilgning	4133000000	-150000000	4283000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	581	Bolig- og bomiljøtiltak	78	Boligtiltak, kan overføres	61242000	20000000	41242000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	590	Planlegging og byutvikling	81	Kompetansetiltak innen planlegging og geodata, kan overføres	10355000	120000	10235000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	595	Statens kartverk	21	Spesielle driftsutgifter, kan overføres, kan nyttes under post 1 og 45	407935000	33300000	374635000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	595	Statens kartverk	30	Geodesiobservatoriet, kan overføres	33900000	900000	33000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	601	Utredningsvirksomhet, forskning mv.	70	Tilskudd	59998000	-9500000	69498000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	601	Utredningsvirksomhet, forskning mv.	74	Tilskudd til Norges forskningsråd, kan overføres	112584000	-32100000	144684000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	605	Arbeids- og velferdsetaten	1	Driftsutgifter	15941292000	-7563000	15948855000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	611	Pensjoner av statskassen	1	Driftsutgifter, overslagsbevilgning	15000000	-2000000	17000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	612	Tilskudd til Statens pensjonskasse	1	Driftsutgifter, overslagsbevilgning	12948000000	-1170000000	14118000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	612	Tilskudd til Statens pensjonskasse	22	Sluttoppgjør, overslagsbevilgning	-172000000	14000000	-186000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	634	Arbeidsmarkedstiltak	21	Forsøk med tilrettelagt videregående opplæring, kan overføres	48768000	-5000000	53768000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	634	Arbeidsmarkedstiltak	70	Forsøk med ungdomsprogramytelse, kan overføres	140000000	-69000000	209000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	634	Arbeidsmarkedstiltak	76	Tiltak for arbeidssøkere, kan overføres	7437541000	-300000000	7737541000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	640	Arbeidstilsynet	1	Driftsutgifter	973197000	-1542000	974739000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	647	Kompensasjonsordning for oljepionerene	1	Driftsutgifter, kan overføres	13973000	-7500000	21473000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	647	Kompensasjonsordning for oljepionerene	70	Kompensasjonsutbetalinger til oljepionerene, overslagsbevilgning	80000000	-358000000	438000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	660	Krigspensjon	71	Tilskudd, sivile, overslagsbevilgning	57000000	1000000	56000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	666	Avtalefestet pensjon (AFP)	70	Tilskudd, overslagsbevilgning	4720000000	10000000	4710000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	667	Supplerende stønad	70	Tilskudd til personer over 67 år med kort botid, overslagsbevilgning	455000000	10000000	445000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	667	Supplerende stønad	71	Tilskudd til uføre flyktninger med kort botid, overslagsbevilgning	385000000	5000000	380000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	671	Bosetting av flyktninger og tiltak for innvandrere	60	Integreringstilskudd, kan overføres	17077698000	-205496000	17283194000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	671	Bosetting av flyktninger og tiltak for innvandrere	61	Særskilt tilskudd ved bosetting av enslige mindreårige flyktninger, overslagsbevilgning	2147680000	-60407000	2208087000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	671	Bosetting av flyktninger og tiltak for innvandrere	71	Tilskudd til integreringsarbeid i regi av sivilsamfunn og frivillige organisasjoner	256793000	-4017000	260810000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	671	Bosetting av flyktninger og tiltak for innvandrere	73	Tilskudd	21843000	450000	21393000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	672	Opplæring i norsk og samfunnskunnskap for voksne innvandrere	21	Spesielle driftsutgifter, kan overføres	85841000	-5500000	91341000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	672	Opplæring i norsk og samfunnskunnskap for voksne innvandrere	60	Tilskudd til opplæring i norsk og samfunnskunnskap for voksne innvandrere	1512412000	88005000	1424407000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	701	Digitalisering i helse- og omsorgstjenesten	21	Spesielle driftsutgifter, kan overføres, kan nyttes under post 70	194978000	10000000	184978000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	702	Beredskap	72	Kompensasjon til legemiddelgrossister	80977000	-5700000	86677000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	703	Internasjonalt samarbeid	71	Internasjonale organisasjoner	193662000	-4255000	197917000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	710	Vaksiner mv.	21	Spesielle driftsutgifter, kan overføres	291613000	-6500000	298113000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	710	Vaksiner mv.	22	Salgs- og beredskapsprodukter m.m., kan overføres	219883000	23600000	196283000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	714	Folkehelse	22	Gebyrfinansierte ordninger	25130000	-22042000	47172000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	714	Folkehelse	70	Rusmiddeltiltak mv., kan overføres	204760000	-750000	205510000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	732	Regionale helseforetak	21	Spesielle driftsutgifter, kan overføres	23806000	1500000	22306000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	732	Regionale helseforetak	70	Særskilte tilskudd, kan overføres, kan nyttes under postene 72, 73, 74 og 75	2136659000	-19800000	2156459000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	732	Regionale helseforetak	72	Basisbevilgning Helse Sør-Øst RHF	94698547000	410300000	94288247000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	732	Regionale helseforetak	73	Basisbevilgning Helse Vest RHF	33463314000	143600000	33319714000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	732	Regionale helseforetak	74	Basisbevilgning Helse Midt-Norge RHF	24758013000	106100000	24651913000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	732	Regionale helseforetak	75	Basisbevilgning Helse Nord RHF	20947006000	90000000	20857006000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	732	Regionale helseforetak	76	Innsatsstyrt finansiering, overslagsbevilgning	33793173000	183033000	33610140000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	732	Regionale helseforetak	77	Laboratorie- og radiologiske undersøkelser, overslagsbevilgning	4710095000	-159000000	4869095000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	732	Regionale helseforetak	80	Kompensasjon for merverdiavgift, overslagsbevilgning	11590115000	335000000	11255115000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	732	Regionale helseforetak	83	Byggelånsrenter, overslagsbevilgning	627100000	-23900000	651000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	732	Regionale helseforetak	86	Driftskreditter	2287000000	-400000000	2687000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	737	Historiske pensjonskostnader	70	Tilskudd, overslagsbevilgning	61844000	-20000000	81844000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	741	Norsk pasientskadeerstatning	71	Særskilte tilskudd	27202000	-10000000	37202000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	742	Nasjonalt klageorgan for helsetjenesten	21	Spesielle driftsutgifter, kan overføres	18932000	2000000	16932000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	745	Folkehelseinstituttet	1	Driftsutgifter	1589833000	-48800000	1638633000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	745	Folkehelseinstituttet	21	Spesielle driftsutgifter, kan overføres	251199000	48800000	202399000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	747	Direktoratet for strålevern og atomsikkerhet	45	Større utstyrsanskaffelser og vedlikehold, kan overføres	35787000	30000000	5787000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	760	Kommunale helse- og omsorgstjenester	21	Spesielle driftsutgifter, kan nyttes under postene 70 og 71	427838000	-8400000	436238000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	760	Kommunale helse- og omsorgstjenester	60	Kompetanse, rekruttering og innovasjon	1312723000	-22000000	1334723000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	760	Kommunale helse- og omsorgstjenester	64	Kompensasjon for renter og avdrag	891000000	-6000000	897000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	760	Kommunale helse- og omsorgstjenester	71	Kompetanse-, forsknings- og rekrutteringstiltak, kan nyttes under post 21	314021000	-2200000	316221000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	765	Psykisk helse, rus og vold	21	Spesielle driftsutgifter, kan overføres, kan nyttes under post 72	187623000	-8300000	195923000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	780	Forskning	70	Norges forskningsråd, kan overføres	308622000	-66700000	375322000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	800	Barne- og familiedepartementet	70	Norges forskningsråd, kan overføres	30317000	-10500000	40817000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	840	Tiltak mot vold og overgrep	60	Tilskudd til oppgradering av krisesenterbygg	18140000	-2600000	20740000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	840	Tiltak mot vold og overgrep	61	Tilskudd til incest- og voldtektssentre, overslagsbevilgning	132195000	-600000	132795000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	840	Tiltak mot vold og overgrep	70	Tilskudd til voldsforebyggende tiltak mv., kan nyttes under post 21 og post 61 og kap. 858 post 1	170915000	5000000	165915000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	841	Samliv og konfliktløsning	21	Spesielle driftsutgifter, meklingsgodtgjørelse, overslagsbevilgning	18961000	1200000	17761000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	842	Familievern	1	Driftsutgifter, kan nyttes under post 70	442607000	1900000	440707000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	843	Adopsjonsstøtte	70	Tilskudd til foreldre som adopterer barn fra utlandet, overslagsbevilgning	1100000	-1500000	2600000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	844	Kontantstøtte	70	Tilskudd, overslagsbevilgning	740000000	40000000	700000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	845	Barnetrygd	70	Tilskudd, overslagsbevilgning	30140000000	-90000000	30230000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	846	Familie- og oppveksttiltak	70	Barne- og ungdomsorganisasjoner	270959000	50000000	220959000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	853	Barneverns- og helsenemndene	1	Driftsutgifter	281425000	4800000	276625000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	854	Tiltak i barne- og ungdomsvernet	21	Spesielle driftsutgifter	47448000	-5500000	52948000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	854	Tiltak i barne- og ungdomsvernet	23	Kompetansehevingstiltak i barnevernet, kan nyttes under post 72	58255000	-7000000	65255000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	854	Tiltak i barne- og ungdomsvernet	61	Utvikling i kommunene, kan nyttes under post 72	192019000	-11700000	203719000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	854	Tiltak i barne- og ungdomsvernet	72	Tilskudd til forskning og kompetanseutvikling i barnevernet, kan overføres, kan nyttes under post 23	166459000	11700000	154759000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	855	Statlig forvaltning av barnevernet	1	Driftsutgifter, kan nyttes under post 22	5055988000	-49000000	5104988000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	855	Statlig forvaltning av barnevernet	21	Spesielle driftsutgifter, kan overføres	22931000	-9600000	32531000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	855	Statlig forvaltning av barnevernet	22	Kjøp av private barnevernstjenester, kan nyttes under post 1	5180300000	351000000	4829300000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	856	Barnevernets omsorgssenter for enslige, mindreårige asylsøkere	22	Kjøp av plasser i private omsorgssentre, kan nyttes under post 1	243334000	5900000	237434000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	865	Forbrukerpolitiske tiltak	21	Spesielle driftsutgifter, kan overføres, kan nyttes under post 50	2672000	-140000	2812000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	865	Forbrukerpolitiske tiltak	70	Tilskudd, kan nyttes under post 21	4257000	140000	4117000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	882	Kirkebygg og gravplasser	60	Rentekompensasjon – kirkebygg	95100000	10100000	85000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	883	Kirkebevaringsfondet	60	Tilskudd til kulturhistorisk verdifulle kirkebygg, kan overføres	230950000	-161200000	392150000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	900	Nærings- og fiskeridepartementet	1	Driftsutgifter	550500000	-4900000	555400000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	900	Nærings- og fiskeridepartementet	21	Spesielle driftsutgifter, kan overføres	78701000	-300000	79001000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	900	Nærings- og fiskeridepartementet	26	Forvaltning av grunneiendom på Svalbard, kan overføres	12563000	1500000	11063000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	900	Nærings- og fiskeridepartementet	71	Miljøtiltak Raufoss	4066000	-2400000	6466000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	902	Justervesenet	1	Driftsutgifter	160270000	-2000000	162270000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	903	Norsk akkreditering	1	Driftsutgifter	93223000	5600000	87623000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	904	Brønnøysundregistrene	1	Driftsutgifter	615751000	-3500000	619251000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	904	Brønnøysundregistrene	45	Større utstyrsanskaffelser og vedlikehold, kan overføres	120572000	-19300000	139872000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	906	Direktoratet for mineralforvaltning med Bergmesteren for Svalbard	32	Miljøtiltak Folldal, kan overføres	21700000	-24000000	45700000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	907	Norsk nukleær dekommisjonering	1	Driftsutgifter	457359000	-6000000	463359000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	907	Norsk nukleær dekommisjonering	30	Opprydding Søve, kan overføres	37170000	-27000000	64170000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	908	Institutt for energiteknikk	71	Tilskudd til sikring av atomanlegg	74540000	-14900000	89440000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	908	Institutt for energiteknikk	72	Lån til flytting av laboratorier og infrastruktur	0	-78500000	78500000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	909	Tiltak for sysselsetting av sjøfolk	73	Tilskudd til sysselsetting av sjøfolk, overslagsbevilgning	2609000000	30000000	2579000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	911	Konkurransetilsynet	1	Driftsutgifter	157418000	3000000	154418000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	912	Klagenemndssekretariatet	21	(Ny) Spesielle driftsutgifter, bevilges med	1330000			
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	915	Regelrådet	1	Driftsutgifter	5034000	1980000	3054000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	917	Fiskeridirektoratet	1	Driftsutgifter	546925000	-200000	547125000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	917	Fiskeridirektoratet	22	Fiskeriforskning og -overvåking, kan overføres	164500000	18800000	145700000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	917	Fiskeridirektoratet	23	Prisråd for havbruk	15035000	-3365000	18400000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	919	Diverse fiskeriformål	60	Tilskudd til kommuner og fylkeskommuner, kan overføres	2035866000	463100000	1572766000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	919	Diverse fiskeriformål	73	Tilskudd til kompensasjon for CO2-avgift	642200000	1800000	640400000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	919	Diverse fiskeriformål	74	Erstatninger, kan overføres	396000	-1500000	1896000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	919	Diverse fiskeriformål	76	Tilskudd til fiskeriforskning, kan overføres	9300000	1000000	8300000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	920	Norges forskningsråd	70	Tilskudd til næringsrettet forskning, kan overføres	828800000	-328400000	1157200000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	920	Norges forskningsråd	72	Tilskudd til marin og maritim forskning, kan overføres	302500000	-153000000	455500000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	922	Romvirksomhet	70	Kontingent i European Space Agency (ESA)	289458000	-884000	290342000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	922	Romvirksomhet	71	Internasjonal romvirksomhet	696147000	-3724000	699871000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	922	Romvirksomhet	73	EUs romprogrammer	485620000	-8960000	494580000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	923	Havforskningsinstituttet	22	Fiskeriforskning og -overvåking, kan overføres	296200000	33800000	262400000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	924	Internasjonale samarbeidsprogrammer	70	Tilskudd	374433000	-18867000	393300000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	951	Store Norske Spitsbergen Kulkompani AS	90	Lån, kan overføres	230300000	-85700000	316000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	951	Store Norske Spitsbergen Kulkompani AS	96	Aksjekapital	28900000	-18900000	47800000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	952	Investinor AS	50	(Ny) Risikokapital, bevilges med	15000000			
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	952	Investinor AS	52	(Ny) Investeringer i fond rettet mot Ukrainsk forsvarsindustri, bevilges med	333000000			
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	952	Investinor AS	95	(Ny) Kapitalinnskudd, bevilges med	28000000			
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1100	Landbruks- og matdepartementet	1	Driftsutgifter	194932000	-367000	195299000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1135	Veterinærinstituttet	50	Kunnskapsutvikling, formidling og beredskap	121583000	89000	121494000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1137	Forskning og innovasjon	54	Næringsrettet matforskning m.m.	265000000	20000000	245000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1137	Forskning og innovasjon	71	Forskningsaktivitet – Norges forskningsråd, kan overføres	125500000	-47000000	172500000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1142	Landbruksdirektoratet	1	Driftsutgifter	323241000	59000	323182000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1142	Landbruksdirektoratet	21	Spesielle driftsutgifter – Beredskapslagring av korn	85296000	3796000	81500000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1142	Landbruksdirektoratet	73	Tilskudd til erstatninger m.m. etter offentlige pålegg i plante- og husdyrproduksjon, overslagsbevilgning	119610000	64000000	55610000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1142	Landbruksdirektoratet	75	Stønad til jordbruks- og veksthusnæringen for ekstraordinære strømutgifter, overslagsbevilgning	414100000	173800000	240300000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1148	Naturskade – erstatninger	71	Naturskade – erstatninger, overslagsbevilgning	131200000	-11500000	142700000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1150	Til gjennomføring av jordbruksavtalen m.m.	50	Tilskudd til Landbrukets utviklingsfond	3002328000	300000000	2702328000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1150	Til gjennomføring av jordbruksavtalen m.m.	73	Pristilskudd, overslagsbevilgning	6756816000	106500000	6650316000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1152	Bionova	70	Tilskudd til bioøkonomi og klimatiltak i jordbruket, kan overføres	155000000	-50000000	205000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1300	Samferdselsdepartementet	70	Tilskudd til internasjonale organisasjoner	33500000	-9500000	43000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1301	Forskning og utvikling mv.	71	Norges forskningsråd, kan overføres	51100000	-14000000	65100000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1301	Forskning og utvikling mv.	72	Norges forskningsråd – NTP-formål, kan overføres	45000000	-17500000	62500000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1310	Flytransport	70	Kjøp av innenlandske flyruter, kan overføres	2534300000	35500000	2498800000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1315	Tilskudd til Avinor AS	71	Tilskudd til pålagte oppgaver, kan overføres	2254000000	32500000	2221500000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1315	Tilskudd til Avinor AS	72	Tilskudd til null- og lavutslippsluftfart, kan overføres	20000000	-20000000	40000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1320	Statens vegvesen	22	Drift og vedlikehold av riksveier, kan overføres, kan nyttes under postene 29, 30 og 32	11712300000	50000000	11662300000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1320	Statens vegvesen	32	Fellesprosjektet Vossebanen/E16 Arna-Stanghelle, kan overføres	900000000	-250000000	1150000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1320	Statens vegvesen	67	Militær mobilitet på fylkesveier, kan overføres	42000000	-60000000	102000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1320	Statens vegvesen	72	Tilskudd til riksveiferjedriften, kan overføres	3674500000	-50000000	3724500000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1352	Jernbanedirektoratet	21	Spesielle driftsutgifter – utredninger, kan overføres	115700000	-15000000	130700000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1352	Jernbanedirektoratet	70	Kjøp av persontransport med tog, kan overføres, kan nyttes under post 71	5684200000	-25600000	5709800000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1352	Jernbanedirektoratet	71	Kjøp av infrastrukturtjenester – drift og vedlikehold, kan nyttes under post 70	7526000000	-133000000	7659000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1352	Jernbanedirektoratet	72	Kjøp av infrastrukturtjenester - fornying og mindre investeringer	8158200000	154600000	8003600000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1352	Jernbanedirektoratet	73	Kjøp av infrastrukturtjenester – investeringer, kan nyttes under post 74 og kap. 1320 post 32	9091500000	350000000	8741500000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1352	Jernbanedirektoratet	75	Tilskudd til godsoverføring fra vei til jernbane	109700000	-30000000	139700000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1352	Jernbanedirektoratet	77	Kompensasjon til godstogselskaper etter uforutsette hendelser, kan overføres	115000000	-35000000	150000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1358	Norske tog AS	70	Lån, kan overføres	226900000	-349100000	576000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1358	Norske tog AS	90	Lån, kan overføres	680900000	-1047100000	1728000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1400	Klima- og miljødepartementet	21	Spesielle driftsutgifter	67945000	-1000000	68945000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1400	Klima- og miljødepartementet	76	Støtte til nasjonale og internasjonale miljøtiltak, kan overføres	125746000	1000000	124746000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1410	Kunnskap om klima og miljø	73	Norges forskningsråd, kan overføres	355175000	-95543000	450718000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1412	Meteorologiformål	70	Internasjonale samarbeidsprosjekter	154232000	-11496000	165728000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1420	Miljødirektoratet	1	Driftsutgifter	1018133000	-3500000	1021633000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1420	Miljødirektoratet	21	Spesielle driftsutgifter	834692000	2000000	832692000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1420	Miljødirektoratet	23	Oppdrags- og gebyrrelatert virksomhet	287181000	15490000	271691000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1420	Miljødirektoratet	32	Statlige erverv, vern av naturområder, kan overføres	677497000	300500000	376997000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1420	Miljødirektoratet	60	Tilskudd til Natursats – tiltak og planlegging for natur i kommunene, kan overføres	135826000	-14000000	149826000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1420	Miljødirektoratet	61	Tilskudd til klimatiltak, klimatilpasning og sirkulærøkonomi, kan overføres	156971000	-17113000	174084000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1420	Miljødirektoratet	62	Tilskudd til grønn skipsfart, kan overføres	39375000	-103025000	142400000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1420	Miljødirektoratet	71	Tilskudd til tiltak mot marin forsøpling, kan overføres	57363000	28000000	29363000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1420	Miljødirektoratet	75	Vrakpant og tilskudd til innlevering og behandling av kasserte fritidsbåter og kjøretøy, overslagsbevilgning	384212000	-29000000	413212000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1420	Miljødirektoratet	80	Tilskudd til tiltak for å ta vare på natur, kan overføres	358908000	-55000000	413908000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1428	Enova SF	50	Overføring til Klima- og energifondet	11804808000	4100000000	7704808000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1428	Enova SF	52	Tilskudd til landstrøm, kan overføres	36194000	7100000	29094000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1471	Norsk Polarinstitutt	21	Spesielle driftsutgifter, Troll forskningsstasjon, kan overføres	158037000	-6500000	164537000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1471	Norsk Polarinstitutt	22	Drift av forskningsinfrastruktur, kan overføres	85800000	6500000	79300000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1471	Norsk Polarinstitutt	23	Eksterne prosjekter, kan overføres	107000000	-13000000	120000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1471	Norsk Polarinstitutt	45	Større utstyrsanskaffelser og vedlikehold, kan overføres	189000000	92000000	97000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1481	Klimakvoter	22	Internasjonalt samarbeid under Parisavtalens artikkel 6, kan overføres	42026000	-372974000	415000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1482	Internasjonale klima- og utviklingstiltak	1	Driftsutgifter	79194000	-4000000	83194000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1482	Internasjonale klima- og utviklingstiltak	73	Klima- og skoginitiativet, kan overføres, kan nyttes under post 21	3881538000	4022000	3877516000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1500	Digitaliserings- og forvaltningsdepartementet	1	Driftsutgifter	253453000	310000	253143000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1500	Digitaliserings- og forvaltningsdepartementet	21	Spesielle driftsutgifter, kan overføres, kan nyttes under post 70	57452000	11000000	46452000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1500	Digitaliserings- og forvaltningsdepartementet	71	Forskningsmidler til Norges forskningsråd, kan overføres	65300000	-30000000	95300000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1510	Departementenes sikkerhets- og serviceorganisasjon	1	Driftsutgifter	977642000	98896000	878746000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1515	Departementenes digitaliseringsorganisasjon	1	Driftsutgifter	527135000	20367000	506768000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1515	Departementenes digitaliseringsorganisasjon	22	Større IKT-/digitaliseringsprosjekter, kan overføres	65747000	-529000000	594747000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1530	Byggeprosjekter utenfor husleieordningen	33	Videreføring av byggeprosjekter, kan overføres	4085000000	-100000000	4185000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1530	Byggeprosjekter utenfor husleieordningen	45	Større utstyrsanskaffelser og vedlikehold, kan overføres	1522000000	-200000000	1722000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1534	Erstatningslokaler for departementene	1	Driftsutgifter	10000000	-35600000	45600000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1540	Digitaliseringsdirektoratet	22	Bruk av nasjonale fellesløsninger	202300000	-21700000	224000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1540	Digitaliseringsdirektoratet	29	Tjenesteeierfinansiert drift av Altinn, kan overføres	177300000	11300000	166000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1541	IT- og ekompolitikk	22	Utvikling, gjennomføring og samordning av IT- og ekompolitikken, kan overføres, kan nyttes under post 70	71574000	45000000	26574000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1542	Internasjonalt samarbeid	70	Internasjonale program	378412000	-63032000	441444000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1543	Nasjonal kommunikasjonsmyndighet	1	Driftsutgifter	287598000	-20159000	307757000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1543	Nasjonal kommunikasjonsmyndighet	45	Større utstyrsanskaffelser og vedlikehold, kan overføres	41164000	20000000	21164000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1543	Nasjonal kommunikasjonsmyndighet	70	Telesikkerhet og -beredskap, kan overføres	433061000	9800000	423261000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1560	Tariffavtalte avsetninger mv.	72	Pensjonskostnader tjenestemannsorganisasjonene	29500000	-14000000	43500000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1565	Boliglånsordningen i Statens pensjonskasse	1	Driftsutgifter	68000000	2000000	66000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1565	Boliglånsordningen i Statens pensjonskasse	90	Utlån, overslagsbevilgning	14200000000	2300000000	11900000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1600	Finansdepartementet	21	Spesielle driftsutgifter, kan overføres	57716000	-6800000	64516000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1605	Direktoratet for forvaltning og økonomistyring	1	Driftsutgifter	1255719000	46800000	1208919000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1610	Tolletaten	45	Større utstyrsanskaffelser og vedlikehold, kan overføres	113176000	-280000000	393176000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1618	Skatteetaten	21	Spesielle driftsutgifter	100000000	-12924000	112924000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1618	Skatteetaten	50	Skatte- og avgiftsforskning	5463000	-900000	6363000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1620	Statistisk sentralbyrå	1	Driftsutgifter	809448000	-7000000	816448000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1632	Kompensasjon for merverdiavgift	61	Tilskudd til kommuner og fylkeskommuner, overslagsbevilgning	32900000000	-300000000	33200000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1632	Kompensasjon for merverdiavgift	72	Tilskudd til private og ideelle virksomheter, overslagsbevilgning	2850000000	50000000	2800000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1633	Nettoordning, statlig betalt merverdiavgift	1	Driftsutgifter, overslagsbevilgning	14000000000	500000000	13500000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1635	Forskuttering av erstatningskrav	70	Utbetaling av erstatning, kan overføres	0	-1000000	1000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1650	Statsgjeld, renter mv.	89	Renter og provisjon mv. på innenlandsk statsgjeld, overslagsbevilgning	21200000000	327200000	20872800000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1651	Statsgjeld, avdrag og innløsning	98	Avdrag på innenlandsk statsgjeld, overslagsbevilgning	49033000000	3875000000	45158000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1700	Forsvarsdepartementet	1	Driftsutgifter	904051000	8966000	895085000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1700	Forsvarsdepartementet	43	Til disposisjon for Forsvarsdepartementet, kan overføres	0	-6786000	6786000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1700	Forsvarsdepartementet	53	Risikokapital, NATO innovasjonsfond	15953000	861000	15092000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1700	Forsvarsdepartementet	71	Overføringer til andre, kan overføres	101795000	-1400000	103195000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1700	Forsvarsdepartementet	72	Tilskudd til Norges forskningsråd, kan overføres	31000000	-18200000	49200000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1700	Forsvarsdepartementet	73	Forskning og utvikling, kan overføres	82529000	-85931000	168460000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1700	Forsvarsdepartementet	78	Norges tilskudd til NATOs og internasjonale driftsbudsjetter, kan overføres	1232272000	-20584000	1252856000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1700	Forsvarsdepartementet	90	Kapitalinnskudd, NATO innovasjonsfond	28718000	1599000	27119000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1710	Forsvarsbygg og nybygg og nyanlegg	1	Driftsutgifter, kan overføres	7877371000	-363855000	8241226000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1710	Forsvarsbygg og nybygg og nyanlegg	47	Nybygg og nyanlegg, kan overføres, kan nyttes under kap. 1760 post 45	8108658000	187000000	7921658000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1720	Forsvaret	1	Driftsutgifter	51223694000	724336000	50499358000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1730	Forsvarshistorisk museum	1	Driftsutgifter	209676000	1663000	208013000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1740	Statens graderte plattformtjenester	1	Driftsutgifter, kan overføres, kan nyttes under kap. 1740 post 45	728662000	15305000	713357000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1740	Statens graderte plattformtjenester	45	Større utstyrsanskaffelser og vedlikehold, kan overføres	209333000	30000000	179333000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1750	Militær støtte til Ukraina	21	Spesielle driftsutgifter, kan overføres, kan nyttes under kap. 1750 post 79	45067155000	-3395059000	48462214000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1750	Militær støtte til Ukraina	79	Tilskudd til militær støtte for Ukraina, kan overføres, kan nyttes under kap. 1750 post 21	22862170000	4085619000	18776551000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1760	Forsvarsmateriell og større anskaffelser og vedlikehold	1	Driftsutgifter, kan nyttes under kap. 1760 post 45	2756779000	66843000	2689936000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1760	Forsvarsmateriell og større anskaffelser og vedlikehold	44	Fellesfinansierte investeringer, nasjonalfinansiert andel, kan overføres	243133000	-73000000	316133000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1760	Forsvarsmateriell og større anskaffelser og vedlikehold	45	Større utstyrsanskaffelser og vedlikehold, kan overføres, kan nyttes under kap. 1710 post 47	31249683000	-607462000	31857145000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1760	Forsvarsmateriell og større anskaffelser og vedlikehold	48	Fellesfinansierte investeringer, fellesfinansiert andel, kan overføres	0	-290645000	290645000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1760	Forsvarsmateriell og større anskaffelser og vedlikehold	75	Fellesfinansierte investeringer, Norges tilskudd til NATOs investeringsprogram for sikkerhet, kan overføres, kan nyttes under kap. 1760 post 44	286115000	-164494000	450609000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1791	Redningshelikoptertjenesten	1	Driftsutgifter	805312000	5848000	799464000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1800	Energidepartementet	70	Tilskudd til internasjonale organisasjoner mv.	13200000	-1300000	14500000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1810	Sokkeldirektoratet	1	Driftsutgifter	450800000	-9700000	460500000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1820	Norges vassdrags- og energidirektorat	25	Krise- og hastetiltak i forbindelse med flom- og skredhendelser, kan overføres, kan nyttes under post 61	40000000	-110000000	150000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1820	Norges vassdrags- og energidirektorat	75	Strømstønadsordning, overslagsbevilgning	6000000000	1150000000	4850000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1820	Norges vassdrags- og energidirektorat	76	Strømstønad for nærvarme, kan overføres	2000000	-2500000	4500000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1820	Norges vassdrags- og energidirektorat	77	Norgespris for strøm, overslagsbevilgning	23400000000	8000000000	15400000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1820	Norges vassdrags- og energidirektorat	78	Norgespris for fjernvarme, overslagsbevilgning	1400000000	300000000	1100000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1825	Energieffektivisering og -omlegging	50	Klima- og energifondet	1350000000	50000000	1300000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1825	Energieffektivisering og -omlegging	60	Tilskudd til energitiltak i kommunale bygg, kan overføres	150000000	-50000000	200000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1850	Klima, industri og teknologi	72	Langskip – fangst og lagring av CO2, kan overføres	1550000000	-350000000	1900000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	1850	Klima, industri og teknologi	73	Norges forskningsråd, kan overføres	810000000	-180000000	990000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2309	Tilfeldige utgifter	1	Driftsutgifter	50000000	-6250000000	6300000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2315	Lønnsregulering for arbeidstakere i det statlige tariffområdet	1	Driftsutgifter	0	-129427000	129427000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2410	Statens lånekasse for utdanning	50	Avsetning til utdanningsstipend, overslagsbevilgning	10012433000	24205000	9988228000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2410	Statens lånekasse for utdanning	70	Utdanningsstipend, overslagsbevilgning	4877594000	80000000	4797594000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2410	Statens lånekasse for utdanning	72	Rentestøtte, overslagsbevilgning	3883538000	140725000	3742813000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2410	Statens lånekasse for utdanning	73	Avskrivninger, overslagsbevilgning	2913230000	58146000	2855084000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2410	Statens lånekasse for utdanning	90	Økt lån og rentegjeld, overslagsbevilgning	46934761000	506314000	46428447000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2412	Husbanken	90	Nye lån, overslagsbevilgning	27053000000	-2827000000	29880000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2421	Innovasjon Norge	50	Tilskudd til etablerere og bedrifter, inkl. tapsavsetninger	1148080000	6100000	1141980000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2421	Innovasjon Norge	70	Basiskostnader	210088000	25000000	185088000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2421	Innovasjon Norge	90	Lån fra statskassen til utlånsvirksomhet, overslagsbevilgning	64350000000	-1500000000	65850000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2426	Siva SF	71	Tilskudd til testfasiliteter	212396000	-6100000	218496000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2429	Eksportkredittordningen	90	Utlån	7500000000	500000000	7000000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2440	Statens direkte økonomiske engasjement i petroleumsvirksomheten	30	Investeringer	33500000000	-2000000000	35500000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2440	Statens direkte økonomiske engasjement i petroleumsvirksomheten	31	(Ny) Kjøp av eierandeler, bevilges med	100000000			
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2445	Statsbygg	39	Byggelånsrenter, kan overføres	121000000	-60000000	181000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2470	Statens pensjonskasse	45	Større utstyrsanskaffelser og vedlikehold, kan overføres	150369000	-30000000	180369000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2530	Foreldrepenger	70	Foreldrepenger ved fødsel, overslagsbevilgning	31440000000	910000000	30530000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2530	Foreldrepenger	71	Engangsstønad ved fødsel og adopsjon, overslagsbevilgning	700000000	-25000000	725000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2530	Foreldrepenger	72	Feriepenger av foreldrepenger, overslagsbevilgning	805000000	15000000	790000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2530	Foreldrepenger	73	Foreldrepenger ved adopsjon, overslagsbevilgning	16000000	2000000	14000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2531	Bidragsforskott	70	Forskott til utbetaling, overslagsbevilgning	780000000	15000000	765000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2540	Stønad under arbeidsledighet til fiskere og fangstmenn	70	Tilskudd, overslagsbevilgning	75000000	-15000000	90000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2541	Dagpenger	70	Dagpenger, overslagsbevilgning	16760000000	330000000	16430000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2542	Statsgaranti for lønnskrav ved konkurs mv.	70	Statsgaranti for lønnskrav ved konkurs mv., overslagsbevilgning	1130000000	115000000	1015000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2620	Stønad til enslig mor eller far	70	Overgangsstønad, overslagsbevilgning	1560000000	20000000	1540000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2620	Stønad til enslig mor eller far	72	Stønad til barnetilsyn til enslig mor eller far i arbeid, overslagsbevilgning	39000000	-2000000	41000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2650	Sykepenger	70	Sykepenger for arbeidstakere mv., overslagsbevilgning	66180000000	2070000000	64110000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2650	Sykepenger	71	Sykepenger for selvstendige, overslagsbevilgning	1850000000	-40000000	1890000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2650	Sykepenger	72	Pleie-, opplærings- og omsorgspenger mv., overslagsbevilgning	4400000000	90000000	4310000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2651	Arbeidsavklaringspenger	70	Arbeidsavklaringspenger, overslagsbevilgning	55900000000	-686000000	56586000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2651	Arbeidsavklaringspenger	71	Tilleggsstønad, overslagsbevilgning	135000000	-4000000	139000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2651	Arbeidsavklaringspenger	72	Legeerklæringer	496000000	1000000	495000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2655	Uførhet	70	Uføretrygd, overslagsbevilgning	141370000000	3000000	141367000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2655	Uførhet	75	Menerstatning ved yrkesskade, overslagsbevilgning	76000000	-10000000	86000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2661	Grunn- og hjelpestønad, hjelpemidler mv.	70	Grunnstønad, overslagsbevilgning	1850000000	-20000000	1870000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2661	Grunn- og hjelpestønad, hjelpemidler mv.	71	Hjelpestønad, overslagsbevilgning	2770000000	10000000	2760000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2661	Grunn- og hjelpestønad, hjelpemidler mv.	73	Hjelpemidler mv. under arbeid og utdanning	161000000	7000000	154000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2661	Grunn- og hjelpestønad, hjelpemidler mv.	74	Tilskudd til biler	1230000000	90000000	1140000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2661	Grunn- og hjelpestønad, hjelpemidler mv.	75	Bedring av funksjonsevnen, hjelpemidler	5290000000	-170000000	5460000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2661	Grunn- og hjelpestønad, hjelpemidler mv.	76	Bedring av funksjonsevnen, hjelpemidler som tjenester	490000000	-30000000	520000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2661	Grunn- og hjelpestønad, hjelpemidler mv.	77	Ortopediske hjelpemidler	2680000000	-360000000	3040000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2661	Grunn- og hjelpestønad, hjelpemidler mv.	78	Høreapparater	1070000000	-140000000	1210000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2661	Grunn- og hjelpestønad, hjelpemidler mv.	79	Aktivitetshjelpemidler til personer over 26 år, kan overføres	149465000	70000000	79465000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2670	Alderdom	70	Grunnpensjon, overslagsbevilgning	97670000000	-160000000	97830000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2670	Alderdom	71	Tilleggspensjon, overslagsbevilgning	199670000000	-240000000	199910000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2670	Alderdom	72	Inntektspensjon, overslagsbevilgning	47840000000	300000000	47540000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2670	Alderdom	73	Særtillegg, pensjonstillegg mv., overslagsbevilgning	11880000000	-105000000	11985000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2680	Etterlatte	70	Omstillingsstønad mv., overslagsbevilgning	1720000000	-20000000	1740000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2680	Etterlatte	74	Tilleggsstønader og stønad til skolepenger, overslagsbevilgning	400000	200000	200000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2680	Etterlatte	75	Stønad til barnetilsyn til gjenlevende i arbeid, overslagsbevilgning	1100000	100000	1000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2686	Stønad ved gravferd	70	Stønad ved gravferd, overslagsbevilgning	520000000	120000000	400000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2711	Spesialisthelsetjeneste mv.	70	Spesialisthjelp	3320000000	70000000	3250000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2711	Spesialisthelsetjeneste mv.	71	Psykologhjelp	449000000	-2600000	451600000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2711	Spesialisthelsetjeneste mv.	72	Tannbehandling	3460000000	-60000000	3520000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2711	Spesialisthelsetjeneste mv.	76	Private laboratorier og røntgeninstitutt	1232000000	-158000000	1390000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2751	Legemidler mv.	70	Legemidler	14720000000	-330000000	15050000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2751	Legemidler mv.	71	Legeerklæringer	32000000	6000000	26000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2751	Legemidler mv.	72	Medisinsk forbruksmateriell	2509000000	-121000000	2630000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2752	Refusjon av egenbetaling	72	Egenandelstak	9130500000	520500000	8610000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2755	Helsetjenester i kommunene mv.	62	Fastlønnsordning fysioterapeuter, kan nyttes under post 71	675000000	60000000	615000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2755	Helsetjenester i kommunene mv.	70	Allmennlegehjelp	7397000000	-473000000	7870000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2755	Helsetjenester i kommunene mv.	71	Fysioterapi, kan nyttes under post 62	1973500000	73500000	1900000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2755	Helsetjenester i kommunene mv.	73	Kiropraktorbehandling	7000000	-2500000	9500000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2755	Helsetjenester i kommunene mv.	75	Logopedisk og ortoptisk behandling	436000000	-7000000	443000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2756	Andre helsetjenester	70	Helsetjenester i annet EØS-land	7500000	-1500000	9000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2756	Andre helsetjenester	71	Helsetjenester i utlandet mv., overslagsbevilgning	415000000	-405000000	820000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2756	Andre helsetjenester	72	Helsetjenester til utenlandsboende mv., overslagsbevilgning	504000000	-16000000	520000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2790	Andre helsetiltak	70	Bidrag	262000000	2000000	260000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2800	Statens pensjonsfond utland	50	Overføring til fondet	776758800000	255253200000	521505600000	
+2026	nysaldering	Innst. 112 S (2026–2027)	utgift	2800	Statens pensjonsfond utland	96	(Ny) Finansposter overført til fondet, bevilges med	28001800000			
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3024	Regjeringsadvokaten	1	Erstatning for utgifter i rettssaker	30000000	6087000	23913000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3041	Stortinget	3	Leieinntekter	3000000	-474000	3474000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3100	Utenriksdepartementet	2	Gebyrer for utlendingssaker ved utenriksstasjonene	259800000	-56500000	316300000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3220	Utdanningsdirektoratet	1	Inntekter ved oppdrag	2309000	-473000	2782000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3220	Utdanningsdirektoratet	2	(Ny) Salgsinntekter mv., bevilges med	639000			
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3222	Statlige skoler og fjernundervisningstjenester	2	Salgsinntekter mv.	32360000	5588000	26772000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3225	Tiltak i grunnopplæringen	4	Refusjon av ODA-godkjente utgifter	159402000	-5525000	164927000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3256	Direktoratet for høyere utdanning og kompetanse	1	Inntekter ved oppdrag	12389000	5200000	7189000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3256	Direktoratet for høyere utdanning og kompetanse	2	Inntekter fra refusjoner mv.	42750000	6681000	36069000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3320	Kulturdirektoratet og Kulturrådet m.m.	3	(Ny) Refusjoner EU-midler, bevilges med	4300000			
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3322	Bygg og offentlige rom	2	Inntekter ved oppdrag	78555000	40000000	38555000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3323	Musikk og scenekunst	2	Billett- og salgsinntekter m.m.	17299000	-8945000	26244000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3327	Nidaros domkirkes restaureringsarbeider mv.	2	Inntekter ved oppdrag	7969000	3000000	4969000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3329	Arkivformål	2	Inntekter ved oppdrag	1780000	-4400000	6180000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3335	Medieformål	2	Inntekter ved oppdrag	8376000	3300000	5076000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3350	Sekretariatet for Diskrimineringsnemnda	85	Tvangsmulkt	0	-1000000	1000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3410	Domstolene	1	Rettsgebyr	222000000	2927000	219073000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3430	Kriminalomsorgen	2	Arbeidsdriftens inntekter	148500000	18000000	130500000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3430	Kriminalomsorgen	4	Tilskudd	10000000	-8000000	18000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3433	Konfliktrådet	2	Refusjoner	55000	49000	6000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3440	Politiet	1	Gebyr – pass og ID-kort	792662000	30000000	762662000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3440	Politiet	2	Refusjoner mv.	181401000	-50000000	231401000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3440	Politiet	3	Salgsinntekter	25842000	-20000000	45842000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3440	Politiet	5	Gebyr – våpenforvaltningen	55702000	9000000	46702000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3440	Politiet	6	Gebyr – utlendingssaker	354387000	-5953000	360340000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3440	Politiet	7	Gebyr – sivile gjøremål	580537000	-40000000	620537000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3440	Politiet	8	Refusjoner fra EUs grense- og visumfinansieringsordninger	129222000	-83362000	212584000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3444	Politiets sikkerhetstjeneste (PST)	2	Refusjoner	7372000	-10000000	17372000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3451	Direktoratet for samfunnssikkerhet og beredskap	5	Abonnementsinntekter og refusjoner Nødnett	597324000	20000000	577324000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3451	Direktoratet for samfunnssikkerhet og beredskap	6	Refusjoner	28696000	10000000	18696000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3457	Nasjonal sikkerhetsmyndighet	1	Inntekter	56505000	7300000	49205000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3490	Utlendingsdirektoratet	1	Assistert retur fra Norge for asylsøkere med avslag, ODA-godkjente utgifter	7377000	-3664000	11041000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3490	Utlendingsdirektoratet	3	Reiseutgifter for flyktninger fra utlandet, ODA-godkjente utgifter	4806000	-822000	5628000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3490	Utlendingsdirektoratet	4	Asylmottak, ODA-godkjente utgifter	2066903000	-536431000	2603334000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3490	Utlendingsdirektoratet	5	Refusjonsinntekter	1372000	277000	1095000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3490	Utlendingsdirektoratet	7	Tolk og oversettelse, ODA-godkjente utgifter	13928000	779000	13149000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3490	Utlendingsdirektoratet	8	Internasjonalt migrasjonsarbeid og reintegrering i hjemlandet, ODA-godkjente utgifter	65747000	1058000	64689000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3595	Statens kartverk	1	Gebyrinntekter tinglysing	486539000	-9300000	495839000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3605	Arbeids- og velferdsetaten	4	Tolketjenester	7500000	2437000	5063000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3605	Arbeids- og velferdsetaten	5	Oppdragsinntekter mv.	60000000	-10000000	70000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3640	Arbeidstilsynet	6	Refusjoner	2500000	-1542000	4042000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3640	Arbeidstilsynet	86	Overtredelsesgebyrer	64950000	5000000	59950000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3671	Bosetting av flyktninger og tiltak for innvandrere	4	Tilskudd til integreringsprosjekter i asylmottak i regi av frivillige organisasjoner, ODA-godkjente utgifter	15209000	1466000	13743000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3672	Opplæring i norsk og samfunnskunnskap for voksne innvandrere	1	Norskopplæring i mottak, ODA-godkjente utgifter	29464000	-20145000	49609000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3700	Helse- og omsorgsdepartementet	3	Refusjon av ODA-godkjente utgifter fra Utenriksdepartementet	195900000	-19795000	215695000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3710	Vaksiner mv.	3	Vaksinesalg	333972000	35000000	298972000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3714	Folkehelse	4	Gebyrinntekter	9101000	-15349000	24450000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3732	Regionale helseforetak	80	Renter på investeringslån	2164400000	54400000	2110000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3732	Regionale helseforetak	85	Avdrag på investeringslån f.o.m. 2008	1846800000	-145200000	1992000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3732	Regionale helseforetak	87	Avdrag på tilskudd til Helseplattformen	0	-3000000	3000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3740	Helsedirektoratet	5	Helsetjenester til utenlandsboende mv.	130000000	-30000000	160000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3746	Direktoratet for medisinske produkter	4	Registreringsgebyr	70000000	-16145000	86145000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3842	Familievern	1	Diverse inntekter	2830000	1900000	930000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3855	Statlig forvaltning av barnevernet	60	Kommunale egenandeler	3236850000	55000000	3181850000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3856	Barnevernets omsorgssenter for enslige, mindreårige asylsøkere	4	Refusjon av ODA-godkjente utgifter	195043000	2861000	192182000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3856	Barnevernets omsorgssenter for enslige, mindreårige asylsøkere	60	Kommunale egenandeler	5909000	3000000	2909000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3868	Forbrukertilsynet	1	Gebyrinntekter	3772000	1700000	2072000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3883	Kirkebevaringsfondet	50	(Ny) Overført fra Kirkebevaringsfondet, bevilges med	28699000			
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3900	Nærings- og fiskeridepartementet	3	Inntekter fra forvaltning av grunneiendom på Svalbard	12769000	1500000	11269000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3902	Justervesenet	1	Gebyrinntekter	21445000	-2000000	23445000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3902	Justervesenet	3	Inntekter fra salg av tjenester	31798000	-3000000	34798000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3903	Norsk akkreditering	1	Gebyrinntekter og andre inntekter	64840000	5600000	59240000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3904	Brønnøysundregistrene	1	Gebyrinntekter	690386000	17400000	672986000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3904	Brønnøysundregistrene	2	Refusjoner, oppdragsinntekter og andre inntekter	33645000	-3500000	37145000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3907	Norsk nukleær dekommisjonering	3	Leieinntekter for tomt i Halden	8500000	-8900000	17400000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3910	Sjøfartsdirektoratet	1	Gebyrer for skip og flyttbare innretninger i NOR	262092000	-8000000	270092000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3910	Sjøfartsdirektoratet	4	Gebyrer for skip i NIS	80630000	6000000	74630000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3911	Konkurransetilsynet	86	Lovbruddsgebyr	0	-100000	100000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3912	Klagenemndssekretariatet	1	Klagegebyr	1260000	519000	741000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3912	Klagenemndssekretariatet	2	Refusjoner og andre inntekter	400000	175000	225000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3912	Klagenemndssekretariatet	87	Overtredelsesgebyr	5800000	5700000	100000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3917	Fiskeridirektoratet	1	Diverse inntekter	1998000	650000	1348000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3917	Fiskeridirektoratet	13	(Ny) Inntekter fra salg av oppdrettstillatelser, bevilges med	842000000			
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3917	Fiskeridirektoratet	86	Forvaltningssanksjoner	8000000	5000000	3000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3950	Forvaltning av statlig eierskap	96	Salg av aksjer	3341600000	3316600000	25000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3951	Store Norske Spitsbergen Kulkompani AS	90	Avdrag	23900000	400000	23500000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3952	Investinor AS	50	(Ny) Tilbakeført kapital, pre-såkornfond m.m., bevilges med	93194000			
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3952	Investinor AS	90	(Ny) Tilbakeført kapital, såkornfond, bevilges med	23893000			
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	3955	Equinor ASA	96	(Ny) Salg av aksjer, bevilges med	28001800000			
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4142	Landbruksdirektoratet	1	Driftsinntekter, refusjoner m.m.	55319000	-48000	55367000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4313	Luftfartstilsynet	1	Gebyrinntekter	167840000	-7460000	175300000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4320	Statens vegvesen	5	(Ny) Renteinntekter fra forskuddsbetaling på ferje, bevilges med	131600000			
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4358	Norske tog AS	85	Gebyrer	4700000	-1400000	6100000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4370	Posttjenester	70	(Ny) Tilbakebetaling posttjenester, bevilges med	221900000			
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4420	Miljødirektoratet	6	Gebyrer, forurensningsområdet hos statsforvalterembetene	76942000	10000000	66942000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4420	Miljødirektoratet	9	Internasjonale oppdrag	38890000	5490000	33400000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4420	Miljødirektoratet	41	(Ny) Salg av eiendom i verneområder, herunder makeskifte eiendommer og innløsning av festetomter, bevilges med	500000			
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4420	Miljødirektoratet	85	Overføringer fra andre	3000000	-3500000	6500000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4471	Norsk Polarinstitutt	23	Eksterne forskningsprosjekter	107000000	-13000000	120000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4481	Salg av klimakvoter	1	Salgsinntekter	1928983000	703490000	1225493000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4510	Departementenes sikkerhets- og serviceorganisasjon	2	Diverse inntekter	110010000	63000000	47010000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4510	Departementenes sikkerhets- og serviceorganisasjon	3	Brukerbetalinger	75137000	32000000	43137000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4515	Departementenes digitaliseringsorganisasjon	1	Diverse inntekter	8522000	1200000	7322000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4515	Departementenes digitaliseringsorganisasjon	2	Brukerbetalinger	80344000	18800000	61544000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4540	Digitaliseringsdirektoratet	5	Bruk av nasjonale fellesløsninger	202300000	-21700000	224000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4540	Digitaliseringsdirektoratet	7	Tjenesteeierfinansiert drift av Altinn	177300000	11300000	166000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4543	Nasjonal kommunikasjonsmyndighet	70	Inntekter fra gjennomførte frekvensauksjoner	617356000	33756000	583600000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4565	Boliglånsordningen i Statens pensjonskasse	1	Gebyrinntekter, lån	52000000	1000000	51000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4565	Boliglånsordningen i Statens pensjonskasse	90	Tilbakebetaling av lån	15800000000	-2200000000	18000000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4566	Yrkesskadeforsikring	1	Premieinntekter	99000000	2000000	97000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4567	Gruppelivsforsikring	1	Premieinntekter	153000000	9000000	144000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4602	Finanstilsynet	86	Vinningsavståelse og overtredelsesgebyr mv.	8000000	7500000	500000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4605	Direktoratet for forvaltning og økonomistyring	1	Økonomitjenester og andre driftsinntekter	329729000	40000000	289729000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4618	Skatteetaten	85	Inngått på tapsførte lån mv.	200000000	-50000000	250000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4618	Skatteetaten	88	Forsinkelsesgebyr, Regnskapsregisteret	350000000	50000000	300000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4618	Skatteetaten	89	Overtredelsesgebyr og tvangsmulkt	70000000	43000000	27000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4710	Forsvarsbygg og nybygg og nyanlegg	1	Driftsinntekter	6936464000	-128995000	7065459000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4710	Forsvarsbygg og nybygg og nyanlegg	47	Salg av eiendom	28250000	18000000	10250000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4720	Forsvaret	1	Driftsinntekter	1407004000	674757000	732247000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4730	Forsvarshistorisk museum	1	Driftsinntekter	20589000	1014000	19575000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4740	Statens graderte plattformtjenester	1	Driftsinntekter	286928000	36000000	250928000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4750	Militær støtte til Ukraina	1	(Ny) Driftsinntekter, bevilges med	55316000			
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4760	Forsvarsmateriell og større anskaffelser og vedlikehold	1	Driftsinntekter	474823000	94691000	380132000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4760	Forsvarsmateriell og større anskaffelser og vedlikehold	45	Større utstyrsanskaffelser og vedlikehold, inntekter	3855277000	-467000000	4322277000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4760	Forsvarsmateriell og større anskaffelser og vedlikehold	48	Fellesfinansierte investeringer, inntekter	657495000	-429205000	1086700000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4800	Energidepartementet	70	Garantiprovisjon, Gassco	2400000	200000	2200000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4810	Sokkeldirektoratet	1	Gebyrinntekter	26000000	-7000000	33000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4810	Sokkeldirektoratet	3	Salg av undersøkelsesmateriale	0	-25600000	25600000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4820	Norges vassdrags- og energidirektorat	1	Gebyrinntekter	10500000	200000	10300000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	4860	Havindustritilsynet	1	Gebyrinntekter	94612000	2300000	92312000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5309	Tilfeldige inntekter	29	Ymse	800000000	400000000	400000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5310	Statens lånekasse for utdanning	4	Refusjon av ODA-godkjente utgifter	4182000	1882000	2300000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5310	Statens lånekasse for utdanning	89	Purregebyrer	131222000	10000000	121222000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5310	Statens lånekasse for utdanning	90	Redusert lån og rentegjeld	17627994000	205320000	17422674000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5312	Husbanken	90	Avdrag	15684000000	966000000	14718000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5325	Innovasjon Norge	90	Avdrag på utestående fordringer	66200000000	1700000000	64500000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5325	Innovasjon Norge	92	Låneordning for pakkereisearrangører - avdrag	7100000	200000	6900000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5329	Eksportkredittordningen	70	Gebyrer m.m.	30000000	5000000	25000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5329	Eksportkredittordningen	90	Avdrag på utestående fordringer	8500000000	1000000000	7500000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5351	Overføring fra Norges Bank	85	Overføring	20069528000	1000000	20068528000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5460	Eksportfinansiering Norge	71	Tilbakeføring fra avviklede garantiordninger	8500000	6800000	1700000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5460	Eksportfinansiering Norge	85	Inntekter fra avviklede midlertidige ordninger	1027200000	2500000	1024700000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5470	Statens pensjonskasse	30	Avsetning til investeringsformål	60000000	-30000000	90000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5491	Avskrivning på statens kapital i statens forvaltningsbedrifter	30	Avskrivninger	2391000000	-5000000	2396000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5501	Skatter på formue og inntekt	70	Trinnskatt og formuesskatt mv.	164200000000	6541000000	157659000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5501	Skatter på formue og inntekt	72	Fellesskatt mv. fra personlige skattytere	212000000000	5687250000	206312750000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5501	Skatter på formue og inntekt	74	Selskapsskatter mv. fra upersonlige skattytere utenom petroleum	142400000000	12950000000	129450000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5501	Skatter på formue og inntekt	76	Kildeskatt på utbytte	11200000000	-2900000000	14100000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5501	Skatter på formue og inntekt	77	Kildeskatt på rentebetalinger	15000000	-5000000	20000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5501	Skatter på formue og inntekt	79	Kildeskatt på leiebetalinger for visse fysiske eiendeler	10000000	-10000000	20000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5502	Finansskatt	71	Skatt på overskudd	3000000000	-900000000	3900000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5506	Avgift av arv og gaver	70	(Ny) Avgift, bevilges med	25000000			
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5507	Skatt og avgift på utvinning av petroleum	71	Ordinær skatt på formue og inntekt	140500000000	47200000000	93300000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5507	Skatt og avgift på utvinning av petroleum	72	Særskatt på oljeinntekter	291500000000	93300000000	198200000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5507	Skatt og avgift på utvinning av petroleum	74	Arealavgift mv.	1200000000	-400000000	1600000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5508	Avgift på utslipp av CO2 i petroleumsvirksomhet på kontinentalsokkelen	70	CO2-avgift i petroleumsvirksomheten på kontinentalsokkelen	9900000000	300000000	9600000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5509	Avgift på utslipp av NOX i petroleumsvirksomheten på kontinentalsokkelen	70	Avgift	0	-1000000	1000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5511	Tollavgiftsinntekter	70	Tollavgift	3900000000	600000000	3300000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5511	Tollavgiftsinntekter	71	Auksjonsinntekter fra tollkvoter	394000000	94000000	300000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5521	Merverdiavgift	70	Merverdiavgift	421600000000	630000000	420970000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5526	Avgift på alkohol	70	Avgift på alkohol	16800000000	500000000	16300000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5531	Avgift på tobakksvarer mv.	70	Avgift på tobakksvarer mv.	7800000000	100000000	7700000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5536	Avgift på motorvogner mv.	71	Engangsavgift	8000000000	795000000	7205000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5536	Avgift på motorvogner mv.	72	Avgift på trafikkforsikring	9400000000	110000000	9290000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5536	Avgift på motorvogner mv.	73	Vektårsavgift	280000000	-20000000	300000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5536	Avgift på motorvogner mv.	75	Omregistreringsavgift	1850000000	-50000000	1900000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5538	Veibruksavgift på drivstoff	70	Veibruksavgift på bensin	1400000000	-215833000	1615833000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5538	Veibruksavgift på drivstoff	71	Veibruksavgift på autodiesel	3050000000	5000000	3045000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5538	Veibruksavgift på drivstoff	72	Veibruksavgift på naturgass og LPG	1000000	-750000	1750000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5541	Avgift på elektrisk kraft	70	Avgift på elektrisk kraft	6800000000	575000000	6225000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5542	Avgift på mineralolje mv.	71	Avgift på smøreolje mv.	130000000	5000000	125000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5543	Miljøavgift på mineralske produkter mv.	70	CO2-avgift	18000000000	668000000	17332000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5546	Avgift på avfallsforbrenning	70	Avgift på avfallsforbrenning	570000000	-120000000	690000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5548	Miljøavgift på visse klimagasser	70	Avgift på hydrofluorkarboner (HFK) og perfluorkarboner (PFK)	470000000	-70000000	540000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5548	Miljøavgift på visse klimagasser	71	Avgift på SF6	100000000	-70000000	170000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5551	Avgifter knyttet til mineralvirksomhet	71	Årsavgift knyttet til mineraler	50500000	28000000	22500000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5552	Avgift på oppdrettsfisk	70	Avgift på oppdrettsfisk	1640000000	130000000	1510000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5553	Avgift på viltlevende marine ressurser	70	Avgift på viltlevende marine ressurser	145000000	15000000	130000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5554	Avgift på vindkraft	70	Avgift på vindkraft	380000000	-5000000	385000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5557	Avgift på sukker mv.	70	Avgift på sukker mv.	210000000	-10000000	220000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5559	Avgift på drikkevareemballasje	70	Grunnavgift på engangsemballasje	3200000000	100000000	3100000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5559	Avgift på drikkevareemballasje	71	Miljøavgift på kartong	50000000	-15000000	65000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5559	Avgift på drikkevareemballasje	72	Miljøavgift på plast	40000000	-10000000	50000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5559	Avgift på drikkevareemballasje	73	Miljøavgift på metall	5000000	-10000000	15000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5561	Flypassasjeravgift	70	Flypassasjeravgift	1840000000	-60000000	1900000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5565	Dokumentavgift	70	Dokumentavgift	14600000000	-900000000	15500000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5572	Sektoravgifter under Helse- og omsorgsdepartementet	74	Tilsynsavgift	0	-3770000	3770000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5572	Sektoravgifter under Helse- og omsorgsdepartementet	75	Sektoravgift tobakk	11000000	-7952000	18952000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5574	Sektoravgifter under Nærings- og fiskeridepartementet	73	Årsavgift Merkeregisteret	3100000	-800000	3900000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5574	Sektoravgifter under Nærings- og fiskeridepartementet	74	Fiskeriforskningsavgift	470000000	53600000	416400000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5574	Sektoravgifter under Nærings- og fiskeridepartementet	76	Kontrollavgift fiskeflåten	61000000	6800000	54200000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5576	Sektoravgifter under Landbruks- og matdepartementet	70	Forskningsavgift på landbruksprodukter	265000000	20000000	245000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5582	Sektoravgifter under Energidepartementet	70	Bidrag til kulturminnevern i regulerte vassdrag	2000000	-22000000	24000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5582	Sektoravgifter under Energidepartementet	71	Konsesjonsavgifter fra vannkraftutbygging	204700000	4300000	200400000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5582	Sektoravgifter under Energidepartementet	72	Sektoravgifter under Norges vassdrags- og energidirektorat	174750000	7750000	167000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5582	Sektoravgifter under Energidepartementet	74	Sektoravgifter under Sokkeldirektoratet	93900000	3900000	90000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5582	Sektoravgifter under Energidepartementet	75	Sektoravgifter under Havindustritilsynet	153500000	8500000	145000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5583	Særskilte avgifter mv. i bruk av frekvenser	70	Frekvens- og nummeravgift	427000000	-3000000	430000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5584	Diverse avgiftsinntekter mv.	70	(Ny) Utgåtte avgifter, og renter og tvangsmulkt på særavgifter, bevilges med	19000000			
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5603	Renter av statens kapital i statens forvaltningsbedrifter	80	Renter av statens faste kapital	2635000000	-60000000	2695000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5605	Renter av statskassens kontantbeholdning og andre fordringer	80	Av statskassens foliokonto i Norges Bank	7691200000	2066200000	5625000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5605	Renter av statskassens kontantbeholdning og andre fordringer	82	Av innenlandske verdipapirer	1912900000	9100000	1903800000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5605	Renter av statskassens kontantbeholdning og andre fordringer	83	Av alminnelige fordringer	450000000	300000000	150000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5605	Renter av statskassens kontantbeholdning og andre fordringer	84	Av driftskreditt til statsbedrifter	1419000000	46510000	1372490000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5607	Renter av boliglånsordningen i Statens pensjonskasse	80	Renter	3858000000	458000000	3400000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5612	Renter fra Store Norske Spitsbergen Kulkompani AS	80	Renter	38400000	-1700000	40100000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5615	Husbanken	80	Renter	7388000000	-79000000	7467000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5617	Renter fra Statens lånekasse for utdanning	80	Renter	14489045000	571383000	13917662000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5625	Renter og utbytte fra Innovasjon Norge	82	Låneordning for pakkereisearrangører – renter	130000	30000	100000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5626	Renter av lån til Institutt for energiteknikk	80	Renter	2500000	-1000000	3500000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5629	Renter fra eksportkredittordningen	80	Renter	900000000	-50000000	950000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5635	Electronic Chart Centre AS	85	Utbytte	8427000	5427000	3000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5641	Renter fra Norske tog AS	80	Renter	361000000	-38600000	399600000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5656	Aksjer under Nærings- og fiskeridepartementets forvaltning	85	Utbytte	32246200000	197800000	32048400000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5685	Aksjer i Equinor ASA	85	Utbytte	24058800000	-1327700000	25386500000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5700	Folketrygdens inntekter	71	Trygdeavgift	229750000000	-1439440000	231189440000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5700	Folketrygdens inntekter	72	Arbeidsgiveravgift	282700000000	-311000000	283011000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5701	Diverse inntekter	86	Innkreving av feilutbetalinger	1345000000	-51000000	1396000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5701	Diverse inntekter	87	Diverse inntekter	4200000	-1495000	5695000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5701	Diverse inntekter	88	Hjelpemiddelsentraler mv.	95000000	-6000000	101000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5704	Statsgaranti for lønnskrav ved konkurs	70	Dividende	200000000	-55000000	255000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5705	Refusjon av dagpenger	70	Refusjon av dagpenger, statsgaranti ved konkurs	39000000	15000000	24000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5705	Refusjon av dagpenger	72	Innkreving av forskutterte dagpenger	19000000	7000000	12000000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5800	Statens pensjonsfond utland	50	Overføring fra fondet	464932935000	8109001000	456823934000	
+2026	nysaldering	Innst. 112 S (2026–2027)	inntekt	5999	Statslånemidler	90	Lån	75956250000	-19759256000	95715506000	
