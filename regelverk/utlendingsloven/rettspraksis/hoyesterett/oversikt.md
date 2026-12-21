@@ -1,11 +1,12 @@
 # Høyesteretts avgjørelser om Utlendingsloven
 
-20 avgjørelser fra 1. november 2021 og senere der loven nevnes med paragraf, nyeste først. Kolonnen «Paragrafer» viser paragrafene i loven som nevnes i avgjørelsen. Avgjørelser som nevner denne loven oftere enn andre lover i basen, ligger her. Andre lover som nevnes, står i kolonnen «Også».
+21 avgjørelser fra 1. november 2021 og senere der loven nevnes med paragraf, nyeste først. Kolonnen «Paragrafer» viser paragrafene i loven som nevnes i avgjørelsen. Avgjørelser som nevner denne loven oftere enn andre lover i basen, ligger her. Andre lover som nevnes, står i kolonnen «Også».
 
 «Avdeling» og «storkammer» er dommer og kjennelser med full begrunnelse og størst vekt som prejudikat. «Ankeutvalget» er ofte korte beslutninger om å nekte en anke fremmet. Søk i tabellen etter paragraf eller stikkord, og åpne filen før du bruker avgjørelsen.
 
 | Dato | Avgjørelse | Type | Tittel | Paragrafer | Også | Fil |
 |---|---|---|---|---|---|---|
+| 2026-12-11 | HR-2026-2647-A | avdeling | Lagmannsrettens dom om utelukkelse fra flyktningstatus opphevet | § 28, § 31, § 74 |  | `HR-2026-2647-A.md` |
 | 2026-03-27 | HR-2026-726-A | avdeling | Andre oppholdstillatelser er ikke til hinder for asyl i Norge | § 3, § 15, § 28, § 31, § 32, § 64, § 73 |  | `HR-2026-726-A.md` |
 | 2026-03-19 | HR-2026-648-U | ankeutvalget | Opphevelse av lagmannsrettens kjennelse i sak om internering | § 38, § 70, § 99a, § 106 |  | `HR-2026-648-U.md` |
 | 2026-03-02 | HR-2026-503-A | avdeling | Høyesterett fastslår beviskravet for avledet EØS-rett i straffesak | § 3, § 71, § 108 | Forvaltningsloven | `HR-2026-503-A.md` |
