@@ -2,7 +2,7 @@
 veileder: "Hvordan bruke skytjenester etter Schrems II"
 utgiver: "Direktoratet for forvaltning og økonomistyring (DFØ)"
 kilde: "https://markedsplassen.anskaffelser.no/hva-er-en-overforing"
-hentet: "2026-12-16"
+hentet: "2026-12-22"
 ---
 
 # Hva er en overføring?

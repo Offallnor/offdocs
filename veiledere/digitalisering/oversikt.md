@@ -24,7 +24,7 @@ Veiledning om digitalisering i offentlig sektor fra Digitaliseringsdirektoratet 
 | Veileder | Sider | Hentet | Sti |
 |---|---|---|---|
 | Internkontroll i praksis – informasjonssikkerhet (versjon 2.0) | 66 | 2026-12-08 | `veiledere/digitalisering/internkontroll-informasjonssikkerhet/oversikt.md` |
-| Hvordan bruke skytjenester etter Schrems II | 19 | 2026-12-16 | `veiledere/digitalisering/skytjenester-schrems-ii/oversikt.md` |
+| Hvordan bruke skytjenester etter Schrems II | 19 | 2026-12-22 | `veiledere/digitalisering/skytjenester-schrems-ii/oversikt.md` |
 
 ## Deling av data
 
