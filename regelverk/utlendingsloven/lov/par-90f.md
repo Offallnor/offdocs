@@ -4,7 +4,7 @@
 
 **1. ledd**
 
-Melding om retur, jf. returforordningen artikkel 3, skal registreres i SIS etter reglene i returforordningen, jf. SIS-loven § 1 nr. 3 , dersom det treffes et vedtak som pålegger en utreiseplikt fra Schengen- og EU-området, jf. § 90.
+Melding om retur, jf. returforordningen artikkel 3, skal registreres i SIS etter reglene i returforordningen, jf. SIS-loven § 1 nr. 3 , dersom det treffes et vedtak som pålegger en utreiseplikt fra Schengen- og EU-området, jf. § 90 .
 
 **2. ledd**
 

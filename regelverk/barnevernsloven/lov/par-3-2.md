@@ -2,7 +2,7 @@
 
 **Kilde:** Barnevernsloven § 3-2
 
-> **Vedtatt endring, ikke i kraft:** Endringslov til barnevernsloven (LOV-2026-06-19-35). Ikrafttredelse: Kongen bestemmer, og tidspunktet er ikke fastsatt i Lovtidend ennå. Ny ordlyd: `regelverk/barnevernsloven/vedtatte-endringer/lov-2026-06-19-35.md`
+> **Vedtatt endring, ikke i kraft:** Endringslov til barnevernsloven (LOV-2026-06-19-35). Ikrafttredelse: Kongen bestemmer. Satt i kraft ved FOR-2026-12-21-3079 (Delt ikraftsetting av lov 19. juni 2026 nr. 35 om endringer i barnevernsloven (bedre beskyttelse av barn på institusjon)): 2027-01-01. Bare deler av endringene er satt i kraft. Sjekk vedtaket for hvilke deler som gjelder. Ny ordlyd: `regelverk/barnevernsloven/vedtatte-endringer/lov-2026-06-19-35.md`
 
 > **Vedtatt endring, ikke i kraft:** Endringslov til barnevernsloven mv. (LOV-2025-06-20-39). Ikrafttredelse: Kongen bestemmer. Satt i kraft ved FOR-2025-12-19-2711 (Delt ikraftsetting av lov 20. juni 2025 nr. 39 om endringer i barnevernsloven mv. (kvalitetsløftet i barnevernet)): 2026-01-01, 2027-01-01. Bare deler av endringene er satt i kraft. Sjekk vedtaket for hvilke deler som gjelder. Ny ordlyd: `regelverk/barnevernsloven/vedtatte-endringer/lov-2025-06-20-39.md`
 
@@ -14,4 +14,4 @@ Barnevernstjenesten kan tilby fosterhjem eller institusjon som hjelpetiltak når
 
 **Endringshistorikk:**
 
-- Endres ved lov 20 juni 2025 nr. 39 (i kraft 1 jan 2027 iflg. res. 19 des 2025 nr. 2711 ). Endres ved lov 19 juni 2026 nr. 35 (i kraft fra den tid Kongen bestemmer).
+- Endres ved lov 20 juni 2025 nr. 39 (i kraft 1 jan 2027 iflg. res. 19 des 2025 nr. 2711 ). Endres ved lov 19 juni 2026 nr. 35 (i kraft 1 jan 2027 iflg. res. 21 des 2026 nr. 3079 ).

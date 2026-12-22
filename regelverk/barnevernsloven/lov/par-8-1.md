@@ -2,7 +2,7 @@
 
 **Kilde:** Barnevernsloven § 8-1
 
-> **Vedtatt endring, ikke i kraft:** Endringslov til barnevernsloven (LOV-2026-06-19-35). Ikrafttredelse: Kongen bestemmer, og tidspunktet er ikke fastsatt i Lovtidend ennå. Ny ordlyd: `regelverk/barnevernsloven/vedtatte-endringer/lov-2026-06-19-35.md`
+> **Vedtatt endring, ikke i kraft:** Endringslov til barnevernsloven (LOV-2026-06-19-35). Ikrafttredelse: Kongen bestemmer. Satt i kraft ved FOR-2026-12-21-3079 (Delt ikraftsetting av lov 19. juni 2026 nr. 35 om endringer i barnevernsloven (bedre beskyttelse av barn på institusjon)): 2027-01-01. Bare deler av endringene er satt i kraft. Sjekk vedtaket for hvilke deler som gjelder. Ny ordlyd: `regelverk/barnevernsloven/vedtatte-endringer/lov-2026-06-19-35.md`
 
 **1. ledd**
 
@@ -16,4 +16,4 @@ Når barnevernstjenesten treffer vedtak om hjelpetiltak, skal den utarbeide en p
 
 **Endringshistorikk:**
 
-- Endres ved lov 19 juni 2026 nr. 35 (i kraft fra den tid Kongen bestemmer).
+- Endres ved lov 19 juni 2026 nr. 35 (i kraft 1 jan 2027 iflg. res. 21 des 2026 nr. 3079 ).

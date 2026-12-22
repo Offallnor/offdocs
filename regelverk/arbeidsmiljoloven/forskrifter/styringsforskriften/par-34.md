@@ -2,6 +2,8 @@
 
 **Kilde:** Forskrift om styring og opplysningsplikt i petroleumsvirksomheten og på enkelte landanlegg (styringsforskriften) § 34
 
+> **Vedtatt endring, ikke i kraft:** Endr. i styringsforskriften (FOR-2026-12-17-3015). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/arbeidsmiljoloven/vedtatte-endringer/for-2026-12-17-3015.md`
+
 **1. ledd**
 
 Operatøren skal sende følgende materiale og opplysninger til Miljødirektoratet:

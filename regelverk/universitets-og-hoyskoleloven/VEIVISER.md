@@ -40,7 +40,7 @@ Finn paragrafen i listen under «Innhold», og åpne filen før du svarer. Felle
 Dette er ikke lov- eller forskriftstekst. Oppgi kilden med navn i svaret. Listen lages fra mappene ved hvert bygg. Andre tolkningskilder til regelverket er ikke i basen. Hovedtariffavtalen og EU-rettsaktene har egne veivisere.
 
 - Høyesteretts avgjørelser fra november 2021 (rettspraksis) (3 filer) – start med `rettspraksis/hoyesterett/oversikt.md`
-- HK-dirs informasjon om opptak, godkjenning av utenlandsk utdanning og lovregulerte yrker (42 filer) – start med `rundskriv/hkdir/oversikt.md`
+- HK-dirs informasjon om opptak, godkjenning av utenlandsk utdanning og lovregulerte yrker (43 filer) – start med `rundskriv/hkdir/oversikt.md`
 - NOKUTs veiledning om regelverket for fagskoler, akkreditering og klagerett (9 filer) – start med `rundskriv/nokut/oversikt.md`
 - Sivilombudets uttalelser (12 filer) – start med `rundskriv/sivilombudet/oversikt.md`
 
@@ -92,7 +92,7 @@ Dette er ikke lov- eller forskriftstekst.
 
 ### Rundskriv
 
-- `rundskriv/hkdir/jeg-har-utdanning-fra-utlandet/` – 41 filer, start med `rundskriv/hkdir/jeg-har-utdanning-fra-utlandet/oversikt.md`
+- `rundskriv/hkdir/jeg-har-utdanning-fra-utlandet/` – 42 filer, start med `rundskriv/hkdir/jeg-har-utdanning-fra-utlandet/oversikt.md`
 - `rundskriv/hkdir/` – 1 filer, start med `rundskriv/hkdir/oversikt.md`
 - `rundskriv/nokut/akkreditering-hogare-utdanning/` – 1 filer, start med `rundskriv/nokut/akkreditering-hogare-utdanning/oversikt.md`
 - `rundskriv/nokut/endringer-i-studier-akkreditert-av-nokut-vanlige-sporsmal/` – 1 filer, start med `rundskriv/nokut/endringer-i-studier-akkreditert-av-nokut-vanlige-sporsmal/oversikt.md`

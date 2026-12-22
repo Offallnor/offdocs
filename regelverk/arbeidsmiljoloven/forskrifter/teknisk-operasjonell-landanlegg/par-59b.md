@@ -2,6 +2,8 @@
 
 **Kilde:** Forskrift om tekniske og operasjonelle forhold på landanlegg i petroleumsvirksomheten med mer (teknisk og operasjonell forskrift) § 59b
 
+> **Vedtatt endring, ikke i kraft:** Endr. i teknisk og operasjonell forskrift (FOR-2026-12-17-3066). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/arbeidsmiljoloven/vedtatte-endringer/for-2026-12-17-3066.md`
+
 **1. ledd**
 
 Det skal utarbeides en samlet plan for utføring av vedlikeholdsprogram og korrigerende vedlikeholdsaktiviteter, jf. styringsforskriften § 12 .

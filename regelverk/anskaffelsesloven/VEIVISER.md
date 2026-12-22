@@ -20,7 +20,7 @@ Finn paragrafen under «Innhold», og åpne filen før du svarer. Merknadene und
 <!-- AUTO-START: genereres av verktoy/bygg.py, ikke rediger for hånd -->
 ## Kilder
 
-- **Lov:** Lov om offentlige anskaffelser (anskaffelsesloven) – LOV-2016-06-17-73. Sist endret i kraft: 2026-07-01. Forvaltes av: Nærings- og fiskeridepartementet.
+- **Lov:** Lov om offentlige anskaffelser (anskaffelsesloven) – LOV-2016-06-17-73. Sist endret i kraft: 2026-12-21. Forvaltes av: Nærings- og fiskeridepartementet.
 - **Forskrift:** Forskrift om offentlige anskaffelser (anskaffelsesforskriften) – FOR-2016-08-12-974. Sist endret i kraft: 2026-07-01. Forvaltes av: Nærings- og fiskeridepartementet.
 - **Forskrift:** Forskrift om klagenemnd for offentlige anskaffelser – FOR-2002-11-15-1288. Sist endret i kraft: 2017-05-01. Forvaltes av: Nærings- og fiskeridepartementet.
 

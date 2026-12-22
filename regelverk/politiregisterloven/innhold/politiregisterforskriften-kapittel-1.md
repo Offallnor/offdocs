@@ -10,3 +10,4 @@ Kilde: Forskrift om behandling av opplysninger i politiet og påtalemyndigheten 
 - § 1-2. Definisjoner – `forskrifter/politiregisterforskriften/par-1-2.md`
 - § 1-3. Virkeområde – `forskrifter/politiregisterforskriften/par-1-3.md`
 - § 1-4. Forholdet til internasjonale forpliktelser – `forskrifter/politiregisterforskriften/par-1-4.md`
+- § 1-5. Testing og utvikling av informasjonssystemer – `forskrifter/politiregisterforskriften/par-1-5.md`

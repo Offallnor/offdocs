@@ -41,7 +41,7 @@ Vet du allerede hvilken paragraf det gjelder, kan du gå rett til filen. `indeks
 | Regelverk | Veiviser | Sist endret i kraft |
 |---|---|---|
 | Offentleglova | `regelverk/offentleglova/VEIVISER.md` | 2026-07-01 |
-| AFP-loven for medlemmer av Statens pensjonskasse | `regelverk/afp-loven/VEIVISER.md` | 2026-01-01 |
+| AFP-loven for medlemmer av Statens pensjonskasse | `regelverk/afp-loven/VEIVISER.md` | 2026-12-21 |
 | Aldersgrenseloven for statsansatte | `regelverk/aldersgrenseloven/VEIVISER.md` | 2026-01-01 |
 | Allmenngjøringsloven | `regelverk/allmenngjoringsloven/VEIVISER.md` | 2025-07-01 |
 | Arbeidsmarkedsloven | `regelverk/arbeidsmarkedsloven/VEIVISER.md` | 2024-12-20 · **vedtatte endringer venter** |
@@ -50,7 +50,7 @@ Vet du allerede hvilken paragraf det gjelder, kan du gå rett til filen. `indeks
 | Arkivlova | `regelverk/arkivlova/VEIVISER.md` | 2026-01-01, Kongen fastset |
 | Diskrimineringsombudsloven | `regelverk/diskrimineringsombudsloven/VEIVISER.md` | 2026-01-01 · **vedtatte endringer venter** |
 | Ferieloven | `regelverk/ferieloven/VEIVISER.md` | 2024-01-01 |
-| Folketrygdloven | `regelverk/folketrygdloven/VEIVISER.md` | 2026-10-01 · **vedtatte endringer venter** |
+| Folketrygdloven | `regelverk/folketrygdloven/VEIVISER.md` | 2026-12-21 · **vedtatte endringer venter** |
 | Forvaltningsloven | `regelverk/forvaltningsloven/VEIVISER.md` | 2026-01-01 · **vedtatte endringer venter** |
 | Forvaltningsloven 2025 (ny lov, ikke i kraft) | `regelverk/forvaltningsloven-2025/VEIVISER.md` | Ikke i kraft (Kongen bestemmer) |
 | Integreringsloven | `regelverk/integreringsloven/VEIVISER.md` | 2026-07-01 · **vedtatte endringer venter** |
@@ -73,7 +73,7 @@ Vet du allerede hvilken paragraf det gjelder, kan du gå rett til filen. `indeks
 | Utlendingsloven | `regelverk/utlendingsloven/VEIVISER.md` | 2026-10-01 · **vedtatte endringer venter** |
 | Utredningsinstruksen | `regelverk/utredningsinstruksen/VEIVISER.md` | 2024-11-01 |
 | Stortingets forretningsorden | `regelverk/stortingets-forretningsorden/VEIVISER.md` | 2026-10-01 |
-| Barnehageloven | `regelverk/barnehageloven/VEIVISER.md` | 2026-08-01 · **vedtatte endringer venter** |
+| Barnehageloven | `regelverk/barnehageloven/VEIVISER.md` | 2026-12-21 · **vedtatte endringer venter** |
 | Privatskolelova | `regelverk/privatskolelova/VEIVISER.md` | 2026-08-01 · **vedtatte endringer venter** |
 | Folkehøgskoleloven | `regelverk/folkehogskoleloven/VEIVISER.md` | 2026-06-19 · **vedtatte endringer venter** |
 | Voksenopplæringsloven | `regelverk/voksenopplaeringsloven/VEIVISER.md` | 2021-01-01 |
@@ -86,7 +86,7 @@ Vet du allerede hvilken paragraf det gjelder, kan du gå rett til filen. `indeks
 | Politiregisterloven | `regelverk/politiregisterloven/VEIVISER.md` | 2026-10-01 · **vedtatte endringer venter** |
 | Barnevernsloven | `regelverk/barnevernsloven/VEIVISER.md` | 2026-07-01 · **vedtatte endringer venter** |
 | Helsepersonelloven | `regelverk/helsepersonelloven/VEIVISER.md` | 2026-07-01 · **vedtatte endringer venter** |
-| Anskaffelsesloven | `regelverk/anskaffelsesloven/VEIVISER.md` | 2026-07-01 · **vedtatte endringer venter** |
+| Anskaffelsesloven | `regelverk/anskaffelsesloven/VEIVISER.md` | 2026-12-21 · **vedtatte endringer venter** |
 | Økonomiregelverket | `regelverk/okonomiregelverket/VEIVISER.md` | 2006-01-01 |
 <!-- AUTO-SLUTT -->
 

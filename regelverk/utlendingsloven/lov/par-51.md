@@ -2,7 +2,7 @@
 
 **Kilde:** Utlendingsloven § 51
 
-> **Vedtatt endring, ikke i kraft:** Endringslov til utlendingsloven (LOV-2026-12-18-88). Ikrafttredelse: Kongen bestemmer, og tidspunktet er ikke fastsatt i Lovtidend ennå. Ny ordlyd: `regelverk/utlendingsloven/vedtatte-endringer/lov-2026-12-18-88.md`
+> **Vedtatt endring, ikke i kraft:** Endringslov til utlendingsloven (LOV-2026-12-18-88). Ikrafttredelse: Kongen bestemmer. Satt i kraft ved FOR-2026-12-18-3009 (Ikraftsetting av lov 18. desember 2026 nr. 88 om endringer i utlendingsloven (familiegjenforening med barn m.m.)): 2027-02-01. Ny ordlyd: `regelverk/utlendingsloven/vedtatte-endringer/lov-2026-12-18-88.md`
 
 **1. ledd**
 
@@ -28,4 +28,4 @@ Kongen kan fastsette nærmere regler i forskrift, herunder unntak fra tredje led
 
 **Endringshistorikk:**
 
-- Endret ved lov 17 juni 2016 nr. 58 (ikr. 1 juli 2017 iflg. res. 2 juni 2017 nr. 680 ). Endres ved lov 18 des 2026 nr. 88 (i kraft fra den tid Kongen bestemmer).
+- Endret ved lov 17 juni 2016 nr. 58 (ikr. 1 juli 2017 iflg. res. 2 juni 2017 nr. 680 ). Endres ved lov 18 des 2026 nr. 88 (i kraft 1 feb 2027 iflg. res. 18 des 2026 nr. 3009 ).

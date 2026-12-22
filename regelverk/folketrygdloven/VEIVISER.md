@@ -51,7 +51,7 @@ Ikke gjett stien. Slå opp paragrafen i `indeks.tsv` på roten, der alle rundskr
 <!-- AUTO-START: genereres av verktoy/bygg.py, ikke rediger for hånd -->
 ## Kilder
 
-- **Lov:** Lov om folketrygd (folketrygdloven) – LOV-1997-02-28-19. Sist endret i kraft: 2026-10-01. Forvaltes av: Arbeids- og inkluderingsdepartementet.
+- **Lov:** Lov om folketrygd (folketrygdloven) – LOV-1997-02-28-19. Sist endret i kraft: 2026-12-21. Forvaltes av: Arbeids- og inkluderingsdepartementet.
 - **Forskrifter:** 77 forskrifter. Lovdata-ID, sist endret i kraft og hvem som forvalter dem, står i `innhold/kilder.md`.
 
 ## Tolkningskilder i basen
@@ -68,6 +68,7 @@ Fra Norsk Lovtidend. Teksten i paragraffilene er gjeldende tekst; ny ordlyd stå
 
 - **Endringslov til trygderettsloven mv.** (LOV-2025-06-20-38). Ikrafttredelse: Kongen bestemmer. Satt i kraft ved FOR-2025-06-20-1113 (Delt ikraftsetting av lov 20. juni 2025 nr. 38 om endringer i trygderettsloven mv. (ankeerklæring til Trygderetten, avgjørelse innen seks måneder mv.)): 2026-01-01, 2027-01-01. Bare deler av endringene er satt i kraft. Sjekk vedtaket for hvilke deler som gjelder. Endrer: § 21-12. Ny tekst: `vedtatte-endringer/lov-2025-06-20-38.md`
 - **Barnelova** (LOV-2025-06-20-40). Ikrafttredelse: Kongen bestemmer, og tidspunktet er ikke fastsatt i Lovtidend ennå. Endrer: § 14-5, § 14-17, § 15-4, § 23-1, § 23-10. Ny tekst: `vedtatte-endringer/lov-2025-06-20-40.md`
+- **Endringslov til folketrygdloven og enkelte andre lover** (LOV-2026-12-21-93). I kraft fra 2026-12-21, 2027-01-01, 2027-04-01 (ulike deler til ulik tid). Deler som er i kraft, er ikke tatt inn i teksten i basen ennå. Endrer: § 7-3, § 8-50, § 9-5. Ny tekst: `vedtatte-endringer/lov-2026-12-21-93.md`
 - **Forskrift om endring av satser** (FOR-2026-12-17-2970). Trer i kraft 2027-01-01. Endrer: § 7-1, § 8. Ny tekst: `vedtatte-endringer/for-2026-12-17-2970.md`
 - **Forskrift om endring i forskrift om uføretrygd fra folketrygden** (FOR-2026-12-04-2675). Trer i kraft 2027-01-01. Endrer: § 3-7. Ny tekst: `vedtatte-endringer/for-2026-12-04-2675.md`
 - **Forskrift om endring i forskrift om stønad til høreapparat og tinnitusmaskerer** (FOR-2026-09-21-2199). Trer i kraft 2027-01-01. Endrer: § 4. Ny tekst: `vedtatte-endringer/for-2026-09-21-2199.md`

@@ -21,7 +21,7 @@ Finn paragrafen i listen under «Innhold», og åpne filen før du svarer. Felle
 <!-- AUTO-START: genereres av verktoy/bygg.py, ikke rediger for hånd -->
 ## Kilder
 
-- **Lov:** Lov om barnehager (barnehageloven) – LOV-2005-06-17-64. Sist endret i kraft: 2026-08-01. Forvaltes av: Kunnskapsdepartementet.
+- **Lov:** Lov om barnehager (barnehageloven) – LOV-2005-06-17-64. Sist endret i kraft: 2026-12-21. Forvaltes av: Kunnskapsdepartementet.
 - **Forskrift:** Forskrift om saksbehandlingsregler ved opptak i barnehage – FOR-2005-12-16-1477. Sist endret i kraft: 2021-03-19. Forvaltes av: Kunnskapsdepartementet.
 - **Forskrift:** Forskrift om foreldrebetaling i barnehager – FOR-2005-12-16-1478. Sist endret i kraft: 2023-08-01. Forvaltes av: Kunnskapsdepartementet.
 - **Forskrift:** Forskrift om familiebarnehager – FOR-2005-12-16-1555. Sist endret i kraft: 2021-06-01. Forvaltes av: Kunnskapsdepartementet.

@@ -39,7 +39,7 @@ Fra Norsk Lovtidend. Teksten i paragraffilene er gjeldende tekst; ny ordlyd stå
 
 - **Endringslov til barnevernsloven mv.** (LOV-2025-06-20-39). Ikrafttredelse: Kongen bestemmer. Satt i kraft ved FOR-2025-12-19-2711 (Delt ikraftsetting av lov 20. juni 2025 nr. 39 om endringer i barnevernsloven mv. (kvalitetsløftet i barnevernet)): 2026-01-01, 2027-01-01. Bare deler av endringene er satt i kraft. Sjekk vedtaket for hvilke deler som gjelder. Endrer: § 3-2, § 17-2, § 17-3, § 17-4, § 17-5. Ny tekst: `vedtatte-endringer/lov-2025-06-20-39.md`
 - **Barnelova** (LOV-2025-06-20-40). Ikrafttredelse: Kongen bestemmer, og tidspunktet er ikke fastsatt i Lovtidend ennå. Endrer: § 3-4, § 15-12. Ny tekst: `vedtatte-endringer/lov-2025-06-20-40.md`
-- **Endringslov til barnevernsloven** (LOV-2026-06-19-35). Ikrafttredelse: Kongen bestemmer, og tidspunktet er ikke fastsatt i Lovtidend ennå. Endrer: § 3-2, § 4-4, § 6-2, § 8-1, § 8-3, § 10-3, § 10-11, § 10-12, § 10-17, § 10-19, § 11-5. Ny tekst: `vedtatte-endringer/lov-2026-06-19-35.md`
+- **Endringslov til barnevernsloven** (LOV-2026-06-19-35). Ikrafttredelse: Kongen bestemmer. Satt i kraft ved FOR-2026-12-21-3079 (Delt ikraftsetting av lov 19. juni 2026 nr. 35 om endringer i barnevernsloven (bedre beskyttelse av barn på institusjon)): 2027-01-01. Bare deler av endringene er satt i kraft. Sjekk vedtaket for hvilke deler som gjelder. Endrer: § 3-2, § 4-4, § 6-2, § 8-1, § 8-3, § 10-3, § 10-11, § 10-12, § 10-17, § 10-19, § 11-5. Ny tekst: `vedtatte-endringer/lov-2026-06-19-35.md`
 
 ## Innhold
 

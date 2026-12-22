@@ -42,7 +42,6 @@ Fra Norsk Lovtidend. Teksten i paragraffilene er gjeldende tekst; ny ordlyd stå
 - **Endringslov til politiregisterloven og grenseloven mv.** (LOV-2026-06-19-46). Ikrafttredelse: Kongen bestemmer. Satt i kraft ved FOR-2026-06-19-1283 (Delt ikraftsetting av lov 19. juni 2026 nr. 46 om endringer i politiregisterloven og grenseloven mv. (testing og utvikling av informasjonssystemer)): 2026-07-01. Satt i kraft ved FOR-2026-12-18-3000 (Delt ikraftsetting av lov 19. juni 2026 nr. 46 om endringer i politiregisterloven og grenseloven mv. (testing og utvikling av informasjonssystemer)): 2027-01-01. Bare deler av endringene er satt i kraft. Sjekk vedtaket for hvilke deler som gjelder. Endrer: § 3, § 40, § 65a, § 69. Ny tekst: `vedtatte-endringer/lov-2026-06-19-46.md`
 - **Endr. i politiregisterforskriften** (FOR-2026-11-27-2508). Trer i kraft 2027-01-01. Endrer: § 9-6, § 9-7. Ny tekst: `vedtatte-endringer/for-2026-11-27-2508.md`
 - **Endr. i politiregisterforskriften** (FOR-2026-12-18-2978). Trer i kraft 2027-01-01. Endrer: § 9-6, § 53-8, § 56-1, § 56-2, § 56-5, § 56-6, § 56-11, § 86-5. Ny tekst: `vedtatte-endringer/for-2026-12-18-2978.md`
-- **Endr. i politiregisterforskriften** (FOR-2026-12-18-2999). Trer i kraft 2027-01-01. Endrer: § 1-5 (ny), § 8-2, § 21-8, § 41-2, § 41-3, § 44-4. Ny tekst: `vedtatte-endringer/for-2026-12-18-2999.md`
 
 ## Innhold
 
@@ -70,7 +69,7 @@ Innholdslisten er delt fordi regelverket er stort. Finn kapitlet eller forskrift
 
 **Forskrift om behandling av opplysninger i politiet og påtalemyndigheten (politiregisterforskriften)**
 
-- Kapittel 1. Generelle bestemmelser (§§ 1-1 til 1-4, 4 paragrafer) – `innhold/politiregisterforskriften-kapittel-1.md`
+- Kapittel 1. Generelle bestemmelser (§§ 1-1 til 1-5, 5 paragrafer) – `innhold/politiregisterforskriften-kapittel-1.md`
 - Kapittel 2. Behandlingsansvar (§§ 2-1 til 2-4, 4 paragrafer) – `innhold/politiregisterforskriften-kapittel-2.md`
 - Kapittel 3. Formålsbestemthet (§§ 3-1 til 3-2, 2 paragrafer) – `innhold/politiregisterforskriften-kapittel-3.md`
 - Kapittel 4. Nødvendighetskravet (§§ 4-1 til 4-3, 3 paragrafer) – `innhold/politiregisterforskriften-kapittel-4.md`

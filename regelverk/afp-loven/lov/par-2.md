@@ -4,7 +4,7 @@
 
 **1. ledd**
 
-En arbeidstaker som fratrer sin stilling etter fylte 62 år, har rett til avtalefestet pensjon når dette er bestemt i tariffavtale hvor staten er part, eller i tariffavtale godkjent av departementet, og arbeidstakeren
+En arbeidstaker som fratrer sin stilling etter fylte 62 år, har rett til avtalefestet pensjon når dette er bestemt i tariffavtale hvor staten er part, eller i avtale med Statens pensjonskasse om tilsvarende avtalefestet pensjon, og arbeidstakeren
 
 a. er i lønnet arbeid på uttakstidspunktet,
 b. har en pensjonsgivende inntekt på uttakstidspunktet som omregnet til årsinntekt overstiger gjeldende grunnbeløp i folketrygden, og hadde en pensjonsgivende inntekt over gjennomsnittlig grunnbeløp i året før uttaksåret,
@@ -15,4 +15,4 @@ d. har hatt en gjennomsnittlig pensjonsgivende inntekt på minst to ganger grunn
 
 **Endringshistorikk:**
 
-- Endret ved lov 12 april 2024 nr. 14 (i kraft 1 okt 2024 iflg. res. 20 sep 2024 nr. 2209 ).
+- Endret ved lover 12 april 2024 nr. 14 (i kraft 1 okt 2024 iflg. res. 20 sep 2024 nr. 2209 ), 21 des 2026 nr. 93 .

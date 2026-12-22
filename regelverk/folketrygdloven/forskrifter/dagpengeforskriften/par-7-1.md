@@ -12,4 +12,4 @@ Barnetillegg ytes med 38 kroner per dag for hvert barn, for fem dager i uka.
 
 **Endringshistorikk:**
 
-- Endret ved forskrifter 21 des 2022 nr. 2446 (i kraft 1 feb 2023), 21 des 2023 nr. 2261 (i kraft 1 jan 2024), 18 des 2024 nr. 3267 (i kraft 1 jan 2025), 17 des 2025 nr. 2713 (i kraft 1 jan 2026).
+- Endret ved forskrifter 21 des 2022 nr. 2446 (i kraft 1 feb 2023), 21 des 2023 nr. 2261 (i kraft 1 jan 2024), 18 des 2024 nr. 3267 (i kraft 1 jan 2025), 17 des 2025 nr. 2713 (i kraft 1 jan 2026). Endres ved forskrift 17 des 2026 nr. 2970 (i kraft 1 jan 2027).

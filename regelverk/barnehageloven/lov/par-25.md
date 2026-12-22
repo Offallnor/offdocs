@@ -12,14 +12,14 @@ Departementet kan gi forskrift om pedagogisk bemanning og dispensasjon, forskrif
 
 **3. ledd**
 
-Klager på enkeltvedtak om godkjenning av yrkeskvalifikasjoner fra utlandet kan behandles av klagenemnd etter reglene i § 24 fjerde ledd . [note 1]
+Kommunen kan gi forskrift om pedagogisk bemanning og annen relevant kompetanse utover det departementet har fastsatt i forskrift etter andre ledd.
 
-**Noter:**
+**4. ledd**
 
-- 1 Inkurie: Tredje ledd tilføyd ved lov 20. juni 2025 nr. 100 ble ved en inkurie overskrevet av nytt tredje ledd ved lov 19. juni 2026 nr. 59 , begge i kraft 1. august 2026. Det overskrevne tredje ledd hadde følgende ordlyd: "Kommunen kan gi forskrift om pedagogisk bemanning og annen relevant kompetanse utover det departementet har fastsatt i forskrift etter andre ledd".
+Klager på enkeltvedtak om godkjenning av yrkeskvalifikasjoner fra utlandet kan behandles av klagenemnd etter reglene i § 24 fjerde ledd .
 
 ---
 
 **Endringshistorikk:**
 
-- Tilføyd ved lov 8 juni 2018 nr. 29 (ikr. 1 aug 2018 iflg. res. 8 juni 2018 nr. 827 ), endret ved lover 19 juni 2020 nr. 91 (ikr. 1 jan 2021 iflg. res. 11 des 2020 nr. 2710 , tidligere § 17a), 20 juni 2025 nr. 100 (i kraft 1 aug 2026 iflg. res. 20 juni 2025 nr. 1100 ), 19 juni 2026 nr. 59 (i kraft 1 aug 2026 iflg. res. 19 juni 2026 nr. 1137 ).
+- Tilføyd ved lov 8 juni 2018 nr. 29 (ikr. 1 aug 2018 iflg. res. 8 juni 2018 nr. 827 ), endret ved lover 19 juni 2020 nr. 91 (ikr. 1 jan 2021 iflg. res. 11 des 2020 nr. 2710 , tidligere § 17a), 20 juni 2025 nr. 100 (i kraft 1 aug 2026 iflg. res. 20 juni 2025 nr. 1100 ), 19 juni 2026 nr. 59 (i kraft 1 aug 2026 iflg. res. 19 juni 2026 nr. 1137 ), 21 des 2026 nr. 97 .

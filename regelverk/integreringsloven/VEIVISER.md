@@ -328,9 +328,8 @@ Dette er ikke lov- eller forskriftstekst.
 
 ### Rundskriv
 
-- `rundskriv/imdi/juridisk-veileder-til-integreringslovens-midlertidige-kapittel-6a2/` – 1 filer, start med `rundskriv/imdi/juridisk-veileder-til-integreringslovens-midlertidige-kapittel-6a2/oversikt.md`
 - `rundskriv/imdi/` – 1 filer, start med `rundskriv/imdi/oversikt.md`
 - `rundskriv/imdi/regelverk-kvalifisering/` – 4 filer, start med `rundskriv/imdi/regelverk-kvalifisering/oversikt.md`
 - `rundskriv/imdi/regler-for-planlegging-og-gjennomforing-av-introduksjonsprogrammet/` – 2 filer, start med `rundskriv/imdi/regler-for-planlegging-og-gjennomforing-av-introduksjonsprogrammet/oversikt.md`
-- `rundskriv/imdi/veileder-til-integreringsloven/` – 15 filer, start med `rundskriv/imdi/veileder-til-integreringsloven/oversikt.md`
+- `rundskriv/imdi/veileder-til-integreringsloven/` – 16 filer, start med `rundskriv/imdi/veileder-til-integreringsloven/oversikt.md`
 <!-- AUTO-SLUTT -->

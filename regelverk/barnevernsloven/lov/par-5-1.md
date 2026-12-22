@@ -18,4 +18,4 @@ g. barnet har bodd utenfor hjemmet i mer enn to år med foreldrenes samtykke, og
 
 **Endringshistorikk:**
 
-- Endret ved lov 19 juni 2026 nr. 35 . Endres ved lov 19 juni 2026 nr. 35 (i kraft fra den tid Kongen bestemmer).
+- Endret ved lov 19 juni 2026 nr. 35 . Endres ved lov 19 juni 2026 nr. 35 (i kraft 1 jan 2027 iflg. res. 21 des 2026 nr. 3079 ).

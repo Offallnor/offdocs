@@ -43,7 +43,7 @@ Fellene under gjelder arbeidsinnvandring og EØS-reglene.
 
 Dette er ikke lov- eller forskriftstekst. Oppgi kilden med navn i svaret. Listen lages fra mappene ved hvert bygg. Andre tolkningskilder til regelverket er ikke i basen. Hovedtariffavtalen og EU-rettsaktene har egne veivisere.
 
-- Høyesteretts avgjørelser fra november 2021 (rettspraksis) (21 filer) – start med `rettspraksis/hoyesterett/oversikt.md`
+- Høyesteretts avgjørelser fra november 2021 (rettspraksis) (22 filer) – start med `rettspraksis/hoyesterett/oversikt.md`
 - Sivilombudets uttalelser (50 filer) – start med `rundskriv/sivilombudet/oversikt.md`
 
 ## Vedtatte endringer som ikke er i kraft
@@ -53,7 +53,7 @@ Fra Norsk Lovtidend. Teksten i paragraffilene er gjeldende tekst; ny ordlyd stå
 - **Endringslov til grenseloven og utlendingsloven mv.** (LOV-2024-06-21-47). Ikrafttredelse: Kongen bestemmer. Satt i kraft ved FOR-2025-09-19-1876 (Delt ikraftsetting av lov 29. april 2022 nr. 26 om endringer i grenseloven, utlendingsloven og politiregisterloven (etablering av systemer for inn- og utreise, fremreise og passasjerlisteopplysninger mv.) og lov 21. juni 2024 nr. 47 om endringer i grenseloven og utlendingsloven mv. (interoperabilitet og visuminformasjonssystemet mv.)): 2025-09-19, 2025-10-12. Bare deler av endringene er satt i kraft. Sjekk vedtaket for hvilke deler som gjelder. Endrer: § 101, § 102. Ny tekst: `vedtatte-endringer/lov-2024-06-21-47.md`
 - **Endringslov til konkursloven mv.** (LOV-2026-06-19-48). Ikrafttredelse: Kongen bestemmer. Satt i kraft ved FOR-2026-11-13-2341 (Ikraftsetting av lov 19. juni 2026 nr. 48 om endringer i konkursloven mv. (rekonstruksjonsforhandling)): 2027-01-01. Endrer: § 77. Ny tekst: `vedtatte-endringer/lov-2026-06-19-48.md`
 - **Endringslov til utlendingsloven** (LOV-2026-06-19-50). Ikrafttredelse: Kongen bestemmer. Satt i kraft ved FOR-2026-06-19-1136 (Delt ikraftsetting av lov 19. juni 2026 nr. 50 om endringer i utlendingsloven (saksbehandlingsregler for kollektiv beskyttelse)): 2026-07-01. Bare deler av endringene er satt i kraft. Sjekk vedtaket for hvilke deler som gjelder. Endrer: § 94. Ny tekst: `vedtatte-endringer/lov-2026-06-19-50.md`
-- **Endringslov til utlendingsloven** (LOV-2026-12-18-88). Ikrafttredelse: Kongen bestemmer, og tidspunktet er ikke fastsatt i Lovtidend ennå. Endrer: § 19, § 43, § 51, § 62. Ny tekst: `vedtatte-endringer/lov-2026-12-18-88.md`
+- **Endringslov til utlendingsloven** (LOV-2026-12-18-88). Ikrafttredelse: Kongen bestemmer. Satt i kraft ved FOR-2026-12-18-3009 (Ikraftsetting av lov 18. desember 2026 nr. 88 om endringer i utlendingsloven (familiegjenforening med barn m.m.)): 2027-02-01. Endrer: § 19, § 43, § 51, § 62. Ny tekst: `vedtatte-endringer/lov-2026-12-18-88.md`
 - **Endringslov til utlendingsloven** (LOV-2026-12-18-90). Ikrafttredelse: Kongen bestemmer. Satt i kraft ved FOR-2026-12-18-2991 (Ikraftsetting av lov 18. desember 2026 nr. 90 om endringer i utlendingsloven (overføring av driften av utlendingsinternatet fra politiet til kriminalomsorgen, restriksjoner under oppholdet mv.)): 2027-01-01. Endrer: § 84, § 107, § 107a. Ny tekst: `vedtatte-endringer/lov-2026-12-18-90.md`
 - **Endr. i utlendingsforskriften** (FOR-2026-12-10-2729). Trer i kraft 2027-01-01. Endrer: § 17-7c, § 17-7d, § 17-7e, § 17-7f, § 17-7g, § 17-7h, § 17-7i, § 17-7j, § 17-7k, § 17-7l (ny), § 17-7a, § 17-7b, § 18-1, § 18-7, § 1-7 og 10 til. Ny tekst: `vedtatte-endringer/for-2026-12-10-2729.md`
 - **Endr. i utlendingsforskriften** (FOR-2026-12-14-2807). Trer i kraft 2027-02-01. Endrer: § 3-13. Ny tekst: `vedtatte-endringer/for-2026-12-14-2807.md`
@@ -150,5 +150,5 @@ Dette er ikke lov- eller forskriftstekst.
 
 ### Rettspraksis
 
-- `rettspraksis/hoyesterett/` – 21 filer, start med `rettspraksis/hoyesterett/oversikt.md`
+- `rettspraksis/hoyesterett/` – 22 filer, start med `rettspraksis/hoyesterett/oversikt.md`
 <!-- AUTO-SLUTT -->

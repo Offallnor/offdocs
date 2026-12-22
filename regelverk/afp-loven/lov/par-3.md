@@ -4,7 +4,7 @@
 
 **1. ledd**
 
-Pensjonen beregnes i samsvar med tariffavtale hvor staten er part eller tariffavtale godkjent av departementet. For øvrig gjelder følgende:
+Pensjonen beregnes i samsvar med tariffavtale hvor staten er part. For øvrig gjelder følgende:
 
 a. Pensjonen består av grunnpensjon, tilleggspensjon og/eller særtillegg.
 b. Full pensjon tilsvarer ugradert uførepensjon som pensjonisten ville fått beregnet etter reglene i folketrygdloven kapittel 3 , slik de lød før lov 16. desember 2011 nr. 59 om endringer i folketrygdloven trådte i kraft, likevel slik at grunnpensjon fastsettes etter reglene i folketrygdloven § 3-2 og særtillegg fastsettes etter reglene i folketrygdloven § 3-3 . Det gis ikke poengtillegg etter § 7-3 nr. 3 i tidligere lov 17. juni 1966 nr. 12 om folketrygd. Det skal heller ikke tas hensyn til en avdød ektefelles poengopptjening eller trygdetid. Det gis et særskilt AFP-tillegg dersom dette følger av tariffavtale.
@@ -17,4 +17,4 @@ f. Avtalefestet pensjon utbetales i utlandet etter reglene i folketrygdloven § 
 
 **Endringshistorikk:**
 
-- Endret ved lover 16 des 2011 nr. 58 (ikr. 1 jan 2012), 20 juni 2014 nr. 24 (ikr. 1 jan 2015 iflg. res. 20 juni 2014 nr. 799 ), 17 juni 2016 nr. 25 (ikr. 1 sep 2016), 18 des 2020 nr. 138 (ikr. 1 jan 2021 iflg. res. 18 des 2020 nr. 2865 ), 16 juni 2023 nr. 35 (i kraft 1 jan 2024 iflg. res. 16 juni 2023 nr. 904 ), 12 april 2024 nr. 14 (i kraft 1 okt 2024 iflg. res. 20 sep 2024 nr. 2209 ), 20 des 2024 nr. 81 (i kraft 1 jan 2025).
+- Endret ved lover 16 des 2011 nr. 58 (ikr. 1 jan 2012), 20 juni 2014 nr. 24 (ikr. 1 jan 2015 iflg. res. 20 juni 2014 nr. 799 ), 17 juni 2016 nr. 25 (ikr. 1 sep 2016), 18 des 2020 nr. 138 (ikr. 1 jan 2021 iflg. res. 18 des 2020 nr. 2865 ), 16 juni 2023 nr. 35 (i kraft 1 jan 2024 iflg. res. 16 juni 2023 nr. 904 ), 12 april 2024 nr. 14 (i kraft 1 okt 2024 iflg. res. 20 sep 2024 nr. 2209 ), 20 des 2024 nr. 81 (i kraft 1 jan 2025), 21 des 2026 nr. 93 .

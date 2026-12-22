@@ -4,7 +4,7 @@
 
 **1. ledd**
 
-I saker om bortvisning, utvisning, tilbakekall av gitt tillatelse eller tilbakekall av oppholdsdokumenter, jf. § 120 , og når en utlending påberoper seg å være flyktning, skal politiet gi veiledning om at utlendingen har rett til fullmektig, jf. forvaltningsloven § 12 , og rettshjelp, jf. § 92, samt rett til å sette seg i kontakt med sitt lands representasjon, en representant for FNs høykommissær for flyktninger og en norsk flyktningorganisasjon.
+I saker om bortvisning, utvisning, tilbakekall av gitt tillatelse eller tilbakekall av oppholdsdokumenter, jf. § 120 , og når en utlending påberoper seg å være flyktning, skal politiet gi veiledning om at utlendingen har rett til fullmektig, jf. forvaltningsloven § 12 , og rettshjelp, jf. § 92 , samt rett til å sette seg i kontakt med sitt lands representasjon, en representant for FNs høykommissær for flyktninger og en norsk flyktningorganisasjon.
 
 ---
 
