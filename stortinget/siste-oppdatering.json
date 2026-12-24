@@ -1,8 +1,8 @@
 {
   "sesjon": "2026-2027",
   "sporsmal": {
-    "nye": 8,
-    "oppdatert": 33,
+    "nye": 0,
+    "oppdatert": 1,
     "total": 40935
   },
   "anmodningsvedtak": {
@@ -10,7 +10,7 @@
     "total": 4239
   },
   "representantforslag": {
-    "nye": 1,
+    "nye": 0,
     "status_oppdatert": 0,
     "utfall_lost_opp": 0,
     "total": 2889
@@ -29,5 +29,5 @@
     "endret": 0,
     "total": 824
   },
-  "dato": "2026-12-23"
+  "dato": "2026-12-24"
 }
