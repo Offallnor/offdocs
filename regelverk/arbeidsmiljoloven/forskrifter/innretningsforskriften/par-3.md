@@ -2,8 +2,6 @@
 
 **Kilde:** Forskrift om utforming og utrustning av innretninger med mer i petroleumsvirksomheten (innretningsforskriften) § 3
 
-> **Vedtatt endring, ikke i kraft:** Endr. i innretningsforskriften (FOR-2026-12-17-3065). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/arbeidsmiljoloven/vedtatte-endringer/for-2026-12-17-3065.md`
-
 **1. ledd**
 
 Definisjoner som nevnt i rammeforskriften § 6 gjelder tilsvarende for denne forskriften.
@@ -65,4 +63,4 @@ x. naturlaster, laster som forårsakes av naturforhold.
 
 **Endringshistorikk:**
 
-- Endret ved forskrifter 16 des 2014 nr. 1754 (i kraft 1 jan 2015), 26 april 2019 nr. 544 (i kraft 1 mai 2019), 19 des 2022 nr. 2442 (i kraft 1 jan 2023), 17 des 2025 nr. 2643 (i kraft 1 jan 2026).
+- Endret ved forskrifter 16 des 2014 nr. 1754 (i kraft 1 jan 2015), 26 april 2019 nr. 544 (i kraft 1 mai 2019), 19 des 2022 nr. 2442 (i kraft 1 jan 2023), 17 des 2025 nr. 2643 (i kraft 1 jan 2026). Endres ved forskrift 17 des 2026 nr. 3065 (i kraft 1 jan 2027).

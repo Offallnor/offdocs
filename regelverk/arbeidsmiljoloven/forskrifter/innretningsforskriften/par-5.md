@@ -2,8 +2,6 @@
 
 **Kilde:** Forskrift om utforming og utrustning av innretninger med mer i petroleumsvirksomheten (innretningsforskriften) § 5
 
-> **Vedtatt endring, ikke i kraft:** Endr. i innretningsforskriften (FOR-2026-12-17-3065). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/arbeidsmiljoloven/vedtatte-endringer/for-2026-12-17-3065.md`
-
 **1. ledd**
 
 Innretninger skal baseres på robuste og enklest mulige løsninger og utformes slik at
@@ -52,4 +50,4 @@ Innretninger med overflatekompletterte brønner uten borevæskeanlegg skal ha in
 
 **Endringshistorikk:**
 
-- Endret ved forskrifter 23 des 2013 nr. 1694 (i kraft 1 jan 2014), 16 des 2014 nr. 1754 (i kraft 1 jan 2015).
+- Endret ved forskrifter 23 des 2013 nr. 1694 (i kraft 1 jan 2014), 16 des 2014 nr. 1754 (i kraft 1 jan 2015). Endres ved forskrift 17 des 2026 nr. 3065 (i kraft 1 jan 2027).

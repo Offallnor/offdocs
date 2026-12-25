@@ -48,7 +48,7 @@
 - **Forskrift:** Forskrift om videreføring av to forskrifter gitt med hjemmel i lov om folketrygd – FOR-1998-01-16-37. Sist endret i kraft: 2008-09-01. Forvaltes av: Arbeids- og inkluderingsdepartementet.
 - **Forskrift:** Forskrift om Arbeidsgiver- og arbeidstakerregisteret – FOR-2008-08-18-942. Sist endret i kraft: 2024-12-23. Forvaltes av: Arbeids- og inkluderingsdepartementet.
 - **Forskrift:** Forskrift om menerstatning ved yrkesskade. – FOR-1997-04-21-373. Sist endret i kraft: 2006-11-24. Forvaltes av: Arbeids- og inkluderingsdepartementet.
-- **Forskrift:** Forskrift om yrkessykdommer, klimasykdommer og epidemiske sykdommer som skal likestilles med yrkesskade. – FOR-1997-03-11-220. Sist endret i kraft: 2020-04-07. Forvaltes av: Arbeids- og inkluderingsdepartementet.
+- **Forskrift:** Forskrift om yrkessykdommer, klimasykdommer og epidemiske sykdommer som skal likestilles med yrkesskade. – FOR-1997-03-11-220. Sist endret i kraft: 2026-12-21. Forvaltes av: Arbeids- og inkluderingsdepartementet.
 - **Forskrift:** Forskrift om sykdommer og forgiftninger m.v. som skal likestilles med yrkesskade – FOR-1997-03-11-219. Forvaltes av: Arbeids- og inkluderingsdepartementet.
 - **Forskrift:** Forskrift om et rådgivende yrkessykdomsutvalg for regelmessig revisjon av forskrift over sykdommer som skal likestilles med yrkesskade – FOR-2026-06-23-1356. Forvaltes av: Arbeids- og inkluderingsdepartementet.
 - **Forskrift:** Forskrift om beregning av uførepensjon og godskriving av pensjonspoeng ved yrkesskade. – FOR-1997-03-11-208. Sist endret i kraft: 2002-01-01. Forvaltes av: Arbeids- og inkluderingsdepartementet.

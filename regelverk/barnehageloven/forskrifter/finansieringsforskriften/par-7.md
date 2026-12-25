@@ -2,6 +2,8 @@
 
 **Kilde:** Forskrift om finansiering av private barnehager (finansieringsforskriften) § 7
 
+> **Vedtatt endring, ikke i kraft:** Endr. i finansieringsforskriften (FOR-2026-12-16-3104). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/barnehageloven/vedtatte-endringer/for-2026-12-16-3104.md`
+
 **1. ledd**
 
 Kommuner som ikke har kommunale ordinære barnehager, skal gi grunntilskudd ut fra følgende satser:

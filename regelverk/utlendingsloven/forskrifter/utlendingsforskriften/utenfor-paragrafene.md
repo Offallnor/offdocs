@@ -714,7 +714,6 @@ Norske utenriksstasjoner med myndighet til å avgjøre søknader om besøksvisum
 
 Ambassaden i:
 
-- Afghanistan, Kabul *
 - Algerie, Alger *
 - Cuba, Havanna
 - Danmark, København
@@ -735,7 +734,6 @@ Ambassaden i:
 - Spania, Madrid
 - Storbritannia, London
 - Sverige, Stockholm
-- Sudan, Karthoum * 2
 - Sør-Afrika, Pretoria
 - Sør-Sudan, Juba *
 - Thailand, Bangkok

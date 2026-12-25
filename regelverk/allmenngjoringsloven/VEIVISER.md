@@ -10,7 +10,7 @@ Finn paragrafen i listen under «Innhold», og åpne filen før du svarer. Felle
 
 ## Kjente feller
 
-- **Oppgi aldri minstelønn fra hukommelsen.** Satsene endres normalt ved hver tariffrevisjon, og noen forskrifter har egne regler om regulering av lønn i virketiden (f.eks. forskriften for jordbruk og gartneri § 4). Gjengi satsen fra forskriften med paragrafhenvisning, oppgi datoen for «sist endret i kraft», og si at satsen kan være endret etter dette. Før satsen brukes i noe som får konsekvenser, vis til Arbeidstilsynets oversikt over allmenngjorte satser eller Lovdata.
+- **Oppgi aldri minstelønn fra hukommelsen.** Satsene endres normalt ved hver tariffrevisjon. Gjengi satsen fra forskriften med paragrafhenvisning, oppgi datoen for «sist endret i kraft», og si at satsen kan være endret etter dette. Før satsen brukes i noe som får konsekvenser, vis til Arbeidstilsynets oversikt over allmenngjorte satser eller Lovdata.
 - **Sjekk virkeområdet før satsen.** Hver bransjeforskrift gjelder bare avgrensede typer arbeid, og avgrensningen er ofte snevrere enn navnet antyder. Virkeområdet står i § 2. Lønnsbestemmelsen står i § 3 i de fleste forskriftene, men i § 4 i forskriften for byggfag.
 - **Allmenngjøring setter et gulv, ikke en fasit.** Vilkårene i vedtaket gjelder som ufravikelige minstevilkår (§ 6 fjerde ledd). Arbeidsavtale eller tariffavtale kan gi mer. Flere forskrifter unntar grupper fra virkeområdet, f.eks. lærlinger og personer på arbeidsmarkedstiltak (forskriften for byggfag § 2 andre ledd). Flere forskrifter regulerer også arbeidstid og tillegg, men bare innenfor sitt virkeområde.
 - **Ansvar i kontraktskjeden følger av forskriften om informasjons- og påseplikt, ikke av bransjeforskriften.** Lovens § 12 gir hjemmel for informasjons-, påse- og dokumentasjonsplikt for oppdragsgivere og oppdragstakere. Forskriften gjelder der det utføres arbeid innenfor virkeområdet til en allmenngjøringsforskrift (forskriften § 2 første ledd), og regulerer også tillitsvalgtes innsynsrett.
@@ -40,7 +40,7 @@ Finn paragrafen i listen under «Innhold», og åpne filen før du svarer. Felle
 - **Forskrift:** Forskrift om delvis allmenngjøring av Landsoverenskomsten for elektrofagene – FOR-2026-10-22-2233. Forvaltes av: Arbeids- og inkluderingsdepartementet.
 - **Forskrift:** Forskrift om delvis allmenngjøring av tariffavtale for fiskeindustribedrifter – FOR-2026-10-22-2236. Forvaltes av: Arbeids- og inkluderingsdepartementet.
 - **Forskrift:** Forskrift om delvis allmenngjøring av tariffavtaler for godstransport på vei – FOR-2026-10-22-2232. Forvaltes av: Arbeids- og inkluderingsdepartementet.
-- **Forskrift:** Forskrift om allmenngjøring av tariffavtale for jordbruks- og gartnerinæringene – FOR-2024-10-21-2533. Sist endret i kraft: 2025-06-15. Forvaltes av: Arbeids- og inkluderingsdepartementet.
+- **Forskrift:** Forskrift om delvis allmenngjøring av Overenskomsten for jordbruks- og gartnerinæringene – FOR-2026-12-08-2767. Forvaltes av: Arbeids- og inkluderingsdepartementet.
 - **Forskrift:** Forskrift om delvis allmenngjøring av tariffavtale for overnattings-, serverings- og cateringvirksomheter – FOR-2026-10-22-2235. Forvaltes av: Arbeids- og inkluderingsdepartementet.
 - **Forskrift:** Forskrift om delvis allmenngjøring av tariffavtaler for persontransport med turbil – FOR-2026-10-22-2230. Forvaltes av: Arbeids- og inkluderingsdepartementet.
 - **Forskrift:** Forskrift om delvis allmenngjøring av tariffavtale for renholdsbedrifter – FOR-2026-10-22-2231. Forvaltes av: Arbeids- og inkluderingsdepartementet.
@@ -161,26 +161,13 @@ Ingen funnet i Norsk Lovtidend for regelverket i denne mappen.
 - § 6. Fravikelighet – `forskrifter/godstransport-pa-vei/par-6.md`
 - § 7. Ikrafttreden og opphør – `forskrifter/godstransport-pa-vei/par-7.md`
 
-### Forskrift om allmenngjøring av tariffavtale for jordbruks- og gartnerinæringene
-
-**Kap. I. Innledende bestemmelser**
+### Forskrift om delvis allmenngjøring av Overenskomsten for jordbruks- og gartnerinæringene
 
 - § 1. Grunnlaget for allmenngjøring – `forskrifter/jordbruk-og-gartneri/par-1.md`
-- § 2. Virkeområde og gjennomføringsansvar – `forskrifter/jordbruk-og-gartneri/par-2.md`
-
-**Kap. II. Lønns- og arbeidsvilkår**
-
-- § 3. Lønnsbestemmelser – `forskrifter/jordbruk-og-gartneri/par-3.md`
-- § 4. Regulering av lønn i forskriftens virketid – `forskrifter/jordbruk-og-gartneri/par-4.md`
-
-**Kap. III. Fravikelighet m.m.**
-
-- § 5. Fravikelighet – `forskrifter/jordbruk-og-gartneri/par-5.md`
-- § 6. Lønns og arbeidsvilkår i lov eller forskrift – `forskrifter/jordbruk-og-gartneri/par-6.md`
-
-**Kap. IV. Ikrafttreden m.m.**
-
-- § 7. Ikrafttreden og opphør – `forskrifter/jordbruk-og-gartneri/par-7.md`
+- § 2. Virkeområde – `forskrifter/jordbruk-og-gartneri/par-2.md`
+- § 3. Krav til lønn – `forskrifter/jordbruk-og-gartneri/par-3.md`
+- § 4. Unntak – `forskrifter/jordbruk-og-gartneri/par-4.md`
+- § 5. Ikrafttreden og opphør – `forskrifter/jordbruk-og-gartneri/par-5.md`
 
 ### Forskrift om delvis allmenngjøring av tariffavtale for overnattings-, serverings- og cateringvirksomheter
 

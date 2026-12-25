@@ -2,8 +2,6 @@
 
 **Kilde:** Forskrift om styring og opplysningsplikt i petroleumsvirksomheten og på enkelte landanlegg (styringsforskriften) § 34
 
-> **Vedtatt endring, ikke i kraft:** Endr. i styringsforskriften (FOR-2026-12-17-3015). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/arbeidsmiljoloven/vedtatte-endringer/for-2026-12-17-3015.md`
-
 **1. ledd**
 
 Operatøren skal sende følgende materiale og opplysninger til Miljødirektoratet:
@@ -25,4 +23,4 @@ c. planer for miljøovervåking av bunnhabitater, som nevnt i aktivitetsforskrif
 
 **Endringshistorikk:**
 
-- Endret ved forskrifter 15 mars 2013 nr. 284 (i kraft 1 juli 2013), 23 des 2013 nr. 1714 (i kraft 1 jan 2014), 16 des 2014 nr. 1752 (i kraft 1 jan 2015), 18 des 2015 nr. 1797 (i kraft 1 jan 2016), 18 des 2017 nr. 2373 (i kraft 1 jan 2018), 26 april 2019 nr. 542 (i kraft 1 mai 2019), 19 des 2022 nr. 2486 (i kraft 1 jan 2023).
+- Endret ved forskrifter 15 mars 2013 nr. 284 (i kraft 1 juli 2013), 23 des 2013 nr. 1714 (i kraft 1 jan 2014), 16 des 2014 nr. 1752 (i kraft 1 jan 2015), 18 des 2015 nr. 1797 (i kraft 1 jan 2016), 18 des 2017 nr. 2373 (i kraft 1 jan 2018), 26 april 2019 nr. 542 (i kraft 1 mai 2019), 19 des 2022 nr. 2486 (i kraft 1 jan 2023). Endres ved forskrift 17 des 2026 nr. 3015 (i kraft 1 jan 2027).

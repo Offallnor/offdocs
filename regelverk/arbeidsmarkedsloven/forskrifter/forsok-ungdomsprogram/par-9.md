@@ -2,6 +2,8 @@
 
 **Kilde:** Forskrift om forsøk med ungdomsprogram og ungdomsprogramytelse § 9
 
+> **Vedtatt endring, ikke i kraft:** Forskrift om endring i forskrift om forsøk med ungdomsprogram og ungdomsprogramytelse (økning av barnetillegget) (FOR-2026-12-21-3115). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/arbeidsmarkedsloven/vedtatte-endringer/for-2026-12-21-3115.md`
+
 **1. ledd**
 
 Årlig ytelse utgjør 2,041 ganger grunnbeløpet. For deltaker under 25 år utgjør årlig ytelse 2/3 av 2,041 ganger grunnbeløpet.

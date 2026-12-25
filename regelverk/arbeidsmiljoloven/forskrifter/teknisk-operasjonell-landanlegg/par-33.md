@@ -2,8 +2,6 @@
 
 **Kilde:** Forskrift om tekniske og operasjonelle forhold på landanlegg i petroleumsvirksomheten med mer (teknisk og operasjonell forskrift) § 33
 
-> **Vedtatt endring, ikke i kraft:** Endr. i teknisk og operasjonell forskrift (FOR-2026-12-17-3066). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/arbeidsmiljoloven/vedtatte-endringer/for-2026-12-17-3066.md`
-
 **1. ledd**
 
 Landanlegg skal ha et nødavstengningssystem som kan hindre utvikling av fare- og ulykkessituasjoner og begrense konsekvensene av ulykker, jf. § 10 . Systemet skal kunne utføre tiltenkte funksjoner uavhengig av andre systemer.
@@ -15,3 +13,9 @@ Nødavstengningssystemet skal utformes slik at det går til eller forblir i en s
 **3. ledd**
 
 Det skal installeres nødavstengningsventiler som kan stanse hydrokarbon- og kjemikaliestrømmer til og fra landanlegget, og som isolerer brannområdene på landanlegget.
+
+---
+
+**Endringshistorikk:**
+
+- Endres ved forskrift 17 des 2026 nr. 3066 (i kraft 1 jan 2027).

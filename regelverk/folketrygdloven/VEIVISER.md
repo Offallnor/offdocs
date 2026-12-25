@@ -159,7 +159,7 @@ Innholdslisten er delt fordi regelverket er stort. Finn kapitlet eller forskrift
 - Forskrift om videreføring av to forskrifter gitt med hjemmel i lov om folketrygd (1 fil) – `innhold/viderefoering-forskrifter.md`
 - Forskrift om Arbeidsgiver- og arbeidstakerregisteret (§§ 1 til 21, 21 paragrafer) – `innhold/aa-registeret.md`
 - Forskrift om menerstatning ved yrkesskade (§§ 1 til 5, 5 paragrafer) – `innhold/menerstatning.md`
-- Forskrift om yrkessykdommer, klimasykdommer og epidemiske sykdommer som skal likestilles med yrkesskade (§§ 1 til 3, 3 paragrafer) – `innhold/yrkessykdommer.md`
+- Forskrift om yrkessykdommer, klimasykdommer og epidemiske sykdommer som skal likestilles med yrkesskade (§§ 1 til 4, 4 paragrafer) – `innhold/yrkessykdommer.md`
 - Forskrift om sykdommer og forgiftninger m.v. som skal likestilles med yrkesskade (§§ 1 til 3, 3 paragrafer) – `innhold/sykdommer-likestilt-yrkesskade.md`
 - Forskrift om et rådgivende yrkessykdomsutvalg for regelmessig revisjon av forskrift over sykdommer som skal likestilles med yrkesskade (§§ 1 til 10, 10 paragrafer) – `innhold/radgivende-yrkessykdomsutvalg.md`
 - Forskrift om beregning av uførepensjon og godskriving av pensjonspoeng ved yrkesskade (§§ 1 til 5, 5 paragrafer) – `innhold/beregning-uforepensjon-yrkesskade.md`

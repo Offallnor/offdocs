@@ -2,6 +2,8 @@
 
 **Kilde:** Forskrift om finansiering av private barnehager (finansieringsforskriften) § 17
 
+> **Vedtatt endring, ikke i kraft:** Endr. i finansieringsforskriften (FOR-2026-12-16-3104). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/barnehageloven/vedtatte-endringer/for-2026-12-16-3104.md`
+
 **1. ledd**
 
 Kommunen skal beregne grunntilskudd og pensjonstilskudd til private familiebarnehager på samme måte som for ordinære barnehager. Kommunen skal gi påslag for administrasjonsutgifter, jf. § 12 .

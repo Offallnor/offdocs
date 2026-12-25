@@ -2,8 +2,6 @@
 
 **Kilde:** Forskrift om styring og opplysningsplikt i petroleumsvirksomheten og på enkelte landanlegg (styringsforskriften) § 25
 
-> **Vedtatt endring, ikke i kraft:** Endr. i styringsforskriften (FOR-2026-12-17-3015). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/arbeidsmiljoloven/vedtatte-endringer/for-2026-12-17-3015.md`
-
 **1. ledd**
 
 Operatøren må i tilstrekkelig tid før planlagt start sende inn søknad om samtykke til Havindustritilsynet. Søknad om samtykke kan omfatte flere aktiviteter som naturlig hører sammen.
@@ -37,4 +35,4 @@ g. før fjerning eller endring av bruken av et fartøy som har en vesentlig sikk
 
 **Endringshistorikk:**
 
-- Endret ved forskrifter 16 des 2014 nr. 1752 (i kraft 1 jan 2015), 26 april 2019 nr. 542 (i kraft 1 mai 2019), 18 des 2023 nr. 2155 (i kraft 1 jan 2024).
+- Endret ved forskrifter 16 des 2014 nr. 1752 (i kraft 1 jan 2015), 26 april 2019 nr. 542 (i kraft 1 mai 2019), 18 des 2023 nr. 2155 (i kraft 1 jan 2024). Endres ved forskrift 17 des 2026 nr. 3015 (i kraft 1 jan 2027).
