@@ -2,8 +2,6 @@
 
 **Kilde:** Forskrift om styring og opplysningsplikt i petroleumsvirksomheten og på enkelte landanlegg (styringsforskriften) § 17
 
-> **Vedtatt endring, ikke i kraft:** Endr. i styringsforskriften (FOR-2026-12-17-3015). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/arbeidsmiljoloven/vedtatte-endringer/for-2026-12-17-3015.md`
-
 **1. ledd**
 
 Den ansvarlige skal utføre risikoanalyser som gir et nyansert og mest mulig helhetlig bilde av risikoen forbundet med virksomheten. Analysene skal være formålstjenlige slik at de gir beslutningstøtte relatert til den eller de prosesser, operasjoner eller faser en står ovenfor. Risikoanalyser skal utføres for å identifisere og vurdere hva som kan bidra til blant annet storulykkesrisiko og til miljørisiko knyttet til akutt forurensning, samt vise hvilken effekt ulike prosesser, operasjoner og modifikasjoner har på storulykkes- og miljørisikoen.
@@ -53,4 +51,4 @@ De miljørettede risiko- og beredskapsanalysene skal oppdateres ved vesentlige e
 
 **Endringshistorikk:**
 
-- Endret ved forskrifter 23 des 2013 nr. 1714 (i kraft 1 jan 2014), 18 des 2015 nr. 1797 (i kraft 1 jan 2016), 18 des 2017 nr. 2373 (i kraft 1 jan 2018).
+- Endret ved forskrifter 23 des 2013 nr. 1714 (i kraft 1 jan 2014), 18 des 2015 nr. 1797 (i kraft 1 jan 2016), 18 des 2017 nr. 2373 (i kraft 1 jan 2018). Endres ved forskrift 17 des 2026 nr. 3015 (i kraft 1 jan 2027).

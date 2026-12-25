@@ -23,6 +23,7 @@ Kilde: Forskrift om utforming og utrustning av innretninger med mer i petroleums
 - § 9. Kvalifisering og bruk av ny teknologi og nye metoder – `forskrifter/innretningsforskriften/par-9.md`
 - § 10. Anlegg, systemer og utstyr – `forskrifter/innretningsforskriften/par-10.md`
 - § 10a. Tennkildekontroll – `forskrifter/innretningsforskriften/par-10a.md`
+- § 10b. Industrielle IKT-systemer – `forskrifter/innretningsforskriften/par-10b.md`
 - § 11. Laster, lastvirkninger og motstand – `forskrifter/innretningsforskriften/par-11.md`
 - § 12. Materialer – `forskrifter/innretningsforskriften/par-12.md`
 - § 13. Materialhåndtering og transportveier, atkomst og evakueringsveier – `forskrifter/innretningsforskriften/par-13.md`

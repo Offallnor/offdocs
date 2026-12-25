@@ -56,6 +56,7 @@ Kilde: Forskrift om styring og opplysningsplikt i petroleumsvirksomheten og på 
 **Kapittel VIII. Varsling og melding**
 
 - § 29. Varsling og melding til tilsynsmyndighetene av fare- og ulykkessituasjoner – `forskrifter/styringsforskriften/par-29.md`
+- § 29a. Varsling til sektorvist responsmiljø for digitale angrep og cyberhendelser – `forskrifter/styringsforskriften/par-29a.md`
 - § 30. Informasjon om oppfølging av fare- og ulykkessituasjoner – `forskrifter/styringsforskriften/par-30.md`
 - § 31. Melding om ulykke som har medført død eller personskade – `forskrifter/styringsforskriften/par-31.md`
 - § 32. Melding om mulig arbeidsbetinget sykdom – `forskrifter/styringsforskriften/par-32.md`

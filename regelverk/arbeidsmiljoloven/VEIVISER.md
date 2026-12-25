@@ -58,9 +58,6 @@ Fra Norsk Lovtidend. Teksten i paragraffilene er gjeldende tekst; ny ordlyd stå
 
 - **Forskrift om endring i forskrift om HMS-kort i virksomheter som transporterer andres varer med bil** (FOR-2026-12-15-2865). Trer i kraft 2027-01-01. Endrer: § 3-1, § 4-1 (ny), § 3-2, § 4-2 (ny). Ny tekst: `vedtatte-endringer/for-2026-12-15-2865.md`
 - **Endr. i internkontrollforskriften** (FOR-2026-12-11-2732). Trer i kraft 2027-01-01. Endrer: § 2. Ny tekst: `vedtatte-endringer/for-2026-12-11-2732.md`
-- **Endr. i styringsforskriften** (FOR-2026-12-17-3015). Trer i kraft 2027-01-01. Endrer: § 17, § 25, § 29a (ny), § 34. Ny tekst: `vedtatte-endringer/for-2026-12-17-3015.md`
-- **Endr. i teknisk og operasjonell forskrift** (FOR-2026-12-17-3066). Trer i kraft 2027-01-01. Endrer: § 10b (ny), § 33, § 59b. Ny tekst: `vedtatte-endringer/for-2026-12-17-3066.md`
-- **Endr. i innretningsforskriften** (FOR-2026-12-17-3065). Trer i kraft 2027-01-01. Endrer: § 3, § 5, § 10b (ny). Ny tekst: `vedtatte-endringer/for-2026-12-17-3065.md`
 
 ## Innhold
 
@@ -175,10 +172,10 @@ Innholdslisten er delt fordi regelverket er stort. Finn kapitlet eller forskrift
 - Forskrift om konstruksjon, utforming og fremstilling av arbeidsutstyr og kjemikalier (produsentforskriften) (§§ 1-1 til 6-3, 51 paragrafer) – `innhold/produsentforskriften.md`
 - Forskrift om sikkerhet, helse og arbeidsmiljø på bygge- eller anleggsplasser (byggherreforskriften) (§§ 1 til 21, 22 paragrafer) – `innhold/byggherreforskriften.md`
 - Forskrift om helse, miljø og sikkerhet i petroleumsvirksomheten og på enkelte landanlegg (rammeforskriften) (§§ 1 til 73, 74 paragrafer) – `innhold/rammeforskriften.md`
-- Forskrift om styring og opplysningsplikt i petroleumsvirksomheten og på enkelte landanlegg (styringsforskriften) (§§ 1 til 44, 44 paragrafer) – `innhold/styringsforskriften.md`
-- Forskrift om tekniske og operasjonelle forhold på landanlegg i petroleumsvirksomheten med mer (teknisk og operasjonell forskrift) (§§ 1 til 70, 76 paragrafer) – `innhold/teknisk-operasjonell-landanlegg.md`
+- Forskrift om styring og opplysningsplikt i petroleumsvirksomheten og på enkelte landanlegg (styringsforskriften) (§§ 1 til 44, 45 paragrafer) – `innhold/styringsforskriften.md`
+- Forskrift om tekniske og operasjonelle forhold på landanlegg i petroleumsvirksomheten med mer (teknisk og operasjonell forskrift) (§§ 1 til 70, 77 paragrafer) – `innhold/teknisk-operasjonell-landanlegg.md`
 - Forskrift om utføring av aktiviteter i petroleumsvirksomheten (aktivitetsforskriften) (§§ 1 til 96, 110 paragrafer) – `innhold/aktivitetsforskriften.md`
-- Forskrift om utforming og utrustning av innretninger med mer i petroleumsvirksomheten (innretningsforskriften) (§§ 1 til 82, 86 paragrafer) – `innhold/innretningsforskriften.md`
+- Forskrift om utforming og utrustning av innretninger med mer i petroleumsvirksomheten (innretningsforskriften) (§§ 1 til 82, 87 paragrafer) – `innhold/innretningsforskriften.md`
 - Forskrift om maskiner (maskinforskriften) (§§ 1 til 18, 18 paragrafer) – `innhold/maskiner.md`
 - Forskrift om tiltak for å forebygge og begrense konsekvensene av storulykker i virksomheter der farlige kjemikalier forekommer (storulykkeforskriften) (§§ 1 til 15, 15 paragrafer) – `innhold/storulykker.md`
 - Forskrift om helse og sikkerhet i eksplosjonsfarlige atmosfærer (§§ 1 til 20, 20 paragrafer) – `innhold/eksplosjonsfarlige-atmosfaerer.md`

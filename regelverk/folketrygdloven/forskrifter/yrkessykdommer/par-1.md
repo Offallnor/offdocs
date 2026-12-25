@@ -2,7 +2,7 @@
 
 **Kilde:** Forskrift om yrkessykdommer, klimasykdommer og epidemiske sykdommer som skal likestilles med yrkesskade § 1
 
-A. Sykdommer som skyldes forgiftning eller annen kjemisk påvirkning.
+A. Sykdommer som skyldes forgiftning eller annen kjemisk påvirkning, se også § 2 .
 B. Allergiske og idiosynkratiske hud- og lungesykdommer.
 C. Sykdommer som skyldes strålingsenergi.
 D. Nedsatt hørsel som skyldes larm fra maskiner, verktøy, prosesser og annet.
@@ -31,4 +31,4 @@ I. Sykdommer etter vaksinasjon som har samband med yrket.
 
 **Endringshistorikk:**
 
-- Endret ved forskrifter 28 juli 1997 nr. 902 , 7 april 2020 nr. 726 (med virkning fra 1 mars 2020).
+- Endret ved forskrifter 28 juli 1997 nr. 902 , 7 april 2020 nr. 726 (med virkning fra 1 mars 2020), 21 des 2026 nr. 3144 (med virkning fra 1 jan 2027).

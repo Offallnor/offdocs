@@ -20,6 +20,7 @@ Kilde: Forskrift om tekniske og operasjonelle forhold på landanlegg i petroleum
 - § 9. Kvalifisering og bruk av ny teknologi og nye metoder – `forskrifter/teknisk-operasjonell-landanlegg/par-9.md`
 - § 10. Sikkerhetsfunksjoner – `forskrifter/teknisk-operasjonell-landanlegg/par-10.md`
 - § 10a. Tennkildekontroll – `forskrifter/teknisk-operasjonell-landanlegg/par-10a.md`
+- § 10b. Industrielle IKT-systemer – `forskrifter/teknisk-operasjonell-landanlegg/par-10b.md`
 
 **Kapittel III. Utforming av områder, anlegg, systemer og utstyr**
 
