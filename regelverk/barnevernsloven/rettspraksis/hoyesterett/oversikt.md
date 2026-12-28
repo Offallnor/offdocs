@@ -1,11 +1,12 @@
 # Høyesteretts avgjørelser om Barnevernsloven
 
-14 avgjørelser fra 1. november 2021 og senere der loven nevnes med paragraf, nyeste først. Kolonnen «Paragrafer» viser paragrafene i loven som nevnes i avgjørelsen. Avgjørelser som nevner denne loven oftere enn andre lover i basen, ligger her. Andre lover som nevnes, står i kolonnen «Også».
+15 avgjørelser fra 1. november 2021 og senere der loven nevnes med paragraf, nyeste først. Kolonnen «Paragrafer» viser paragrafene i loven som nevnes i avgjørelsen. Avgjørelser som nevner denne loven oftere enn andre lover i basen, ligger her. Andre lover som nevnes, står i kolonnen «Også».
 
 «Avdeling» og «storkammer» er dommer og kjennelser med full begrunnelse og størst vekt som prejudikat. «Ankeutvalget» er ofte korte beslutninger om å nekte en anke fremmet. Søk i tabellen etter paragraf eller stikkord, og åpne filen før du bruker avgjørelsen.
 
 | Dato | Avgjørelse | Type | Tittel | Paragrafer | Også | Fil |
 |---|---|---|---|---|---|---|
+| 2026-12-21 | HR-2026-2742-U | ankeutvalget | Delvis opphevelse av lagmannsrettens beslutning om ikke å gi samtykke til ankebehandling av barnevernssak | § 7-2 |  | `HR-2026-2742-U.md` |
 | 2026-09-30 | HR-2026-2106-U | ankeutvalget | Delvis opphevelse av lagmannsrettens beslutning om ikke å gi samtykke til ankebehandling av barnevernssak | § 7-2 |  | `HR-2026-2106-U.md` |
 | 2026-06-24 | HR-2026-1421-A | avdeling | Kommune kan anlegge erstatningssak mot staten ved tvist om bistandsplikt etter barnevernsloven | § 1-1, § 16-3 |  | `HR-2026-1421-A.md` |
 | 2026-03-25 | HR-2026-704-A | avdeling | Oppreisning til far på 100 000 kroner etter omsorgsovertakelse | § 7-2, § 8-3, § 14-8 |  | `HR-2026-704-A.md` |
