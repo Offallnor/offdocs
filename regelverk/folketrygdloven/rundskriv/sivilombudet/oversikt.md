@@ -1,13 +1,12 @@
 # Sivilombudets uttalelser om folketrygdloven
 
-73 uttalelser fra 2010 og senere der loven nevnes med paragraf, nyeste først. Kolonnen «Paragrafer» viser paragrafene i loven som nevnes i uttalelsen. Uttalelser som nevner denne loven oftere enn andre lover i basen, ligger her. Andre lover som nevnes, står i kolonnen «Også». Uttalelsene er ikke bindende, men tillegges stor vekt i forvaltningen.
+72 uttalelser fra 2010 og senere der loven nevnes med paragraf, nyeste først. Kolonnen «Paragrafer» viser paragrafene i loven som nevnes i uttalelsen. Uttalelser som nevner denne loven oftere enn andre lover i basen, ligger her. Andre lover som nevnes, står i kolonnen «Også». Uttalelsene er ikke bindende, men tillegges stor vekt i forvaltningen.
 
 Søk i tabellen etter paragraf eller stikkord i tittelen, og åpne filen før du bruker uttalelsen.
 
 | Dato | Sak | Tittel | Paragrafer | Også | Fil |
 |---|---|---|---|---|---|
 | 2026-11-24 | 2026/5302 | Retten til renter ved etterbetaling av ytelser – Navs informasjon og veiledning til brukerne | § 22-13, § 22-17 | Forvaltningsloven | `retten-til-renter-ved-etterbetaling-av-ytelser-navs-informasjon-og-veiledning-til-brukerne.md` |
-| 2026-10-09 | 2026/1239 | Avslag på dekning av utgifter til bandasjer fra folketrygden | § 5-1, § 5-22 |  | `avslag-pa-dekning-av-utgifter-til-bandasjer-fra-folketrygden.md` |
 | 2026-09-22 | 2026/1514 | Betydningen av hjelpestønad ved utmåling av avlastningstiltak organisert som brukerstyrt personlig assistanse (BPA) | § 6-4, § 6-5 | Forvaltningsloven | `betydningen-av-hjelpestonad-ved-utmaling-av-avlastningstiltak-organisert-som-brukerstyrt-personlig-assistanse-bpa.md` |
 | 2026-06-15 | 2026/1162 | Avsluttende brev i sak om berostillelse av saker i Nav i påvente av rettslig avklaring i domstolene – trygdeforordningen art. 58 og garantitillegg | § 12-12, § 22-15 |  | `avsluttende-brev-i-sak-om-berostillelse-av-saker-i-nav-i-pavente-av-rettslig-avklaringi-domstolene-trygdeforordningen-ar.md` |
 | 2026-03-01 | 2025/7369 | Sammenlegging av trygdetid fra andre EØS-land ved vurderingen av forutgående medlemskap i folketrygden for rett til arbeidsavklaringspenger | § 2-1, § 2-2, § 11-2, § 12-2 |  | `sammenlegging-av-trygdetid-fra-andre-eos-land-ved-vurderingen-av-forutgaende-medlemskap-i-folketrygden-for-rett-til-arbe.md` |
