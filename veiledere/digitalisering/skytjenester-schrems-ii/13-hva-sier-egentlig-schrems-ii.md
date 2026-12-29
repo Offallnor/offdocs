@@ -2,7 +2,7 @@
 veileder: "Hvordan bruke skytjenester etter Schrems II"
 utgiver: "Direktoratet for forvaltning og økonomistyring (DFØ)"
 kilde: "https://markedsplassen.anskaffelser.no/hva-sier-egentlig-schrems-ii"
-hentet: "2026-12-22"
+hentet: "2026-12-29"
 ---
 
 # Hva sier egentlig Schrems II?
