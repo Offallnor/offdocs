@@ -2,6 +2,8 @@
 
 **Kilde:** Forskrift om tilbakebetaling av utdanningslån § 68
 
+> **Vedtatt endring, ikke i kraft:** Forskrift om endring i forskrift om tilbakebetaling av utdanningslån (FOR-2026-12-21-3302). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/utdanningsstotteloven/vedtatte-endringer/for-2026-12-21-3302.md`
+
 **1. ledd**
 
 Ein låntakar som har minst 50 prosent varig nedsett inntektsevne og får uføretrygd eller ei tilsvarande yting frå ei utanlandsk trygdeordning, kan ha rett til å få sletta gjelda heilt eller delvis dersom brutto person- og kapitalinntekt i 2026 er 595 960 kr eller lågare.

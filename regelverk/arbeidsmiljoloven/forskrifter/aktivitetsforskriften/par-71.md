@@ -2,6 +2,8 @@
 
 **Kilde:** Forskrift om utføring av aktiviteter i petroleumsvirksomheten (aktivitetsforskriften) § 71
 
+> **Vedtatt endring, ikke i kraft:** Endr. i aktivitetsforskriften (FOR-2026-12-17-3312). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/arbeidsmiljoloven/vedtatte-endringer/for-2026-12-17-3312.md`
+
 **1. ledd**
 
 Operatøren må ha tillatelse etter forurensningsloven kapittel 3 til injeksjon av produsert vann og annet fast eller flytende materiale, herunder drenasjevann og annet oljeholdig vann, borekaks med vedheng av borevæsker og formasjonsolje og brønnstrømmer fra brønnopprenskninger og brønnoppstarter, til undersjøiske geologiske formasjoner for endelig deponering.

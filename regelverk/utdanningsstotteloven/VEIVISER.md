@@ -35,6 +35,7 @@ Dette er ikke lov- eller forskriftstekst. Oppgi kilden med navn i svaret. Listen
 Fra Norsk Lovtidend. Teksten i paragraffilene er gjeldende tekst; ny ordlyd står i filene under.
 
 - **Forskrift om endring i forskrift om godkjenning for utdanningsstøtte i Norge** (FOR-2026-12-16-2915). Trer i kraft 2027-01-01. Endrer: § 2, § 3. Ny tekst: `vedtatte-endringer/for-2026-12-16-2915.md`
+- **Forskrift om endring i forskrift om tilbakebetaling av utdanningslån** (FOR-2026-12-21-3302). Trer i kraft 2027-01-01. Endrer: § 15, § 35, § 36, § 37, § 38a (ny), § 38, § 42, § 44a, § 46, § 47, § 51, § 68. Ny tekst: `vedtatte-endringer/for-2026-12-21-3302.md`
 
 ## Innhold
 

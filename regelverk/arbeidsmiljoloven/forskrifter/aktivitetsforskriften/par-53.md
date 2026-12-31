@@ -2,6 +2,8 @@
 
 **Kilde:** Forskrift om utføring av aktiviteter i petroleumsvirksomheten (aktivitetsforskriften) § 53
 
+> **Vedtatt endring, ikke i kraft:** Endr. i aktivitetsforskriften (FOR-2026-12-17-3312). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/arbeidsmiljoloven/vedtatte-endringer/for-2026-12-17-3312.md`
+
 **1. ledd**
 
 For å kartlegge miljøstatus skal operatøren utføre grunnlagsundersøkelser

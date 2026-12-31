@@ -58,6 +58,7 @@ Fra Norsk Lovtidend. Teksten i paragraffilene er gjeldende tekst; ny ordlyd stå
 
 - **Forskrift om endring i forskrift om HMS-kort i virksomheter som transporterer andres varer med bil** (FOR-2026-12-15-2865). Trer i kraft 2027-01-01. Endrer: § 3-1, § 4-1 (ny), § 3-2, § 4-2 (ny). Ny tekst: `vedtatte-endringer/for-2026-12-15-2865.md`
 - **Endr. i internkontrollforskriften** (FOR-2026-12-11-2732). Trer i kraft 2027-01-01. Endrer: § 2. Ny tekst: `vedtatte-endringer/for-2026-12-11-2732.md`
+- **Endr. i aktivitetsforskriften** (FOR-2026-12-17-3312). Trer i kraft 2027-01-01. Endrer: § 6, § 52, § 53, § 54, § 55, § 71, § 92. Ny tekst: `vedtatte-endringer/for-2026-12-17-3312.md`
 
 ## Innhold
 

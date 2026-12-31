@@ -2,6 +2,8 @@
 
 **Kilde:** Forskrift om tilbakebetaling av utdanningslån § 38
 
+> **Vedtatt endring, ikke i kraft:** Forskrift om endring i forskrift om tilbakebetaling av utdanningslån (FOR-2026-12-21-3302). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/utdanningsstotteloven/vedtatte-endringer/for-2026-12-21-3302.md`
+
 **1. ledd**
 
 Ein låntakar som har hatt ei brutto person- og kapitalinntekt per år under grensene i § 36 medan låntakaren oppfylte eit av krava i bokstavane a–g, har rett til å få sletta renter for heile eller delar av den aktuelle perioden. For rett til å få sletta renter etter bokstav c, d, f eller g, skal samla hushaldsinntekt i tillegg ha vore under grensene i § 37 .

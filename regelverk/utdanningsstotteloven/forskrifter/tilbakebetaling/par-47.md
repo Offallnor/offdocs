@@ -2,6 +2,8 @@
 
 **Kilde:** Forskrift om tilbakebetaling av utdanningslån § 47
 
+> **Vedtatt endring, ikke i kraft:** Forskrift om endring i forskrift om tilbakebetaling av utdanningslån (FOR-2026-12-21-3302). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/utdanningsstotteloven/vedtatte-endringer/for-2026-12-21-3302.md`
+
 **1. ledd**
 
 Låntakaren blir ikkje rekna som yrkesaktiv i den aktuelle perioden dersom låntakaren

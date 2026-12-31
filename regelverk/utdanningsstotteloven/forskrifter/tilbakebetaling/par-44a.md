@@ -2,6 +2,8 @@
 
 **Kilde:** Forskrift om tilbakebetaling av utdanningslån § 44a
 
+> **Vedtatt endring, ikke i kraft:** Forskrift om endring i forskrift om tilbakebetaling av utdanningslån (FOR-2026-12-21-3302). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/utdanningsstotteloven/vedtatte-endringer/for-2026-12-21-3302.md`
+
 **1. ledd**
 
 Låntakarar kan få sletta inntil 25 000 kr per år av lånesummen ved avslutta utdanning dersom dei har vore busette i ein kommune i sone 5 og 6 i sentralitetsindeksen til SSB i ein oppteningsperiode på 12 månader. Låntakaren skal i tillegg ha vore yrkesaktive i same perioden. Berre gjeld som er knytt til utdanning som er teken kan slettast. Gjeld som er urettmessig motteken skal ikkje slettast, jf. § 76 første ledd .

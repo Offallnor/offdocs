@@ -2,6 +2,8 @@
 
 **Kilde:** Forskrift om utføring av aktiviteter i petroleumsvirksomheten (aktivitetsforskriften) § 55
 
+> **Vedtatt endring, ikke i kraft:** Endr. i aktivitetsforskriften (FOR-2026-12-17-3312). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/arbeidsmiljoloven/vedtatte-endringer/for-2026-12-17-3312.md`
+
 **1. ledd**
 
 Planer for miljøovervåking av vannsøylen skal utarbeides i henhold til Retningslinjer for miljøovervåking av petroleumsvirksomheten til havs (M-300).

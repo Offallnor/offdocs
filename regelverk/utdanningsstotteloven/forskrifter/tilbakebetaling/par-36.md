@@ -2,6 +2,8 @@
 
 **Kilde:** Forskrift om tilbakebetaling av utdanningslån § 36
 
+> **Vedtatt endring, ikke i kraft:** Forskrift om endring i forskrift om tilbakebetaling av utdanningslån (FOR-2026-12-21-3302). Trer i kraft 2027-01-01. Ny ordlyd: `regelverk/utdanningsstotteloven/vedtatte-endringer/for-2026-12-21-3302.md`
+
 **1. ledd**
 
 Ein låntakar som har hatt ei brutto person- og kapitalinntekt per år som er under ei grense i tabellen nedanfor, kan få sletta rentene for så mange månader som er knytte til inntektsgrensa i tabellen, dersom minst eitt av vilkåra i § 38 eller § 39 var oppfylt desse månadene.
