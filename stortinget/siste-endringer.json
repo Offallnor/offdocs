@@ -1,5 +1,5 @@
 {
- "dato": "2026-12-29",
+ "dato": "2027-01-01",
  "nye": {
   "sporsmal": [],
   "anmodningsvedtak": [],
@@ -10,95 +10,17 @@
  },
  "besvart": [
   {
-   "id": "131717",
+   "id": "132839",
    "type": "Skriftlig spørsmål",
-   "dato": "2026-12-28",
-   "tittel": "Totalberedskapsmeldinga legger til grunn at næringslivet er en sentral del av Norges samlede beredskap. På tross av det, opplever bedrifter i Finnmark med relevant teknologi- og industrikompetanse at de ikke kjenner sin rolle i beredskapsplanene.\nHvordan vil regjeringa sikre at strategisk viktige små og mellomstore bedrifter i Nord-Norge blir systematisk kartlagt, involvert og integrert i beredskapsplanlegging og øvelser før en krise oppstår?",
-   "fra": "Siren Julianne Jensen (MDG)",
-   "til_minister_id": "JUJUD",
-   "til": "justis- og beredskapsministeren",
-   "besvart_av": "Astri Aas-Hansen",
+   "dato": "2026-12-31",
+   "tittel": "Vil statsråden innføre overgangsregler slik at pasienter som er i et pågående behandlings- eller vedlikeholdsløp hos en privat tannklinikk når de får rett til tannhelsehjelp fra fylkeskommunen, kan fortsette hos samme behandler med offentlig finansiering, også når fylkeskommunen ikke har avtale med klinikken?",
+   "fra": "Margret Hagerup (H)",
+   "til_minister_id": "HHD",
+   "til": "helse- og omsorgsministeren",
+   "besvart_av": "Jan Christian Vestre",
    "status": "besvart",
    "emne": [],
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111697"
-  },
-  {
-   "id": "131745",
-   "type": "Skriftlig spørsmål",
-   "dato": "2026-12-28",
-   "tittel": "Hva gjør regjeringen for å forhindre at fremmede og fiendtlige krefter kjøper opp eiendommer tett på både kritisk militær og sivil infrastruktur, slik avisen Nordlys har avdekket i Troms?",
-   "fra": "Hanne Beate Stenvaag (R)",
-   "til_minister_id": "JUJUD",
-   "til": "justis- og beredskapsministeren",
-   "besvart_av": "Astri Aas-Hansen",
-   "status": "besvart",
-   "emne": [],
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111735"
-  },
-  {
-   "id": "132776",
-   "type": "Skriftlig spørsmål",
-   "dato": "2026-12-28",
-   "tittel": "Mener statsråden det er rimelig at en lærer som blir ufør etter stalking fra en elev, mister retten til yrkesskadeerstatning fordi forfølgelsen oppdages utenfor arbeidstid, og vil statsråden ta initiativ til å endre regelverket?",
-   "fra": "Joel Ystebø (KrF)",
-   "til_minister_id": "ARI",
-   "til": "arbeids- og inkluderingsministeren",
-   "besvart_av": "Astri Aas-Hansen",
-   "status": "besvart",
-   "emne": [],
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111774"
-  },
-  {
-   "id": "132793",
-   "type": "Skriftlig spørsmål",
-   "dato": "2026-12-28",
-   "tittel": "Undertegnede er blitt gjort kjent med utfordringer knyttet til å få etablert det nye politihuset og Samvirkesenter Nord i Bodø innenfor en rimelig tidsramme. Statsbygg har overtatt prosjektarbeidet etter en beslutning av departementet, og venter nå på oppdragsbrev for å forhindre at prosjektet både blir fordyrende og kraftig forsinket. \nNår vil nytt politihus og Samvirkesenter Nord i Bodø være etablert og tatt i bruk?",
-   "fra": "Bent-Joacim Bentzen (Sp)",
-   "til_minister_id": "JUJUD",
-   "til": "justis- og beredskapsministeren",
-   "besvart_av": "Astri Aas-Hansen",
-   "status": "besvart",
-   "emne": [],
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111805"
-  },
-  {
-   "id": "132792",
-   "type": "Skriftlig spørsmål",
-   "dato": "2026-12-28",
-   "tittel": "Voldserstatningsloven har en erstatningsbestemmelse som gir erstatning der den voldsutsatte har dom mot skadevolder, og en erstatningsbestemmelse som gir erstatning der den voldsutsatte ikke kan få dom. Når den voldsutsatte skal få tilleggserstatning etter overgangsregelen, krever imidlertid loven dom mot skadevolder. \nHvorfor har lovgiver valgt å forskjellsbehandle voldsutsatte med og uten dom mot skadevolder, når det skal innvilges tilleggserstatning etter overgangsregelen?",
-   "fra": "Mirell Høyer-Berntsen (SV)",
-   "til_minister_id": "JUJUD",
-   "til": "justis- og beredskapsministeren",
-   "besvart_av": "Astri Aas-Hansen",
-   "status": "besvart",
-   "emne": [],
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111804"
-  },
-  {
-   "id": "132848",
-   "type": "Skriftlig spørsmål",
-   "dato": "2026-12-28",
-   "tittel": "Vil statsråden ta initiativ til å legge til rette for digital opprettelse, signering og sikker offentlig oppbevaring av testamenter og fremtidsfullmakter, og hvordan vil statsråden sikre at dette arbeidet ses i sammenheng med den videre utviklingen av Digitalt dødsbo?",
-   "fra": "Tage Pettersen (H)",
-   "til_minister_id": "DFD",
-   "til": "digitaliserings- og forvaltningsministeren",
-   "besvart_av": "Astri Aas-Hansen",
-   "status": "besvart",
-   "emne": [],
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111845"
-  },
-  {
-   "id": "132887",
-   "type": "Skriftlig spørsmål",
-   "dato": "2026-12-28",
-   "tittel": "Forsvarsministeren har bekreftet i skriftlig spørsmål til undertegnede at uttalelsen han tidligere har gitt til Tv2 om at Forsvaret tar over oppdraget knyttet til Andøya space ikke stemmer slik det er fremstilt, og at Forsvaret kun skal sikre indre perimeter.\nEr politiet i så måte tilstrekkelig ressurssatt til å løse den økte oppdragsmengden som kommer ved den norske romsatsingen fra Andøya og hvor mange flere stillinger etableres i 2027 i Vesterålen som følge av økt oppdragsmengde?",
-   "fra": "Bent-Joacim Bentzen (Sp)",
-   "til_minister_id": "JUJUD",
-   "til": "justis- og beredskapsministeren",
-   "besvart_av": "Astri Aas-Hansen",
-   "status": "besvart",
-   "emne": [],
-   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111903"
+   "lenke": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=111842"
   }
  ],
  "innstilling": [],
@@ -109,7 +31,7 @@
   "saker": 0,
   "forslag": 0,
   "horinger": 0,
-  "besvart": 7,
+  "besvart": 1,
   "innstilling": 0
  }
 }
